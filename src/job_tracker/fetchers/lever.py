@@ -16,6 +16,8 @@ from job_tracker.fetchers.base import (
     clean_str,
     decode_json,
     epoch_ms_to_utc,
+    html_to_text,
+    join_text,
     unique_strings,
 )
 from job_tracker.models import CompanyConfig, RawATSJob
@@ -54,6 +56,21 @@ def format_salary_range(salary: Any) -> str | None:
     interval_raw = clean_str(salary.get("interval"))
     interval = _INTERVALS.get(interval_raw or "", interval_raw)
     return " ".join(part for part in (currency, amount, interval) if part)
+
+
+def _description(item: dict[str, Any]) -> str | None:
+    """descriptionPlain + requirement lists (HTML) + additionalPlain, as already returned."""
+    lists = []
+    for entry in item.get("lists") or []:
+        if isinstance(entry, dict):
+            lists.append(
+                join_text(clean_str(entry.get("text")), html_to_text(entry.get("content")))
+            )
+    return join_text(
+        item.get("descriptionPlain") if isinstance(item.get("descriptionPlain"), str) else None,
+        *lists,
+        item.get("additionalPlain") if isinstance(item.get("additionalPlain"), str) else None,
+    )
 
 
 class LeverFetcher(BaseATSFetcher):
@@ -96,6 +113,7 @@ class LeverFetcher(BaseATSFetcher):
                 url=item["hostedUrl"],
                 published_at=published,
                 date_precision="published" if published else "unknown",
+                description_plain=_description(item),
             )
 
         jobs, skipped = self._parse_items(payload, build)

@@ -15,6 +15,7 @@ from job_tracker.fetchers.base import (
     PayloadError,
     clean_str,
     decode_json,
+    html_to_text,
     parse_iso_datetime,
     unique_strings,
 )
@@ -47,6 +48,13 @@ def _salary_hint(item: dict[str, Any]) -> str | None:
     return clean_str(compensation.get("compensationTierSummary")) or clean_str(
         compensation.get("scrapeableCompensationSalarySummary")
     )
+
+
+def _description(item: dict[str, Any]) -> str | None:
+    plain = item.get("descriptionPlain")
+    if isinstance(plain, str) and plain.strip():
+        return plain.strip()
+    return html_to_text(item.get("descriptionHtml"))
 
 
 class AshbyFetcher(BaseATSFetcher):
@@ -91,6 +99,7 @@ class AshbyFetcher(BaseATSFetcher):
                 url=item["jobUrl"],
                 published_at=published,
                 date_precision="published" if published else "unknown",
+                description_plain=_description(item),
             )
 
         jobs, skipped = self._parse_items(items, build)

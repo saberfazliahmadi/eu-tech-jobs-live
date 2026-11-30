@@ -16,6 +16,7 @@ from job_tracker.fetchers.base import (
     PayloadError,
     clean_str,
     decode_json,
+    html_to_text,
     parse_iso_datetime,
     unique_strings,
 )
@@ -93,6 +94,7 @@ class GreenhouseFetcher(BaseATSFetcher):
                 url=item["absolute_url"],
                 published_at=published,
                 date_precision=precision,
+                description_plain=html_to_text(item.get("content")),
             )
 
         jobs, skipped = self._parse_items(items, build)

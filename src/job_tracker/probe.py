@@ -135,7 +135,7 @@ def verify_existing(
         payload = [
             {
                 "health": r.health.model_dump(mode="json"),
-                "jobs": [j.model_dump(mode="json") for j in r.jobs],
+                "jobs": [j.model_dump(mode="json", exclude={"description_plain"}) for j in r.jobs],
             }
             for r in results
         ]

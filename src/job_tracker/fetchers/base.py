@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import asyncio
+import html
 import json
 import logging
+import re
 from abc import ABC, abstractmethod
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass
@@ -162,6 +164,31 @@ def epoch_ms_to_utc(value: Any) -> datetime | None:
         return datetime.fromtimestamp(value / 1000, tz=UTC)
     except (OverflowError, OSError, ValueError):
         return None
+
+
+_SCRIPT_STYLE = re.compile(r"<(script|style)\b[^>]*>.*?</\1\s*>", re.IGNORECASE | re.DOTALL)
+_BLOCK_TAGS = re.compile(r"<\s*(br|/p|/div|/li|/h[1-6]|/tr|li)\b[^>]*>", re.IGNORECASE)
+_TAGS = re.compile(r"<[^>]+>")
+
+
+def html_to_text(value: Any) -> str | None:
+    """Convert an HTML fragment (possibly entity-escaped) into plain, single-spaced text."""
+    if not isinstance(value, str) or not value.strip():
+        return None
+    text = html.unescape(value)  # Greenhouse double-escapes: "&lt;p&gt;" -> "<p>"
+    text = _SCRIPT_STYLE.sub(" ", text)
+    text = _BLOCK_TAGS.sub(" \n ", text)
+    text = _TAGS.sub(" ", text)
+    text = html.unescape(text)
+    lines = (" ".join(line.split()) for line in text.splitlines())
+    joined = "\n".join(line for line in lines if line)
+    return joined or None
+
+
+def join_text(*parts: str | None) -> str | None:
+    """Join non-empty text parts with newlines (None if all empty)."""
+    kept = [p.strip() for p in parts if p and p.strip()]
+    return "\n".join(kept) or None
 
 
 def decode_json(response: httpx.Response) -> Any:

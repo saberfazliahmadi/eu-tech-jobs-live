@@ -16,6 +16,8 @@ from job_tracker.fetchers.base import (
     ParsedBoard,
     PayloadError,
     clean_str,
+    html_to_text,
+    join_text,
     parse_iso_datetime,
     unique_strings,
 )
@@ -31,6 +33,9 @@ def personio_base_url(company: CompanyConfig) -> str:
 def _position_to_dict(position: Any) -> dict[str, Any]:
     data: dict[str, Any] = {field: position.findtext(field) for field in _SIMPLE_FIELDS}
     data["createdAt"] = position.findtext("createdAt")
+    data["description"] = join_text(
+        *(html_to_text(v.text) for v in position.findall("jobDescriptions/jobDescription/value"))
+    )
     data["additionalOffices"] = [
         office.text for office in position.findall("additionalOffices/office")
     ]
@@ -82,6 +87,7 @@ class PersonioFetcher(BaseATSFetcher):
                 url=f"{base}/job/{job_id}",
                 published_at=published,
                 date_precision="published" if published else "unknown",
+                description_plain=item["description"],
             )
 
         jobs, skipped = self._parse_items(items, build)

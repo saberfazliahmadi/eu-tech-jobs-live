@@ -182,6 +182,9 @@ class RawATSJob(_StrictModel):
     url: HttpUrl
     published_at: datetime | None = None
     date_precision: DatePrecision = "unknown"
+    # In-memory only (used by the language gate). Never persisted: NormalizedJob has no
+    # such field, and debug dumps exclude it.
+    description_plain: str | None = Field(default=None, repr=False)
 
     @field_validator("published_at")
     @classmethod
