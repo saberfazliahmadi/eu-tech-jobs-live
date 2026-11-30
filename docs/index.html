@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EU Tech &amp; AI Jobs — Live Dashboard</title>
+  <meta name="description" content="Fresh, English-friendly tech &amp; AI jobs in Europe, pulled daily from 5 official ATS APIs. Zero ghost jobs.">
+  <meta property="og:title" content="🇪🇺 EU Tech &amp; AI Jobs — Live">
+  <meta property="og:description" content="Fresh, English-friendly tech &amp; AI jobs in Europe from Greenhouse, Lever, Ashby, SmartRecruiters and Personio. Filter by country, role, visa and salary.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply the saved theme before first paint (no flash). Dark is the default.
+    try {
+      var t = localStorage.getItem("eutj-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to results</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <img src="assets/favicon.svg" alt="" width="28" height="28">
+        <div>
+          <h1>EU Tech &amp; AI Jobs <span class="muted">— Live</span></h1>
+          <p class="status"><span class="pulse" aria-hidden="true"></span><span id="sync-status">Loading…</span></p>
+        </div>
+      </div>
+      <nav class="cta" aria-label="Project links">
+        <a class="btn btn-ghost" id="cta-star" href="#" target="_blank" rel="noopener noreferrer">⭐ Star on GitHub</a>
+        <a class="btn btn-ghost" id="cta-add" href="#" target="_blank" rel="noopener noreferrer">➕ Add Company</a>
+        <a class="btn btn-ghost" id="cta-referral" href="#" target="_blank" rel="noopener noreferrer">🤝 Referral Hub</a>
+        <button class="btn btn-icon" id="theme-toggle" type="button" aria-label="Toggle dark / light theme" title="Toggle theme">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="kpis" aria-label="Key numbers">
+      <div class="kpi"><span class="kpi-value" id="kpi-matching">–</span><span class="kpi-label">Matching jobs</span></div>
+      <div class="kpi"><span class="kpi-value" id="kpi-new">–</span><span class="kpi-label">New in 24h</span></div>
+      <div class="kpi"><span class="kpi-value" id="kpi-companies">–</span><span class="kpi-label">Active companies</span></div>
+      <div class="kpi" id="kpi-ghost-box"><span class="kpi-value">0</span><span class="kpi-label">Ghost jobs</span></div>
+    </section>
+
+    <section class="presets" aria-label="Quick filters">
+      <button type="button" class="chip" data-preset="new24">🔥 New in 24h</button>
+      <button type="button" class="chip" data-preset="visa">🛂 Visa Likely</button>
+      <button type="button" class="chip" data-preset="intern">🎓 Intern / Working Student</button>
+      <button type="button" class="chip" data-preset="ai">🤖 AI / ML</button>
+      <button type="button" class="chip" data-preset="remote">🌍 Remote</button>
+      <button type="button" class="chip" data-preset="salary">💰 Salary Disclosed</button>
+    </section>
+
+    <section class="toolbar" aria-label="Filters">
+      <div class="search">
+        <input id="q" type="search" placeholder="Search title, company, location…  ( / )" autocomplete="off" aria-label="Search jobs">
+      </div>
+      <label class="field"><span>Country</span><select id="f-country"><option value="">All countries</option></select></label>
+      <label class="field"><span>Role</span><select id="f-role"><option value="">All roles</option></select></label>
+      <label class="field"><span>Seniority</span><select id="f-seniority"><option value="">All levels</option></select></label>
+      <label class="field"><span>Workplace</span><select id="f-workplace"><option value="">Any workplace</option></select></label>
+      <label class="field"><span>Freshness</span>
+        <select id="f-fresh">
+          <option value="">Any (≤ 14d)</option>
+          <option value="24h">Last 24h</option>
+          <option value="3d">Last 3 days</option>
+          <option value="7d">Last 7 days</option>
+          <option value="14d">Last 14 days</option>
+        </select>
+      </label>
+      <label class="field"><span>Sort</span>
+        <select id="f-sort">
+          <option value="newest">Newest</option>
+          <option value="company">Company A–Z</option>
+          <option value="salary">Salary first</option>
+        </select>
+      </label>
+      <div class="toolbar-row">
+        <label class="toggle"><input type="checkbox" id="f-saved"> 🔖 Saved only</label>
+        <label class="toggle"><input type="checkbox" id="f-hide-applied"> ✅ Hide applied</label>
+        <span class="spacer"></span>
+        <button type="button" class="btn" id="btn-copy">🔗 Copy Filtered Link</button>
+        <button type="button" class="btn" id="btn-csv">⬇️ Export CSV</button>
+        <button type="button" class="btn btn-ghost" id="btn-clear">Clear Filters</button>
+      </div>
+    </section>
+
+    <section id="results" aria-live="polite">
+      <div class="list-head" aria-hidden="true">
+        <span>Role</span><span>Location &amp; mode</span><span>Signals</span><span>Posted</span><span></span>
+      </div>
+      <div id="job-list" class="job-list"></div>
+      <div id="state" class="state" hidden></div>
+      <div class="more"><button type="button" class="btn" id="btn-more" hidden>Show more</button></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Jobs come directly from employers' public Greenhouse, Lever, Ashby, SmartRecruiters and Personio boards.
+      Stale, evergreen, non-English and duplicate postings are removed. “Visa Likely” is a conservative employer-level signal — always confirm on the posting.</p>
+    <p class="muted">Saved / applied marks are stored only in this browser. MIT License.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

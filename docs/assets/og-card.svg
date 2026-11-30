@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="EU Tech and AI Jobs — Live">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0d12"/>
+      <stop offset="1" stop-color="#1b2a6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="#ffcc00" opacity="0.9" transform="translate(980 150)">
+    <circle cx="0" cy="-90" r="10"/><circle cx="45" cy="-78" r="10"/><circle cx="78" cy="-45" r="10"/>
+    <circle cx="90" cy="0" r="10"/><circle cx="78" cy="45" r="10"/><circle cx="45" cy="78" r="10"/>
+    <circle cx="0" cy="90" r="10"/><circle cx="-45" cy="78" r="10"/><circle cx="-78" cy="45" r="10"/>
+    <circle cx="-90" cy="0" r="10"/><circle cx="-78" cy="-45" r="10"/><circle cx="-45" cy="-78" r="10"/>
+  </g>
+  <text x="80" y="250" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700">EU Tech &amp; AI Jobs</text>
+  <text x="80" y="330" fill="#7c8cff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="600">Live · Fresh · Zero ghost jobs</text>
+  <text x="80" y="420" fill="#c9cfdd" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30">Direct from Greenhouse, Lever, Ashby, SmartRecruiters &amp; Personio</text>
+  <text x="80" y="470" fill="#c9cfdd" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30">Filter by country, role, visa &amp; salary — updated daily</text>
+</svg>

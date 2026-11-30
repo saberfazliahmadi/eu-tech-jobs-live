@@ -228,7 +228,9 @@ def test_write_outputs_are_canonical_and_deterministic(scenario, tmp_path):
     assert jobs["companies_synced"] == 2
     assert [j["uid"] for j in jobs["jobs"]] == ["acme:8", "beta:b", "acme:2", "acme:9"]
     assert all("description_plain" not in j for j in jobs["jobs"])
-    assert "Paris 🇫🇷" in (tmp_path / JOBS_FILE).read_text(encoding="utf-8")
+    jobs_text = (tmp_path / JOBS_FILE).read_text(encoding="utf-8")
+    assert "Paris 🇫🇷" not in jobs_text  # flag emoji cleaned from the display location
+    assert next(j for j in jobs["jobs"] if j["uid"] == "beta:b")["location_raw"] == "Paris"
 
     health = read(tmp_path / HEALTH_FILE)
     assert health["summary"]["companies_total"] == 3
@@ -275,10 +277,22 @@ def test_cli_main_end_to_end(scenario, tmp_path, monkeypatch, capsys):
         return [by_slug[c.slug] for c in cs]
 
     monkeypatch.setattr(main_module, "fetch_all_companies", fake_fetch)
+    templates = Path(__file__).resolve().parent.parent / "templates"
     exit_code = main_module.main(
-        ["--companies-dir", str(companies_dir), "--data-dir", str(data_dir)]
-    )
+        [
+            "--companies-dir", str(companies_dir),
+            "--data-dir", str(data_dir),
+            "--root", str(tmp_path),  # never write README/jobs/docs into the real repo
+            "--templates-dir", str(templates),
+            "--repo-url", "https://github.com/acme/eu-tech-jobs-live",
+        ]
+    )  # fmt: skip
     assert exit_code == 0
+    # The default run also generates every Phase 4 artifact under --root.
+    assert (tmp_path / "README.md").is_file()
+    assert (tmp_path / "jobs" / "germany.md").is_file()
+    assert (tmp_path / "docs" / "data" / "jobs.json").is_file()
+    assert (data_dir / "weekly_stats.json").is_file()
     out = capsys.readouterr().out
     assert "Funnel:" in out and "Deduped" in out and "ERROR broken: HTTP 404" in out
 

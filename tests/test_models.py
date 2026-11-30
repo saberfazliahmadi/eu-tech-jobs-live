@@ -1,9 +1,10 @@
 from datetime import UTC, datetime, timedelta, timezone
+from typing import get_args
 
 import pytest
 from pydantic import ValidationError
 
-from job_tracker.models import CompanyConfig, CompanySyncHealth, NormalizedJob
+from job_tracker.models import CompanyConfig, CompanySyncHealth, NormalizedJob, RoleCategory
 
 
 def company_payload(**overrides):
@@ -232,3 +233,12 @@ def test_health_converts_non_utc_to_utc():
     )
     assert health.checked_at == datetime(2026, 11, 30, 6, 0, tzinfo=UTC)
     assert health.checked_at.tzinfo is UTC
+
+
+def test_role_category_includes_software_engineering():
+    job = NormalizedJob.model_validate(job_payload(role_category="Software Engineering"))
+    assert job.role_category == "Software Engineering"
+    assert "Software Engineering" in get_args(RoleCategory)
+    assert get_args(RoleCategory).index("Software Engineering") < get_args(RoleCategory).index(
+        "Other Tech"
+    )

@@ -24,6 +24,7 @@ RoleCategory = Literal[
     "Security",
     "QA / Test",
     "Engineering Management",
+    "Software Engineering",
     "Other Tech",
 ]
 

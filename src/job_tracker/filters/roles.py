@@ -206,21 +206,69 @@ _CATEGORY_RULES: list[tuple[RoleCategory, re.Pattern[str]]] = [
         ),
     ),
     (
+        # Specific non-generalist tech roles, checked before the generalist
+        # "Software Engineering" bucket so "Forward Deployed Engineer" is not swallowed.
         "Other Tech",
         _rx(
-            r"\b(?:software\s+(?:" + _ROLE_NOUN + r"|development)|programmer|"
-            r"member\s+of\s+technical\s+staff|solutions?\s+(?:engineer|architect)|"
+            r"\b(?:solutions?\s+(?:engineer|architect)|"
             r"forward[\s-]deployed\s+(?:engineer|software)|developer\s+(?:advocate|relations)|"
             r"devrel|technical\s+writer|technical\s+program(?:me)?\s+manager|"
             r"(?:software|solution|enterprise|technical|cloud|systems?)\s+architect|"
-            r"applications?\s+engineer|deployment\s+engineer|product\s+engineer|"
-            r"founding\s+engineer|integration\s+engineer|implementation\s+engineer|"
-            r"it\s+(?:specialist|engineer|administrator|operations|manager)|"
+            r"applications?\s+engineer|deployment\s+engineer|integration\s+engineer|"
+            r"implementation\s+engineer|it\s+(?:specialist|engineer|administrator|operations|"
+            r"manager|platforms?\s+engineer)|"
             r"quantum\s+(?:software\s+)?(?:engineer|scientist|researcher)|"
+            r"gtm\s+(?:systems\s+)?engineer|erp\s+engineer|grc\s+engineer|workplace\s+engineer|"
+            r"identity\s+engineer|computational\s+engineer|"
+            r"(?:testing|verification|automation|r&d|simulation)\s+engineer)\b"
+        ),
+    ),
+    (
+        "Software Engineering",
+        _rx(
+            r"\b(?:software\s+(?:" + _ROLE_NOUN + r"|development|engineering)|programmer|"
+            r"member\s+of\s+technical\s+staff|product\s+engineer|founding\s+engineer|"
             r"research\s+software\s+engineer|game\s+(?:developer|programmer|engineer)|"
             r"gameplay|graphics\s+(?:engineer|programmer)|engine\s+programmer|"
-            r"(?:junior|senior|staff|principal|lead|associate)\s+(?:engineer|developer)s?|"
-            r"(?:^|[\s(,-])(?:engineer|developer)s?(?:$|[\s),-]))"
+            r"applications?\s+developer|(?:junior|senior|staff|principal|lead|associate)\s+"
+            r"(?:engineer|developer)s?|(?:^|[\s(,-])(?:engineer|developer)s?(?:$|[\s),-]))"
+        ),
+    ),
+]
+
+_STUDENT = _rx(
+    r"\b(?:intern|interns|internship|working\s+student|werkstudent(?:in)?|student|"
+    r"thesis|abschlussarbeit|trainee|apprentice(?:ship)?|co[\s-]?op|graduate\s+program(?:me)?)\b"
+)
+# Descriptive student titles ("Internship in Development of an AI-Based ...",
+# "Working Student in Machine Learning / Software Development") rarely carry a role noun,
+# so for student titles the *topic* decides the category.
+_STUDENT_TOPICS: list[tuple[RoleCategory, re.Pattern[str]]] = [
+    (
+        "AI / ML",
+        _rx(
+            r"\b(?:ai|a\.i\.|ai[\s-]based|ai[\s-]powered|artificial\s+intelligence|"
+            r"machine\s+learning|ml|deep\s+learning|llms?|nlp|computer\s+vision|genai|"
+            r"generative|neural\s+networks?|reinforcement\s+learning)\b"
+        ),
+    ),
+    ("Embedded / Robotics", _rx(r"\b(?:robotics?|embedded|firmware|fpga|autonomous)\b")),
+    ("Security", _rx(r"\b(?:cyber\s?security|it\s+security|information\s+security|security)\b")),
+    (
+        "Data",
+        _rx(
+            r"\b(?:data\s+(?:science|analytics|analysis|engineering|platform|management)|"
+            r"analytics|business\s+intelligence|bi|statistics|data)\b"
+        ),
+    ),
+    ("DevOps / Cloud", _rx(r"\b(?:devops|cloud|infrastructure|kubernetes|sre)\b")),
+    ("Mobile", _rx(r"\b(?:ios|android|mobile\s+(?:app|development))\b")),
+    (
+        "Software Engineering",
+        _rx(
+            r"\b(?:software(?:\s+(?:development|engineering))?|programming|coding|"
+            r"web\s+development|app\s+development|backend|frontend|full[\s-]?stack|"
+            r"it\s+development|computer\s+science|informatics)\b"
         ),
     ),
 ]
@@ -238,6 +286,10 @@ def classify_role(title: str) -> RoleCategory | None:
     for category, pattern in _CATEGORY_RULES:
         if pattern.search(text):
             return category
+    if _STUDENT.search(text):
+        for category, pattern in _STUDENT_TOPICS:
+            if pattern.search(text):
+                return category
     return None
 
 

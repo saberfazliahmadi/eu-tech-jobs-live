@@ -22,7 +22,12 @@ from job_tracker.filters.language import (
     find_mandatory_language,
     strip_gender_suffixes,
 )
-from job_tracker.filters.location import normalize_location, normalize_workplace_hint
+from job_tracker.filters.location import (
+    display_location,
+    is_placeholder_location,
+    normalize_location,
+    normalize_workplace_hint,
+)
 from job_tracker.filters.roles import classify_role
 from job_tracker.filters.seniority import classify_seniority
 from job_tracker.models import NormalizedJob
@@ -331,12 +336,12 @@ def test_strip_gender_suffixes(title: str, expected: str):
         ("Staff Design Engineer", "Frontend"),
         ("Backend Engineer (Go)", "Backend"),
         ("Senior Java Engineer", "Backend"),
-        ("Software Engineer", "Other Tech"),
+        ("Software Engineer", "Software Engineering"),
         ("Solutions Architect", "Other Tech"),
         ("Forward Deployed Engineer", "Other Tech"),
         ("Staff Technical Writer", "Other Tech"),
         ("Data Engineer - Finance", "Data"),
-        ("Software Engineer, Growth Marketing", "Other Tech"),
+        ("Software Engineer, Growth Marketing", "Software Engineering"),
     ],
 )
 def test_role_categories(title: str, expected: str):
@@ -656,3 +661,94 @@ def test_clean_salary_truncates_verbose_text():
     assert cleaned is not None
     assert len(cleaned) <= 120
     assert cleaned.endswith("…")
+
+
+# --- Phase 4 polishes ----------------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    ("title", "expected"),
+    [
+        ("Software Engineer", "Software Engineering"),
+        ("Senior Software Engineer", "Software Engineering"),
+        ("Staff Software Engineer", "Software Engineering"),
+        ("Software Developer", "Software Engineering"),
+        ("Product Engineer", "Software Engineering"),
+        ("Senior Engineer, Payments", "Software Engineering"),
+        ("Graduate Software Engineer, Open Source and Linux", "Software Engineering"),
+        # specific signals still win
+        ("Senior Software Engineer (Frontend focused)", "Frontend"),
+        ("Senior Software Engineer - Observability", "DevOps / Cloud"),
+        ("Senior Software Engineer - AI Agent Platform", "AI / ML"),
+        ("Senior Product Engineer (Full-Stack)", "Full-Stack"),
+        ("Senior Mobile Product Engineer", "Mobile"),
+        # Other Tech is kept for genuine non-generalist tech roles
+        ("Solutions Engineer", "Other Tech"),
+        ("Forward Deployed Engineer", "Other Tech"),
+        ("Solutions Architect, Enterprise, UK", "Other Tech"),
+        ("Technical Writer", "Other Tech"),
+        ("IT Platforms Engineer", "Other Tech"),
+        ("Implementation Engineer", "Other Tech"),
+    ],
+)
+def test_software_engineering_category(title: str, expected: str):
+    assert classify_role(title) == expected
+
+
+@pytest.mark.parametrize(
+    ("title", "expected"),
+    [
+        ("Internship in Development of an AI-Based Competitive Database and Product Matching Tool",
+         "AI / ML"),
+        ("Working Student in Machine Learning / Software Development / Data Science", "AI / ML"),
+        ("Working Student Software Development", "Software Engineering"),
+        ("Internship: Data Science for Logistics", "Data"),
+        ("Werkstudent Data Analytics & Business Intelligence (w/m/div.)", "Data"),
+        ("Thesis: Cybersecurity of Connected Vehicles", "Security"),
+        ("Internship Robotics Perception", "Embedded / Robotics"),
+    ],
+)  # fmt: skip
+def test_descriptive_student_titles_are_classified(title: str, expected: str):
+    assert classify_role(title) == expected
+
+
+@pytest.mark.parametrize(
+    "title",
+    [
+        "Project management trainee",
+        "Working Student Claims Management",
+        "Internship in Industrial Engineering & Logistics",
+        "Sales Intern - AI Products",
+        "Working Student in Marketing Analytics",
+        "HR Admin Internship",
+    ],
+)
+def test_student_topic_fallback_keeps_non_tech_out(title: str):
+    assert classify_role(title) is None
+
+
+@pytest.mark.parametrize(
+    "value", ["N/A", "n/a", "LOCATION", "Unknown", "None", "", None, " - ", "12345"]
+)
+def test_placeholder_locations(value):
+    assert is_placeholder_location(value)
+
+
+@pytest.mark.parametrize(
+    ("raw", "additional", "country", "hq", "expected"),
+    [
+        ("N/A", ["London, UK"], "United Kingdom", None, "London, UK"),
+        ("LOCATION", [], "United Kingdom", None, "United Kingdom"),
+        ("Unknown", ["Berlin", "Munich"], "Germany", None, "Berlin; Munich"),
+        ("San Francisco (United States)", ["Freiburg (Germany)"], "Germany", None,
+         "Freiburg (Germany)"),
+        ("Milan 🇮🇹", [], "Italy", None, "Milan"),
+        ("Remote", [], "Remote (Europe)", "Germany", "Remote"),
+        ("Headquarters", [], "Netherlands", "Netherlands", "Netherlands (HQ)"),
+        ("Berlin, Germany", ["New York"], "Germany", None, "Berlin, Germany"),
+        ("Canada", ["Remote - Spain", "Portugal", "Greece", "Poland"], "Spain", None,
+         "Remote - Spain; Portugal; Greece (+1 more)"),
+    ],
+)  # fmt: skip
+def test_display_location_never_shows_placeholders(raw, additional, country, hq, expected):
+    assert display_location(raw, additional, country=country, hq_country=hq) == expected

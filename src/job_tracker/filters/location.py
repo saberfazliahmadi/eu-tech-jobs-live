@@ -49,6 +49,17 @@ def clean_location_text(text: str) -> str:
     return " ".join(text.split())
 
 
+def _balance_brackets(text: str) -> str:
+    """Drop only *unbalanced* edge brackets: "(Remote" -> "Remote", "Berlin (DE)" kept."""
+    while text.startswith("(") and text.count("(") > text.count(")"):
+        text = text[1:].strip()
+    while text.endswith(")") and text.count(")") > text.count("("):
+        text = text[:-1].strip()
+    if text.startswith("(") and text.endswith(")"):
+        text = text[1:-1].strip()
+    return text
+
+
 def split_segments(texts: Iterable[str | None]) -> list[str]:
     """Split raw location strings into individual, cleaned, de-duplicated segments."""
     segments: list[str] = []
@@ -57,7 +68,7 @@ def split_segments(texts: Iterable[str | None]) -> list[str]:
         if not raw:
             continue
         for part in _SEGMENT_SPLIT.split(clean_location_text(raw)):
-            part = part.strip(" ,-–—()")
+            part = _balance_brackets(part.strip(" ,-–—"))
             key = fold(part)
             if part and key not in seen:
                 seen.add(key)
@@ -525,3 +536,53 @@ def normalize_location(
     workplace = infer_workplace(workplace_hint, [t for t in texts if t], title, countries)
     primary, *rest = cast(list[SupportedCountry], countries)
     return primary, rest, workplace
+
+
+# --- Display location ----------------------------------------------------------------------
+
+_PLACEHOLDER = re.compile(
+    r"(?:n/?a|tbd|tba|tbc|location|locations|unknown|none|null|nil|undefined|various|"
+    r"multiple(?:\s+locations)?|see\s+(?:description|below)|-+|\.+|\?+)?",
+    re.IGNORECASE,
+)
+_HAS_LETTER = re.compile(r"[^\W\d_]")
+
+
+def is_placeholder_location(value: str | None) -> bool:
+    """True for empty / non-informative ATS location strings (``N/A``, ``LOCATION``...)."""
+    text = clean_location_text(value or "").strip(" ,;:-–—()[]")
+    return not text or bool(_PLACEHOLDER.fullmatch(text)) or not _HAS_LETTER.search(text)
+
+
+def display_location(
+    location_raw: str | None,
+    additional_locations: Iterable[str] = (),
+    *,
+    country: str,
+    hq_country: str | None = None,
+    max_segments: int = 3,
+) -> str:
+    """Human-friendly location for README/dashboard, never a placeholder.
+
+    Keeps the ATS ``location_raw`` (emoji-cleaned) when it is informative and European
+    (or a bare remote marker). Otherwise shows the European segments found across all
+    locations, falling back to the resolved ``country``.
+    """
+    if not is_placeholder_location(location_raw):
+        cleaned = clean_location_text(location_raw or "")
+        if _HQ_RE.search(fold(cleaned)) and not _HAS_LETTER.search(_HQ_RE.sub(" ", fold(cleaned))):
+            return f"{country} (HQ)"
+        if _is_remote_only(cleaned) or any(
+            classify_segment(s, hq_country).countries for s in split_segments([cleaned])
+        ):
+            return cleaned
+    european = [
+        s
+        for s in split_segments([location_raw, *additional_locations])
+        if not is_placeholder_location(s) and classify_segment(s, hq_country).countries
+    ]
+    if not european:
+        return country
+    shown = "; ".join(european[:max_segments])
+    extra = len(european) - max_segments
+    return f"{shown} (+{extra} more)" if extra > 0 else shown

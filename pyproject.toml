@@ -31,6 +31,8 @@ include = ["job_tracker*"]
 [tool.ruff]
 line-length = 100
 target-version = "py311"
+# Generated artifacts are owned by the generators, never by the formatter.
+extend-exclude = ["README.md", "jobs", "docs", "data"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]

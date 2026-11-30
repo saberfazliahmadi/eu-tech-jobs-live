@@ -1,18 +1,18 @@
-"""End-to-end daily sync: fetch -> filter funnel -> dedupe -> deterministic JSON outputs.
+"""End-to-end daily sync: fetch -> filter -> data/*.json -> README, jobs/*.md, stats, docs.
 
 Usage:
-    python -m job_tracker.main [--companies-dir companies] [--data-dir data]
-                               [--max-age-days 14] [--concurrency 10] [--no-ledger-write]
+    python -m job_tracker.main                  # full run (network)
+    python -m job_tracker.main --generate-only  # offline: rebuild artifacts from data/*.json
+    python -m job_tracker.main --skip-generate  # fetch + filter only
+
+See ``--help`` for all options (repo/site URLs, directories, freshness limits).
 """
 
 from __future__ import annotations
 
 import argparse
 import asyncio
-import json
-import os
 import sys
-import tempfile
 import time
 from collections import Counter
 from collections.abc import Iterable
@@ -36,9 +36,12 @@ from job_tracker.filters.ghost_jobs import (
     normalize_title,
 )
 from job_tracker.filters.language import LanguageVerdict, check_english_friendly
-from job_tracker.filters.location import normalize_location
+from job_tracker.filters.location import display_location, normalize_location
 from job_tracker.filters.roles import classify_role, explain_role_rejection
 from job_tracker.filters.seniority import classify_seniority
+from job_tracker.generators import default_templates_dir, generate_all
+from job_tracker.generators.common import SiteLinks, resolve_repo_url, resolve_site_url
+from job_tracker.io_utils import write_json
 from job_tracker.models import CompanyConfig, CompanySyncHealth, NormalizedJob, RawATSJob
 from job_tracker.registry import RegistryValidationError, load_companies
 
@@ -70,12 +73,6 @@ class PipelineResult:
 
 def _iso(moment: datetime) -> str:
     return moment.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
-
-
-def _display_location(raw: RawATSJob) -> str:
-    if raw.location_raw and raw.location_raw != "Unknown":
-        return raw.location_raw
-    return next((loc for loc in raw.additional_locations if loc), raw.location_raw or "Unknown")
 
 
 def process_jobs(
@@ -184,7 +181,12 @@ def process_jobs(
                     seniority=classify_seniority(raw.title, raw.seniority_hint),
                     country=country,
                     additional_countries=additional,
-                    location_raw=_display_location(raw),
+                    location_raw=display_location(
+                        raw.location_raw,
+                        raw.additional_locations,
+                        country=country,
+                        hq_country=company.hq_country,
+                    ),
                     workplace_type=workplace,
                     visa_sponsorship=company.visa_sponsorship,
                     salary_range=clean_salary(raw.salary_hint),
@@ -211,20 +213,6 @@ def process_jobs(
 
 
 # --- Output --------------------------------------------------------------------------------
-
-
-def write_json(path: Path, payload: Any, *, sort_keys: bool = False) -> None:
-    """Atomically write canonical JSON: UTF-8, LF, 2-space indent, trailing newline."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    text = json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=sort_keys) + "\n"
-    fd, tmp_name = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
-    try:
-        with os.fdopen(fd, "wb") as handle:
-            handle.write(text.encode("utf-8"))
-        os.replace(tmp_name, path)
-    except BaseException:
-        Path(tmp_name).unlink(missing_ok=True)
-        raise
 
 
 def build_jobs_payload(result: PipelineResult, now: datetime, max_age_days: int) -> dict[str, Any]:
@@ -338,11 +326,70 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="dry run for the ledger: read job_seen_history.json but do not update it",
     )
+    parser.add_argument(
+        "--repo-url",
+        help="GitHub repo URL (default: $REPO_URL, then `git remote get-url origin`)",
+    )
+    parser.add_argument(
+        "--site-url",
+        help="GitHub Pages URL (default: $SITE_BASE_URL, then derived from the repo URL)",
+    )
+    parser.add_argument(
+        "--root",
+        type=Path,
+        default=Path("."),
+        help="where README.md, jobs/ and docs/ are written (default: current directory)",
+    )
+    parser.add_argument("--templates-dir", type=Path, default=None)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--generate-only",
+        action="store_true",
+        help="no network: regenerate README/jobs/stats/docs from existing data/*.json",
+    )
+    mode.add_argument(
+        "--skip-generate",
+        action="store_true",
+        help="fetch + filter + write data/*.json only; do not regenerate Markdown/docs",
+    )
     return parser
+
+
+def _hq_countries(companies_dir: Path) -> dict[str, str]:
+    try:
+        return {c.slug: c.hq_country for c in load_companies(companies_dir)}
+    except RegistryValidationError:
+        return {}
+
+
+def _generate(args: argparse.Namespace, hq_countries: dict[str, str]) -> None:
+    repo_url = resolve_repo_url(args.repo_url)
+    links = SiteLinks(repo_url=repo_url, site_url=resolve_site_url(repo_url, args.site_url))
+    summary = generate_all(
+        data_dir=args.data_dir,
+        root=args.root,
+        links=links,
+        templates_dir=args.templates_dir or default_templates_dir(),
+        hq_countries=hq_countries,
+    )
+    pruned = ", ".join(summary["removed"])
+    removed = f" (pruned: {pruned})" if pruned else ""
+    print(
+        f"Generated: README.md ({summary['readme_bytes']:,} bytes), "
+        f"{len(summary['pages'])} jobs/*.md pages{removed}, weekly_stats.json, "
+        f"linkedin_weekly_digest.md, docs/data/*.json | site: {links.site_url}"
+    )
 
 
 def run(args: argparse.Namespace) -> int:
     started = time.perf_counter()
+    if args.generate_only:
+        if not (args.data_dir / JOBS_FILE).exists():
+            print(f"--generate-only needs {args.data_dir / JOBS_FILE}", file=sys.stderr)
+            return 2
+        _generate(args, _hq_countries(args.companies_dir))
+        print(f"Runtime: {time.perf_counter() - started:.2f}s (offline)")
+        return 0
     try:
         companies = load_companies(args.companies_dir)
     except RegistryValidationError as exc:
@@ -370,6 +417,8 @@ def run(args: argparse.Namespace) -> int:
         max_age_days=args.max_age_days,
         write_ledger=not args.no_ledger_write,
     )
+    if not args.skip_generate:
+        _generate(args, {c.slug: c.hq_country for c in companies})
     print(format_summary(result, time.perf_counter() - started))
     return 0
 
