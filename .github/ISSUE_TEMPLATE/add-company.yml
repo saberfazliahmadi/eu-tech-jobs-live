@@ -1,0 +1,118 @@
+name: ➕ Add a company
+description: Suggest a European tech / AI company with a public Greenhouse, Lever, Ashby, SmartRecruiters or Personio job board.
+title: "[Company] "
+labels: ["company-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping grow the tracker! A maintainer reviews every request; once approved, the board is **live-verified automatically** and a draft PR is opened.
+
+        **We can only track public ATS boards** — for example `job-boards.greenhouse.io/<company>`, `jobs.lever.co/<company>`, `jobs.ashbyhq.com/<company>`, `jobs.smartrecruiters.com/<company>` or `<company>.jobs.personio.de`. Generic `/careers` pages and LinkedIn links cannot be tracked.
+
+  - type: input
+    id: company_name
+    attributes:
+      label: Company Name
+      placeholder: "e.g. Acme AI"
+    validations:
+      required: true
+
+  - type: input
+    id: website
+    attributes:
+      label: Company Website
+      placeholder: "https://acme.example"
+    validations:
+      required: true
+
+  - type: input
+    id: ats_url
+    attributes:
+      label: Careers Page / ATS Board URL
+      description: The public job-board URL hosted by the ATS (not the company's own /careers page).
+      placeholder: "https://job-boards.greenhouse.io/acme"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ats_provider
+    attributes:
+      label: ATS Provider
+      options:
+        - Greenhouse
+        - Lever
+        - Ashby
+        - SmartRecruiters
+        - Personio
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: hq_country
+    attributes:
+      label: European HQ / Main Hiring Country
+      options:
+        - "Germany"
+        - "Netherlands"
+        - "United Kingdom"
+        - "Switzerland"
+        - "Austria"
+        - "France"
+        - "Ireland"
+        - "Sweden"
+        - "Denmark"
+        - "Norway"
+        - "Finland"
+        - "Iceland"
+        - "Spain"
+        - "Portugal"
+        - "Italy"
+        - "Belgium"
+        - "Luxembourg"
+        - "Poland"
+        - "Czechia"
+        - "Estonia"
+        - "Lithuania"
+        - "Latvia"
+        - "Hungary"
+        - "Romania"
+        - "Croatia"
+        - "Slovakia"
+        - "Slovenia"
+        - "Greece"
+        - "Bulgaria"
+        - "Remote (Europe)"
+        - "Remote (Global)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: visa
+    attributes:
+      label: Visa Sponsorship (optional)
+      description: For information only — the tracker always starts at "unknown" and a maintainer updates it only with public evidence.
+      options:
+        - Unknown
+        - Publicly offers relocation / visa support
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything useful for the reviewer (e.g. English-speaking teams, main tech hubs). No personal data, please.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Quality & privacy checklist
+      options:
+        - label: The company hires tech / AI roles in Europe and the board above currently lists open jobs.
+          required: true
+        - label: This request contains no personal data (no names, emails, phone numbers or CVs).
+          required: true

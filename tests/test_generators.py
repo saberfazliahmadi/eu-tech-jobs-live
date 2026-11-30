@@ -188,7 +188,8 @@ def test_weekly_stats_math(payloads):
     assert [s["uid"] for s in stats["student_and_junior_spotlight"]] == ["beta:1", "beta:2"]
     assert stats["role_breakdown"][0] == {"name": "AI / ML", "count": 1, "share_pct": 20.0}
     assert {r["name"] for r in stats["ats_breakdown"]} == {"greenhouse", "lever", "ashby"}
-    assert stats["links"]["add_company_url"].endswith("/issues/new/choose")
+    assert stats["links"]["add_company_url"].endswith("/issues/new?template=add-company.yml")
+    assert stats["links"]["feedback_url"].endswith("/discussions/categories/feedback")
 
 
 def test_linkedin_digest_has_three_populated_posts(payloads):

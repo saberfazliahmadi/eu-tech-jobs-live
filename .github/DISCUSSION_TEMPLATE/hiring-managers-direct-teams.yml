@@ -1,0 +1,92 @@
+title: "[Hiring] <Company> — <team> — <city / remote>"
+labels: ["hiring-manager"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 🧑‍💼 Hiring managers — introduce your team directly
+        Share what your team builds and which open roles you own. Candidates reply with the 4-line template.
+        **Referral Hub rules (Referrer-First, Zero-PII):**
+        - Only **employees who can refer** (or hiring managers) open threads. Candidates reply using the 4-line template below.
+        - **Never post personal data**: no emails, phone numbers, home addresses or CVs — here or in replies. Share contact details only through a public professional profile link (e.g. LinkedIn) and move to private channels from there.
+        - Threads auto-lock after **14 days**, or as soon as you comment `[CLOSED]`.
+        - Referrals are a favour, not a guarantee. Be kind, no spam, no paid referrals.
+
+        **Candidate reply template (4 lines):**
+        ```
+        Role: <job title + link from the dashboard>
+        Fit: <1 line — your most relevant experience>
+        Location / work permit: <city or remote · EU work permit yes/no>
+        Profile: <public LinkedIn / GitHub link>
+        ```
+
+  - type: input
+    id: company
+    attributes:
+      label: Company
+      placeholder: "e.g. Acme AI"
+    validations:
+      required: true
+
+  - type: input
+    id: team
+    attributes:
+      label: Team
+      placeholder: "e.g. Payments Platform"
+    validations:
+      required: true
+
+  - type: textarea
+    id: roles
+    attributes:
+      label: Open roles you are hiring for
+      description: Link the official postings (dashboard or ATS links).
+    validations:
+      required: true
+
+  - type: textarea
+    id: about
+    attributes:
+      label: What the team works on
+      description: Tech stack, mission, team size, working language (English?).
+    validations:
+      required: true
+
+  - type: dropdown
+    id: location
+    attributes:
+      label: Location(s)
+      multiple: true
+      options:
+        - "DACH"
+        - "Benelux / UK / IE"
+        - "Nordics"
+        - "Southern Europe"
+        - "CEE / Baltics"
+        - "Remote (Europe)"
+        - "Remote (Global)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: visa
+    attributes:
+      label: Visa / relocation support
+      options:
+        - "Not sure"
+        - "Yes, for some roles"
+        - "No — EU work permit required"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Referral Hub rules
+      options:
+        - label: I currently work at this company (or I am the hiring manager) and can refer / hire for these roles.
+          required: true
+        - label: I will not ask for or share personal data (emails, phone numbers, CVs) in this thread.
+          required: true
+        - label: I will comment `[CLOSED]` when I can no longer take referrals (threads auto-lock after 14 days).
+          required: true

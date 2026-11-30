@@ -5,12 +5,12 @@
 
 **Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs, with zero ghost jobs.**
 
-[![Active Fresh Jobs](https://img.shields.io/badge/Active%20Fresh%20Jobs-304-2ea44f?style=for-the-badge)](https://owner.github.io/eu-tech-jobs-live/)
-[![New in 24h](https://img.shields.io/badge/New%20in%2024h-12-ff6b35?style=for-the-badge)](https://owner.github.io/eu-tech-jobs-live/?fresh=24h)
+[![Active Fresh Jobs](https://img.shields.io/badge/Active%20Fresh%20Jobs-304-2ea44f?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/)
+[![New in 24h](https://img.shields.io/badge/New%20in%2024h-12-ff6b35?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?fresh=24h)
 [![Live ATS Boards](https://img.shields.io/badge/Live%20ATS%20Boards-100-1f6feb?style=for-the-badge)](companies/)
 [![Last Sync](https://img.shields.io/badge/Last%20Sync-2026--11--30%2011%3A19%20UTC-6e7681?style=for-the-badge)](data/sync_health.json)
 
-### [🚀 Open Interactive Dashboard](https://owner.github.io/eu-tech-jobs-live/) · [➕ Add a Company](https://github.com/OWNER/eu-tech-jobs-live/issues/new/choose) · [🤝 Referral Hub](https://github.com/OWNER/eu-tech-jobs-live/discussions)
+### [🚀 Open Interactive Dashboard](https://saberfazliahmadi.github.io/eu-tech-jobs-live/) · [➕ Add a Company](https://github.com/saberfazliahmadi/eu-tech-jobs-live/issues/new?template=add-company.yml) · [🤝 Referral Hub](https://github.com/saberfazliahmadi/eu-tech-jobs-live/discussions)
 
 ⭐ **Star this repo** to bookmark it — the list refreshes every day.
 
@@ -22,37 +22,37 @@
 
 | Country | Active Jobs | New 24h | Markdown List | Dashboard |
 |:--|--:|--:|:--|:--|
-| 🇬🇧 United Kingdom | 90 | 5 | [jobs/united-kingdom.md](jobs/united-kingdom.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=United+Kingdom) |
-| 🇩🇪 Germany | 61 | 3 | [jobs/germany.md](jobs/germany.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Germany) |
-| 🇪🇸 Spain | 51 | 2 | [jobs/spain.md](jobs/spain.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Spain) |
-| 🇫🇷 France | 40 | 1 | [jobs/france.md](jobs/france.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=France) |
-| 🇵🇹 Portugal | 29 | 2 | [jobs/portugal.md](jobs/portugal.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Portugal) |
-| 🇵🇱 Poland | 28 | 2 | [jobs/poland.md](jobs/poland.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Poland) |
-| 🇳🇱 Netherlands | 20 | 2 | [jobs/netherlands.md](jobs/netherlands.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Netherlands) |
-| 🇮🇪 Ireland | 16 | 1 | [jobs/ireland.md](jobs/ireland.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Ireland) |
-| 🇨🇭 Switzerland | 14 | 0 | [jobs/switzerland.md](jobs/switzerland.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Switzerland) |
-| 🇷🇴 Romania | 13 | 1 | [jobs/romania.md](jobs/romania.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Romania) |
-| 🇫🇮 Finland | 12 | 1 | [jobs/finland.md](jobs/finland.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Finland) |
-| 🇸🇪 Sweden | 12 | 0 | [jobs/sweden.md](jobs/sweden.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Sweden) |
-| 🇪🇪 Estonia | 11 | 1 | [jobs/estonia.md](jobs/estonia.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Estonia) |
-| 🇭🇺 Hungary | 11 | 1 | [jobs/hungary.md](jobs/hungary.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Hungary) |
-| 🇮🇹 Italy | 11 | 0 | [jobs/italy.md](jobs/italy.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Italy) |
-| 🇬🇷 Greece | 10 | 2 | [jobs/greece.md](jobs/greece.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Greece) |
-| 🇧🇬 Bulgaria | 9 | 1 | [jobs/bulgaria.md](jobs/bulgaria.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Bulgaria) |
-| 🇧🇪 Belgium | 8 | 1 | [jobs/belgium.md](jobs/belgium.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Belgium) |
-| 🌍 Remote (Global) | 8 | 0 | [jobs/remote-global.md](jobs/remote-global.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Remote+%28Global%29) |
-| 🇩🇰 Denmark | 7 | 1 | [jobs/denmark.md](jobs/denmark.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Denmark) |
-| 🇳🇴 Norway | 7 | 0 | [jobs/norway.md](jobs/norway.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Norway) |
-| 🇱🇹 Lithuania | 6 | 0 | [jobs/lithuania.md](jobs/lithuania.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Lithuania) |
-| 🇪🇺 Remote (Europe) | 6 | 0 | [jobs/remote-europe.md](jobs/remote-europe.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Remote+%28Europe%29) |
-| 🇦🇹 Austria | 5 | 1 | [jobs/austria.md](jobs/austria.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Austria) |
-| 🇨🇿 Czechia | 3 | 1 | [jobs/czechia.md](jobs/czechia.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Czechia) |
-| 🇭🇷 Croatia | 2 | 1 | [jobs/croatia.md](jobs/croatia.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Croatia) |
-| 🇱🇻 Latvia | 2 | 1 | [jobs/latvia.md](jobs/latvia.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Latvia) |
-| 🇸🇮 Slovenia | 2 | 1 | [jobs/slovenia.md](jobs/slovenia.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Slovenia) |
-| 🇸🇰 Slovakia | 1 | 0 | [jobs/slovakia.md](jobs/slovakia.md) | [Open filtered ↗](https://owner.github.io/eu-tech-jobs-live/?country=Slovakia) |
+| 🇬🇧 United Kingdom | 90 | 5 | [jobs/united-kingdom.md](jobs/united-kingdom.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom) |
+| 🇩🇪 Germany | 61 | 3 | [jobs/germany.md](jobs/germany.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany) |
+| 🇪🇸 Spain | 51 | 2 | [jobs/spain.md](jobs/spain.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain) |
+| 🇫🇷 France | 40 | 1 | [jobs/france.md](jobs/france.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France) |
+| 🇵🇹 Portugal | 29 | 2 | [jobs/portugal.md](jobs/portugal.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Portugal) |
+| 🇵🇱 Poland | 28 | 2 | [jobs/poland.md](jobs/poland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland) |
+| 🇳🇱 Netherlands | 20 | 2 | [jobs/netherlands.md](jobs/netherlands.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands) |
+| 🇮🇪 Ireland | 16 | 1 | [jobs/ireland.md](jobs/ireland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Ireland) |
+| 🇨🇭 Switzerland | 14 | 0 | [jobs/switzerland.md](jobs/switzerland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland) |
+| 🇷🇴 Romania | 13 | 1 | [jobs/romania.md](jobs/romania.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Romania) |
+| 🇫🇮 Finland | 12 | 1 | [jobs/finland.md](jobs/finland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland) |
+| 🇸🇪 Sweden | 12 | 0 | [jobs/sweden.md](jobs/sweden.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Sweden) |
+| 🇪🇪 Estonia | 11 | 1 | [jobs/estonia.md](jobs/estonia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Estonia) |
+| 🇭🇺 Hungary | 11 | 1 | [jobs/hungary.md](jobs/hungary.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Hungary) |
+| 🇮🇹 Italy | 11 | 0 | [jobs/italy.md](jobs/italy.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy) |
+| 🇬🇷 Greece | 10 | 2 | [jobs/greece.md](jobs/greece.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Greece) |
+| 🇧🇬 Bulgaria | 9 | 1 | [jobs/bulgaria.md](jobs/bulgaria.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Bulgaria) |
+| 🇧🇪 Belgium | 8 | 1 | [jobs/belgium.md](jobs/belgium.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Belgium) |
+| 🌍 Remote (Global) | 8 | 0 | [jobs/remote-global.md](jobs/remote-global.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Global%29) |
+| 🇩🇰 Denmark | 7 | 1 | [jobs/denmark.md](jobs/denmark.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark) |
+| 🇳🇴 Norway | 7 | 0 | [jobs/norway.md](jobs/norway.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Norway) |
+| 🇱🇹 Lithuania | 6 | 0 | [jobs/lithuania.md](jobs/lithuania.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Lithuania) |
+| 🇪🇺 Remote (Europe) | 6 | 0 | [jobs/remote-europe.md](jobs/remote-europe.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Europe%29) |
+| 🇦🇹 Austria | 5 | 1 | [jobs/austria.md](jobs/austria.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Austria) |
+| 🇨🇿 Czechia | 3 | 1 | [jobs/czechia.md](jobs/czechia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Czechia) |
+| 🇭🇷 Croatia | 2 | 1 | [jobs/croatia.md](jobs/croatia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Croatia) |
+| 🇱🇻 Latvia | 2 | 1 | [jobs/latvia.md](jobs/latvia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Latvia) |
+| 🇸🇮 Slovenia | 2 | 1 | [jobs/slovenia.md](jobs/slovenia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Slovenia) |
+| 🇸🇰 Slovakia | 1 | 0 | [jobs/slovakia.md](jobs/slovakia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Slovakia) |
 
-**Hot filters:** [🤖 AI & ML](https://owner.github.io/eu-tech-jobs-live/?role=AI+%2F+ML) ([list](jobs/ai-ml.md)) · [🎓 Intern / Working Student](https://owner.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student) ([list](jobs/internships.md)) · [🛂 Visa Likely](https://owner.github.io/eu-tech-jobs-live/?visa=1) · [💰 Salary Disclosed](https://owner.github.io/eu-tech-jobs-live/?salary=1)
+**Hot filters:** [🤖 AI & ML](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML) ([list](jobs/ai-ml.md)) · [🎓 Intern / Working Student](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student) ([list](jobs/internships.md)) · [🛂 Visa Likely](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1) · [💰 Salary Disclosed](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?salary=1)
 
 ## 🔥 Freshest Drops (Latest 40 Jobs)
 
@@ -99,7 +99,7 @@
 | **Qonto** | Senior Android Engineer - AI Product | Mobile · Senior | 🇫🇷 France +4 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/qonto/f0e01524-39cd-4353-b26e-a7044f95dcdf) |
 | **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead | 🇫🇷 France +3 · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
 
-➡️ **264 more fresh jobs** in the [Interactive Dashboard](https://owner.github.io/eu-tech-jobs-live/) — search, filter, save and export.
+➡️ **264 more fresh jobs** in the [Interactive Dashboard](https://saberfazliahmadi.github.io/eu-tech-jobs-live/) — search, filter, save and export.
 
 ## 🛡️ Why Zero Ghost Jobs?
 
@@ -110,9 +110,10 @@
 
 ## 🤝 Contribute & Referral Hub
 
-- **Add a company:** open an issue via [Add a Company](https://github.com/OWNER/eu-tech-jobs-live/issues/new/choose) with its careers page — every board is live-verified before it is added.
-- **Referral Hub:** working at one of these companies? Offer referrals in [Discussions](https://github.com/OWNER/eu-tech-jobs-live/discussions).
-- **Report a bad listing:** open an issue with the job link and we will tighten the filters.
+- **Add a company:** open an issue via [Add a Company](https://github.com/saberfazliahmadi/eu-tech-jobs-live/issues/new?template=add-company.yml) with its careers page — every board is live-verified before it is added.
+- **Referral Hub:** working at one of these companies? Offer referrals in [Discussions](https://github.com/saberfazliahmadi/eu-tech-jobs-live/discussions).
+- **Report a bad listing or idea:** post it in [Feedback](https://github.com/saberfazliahmadi/eu-tech-jobs-live/discussions/categories/feedback) with the job link and we will tighten the filters.
+- **Contributing guide:** see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 <details>
 <summary>Run it locally</summary>

@@ -1,0 +1,90 @@
+title: "[Referral] <Company> — <team or role area> — <city / remote>"
+labels: ["referral"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 🤝 Referrals — Rest of Europe & Remote — offer referrals at your company
+        **Referral Hub rules (Referrer-First, Zero-PII):**
+        - Only **employees who can refer** (or hiring managers) open threads. Candidates reply using the 4-line template below.
+        - **Never post personal data**: no emails, phone numbers, home addresses or CVs — here or in replies. Share contact details only through a public professional profile link (e.g. LinkedIn) and move to private channels from there.
+        - Threads auto-lock after **14 days**, or as soon as you comment `[CLOSED]`.
+        - Referrals are a favour, not a guarantee. Be kind, no spam, no paid referrals.
+
+        **Candidate reply template (4 lines):**
+        ```
+        Role: <job title + link from the dashboard>
+        Fit: <1 line — your most relevant experience>
+        Location / work permit: <city or remote · EU work permit yes/no>
+        Profile: <public LinkedIn / GitHub link>
+        ```
+
+  - type: input
+    id: company
+    attributes:
+      label: Company
+      description: Ideally a company tracked on the dashboard.
+      placeholder: "e.g. Acme AI"
+    validations:
+      required: true
+
+  - type: textarea
+    id: roles
+    attributes:
+      label: Teams / roles you can refer for
+      description: Link the exact postings (dashboard or official ATS links) and the seniority you can vouch for.
+      placeholder: |
+        - Senior Backend Engineer (Payments) — https://...
+        - Data Engineer — https://...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: location
+    attributes:
+      label: Location(s)
+      multiple: true
+      options:
+        - "France"
+        - "Spain"
+        - "Portugal"
+        - "Italy"
+        - "Nordics (SE / DK / NO / FI / IS)"
+        - "Poland / Baltics / CEE"
+        - "Southern & South-Eastern Europe"
+        - "Remote (Europe)"
+        - "Remote (Global)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: visa
+    attributes:
+      label: Visa / relocation support (as far as you know)
+      options:
+        - "Not sure"
+        - "Yes, for some roles"
+        - "No — EU work permit required"
+    validations:
+      required: true
+
+  - type: textarea
+    id: process
+    attributes:
+      label: How candidates should reach you
+      description: Public profile link only (e.g. LinkedIn). Never post an email address or phone number.
+      placeholder: "Reply here with the 4-line template; I will connect via LinkedIn: https://www.linkedin.com/in/<you>"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Referral Hub rules
+      options:
+        - label: I currently work at this company (or I am the hiring manager) and can refer / hire for these roles.
+          required: true
+        - label: I will not ask for or share personal data (emails, phone numbers, CVs) in this thread.
+          required: true
+        - label: I will comment `[CLOSED]` when I can no longer take referrals (threads auto-lock after 14 days).
+          required: true

@@ -98,7 +98,11 @@ class SiteLinks:
 
     @property
     def add_company_url(self) -> str:
-        return f"{self.repo_url}/issues/new/choose"
+        return f"{self.repo_url}/issues/new?template=add-company.yml"
+
+    @property
+    def feedback_url(self) -> str:
+        return f"{self.repo_url}/discussions/categories/feedback"
 
     @property
     def referral_url(self) -> str:
@@ -121,6 +125,7 @@ class SiteLinks:
             "site_url": self.site_url,
             "add_company_url": self.add_company_url,
             "referral_url": self.referral_url,
+            "feedback_url": self.feedback_url,
             "star_url": self.star_url,
         }
 

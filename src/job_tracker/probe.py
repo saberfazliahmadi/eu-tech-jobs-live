@@ -47,7 +47,7 @@ from job_tracker.fetchers import (
     fetch_all_companies,
 )
 from job_tracker.models import ATSProvider, CompanyConfig
-from job_tracker.registry import RegistryValidationError, load_companies
+from job_tracker.registry import RegistryValidationError, load_companies, load_company_file
 
 ALL_PROVIDERS: tuple[ATSProvider, ...] = get_args(ATSProvider)
 PLACEHOLDER_WEBSITE = "https://example.com"
@@ -143,6 +143,45 @@ def verify_existing(
         print(f"Dumped results to {dump_json}")
 
     return 0 if len(live) == len(companies) else 1
+
+
+# --- Mode 1b: verify specific company files (CI for pull requests) -------------------------
+
+
+def verify_files(files: list[Path], companies_dir: Path, concurrency: int, min_jobs: int) -> int:
+    """Validate + live-probe only the given company files (e.g. those changed in a PR).
+
+    The whole registry is loaded first so duplicate slugs / ATS targets are caught too.
+    """
+    try:
+        load_companies(companies_dir)
+        companies = [load_company_file(path) for path in files]
+    except RegistryValidationError as exc:
+        print(f"Registry error: {exc}", file=sys.stderr)
+        return 2
+    if not companies:
+        print("No company files to verify.")
+        return 0
+    results = asyncio.run(fetch_all_companies(companies, concurrency=concurrency))
+    rows = []
+    failures = 0
+    for path, result in zip(files, results, strict=True):
+        h = result.health
+        ok = _is_live(result, min_jobs)
+        failures += not ok
+        rows.append(
+            ["OK" if ok else "FAIL", path.as_posix(), h.ats_provider, h.http_status,
+             h.raw_jobs_count, h.error_message or ""]
+        )  # fmt: skip
+    print(format_table(["result", "file", "provider", "http", "raw", "message"], rows))
+    if failures:
+        print(
+            f"\n{failures} company file(s) failed live verification "
+            f"(need status ok, HTTP 200 and >= {min_jobs} job).",
+            file=sys.stderr,
+        )
+        return 1
+    return 0
 
 
 # --- Mode 2: probe candidate tokens --------------------------------------------------------
@@ -343,6 +382,13 @@ def build_parser() -> argparse.ArgumentParser:
     mode.add_argument(
         "--probe-candidates", type=Path, metavar="FILE", help="probe candidate tokens (JSON)"
     )
+    mode.add_argument(
+        "--verify-files",
+        type=Path,
+        nargs="+",
+        metavar="FILE",
+        help="validate + live-probe only these companies/*.json files (used by PR CI)",
+    )
     parser.add_argument("--companies-dir", type=Path, default=Path("companies"))
     parser.add_argument("--concurrency", type=int, default=10)
     parser.add_argument(
@@ -365,6 +411,8 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     if args.verify_existing:
         return verify_existing(args.companies_dir, args.concurrency, args.min_jobs, args.dump_json)
+    if args.verify_files:
+        return verify_files(args.verify_files, args.companies_dir, args.concurrency, args.min_jobs)
     return probe_candidates(
         args.probe_candidates, args.concurrency, args.min_jobs, args.write_dir, args.overwrite
     )

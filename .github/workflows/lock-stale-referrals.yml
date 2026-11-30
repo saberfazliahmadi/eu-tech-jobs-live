@@ -1,0 +1,110 @@
+name: Auto-Lock Stale Referral Threads
+
+on:
+  schedule:
+    - cron: "30 7 * * 1,4"
+  workflow_dispatch:
+
+permissions:
+  discussions: write
+
+concurrency:
+  group: lock-stale-referrals
+  cancel-in-progress: false
+
+jobs:
+  lock:
+    name: Lock stale / closed referral threads
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Lock referral discussions older than 14 days or marked [CLOSED]
+        uses: actions/github-script@v7
+        env:
+          REFERRAL_CATEGORY_SLUGS: referrals-dach,referrals-benelux-uk-ie,referrals-rest-of-europe-remote,hiring-managers-direct-teams
+          MAX_AGE_DAYS: "14"
+        with:
+          script: |
+            const slugs = process.env.REFERRAL_CATEGORY_SLUGS.split(",").map((s) => s.trim());
+            const maxAgeMs = Number(process.env.MAX_AGE_DAYS) * 24 * 60 * 60 * 1000;
+            const { owner, repo } = context.repo;
+
+            let repoInfo;
+            try {
+              repoInfo = await github.graphql(
+                `query($owner: String!, $repo: String!) {
+                  repository(owner: $owner, name: $repo) {
+                    hasDiscussionsEnabled
+                    discussionCategories(first: 50) { nodes { id slug } }
+                  }
+                }`,
+                { owner, repo }
+              );
+            } catch (error) {
+              core.notice(`Discussions unavailable (${error.message}); nothing to do.`);
+              return;
+            }
+            if (!repoInfo.repository.hasDiscussionsEnabled) {
+              core.notice("Discussions are not enabled on this repository; nothing to do.");
+              return;
+            }
+
+            const categories = repoInfo.repository.discussionCategories.nodes.filter((c) =>
+              slugs.includes(c.slug)
+            );
+            const missing = slugs.filter((s) => !categories.some((c) => c.slug === s));
+            if (missing.length) core.warning(`Referral categories not found: ${missing.join(", ")}`);
+
+            const notice =
+              "🔒 This referral thread is now locked to keep the Referral Hub fresh " +
+              "(threads close after 14 days or when the author comments `[CLOSED]`). " +
+              "Thank you for helping people get referred! Feel free to open a new thread " +
+              "for new openings.";
+            const now = Date.now();
+            let locked = 0;
+
+            for (const category of categories) {
+              let after = null;
+              do {
+                const page = await github.graphql(
+                  `query($owner: String!, $repo: String!, $category: ID!, $after: String) {
+                    repository(owner: $owner, name: $repo) {
+                      discussions(first: 50, after: $after, categoryId: $category) {
+                        pageInfo { hasNextPage endCursor }
+                        nodes {
+                          id number createdAt locked
+                          author { login }
+                          comments(first: 100) { nodes { body author { login } } }
+                        }
+                      }
+                    }
+                  }`,
+                  { owner, repo, category: category.id, after }
+                );
+                const discussions = page.repository.discussions;
+                for (const d of discussions.nodes) {
+                  if (d.locked) continue;
+                  const authorLogin = d.author ? d.author.login : null;
+                  const isOld = now - Date.parse(d.createdAt) >= maxAgeMs;
+                  const closedByAuthor = d.comments.nodes.some(
+                    (c) => c.author && authorLogin && c.author.login === authorLogin &&
+                      /\[closed\]/i.test(c.body || "")
+                  );
+                  if (!isOld && !closedByAuthor) continue;
+                  await github.graphql(
+                    `mutation($id: ID!, $body: String!) {
+                      addDiscussionComment(input: { discussionId: $id, body: $body }) { clientMutationId }
+                    }`,
+                    { id: d.id, body: notice }
+                  );
+                  await github.graphql(
+                    `mutation($id: ID!) { lockLockable(input: { lockableId: $id }) { clientMutationId } }`,
+                    { id: d.id }
+                  );
+                  locked += 1;
+                  core.info(`Locked #${d.number} (${isOld ? "older than 14 days" : "[CLOSED] by author"})`);
+                }
+                after = discussions.pageInfo.hasNextPage ? discussions.pageInfo.endCursor : null;
+              } while (after);
+            }
+            core.notice(`Locked ${locked} referral thread(s).`);

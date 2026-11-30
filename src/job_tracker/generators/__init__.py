@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import html
+import re
 import shutil
 from collections.abc import Mapping
 from pathlib import Path
@@ -15,6 +17,34 @@ from job_tracker.io_utils import read_json, write_json, write_text
 WEEKLY_STATS_FILE = "weekly_stats.json"
 LINKEDIN_DIGEST_FILE = "linkedin_weekly_digest.md"
 DOCS_DATA_FILES = ("jobs.json", WEEKLY_STATS_FILE)
+
+
+OG_IMAGE_PATH = "assets/og-card.png"
+_META_TAG = re.compile(
+    r"(<meta\s+(?:property|name)=\"(?P<key>og:url|og:image|twitter:image)\"\s+content=\")"
+    r"[^\"]*(\")"
+)
+
+
+def update_social_meta(index_html: Path, site_url: str) -> bool:
+    """Rewrite og:url / og:image / twitter:image in docs/index.html to absolute site URLs.
+
+    Social networks (LinkedIn in particular) need absolute, non-SVG image URLs.
+    Returns True when the file changed.
+    """
+    if not index_html.is_file():
+        return False
+    image = f"{site_url}{OG_IMAGE_PATH}"
+    values = {"og:url": site_url, "og:image": image, "twitter:image": image}
+    original = index_html.read_text(encoding="utf-8")
+    updated = _META_TAG.sub(
+        lambda m: f"{m.group(1)}{html.escape(values[m.group('key')], quote=True)}{m.group(3)}",
+        original,
+    )
+    if updated == original:
+        return False
+    write_text(index_html, updated)
+    return True
 
 
 def default_templates_dir() -> Path:
@@ -57,8 +87,9 @@ def generate_all(
     gitkeep = root / "docs" / ".gitkeep"
     if gitkeep.exists():
         gitkeep.unlink()
+    update_social_meta(root / "docs" / "index.html", links.site_url)
 
     return {"stats": stats, **markdown}
 
 
-__all__ = ["generate_all", "default_templates_dir", "SiteLinks"]
+__all__ = ["generate_all", "default_templates_dir", "update_social_meta", "SiteLinks"]

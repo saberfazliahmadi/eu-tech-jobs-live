@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🤝 Looking for a referral? Visit the Referral Hub
+    url: https://github.com/saberfazliahmadi/eu-tech-jobs-live/discussions
+    about: Referrals happen in Discussions (referrer-first, no personal data). Please do not open issues to ask for referrals.
+  - name: 💬 Bug report, bad listing or idea
+    url: https://github.com/saberfazliahmadi/eu-tech-jobs-live/discussions/categories/feedback
+    about: Report a wrong or stale job, a filter mistake or a dashboard bug in the Feedback category.
+  - name: 🚀 Open the live job dashboard
+    url: https://saberfazliahmadi.github.io/eu-tech-jobs-live/
+    about: Search, filter, save and export fresh EU tech & AI jobs.

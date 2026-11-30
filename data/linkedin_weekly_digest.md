@@ -21,7 +21,7 @@ Top 5 hiring companies right now:
 
 Every role links directly to the employer's own application page. No reposts, no ghost jobs.
 
-👉 Browse and filter: https://owner.github.io/eu-tech-jobs-live/
+👉 Browse and filter: https://saberfazliahmadi.github.io/eu-tech-jobs-live/
 
 #TechJobs #EuropeJobs #SoftwareEngineering #Hiring #JobSearch
 
@@ -38,8 +38,8 @@ Where the jobs are: United Kingdom (69), Germany (48), France (33).
 • Solutions Engineer - Milan @ Legora (Italy): €72K – €105K
 • Expert Applied Scientist (Tech Lead) @ TomTom (Spain): EUR 60,400 - 83,000 per year
 
-👉 AI/ML roles: https://owner.github.io/eu-tech-jobs-live/?role=AI+%2F+ML
-👉 Visa-likely roles: https://owner.github.io/eu-tech-jobs-live/?visa=1
+👉 AI/ML roles: https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML
+👉 Visa-likely roles: https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1
 
 #AI #MachineLearning #VisaSponsorship #Relocation #TechJobs
 
@@ -56,7 +56,7 @@ Freshest picks:
 
 All roles are English-friendly and posted within the last 14 days.
 
-👉 Filtered list: https://owner.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student
-👉 Junior roles: https://owner.github.io/eu-tech-jobs-live/?seniority=Junior+%2F+New+Grad
+👉 Filtered list: https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student
+👉 Junior roles: https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Junior+%2F+New+Grad
 
 #Internship #WorkingStudent #NewGrad #EntryLevel #TechCareers
