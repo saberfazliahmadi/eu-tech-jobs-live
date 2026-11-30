@@ -3,16 +3,16 @@
 
 # 🇳🇴 Norway Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Norway. **7 active jobs** · last sync `2026-11-30T11:19:33Z`.
+Fresh, English-friendly tech & AI roles in Norway. **7 active jobs** · last sync `2026-11-30T22:40:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Cognite** | Senior Solution Architect | Other Tech · Staff / Principal / Lead | 🇩🇪 Germany +1 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4997889101) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Cognite** | Senior Solution Architect | Other Tech · Staff / Principal / Lead | 🇩🇪 Germany +1 | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4997889101) |
 | **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
 | **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
-| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
-| **Cognite** | Data Engineer | Data | 🇳🇴 Norway | `Greenhouse` | 9d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986983101) |
+| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
+| **Cognite** | Data Engineer | Data | 🇳🇴 Norway | `Greenhouse` | 10d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986983101) |
 | **Cognite** | Frontend Software Engineer, Senior | Frontend · Senior | 🇳🇴 Norway | `Greenhouse` | 12d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5037088101) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Norway)

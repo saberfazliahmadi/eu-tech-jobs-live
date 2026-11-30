@@ -3,23 +3,21 @@
 
 # 🇨🇭 Switzerland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Switzerland. **14 active jobs** · last sync `2026-11-30T11:19:33Z`.
+Fresh, English-friendly tech & AI roles in Switzerland. **12 active jobs** · last sync `2026-11-30T22:40:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Proton** | Senior Mobile Product Engineer | Mobile · Senior | 🇫🇷 France +3 | `Greenhouse` | 3d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) |
-| **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior | 🇫🇷 France +3 | `Greenhouse` | 3d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
-| **Proxima Fusion** | HTS Testing Engineer | Other Tech | 🇨🇭 Switzerland · On-site | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/proxima-fusion/e16b42f9-22a3-4a49-88c6-3161414cec7a) |
-| **Proton** | Mobile Product Engineer | Mobile | 🇪🇸 Spain +3 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047491101) |
-| **Proton** | Product Engineer (Windows) | Software Engineering | 🇪🇸 Spain +1 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047344101) |
-| **Proton** | Product Engineer (Linux) | Software Engineering | 🇪🇸 Spain +2 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047353101) |
-| **Proton** | Site Reliability Engineer - VPN | DevOps / Cloud | 🇪🇸 Spain +2 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047514101) |
-| **Proton** | Product Engineer (Full-Stack) | Full-Stack | 🇫🇷 France +3 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5044448101) |
+| **Proton** | Senior Mobile Product Engineer | Mobile · Senior | 🇫🇷 France +3 | `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) |
+| **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior | 🇫🇷 France +3 | `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
+| **Proxima Fusion** | HTS Testing Engineer | Other Tech | 🇨🇭 Switzerland · On-site | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/proxima-fusion/e16b42f9-22a3-4a49-88c6-3161414cec7a) |
+| **Proton** | Mobile Product Engineer | Mobile | 🇪🇸 Spain +3 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047491101) |
+| **Proton** | Product Engineer (Windows) | Software Engineering | 🇪🇸 Spain +1 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047344101) |
+| **Proton** | Product Engineer (Linux) | Software Engineering | 🇪🇸 Spain +2 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047353101) |
+| **Proton** | Site Reliability Engineer - VPN | DevOps / Cloud | 🇪🇸 Spain +2 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047514101) |
+| **Proton** | Product Engineer (Full-Stack) | Full-Stack | 🇫🇷 France +3 | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5044448101) |
 | **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
 | **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
-| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
+| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
 | **GetYourGuide** | Senior Software Engineer, Visual Optimization (Backend focused) | Backend · Senior | 🇨🇭 Switzerland · Hybrid | 🛂 Visa Likely · `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/GetYourGuide/6f99bfda-0091-49c8-b16b-3b6d7f46fee1) |
-| **ANYbotics** | Robotics Systems Engineer (Mechanical) | Embedded / Robotics | 🇨🇭 Switzerland · Hybrid | `Lever` | 13d · [Apply ↗](https://jobs.lever.co/anybotics/430256dc-e9b8-4673-8ec4-b48b16cee5eb) |
-| **Celonis** | Principal Enterprise Architect | Other Tech · Staff / Principal / Lead | 🇨🇭 Switzerland +1 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8205462003?gh_jid=8205462003) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland)

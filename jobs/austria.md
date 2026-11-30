@@ -3,14 +3,13 @@
 
 # 🇦🇹 Austria Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Austria. **5 active jobs** · last sync `2026-11-30T11:19:33Z`.
+Fresh, English-friendly tech & AI roles in Austria. **4 active jobs** · last sync `2026-11-30T22:40:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 1h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Bitpanda** | Senior Associate, Information Security | Security · Senior | 🇦🇹 Austria | `Greenhouse` | 10d · [Apply ↗](https://job-boards.eu.greenhouse.io/bitpanda/jobs/5041007101) |
+| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Bitpanda** | Senior Associate, Information Security | Security · Senior | 🇦🇹 Austria | `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/bitpanda/jobs/5041007101) |
 | **Bitpanda** | Senior Software Engineer, Java | Software Engineering · Senior | 🇦🇹 Austria | `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/bitpanda/jobs/5039100101) |
-| **Bitpanda** | Software Engineer, Java | Software Engineering | 🇦🇹 Austria | `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/bitpanda/jobs/4963196101) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Austria)

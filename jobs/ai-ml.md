@@ -3,79 +3,81 @@
 
 # 🤖 AI, ML & Data Jobs in Europe
 
-Fresh AI / ML and Data roles across Europe. **70 active jobs** · last sync `2026-11-30T11:19:33Z`.
+Fresh AI / ML and Data roles across Europe. **72 active jobs** · last sync `2026-11-30T22:40:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Senior Software Engineer - Node - Search Inference - Platform | AI / ML · Senior | 🇬🇧 United Kingdom +2 | 🛂 Visa Likely · `Greenhouse` | 🔥 <1h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139) |
-| **Delivery Hero** | Senior Data Scientist - (Global Search, Consumer) | Data · Senior | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 🔥 1h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164261846) |
-| **Qonto** | Analytics Engineer Intern | Data · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 🔥 1h · [Apply ↗](https://jobs.ashbyhq.com/qonto/561efbc5-8b5f-4661-afe1-19f031a5a0d6) |
-| **Faculty** | Machine Learning Engineer | AI / ML | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 3h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7a6e49b5-3f14-4d23-9abe-ec285ce7ee2e) |
-| **Doctolib** | Staff Data Engineer | Data · Staff / Principal / Lead | 🇫🇷 France · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79) |
+| **Delivery Hero** | Senior Product Analyst - Quick Commerce (Fixed-term) | Data · Senior | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 🔥 7h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164336915) |
+| **TomTom** | Senior Data Scientist | Data · Senior | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 50,500 - 60,000 per year · `Lever` | 🔥 7h · [Apply ↗](https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9) |
+| **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | 🛂 Visa Likely · `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211) |
+| **Wise** | Lead Analytics Engineer - Product | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164318689) |
+| **Wise** | Staff Platform ML Engineer - Financial Crime | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164309044) |
+| **Bosch** | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) |
+| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision | AI / ML · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 🔥 9h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
+| **Wise** | Lead Analyst - IC3 - Data Platform | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164285125) |
+| **Elastic** | Senior Software Engineer - Node - Search Inference - Platform | AI / ML · Senior | 🇬🇧 United Kingdom +2 | 🛂 Visa Likely · `Greenhouse` | 🔥 12h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139) |
+| **Delivery Hero** | Senior Data Scientist - (Global Search, Consumer) | Data · Senior | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 🔥 12h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164261846) |
+| **Qonto** | Analytics Engineer Intern | Data · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/qonto/561efbc5-8b5f-4661-afe1-19f031a5a0d6) |
+| **Faculty** | Machine Learning Engineer | AI / ML | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7a6e49b5-3f14-4d23-9abe-ec285ce7ee2e) |
+| **Doctolib** | Staff Data Engineer | Data · Staff / Principal / Lead | 🇫🇷 France · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79) |
 | **GitLab** | Data Scientist, Enterprise Analytics | Data | 🇬🇧 United Kingdom +1 · Remote | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8963786002) |
-| **Doctolib** | AI Engineer Intern - Paris | AI / ML · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb) |
-| **Faculty** | Senior Data Scientist | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/faculty/718c905c-e996-429c-bc93-d0c9f2cbd9cc) |
-| **Faculty** | Data Scientist | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/faculty/3b2ac25e-8607-40bc-aae3-8705cd826831) |
-| **Too Good To Go** | Head of Data Engineering | Data · Manager / Director | 🇩🇰 Denmark · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/93ffb3c8-da52-4916-b7a7-3092c43888b0) |
-| **Qonto** | Senior AI Engineer | AI / ML · Senior | 🇫🇷 France +3 · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
-| **Graphcore** | Staff Research Scientist | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963925002) |
-| **Graphcore** | Staff Research Engineer | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963908002) |
-| **Truecaller** | Senior Data Scientist | Data · Senior | 🇸🇪 Sweden | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8417004) |
+| **Doctolib** | AI Engineer Intern - Paris | AI / ML · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb) |
+| **Faculty** | Senior Data Scientist | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/718c905c-e996-429c-bc93-d0c9f2cbd9cc) |
+| **Faculty** | Data Scientist | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/3b2ac25e-8607-40bc-aae3-8705cd826831) |
+| **Too Good To Go** | Head of Data Engineering | Data · Manager / Director | 🇩🇰 Denmark · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/93ffb3c8-da52-4916-b7a7-3092c43888b0) |
+| **Qonto** | Senior AI Engineer | AI / ML · Senior | 🇫🇷 France +3 · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
+| **Graphcore** | Staff Research Scientist | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 3d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963925002) |
+| **Graphcore** | Staff Research Engineer | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 3d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963908002) |
+| **Truecaller** | Senior Data Scientist | Data · Senior | 🇸🇪 Sweden | `Greenhouse` | 3d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8417004) |
 | **Delivery Hero** | Senior / Staff Product Analyst - (Logistics, Service) | Data · Staff / Principal / Lead | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164011073) |
 | **Bosch** | Master Thesis on Robust Agentic HEMS Control using Time-Series Foundation Models via MCP | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164000849) |
-| **Pennylane** | Machine Learning & AI Internship | AI / ML · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/250ffce4-8a0d-4c3c-b2d9-165397f89b31) |
-| **Celonis** | Intern Demo Experience & Applied AI | AI / ML · Intern / Working Student | 🇪🇸 Spain | 🛂 Visa Likely · `Greenhouse` | 3d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
-| **Ubisoft** | Data Scientist | Data · Senior | 🇪🇸 Spain · On-site | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163886979) |
-| **Doctolib** | Senior/Staff AI Engineer - Python | AI / ML · Staff / Principal / Lead | 🇫🇷 France · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/07c51ee8-97fe-4aaf-bdcc-dd65188d599d) |
-| **Faculty** | Senior Research Scientist - AI Safety Evaluations | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/6c0abf94-8d61-459b-b094-49307a595c60) |
-| **Faculty** | Senior Research Scientist - AI Safety | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/fd99c104-65b4-4fca-b68e-0ab9170da31f) |
-| **Faculty** | Principal Research Scientist - AI Safety | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/6ad13f20-8a65-454f-b7c7-4d5260f306bf) |
-| **Wise** | Lead Data Scientist - KYC/onboarding | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163720927) |
-| **Oura** | Senior Manager, Data and AI Platform | AI / ML · Manager / Director | 🇫🇮 Finland · Hybrid | `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4516618009) |
+| **Pennylane** | Machine Learning & AI Internship | AI / ML · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/250ffce4-8a0d-4c3c-b2d9-165397f89b31) |
+| **Celonis** | Intern Demo Experience & Applied AI | AI / ML · Intern / Working Student | 🇪🇸 Spain | 🛂 Visa Likely · `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
+| **Ubisoft** | Data Scientist | Data · Senior | 🇪🇸 Spain · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163886979) |
+| **Doctolib** | Senior/Staff AI Engineer - Python | AI / ML · Staff / Principal / Lead | 🇫🇷 France · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/07c51ee8-97fe-4aaf-bdcc-dd65188d599d) |
+| **Faculty** | Senior Research Scientist - AI Safety Evaluations | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/faculty/6c0abf94-8d61-459b-b094-49307a595c60) |
+| **Faculty** | Senior Research Scientist - AI Safety | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/faculty/fd99c104-65b4-4fca-b68e-0ab9170da31f) |
+| **Faculty** | Principal Research Scientist - AI Safety | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/faculty/6ad13f20-8a65-454f-b7c7-4d5260f306bf) |
+| **Wise** | Lead Data Scientist - KYC/onboarding | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163720927) |
+| **Oura** | Senior Manager, Data and AI Platform | AI / ML · Manager / Director | 🇫🇮 Finland · Hybrid | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4516618009) |
 | **Kpler** | Data Engineer | Data | 🇬🇧 United Kingdom +1 · Hybrid | `Lever` | 5d · [Apply ↗](https://jobs.lever.co/kpler/b00e4198-1c2d-4862-8b97-f0d14a125237) |
-| **Bosch** | Paid Internship in AI Application Team | AI / ML · Intern / Working Student | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163631520) |
-| **HelloFresh** | Senior Machine Learning Engineer, Growth Alliance | AI / ML · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590) |
-| **HelloFresh** | Senior Product Analyst, Growth | Data · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8402212?gh_jid=8402212) |
-| **KPN** | ML Engineer | AI / ML · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163472231) |
-| **Magazino** | Senior AI Engineer Foundation Architecture | AI / ML · Senior | 🇩🇪 Germany | `Personio` | 5d · [Apply ↗](https://magazino.jobs.personio.de/job/2903341) |
-| **Bosch** | Internship in AI-Driven Innovation Management | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163456519) |
+| **HelloFresh** | Senior Machine Learning Engineer, Growth Alliance | AI / ML · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590) |
+| **HelloFresh** | Senior Product Analyst, Growth | Data · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8402212?gh_jid=8402212) |
+| **KPN** | ML Engineer | AI / ML · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163472231) |
+| **Magazino** | Senior AI Engineer Foundation Architecture | AI / ML · Senior | 🇩🇪 Germany | `Personio` | 6d · [Apply ↗](https://magazino.jobs.personio.de/job/2903341) |
+| **Bosch** | Internship in AI-Driven Innovation Management | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163456519) |
 | **GitLab** | Senior Threat Research Engineer, Security Factory: Threat Research | AI / ML · Senior | 🇵🇱 Poland +2 · Remote | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) |
 | **Celonis** | Senior Software Engineer - AI Agent Platform | AI / ML · Senior | 🇩🇪 Germany | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/7978346003?gh_jid=7978346003) |
 | **Qonto** | Senior Marketing Data Analyst | Data · Senior | 🇫🇷 France +3 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/qonto/5acea438-a2f1-44cf-80ad-9cf0ce8caef9) |
 | **Satispay** | Analytics Engineer | Data | 🇮🇹 Italy · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/satispay/31e09fdd-2cd3-4156-a99d-c09a1733c50a) |
-| **Wise** | Lead Data Analyst - Risk & Controls | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163287397) |
-| **Adyen** | Staff Machine Learning Platform Engineer | AI / ML · Staff / Principal / Lead | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8288601) |
-| **Doctolib** | Senior ML Manager - Voice Team | AI / ML · Manager / Director | 🇫🇷 France · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/f2439e50-8f41-427e-b080-6ae99123433b) |
-| **Bosch** | Werkstudent Agentic AI & Microsoft Copilot Studio | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163210699) |
+| **Wise** | Lead Data Analyst - Risk & Controls | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163287397) |
+| **Adyen** | Staff Machine Learning Platform Engineer | AI / ML · Staff / Principal / Lead | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8288601) |
+| **Doctolib** | Senior ML Manager - Voice Team | AI / ML · Manager / Director | 🇫🇷 France · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/f2439e50-8f41-427e-b080-6ae99123433b) |
+| **Bosch** | Werkstudent Agentic AI & Microsoft Copilot Studio | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163210699) |
 | **Wise** | Senior ML Engineering Team Lead - Financial Crime | AI / ML · Manager / Director | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163180410) |
-| **Wise** | Staff Applied ML Engineer - Financial Crime | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163175155) |
-| **Bosch** | Senior AI Solution Developer - ERP | AI / ML · Senior | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162795191) |
-| **Bosch** | Senior AI Solution Developer - CRM | AI / ML · Senior | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162795259) |
-| **Ubisoft** | Senior Software Engineer – AI Agent Platform | AI / ML · Senior | 🇫🇷 France · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000162754379) |
-| **Doctolib** | Principal AI Engineer | AI / ML · Staff / Principal / Lead | 🇩🇪 Germany · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c) |
-| **Ubisoft** | Data Developer | Data · Senior | 🇷🇴 Romania · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000162743259) |
-| **KPN** | Improvement & Data Scientist Field Service Management | Data · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000162736849) |
-| **Malt** | Research Data Scientist | Data | 🇫🇷 France +1 · Hybrid | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/malt/6429891d-2e4e-40e4-84e4-e9300fe092c2) |
-| **Bosch** | Internship in Development of an AI-Based Competitive Database and Product Matching Tool | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162723219) |
-| **Cognite** | Data Engineer | Data | 🇳🇴 Norway | `Greenhouse` | 9d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986983101) |
-| **KPN** | AI Engineer | AI / ML · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000162710219) |
-| **Faculty** | Senior Machine Learning Engineer | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/faculty/592a852d-e554-4390-bbe2-38ed062bc8e2) |
-| **Delivery Hero** | Staff Data Scientist - Global Search, Consumer | Data · Staff / Principal / Lead | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000162541049) |
-| **ElevenLabs** | Data Scientist - Product Analytics | Data | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/41b892ba-b530-44cb-9ae1-178908fc324c) |
-| **Flix** | Data Engineer | Data | 🇵🇱 Poland | `Greenhouse` | 10d · [Apply ↗](https://flix.careers/job/8951222002?gh_jid=8951222002) |
+| **Bosch** | Senior AI Solution Developer - ERP | AI / ML · Senior | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162795191) |
+| **Bosch** | Senior AI Solution Developer - CRM | AI / ML · Senior | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162795259) |
+| **Ubisoft** | Senior Software Engineer – AI Agent Platform | AI / ML · Senior | 🇫🇷 France · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000162754379) |
+| **Doctolib** | Principal AI Engineer | AI / ML · Staff / Principal / Lead | 🇩🇪 Germany · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c) |
+| **Ubisoft** | Data Developer | Data · Senior | 🇷🇴 Romania · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000162743259) |
+| **KPN** | Improvement & Data Scientist Field Service Management | Data · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000162736849) |
+| **Bosch** | Internship in Development of an AI-Based Competitive Database and Product Matching Tool | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162723219) |
+| **Cognite** | Data Engineer | Data | 🇳🇴 Norway | `Greenhouse` | 10d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986983101) |
+| **Faculty** | Senior Machine Learning Engineer | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/faculty/592a852d-e554-4390-bbe2-38ed062bc8e2) |
+| **Delivery Hero** | Staff Data Scientist - Global Search, Consumer | Data · Staff / Principal / Lead | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000162541049) |
+| **ElevenLabs** | Data Scientist - Product Analytics | Data | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/41b892ba-b530-44cb-9ae1-178908fc324c) |
+| **Flix** | Data Engineer | Data | 🇵🇱 Poland | `Greenhouse` | 11d · [Apply ↗](https://flix.careers/job/8951222002?gh_jid=8951222002) |
 | **Doctolib** | Staff AI Engineer - Agent Evaluation Platform | AI / ML · Staff / Principal / Lead | 🇫🇷 France · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/75d2e4d3-4ddc-40e1-9e6c-b5cc499e27a1) |
-| **Legora** | Senior Data Scientist - Product | Data · Senior | 🇬🇧 United Kingdom · On-site | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/legora/3f351429-5b70-467c-99bc-b47b4e23c554) |
-| **Bosch** | Data Scientist | Data · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162320607) |
+| **Legora** | Senior Data Scientist - Product | Data · Senior | 🇬🇧 United Kingdom · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/legora/3f351429-5b70-467c-99bc-b47b4e23c554) |
+| **Bosch** | Data Scientist | Data · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162320607) |
 | **Bosch** | Extracurricular Internship: AI Software Engineer | AI / ML · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162244270) |
-| **SIXT** | Staff Data Scientist – Offer Intelligence | Data · Staff / Principal / Lead | 🇩🇪 Germany +1 · Hybrid | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000162082119) |
-| **GitLab** | Backend Engineer (Ruby), AI Engineering: AI Catalog | AI / ML | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8940898002) |
-| **Snyk** | Senior AI Systems Engineer | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/Snyk/f4dd93ff-747e-4ded-aac9-f2931e1ee8b0) |
-| **TomTom** | Expert Applied Scientist (Tech Lead) | AI / ML · Staff / Principal / Lead | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 60,400 - 83,000 per year · `Lever` | 12d · [Apply ↗](https://jobs.eu.lever.co/tomtom/e2a79aac-467f-4fe0-b754-d8de6c660d35) |
+| **SIXT** | Staff Data Scientist – Offer Intelligence | Data · Staff / Principal / Lead | 🇩🇪 Germany +1 · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000162082119) |
+| **GitLab** | Backend Engineer (Ruby), AI Engineering: AI Catalog | AI / ML | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8940898002) |
+| **Snyk** | Senior AI Systems Engineer | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/Snyk/f4dd93ff-747e-4ded-aac9-f2931e1ee8b0) |
+| **TomTom** | Expert Applied Scientist (Tech Lead) | AI / ML · Staff / Principal / Lead | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 60,400 - 83,000 per year · `Lever` | 13d · [Apply ↗](https://jobs.eu.lever.co/tomtom/e2a79aac-467f-4fe0-b754-d8de6c660d35) |
 | **Bosch** | Werkstudent Data Analytics & Business Intelligence | Data · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162039594) |
 | **Scaleway** | Software Engineer AI Agents | AI / ML | 🇫🇷 France · Hybrid | `Lever` | 13d · [Apply ↗](https://jobs.lever.co/scaleway/b3d95e02-d56d-41d1-a225-a01f264b781f) |
 | **Bosch** | Data Engineer | Data · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162031789) |
 | **Graphcore** | Senior Director, ML Software | AI / ML · Manager / Director | 🇬🇧 United Kingdom | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8944327002) |
-| **Delivery Hero** | Data Analyst - DH pay | Data · Senior | 🇬🇷 Greece · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000161882427) |
-| **Wise** | Senior Data Analyst - CRM Analytics | Data · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000161787140) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML)

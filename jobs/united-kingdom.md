@@ -3,36 +3,42 @@
 
 # 🇬🇧 United Kingdom Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in United Kingdom. **90 active jobs** · last sync `2026-11-30T11:19:33Z`.
+Fresh, English-friendly tech & AI roles in United Kingdom. **88 active jobs** · last sync `2026-11-30T22:40:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Senior Software Engineer - Node - Search Inference - Platform | AI / ML · Senior | 🇬🇧 United Kingdom +2 | 🛂 Visa Likely · `Greenhouse` | 🔥 <1h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139) |
-| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 1h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **Faculty** | Software Engineer | Software Engineering | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 3h · [Apply ↗](https://jobs.ashbyhq.com/faculty/74516bac-468a-44ad-84f6-4d4d8a0ca93f) |
-| **Faculty** | Machine Learning Engineer | AI / ML | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 3h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7a6e49b5-3f14-4d23-9abe-ec285ce7ee2e) |
-| **Wise** | Senior iOS Engineer II - Account Mobile | Mobile · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 16h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164186399) |
-| **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior | 🇬🇷 Greece +4 | 🛂 Visa Likely · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
+| **Wise** | Lead Analytics Engineer - Product | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164318689) |
+| **Graphcore** | Principal Silicon Verification Engineer | Embedded / Robotics · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 8h · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965091002) |
+| **Graphcore** | Staff Silicon Verification Engineer | Embedded / Robotics · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 8h · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965088002) |
+| **Graphcore** | Senior Silicon Verification Engineer | Embedded / Robotics · Senior | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 8h · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965086002) |
+| **Graphcore** | Silicon Verification Engineer | Embedded / Robotics | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 8h · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965084002) |
+| **Wise** | Staff Platform ML Engineer - Financial Crime | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164309044) |
+| **Wise** | Lead Analyst - IC3 - Data Platform | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164285125) |
+| **Faculty** | Frontend Engineer | Frontend | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/faculty/22fcbe11-0e26-420e-a8c6-9b35b2e867b0) |
+| **Wise** | Senior Backend Engineer II - Send Experience | Backend · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 🔥 11h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164357159) |
+| **Elastic** | Senior Software Engineer - Node - Search Inference - Platform | AI / ML · Senior | 🇬🇧 United Kingdom +2 | 🛂 Visa Likely · `Greenhouse` | 🔥 12h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139) |
+| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Faculty** | Software Engineer | Software Engineering | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/faculty/74516bac-468a-44ad-84f6-4d4d8a0ca93f) |
+| **Faculty** | Machine Learning Engineer | AI / ML | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7a6e49b5-3f14-4d23-9abe-ec285ce7ee2e) |
+| **Wise** | Senior iOS Engineer II - Account Mobile | Mobile · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164186399) |
+| **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior | 🇬🇷 Greece +4 | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
 | **GitLab** | Data Scientist, Enterprise Analytics | Data | 🇬🇧 United Kingdom +1 · Remote | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8963786002) |
-| **Faculty** | Senior Data Scientist | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/faculty/718c905c-e996-429c-bc93-d0c9f2cbd9cc) |
-| **Faculty** | Data Scientist | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/faculty/3b2ac25e-8607-40bc-aae3-8705cd826831) |
-| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
-| **Graphcore** | Staff Research Scientist | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963925002) |
-| **Graphcore** | Staff Research Engineer | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963908002) |
-| **Wise** | Backend Engineer - Product Eligibility | Backend · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163994469) |
+| **Faculty** | Senior Data Scientist | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/718c905c-e996-429c-bc93-d0c9f2cbd9cc) |
+| **Faculty** | Data Scientist | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/3b2ac25e-8607-40bc-aae3-8705cd826831) |
+| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
+| **Graphcore** | Staff Research Scientist | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 3d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963925002) |
+| **Graphcore** | Staff Research Engineer | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 3d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963908002) |
 | **Tide** | Engineering Manager - Payroll | Engineering Management · Manager / Director | 🇬🇧 United Kingdom | `Greenhouse` | 3d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8217817003) |
-| **Proton** | Senior Mobile Product Engineer | Mobile · Senior | 🇫🇷 France +3 | `Greenhouse` | 3d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) |
-| **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior | 🇫🇷 France +3 | `Greenhouse` | 3d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Faculty** | Senior Research Scientist - AI Safety Evaluations | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/6c0abf94-8d61-459b-b094-49307a595c60) |
-| **Faculty** | Senior Research Scientist - AI Safety | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/fd99c104-65b4-4fca-b68e-0ab9170da31f) |
-| **Faculty** | Principal Research Scientist - AI Safety | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/6ad13f20-8a65-454f-b7c7-4d5260f306bf) |
+| **Proton** | Senior Mobile Product Engineer | Mobile · Senior | 🇫🇷 France +3 | `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) |
+| **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior | 🇫🇷 France +3 | `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Faculty** | Senior Research Scientist - AI Safety Evaluations | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/faculty/6c0abf94-8d61-459b-b094-49307a595c60) |
+| **Faculty** | Senior Research Scientist - AI Safety | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/faculty/fd99c104-65b4-4fca-b68e-0ab9170da31f) |
+| **Faculty** | Principal Research Scientist - AI Safety | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/faculty/6ad13f20-8a65-454f-b7c7-4d5260f306bf) |
 | **Wayve** | Full-Stack Software Engineer | Full-Stack | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/wayve/47143127-7809-40d1-88b8-50c6424cdcec) |
-| **Wise** | Senior Software Engineer II - Data Onboarding & Reporting | Software Engineering · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163726540) |
-| **Wise** | Lead Data Scientist - KYC/onboarding | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163720927) |
-| **Stripe** | Solutions Architect, Enterprise, UK | Other Tech · Staff / Principal / Lead | 🇬🇧 United Kingdom | 🛂 Visa Likely · `Greenhouse` | 4d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8336697) |
-| **Deliveroo** | Software Engineer - Global Memberships Platform | Software Engineering | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8416977) |
-| **Wise** | Senior Backend Engineer II - Send Experience | Backend · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163670972) |
+| **Wise** | Lead Data Scientist - KYC/onboarding | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163720927) |
+| **Stripe** | Solutions Architect, Enterprise, UK | Other Tech · Staff / Principal / Lead | 🇬🇧 United Kingdom | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8336697) |
+| **Deliveroo** | Software Engineer - Global Memberships Platform | Software Engineering | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8416977) |
 | **Monzo** | Staff Backend Engineer | Backend · Staff / Principal / Lead | 🇬🇧 United Kingdom · Remote | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/monzo/jobs/8392560) |
 | **Monzo** | Senior Backend Engineer | Backend · Senior | 🇬🇧 United Kingdom · Remote | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/monzo/jobs/8392368) |
 | **Bosch** | Controls Engineer | Embedded / Robotics · Senior | 🇬🇧 United Kingdom · On-site | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163649609) |
@@ -40,62 +46,54 @@ Fresh, English-friendly tech & AI roles in United Kingdom. **90 active jobs** ·
 | **Qonto** | Go Backend Engineer - Internal Systems | Backend | 🇬🇧 United Kingdom · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/qonto/1c527138-c252-417d-92cb-a9793857ca10) |
 | **Faculty** | Full Stack Software Engineer | Full-Stack | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/faculty/be8d39ac-a346-41b6-b57c-f8fb9b911423) |
 | **Zopa** | Senior Android Engineer | Mobile · Senior | 🇬🇧 United Kingdom · Hybrid | `Lever` | 5d · [Apply ↗](https://jobs.lever.co/zopa/0c5025d8-983f-4200-9050-57d4d29b7592) |
-| **Pleo** | Staff Software Engineer | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ee1f47b7-d660-486f-9b9d-17b95f68b39c) |
-| **Proton** | Mobile Product Engineer | Mobile | 🇪🇸 Spain +3 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047491101) |
-| **Proton** | Product Engineer (Linux) | Software Engineering | 🇪🇸 Spain +2 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047353101) |
-| **Deliveroo** | Senior Software Engineer (Full Stack) - EMEA Pricing and Affordability | Full-Stack · Senior | 🇬🇧 United Kingdom | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8413856) |
+| **Pleo** | Staff Software Engineer | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ee1f47b7-d660-486f-9b9d-17b95f68b39c) |
+| **Proton** | Mobile Product Engineer | Mobile | 🇪🇸 Spain +3 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047491101) |
+| **Proton** | Product Engineer (Linux) | Software Engineering | 🇪🇸 Spain +2 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047353101) |
+| **Deliveroo** | Senior Software Engineer (Full Stack) - EMEA Pricing and Affordability | Full-Stack · Senior | 🇬🇧 United Kingdom | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8413856) |
 | **GitLab** | Senior Threat Research Engineer, Security Factory: Threat Research | AI / ML · Senior | 🇵🇱 Poland +2 · Remote | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) |
 | **Snyk** | Senior Software Engineer | Software Engineering · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/Snyk/4f713b3d-469f-47fe-97f3-6ad6a93a84f8) |
-| **Wise** | Lead Data Analyst - Risk & Controls | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163287397) |
-| **Adyen** | Implementation Engineer | Other Tech | 🇬🇧 United Kingdom | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8405650) |
-| **Proton** | Product Engineer (Full-Stack) | Full-Stack | 🇫🇷 France +3 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5044448101) |
-| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior | 🇮🇪 Ireland +5 | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
+| **Wise** | Lead Data Analyst - Risk & Controls | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163287397) |
+| **Adyen** | Implementation Engineer | Other Tech | 🇬🇧 United Kingdom | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8405650) |
+| **Proton** | Product Engineer (Full-Stack) | Full-Stack | 🇫🇷 France +3 | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5044448101) |
+| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior | 🇮🇪 Ireland +5 | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
 | **Wise** | Senior ML Engineering Team Lead - Financial Crime | AI / ML · Manager / Director | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163180410) |
-| **Wise** | Staff Applied ML Engineer - Financial Crime | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163175155) |
 | **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
 | **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
-| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
-| **Wise** | Senior Software Engineer: Safer Changes - Java | Software Engineering · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162755434) |
-| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| UK \| Remote | Engineering Management · Manager / Director | 🇬🇧 United Kingdom +2 · Remote | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267141004) |
-| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Spain \| Remote | Engineering Management · Manager / Director | 🇪🇸 Spain +2 · Remote | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267147004) |
-| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Ireland \| Remote | Engineering Management · Manager / Director | 🇮🇪 Ireland +2 · Remote | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267148004) |
-| **Malt** | Research Data Scientist | Data | 🇫🇷 France +1 · Hybrid | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/malt/6429891d-2e4e-40e4-84e4-e9300fe092c2) |
-| **Zopa** | Senior iOS Engineer | Mobile · Senior | 🇬🇧 United Kingdom · Hybrid | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/zopa/2b2281d3-bd5b-474a-a932-33414180e2c2) |
-| **Wise** | Senior Backend Engineer - Conversational Money Transfers | Backend · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162708779) |
+| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
+| **Wise** | Senior Software Engineer: Safer Changes - Java | Software Engineering · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162755434) |
+| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| UK \| Remote | Engineering Management · Manager / Director | 🇬🇧 United Kingdom +2 · Remote | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267141004) |
+| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Spain \| Remote | Engineering Management · Manager / Director | 🇪🇸 Spain +2 · Remote | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267147004) |
+| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Ireland \| Remote | Engineering Management · Manager / Director | 🇮🇪 Ireland +2 · Remote | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267148004) |
+| **Zopa** | Senior iOS Engineer | Mobile · Senior | 🇬🇧 United Kingdom · Hybrid | `Lever` | 10d · [Apply ↗](https://jobs.lever.co/zopa/2b2281d3-bd5b-474a-a932-33414180e2c2) |
 | **Wise** | Engineering Lead - API Experience | Engineering Management · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162686969) |
 | **Wise** | Engineering Lead - Send for Partners | Engineering Management · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162685337) |
 | **Wise** | Engineering Lead - Wise for Enterprise | Engineering Management · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162686759) |
-| **Wise** | Senior Staff Software Engineer | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162609551) |
-| **Wise** | Staff Software Engineer - Consumer Onboarding | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162609829) |
-| **Spotify** | Senior Backend Engineer - Subscriptions | Backend · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `Lever` | 10d · [Apply ↗](https://jobs.lever.co/spotify/fb3f185c-961c-4b7b-a568-b42a37d66ead) |
-| **Deliveroo** | Software Engineering Summer Internship 2027 (London) | Software Engineering · Intern / Working Student | 🇬🇧 United Kingdom | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8398982) |
-| **Isomorphic Labs** | Technical Program Manager (Data), London | Other Tech | 🇬🇧 United Kingdom | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6266465004) |
-| **Faculty** | Senior Machine Learning Engineer | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/faculty/592a852d-e554-4390-bbe2-38ed062bc8e2) |
-| **Faculty** | Senior Software Engineer | Software Engineering · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/faculty/83c4f2b9-b323-4b00-85dc-f46a6d0e5672) |
-| **ElevenLabs** | Data Scientist - Product Analytics | Data | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/41b892ba-b530-44cb-9ae1-178908fc324c) |
-| **n8n** | Solutions Engineering Manager (Based out of EMEA) | Engineering Management · Manager / Director | 🇩🇪 Germany +2 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/n8n/79e4f4d1-41fa-45fd-acd7-7f305f018754) |
-| **Legora** | Senior Data Scientist - Product | Data · Senior | 🇬🇧 United Kingdom · On-site | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/legora/3f351429-5b70-467c-99bc-b47b4e23c554) |
-| **Tide** | Security Operations Responder | Security | 🇬🇧 United Kingdom | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8204666003) |
-| **Too Good To Go** | Lead Backend Software Engineer | Backend · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/d9ff9435-00bd-4ee7-a519-7505af00c66c) |
-| **Deliveroo** | Software Engineer II (Full-Stack) - Growth | Full-Stack · Mid-Level | 🇬🇧 United Kingdom | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8286801) |
+| **Wise** | Senior Staff Software Engineer | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162609551) |
+| **Wise** | Staff Software Engineer - Consumer Onboarding | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162609829) |
+| **Spotify** | Senior Backend Engineer - Subscriptions | Backend · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `Lever` | 11d · [Apply ↗](https://jobs.lever.co/spotify/fb3f185c-961c-4b7b-a568-b42a37d66ead) |
+| **Deliveroo** | Software Engineering Summer Internship 2027 (London) | Software Engineering · Intern / Working Student | 🇬🇧 United Kingdom | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8398982) |
+| **Isomorphic Labs** | Technical Program Manager (Data), London | Other Tech | 🇬🇧 United Kingdom | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6266465004) |
+| **Faculty** | Senior Machine Learning Engineer | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/faculty/592a852d-e554-4390-bbe2-38ed062bc8e2) |
+| **Faculty** | Senior Software Engineer | Software Engineering · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/faculty/83c4f2b9-b323-4b00-85dc-f46a6d0e5672) |
+| **ElevenLabs** | Data Scientist - Product Analytics | Data | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/41b892ba-b530-44cb-9ae1-178908fc324c) |
+| **n8n** | Solutions Engineering Manager (Based out of EMEA) | Engineering Management · Manager / Director | 🇩🇪 Germany +2 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/n8n/79e4f4d1-41fa-45fd-acd7-7f305f018754) |
+| **Legora** | Senior Data Scientist - Product | Data · Senior | 🇬🇧 United Kingdom · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/legora/3f351429-5b70-467c-99bc-b47b4e23c554) |
+| **Tide** | Security Operations Responder | Security | 🇬🇧 United Kingdom | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8204666003) |
+| **Too Good To Go** | Lead Backend Software Engineer | Backend · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/d9ff9435-00bd-4ee7-a519-7505af00c66c) |
+| **Deliveroo** | Software Engineer II (Full-Stack) - Growth | Full-Stack · Mid-Level | 🇬🇧 United Kingdom | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8286801) |
 | **Spotify** | Backend Engineer - Subscriptions | Backend | 🇬🇧 United Kingdom +1 · Hybrid | 🛂 Visa Likely · `Lever` | 12d · [Apply ↗](https://jobs.lever.co/spotify/bcd66391-12eb-4b15-b938-2b5b844e4f2b) |
 | **Stripe** | Specialist Solutions Architect, Payments | Other Tech · Staff / Principal / Lead | 🇬🇧 United Kingdom | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8393544) |
-| **GitLab** | Senior Staff SRE, Architecture Engineering: Hosted Runners | DevOps / Cloud · Staff / Principal / Lead | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8932489002) |
-| **Stripe** | Integration Engineer | Other Tech | 🇬🇧 United Kingdom | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8337955) |
-| **Lovable** | Staff Software Engineer, Enterprise | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/lovable/fdd4c0a3-8b9f-45c4-82b9-865b444d5d8c) |
-| **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Payments Engineering | Full-Stack | 🇮🇪 Ireland +3 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
-| **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Platform Engineering | DevOps / Cloud | 🇮🇪 Ireland +3 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
-| **ElevenLabs** | Full-Stack Engineer - ElevenMusic | Full-Stack | 🇩🇰 Denmark +4 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096) |
-| **Wise** | Senior Software Engineer II - Wise for Banks | Software Engineering · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162085909) |
-| **GitLab** | Backend Engineer (Ruby), AI Engineering: AI Catalog | AI / ML | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8940898002) |
-| **Snyk** | Senior AI Systems Engineer | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/Snyk/f4dd93ff-747e-4ded-aac9-f2931e1ee8b0) |
+| **GitLab** | Senior Staff SRE, Architecture Engineering: Hosted Runners | DevOps / Cloud · Staff / Principal / Lead | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8932489002) |
+| **Stripe** | Integration Engineer | Other Tech | 🇬🇧 United Kingdom | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8337955) |
+| **Lovable** | Staff Software Engineer, Enterprise | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom · On-site | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/lovable/fdd4c0a3-8b9f-45c4-82b9-865b444d5d8c) |
+| **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Payments Engineering | Full-Stack | 🇮🇪 Ireland +3 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
+| **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Platform Engineering | DevOps / Cloud | 🇮🇪 Ireland +3 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
+| **ElevenLabs** | Full-Stack Engineer - ElevenMusic | Full-Stack | 🇩🇰 Denmark +4 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096) |
+| **Wise** | Senior Software Engineer II - Wise for Banks | Software Engineering · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162085909) |
+| **GitLab** | Backend Engineer (Ruby), AI Engineering: AI Catalog | AI / ML | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8940898002) |
+| **Snyk** | Senior AI Systems Engineer | AI / ML · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/Snyk/f4dd93ff-747e-4ded-aac9-f2931e1ee8b0) |
 | **Wise** | Senior Software Engineer II - Account Integrity | Software Engineering · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162049114) |
 | **Kpler** | Engineering Manager - Commodities | Engineering Management · Manager / Director | 🇬🇧 United Kingdom · Hybrid | `Lever` | 13d · [Apply ↗](https://jobs.lever.co/kpler/6c1c276c-13f9-4c17-8a3c-276a9226b0cb) |
 | **Graphcore** | Senior Director, ML Software | AI / ML · Manager / Director | 🇬🇧 United Kingdom | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8944327002) |
-| **GitLab** | Staff Technical Writer | Other Tech · Staff / Principal / Lead | 🇵🇱 Poland +1 · Remote | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8922693002) |
-| **Celonis** | Principal Enterprise Architect | Other Tech · Staff / Principal / Lead | 🇨🇭 Switzerland +1 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8205462003?gh_jid=8205462003) |
-| **GoCardless** | Senior Site Reliability Engineer (Database Focus) | DevOps / Cloud · Senior | 🇵🇹 Portugal +1 | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/gocardless/jobs/8385160) |
-| **Wise** | Senior Data Analyst - CRM Analytics | Data · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000161787140) |
-| **Veriff** | Lead Solutions Engineer | Other Tech · Staff / Principal / Lead | 🇪🇸 Spain +2 · Remote | `Greenhouse` | 13d · [Apply ↗](https://www.veriff.com/careers/position/8919378002?gh_jid=8919378002) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom)

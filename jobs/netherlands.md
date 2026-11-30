@@ -3,29 +3,28 @@
 
 # 🇳🇱 Netherlands Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Netherlands. **20 active jobs** · last sync `2026-11-30T11:19:33Z`.
+Fresh, English-friendly tech & AI roles in Netherlands. **19 active jobs** · last sync `2026-11-30T22:40:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 1h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **Bitvavo** | Senior Backend Engineer - Custody | Backend · Senior | 🇳🇱 Netherlands | `Ashby` | 🔥 3h · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/ed5c5bb2-5118-447f-8193-93957cda9b2d) |
+| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Bitvavo** | Senior Backend Engineer - Custody | Backend · Senior | 🇳🇱 Netherlands | `Ashby` | 🔥 14h · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/ed5c5bb2-5118-447f-8193-93957cda9b2d) |
 | **KPN** | DevOps Engineer - Connectivity | DevOps / Cloud · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164000379) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Pleo** | Staff Software Engineer | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ee1f47b7-d660-486f-9b9d-17b95f68b39c) |
-| **KPN** | Cloud Engineer/DevOps Engineer | DevOps / Cloud · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163472445) |
-| **KPN** | ML Engineer | AI / ML · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163472231) |
-| **KPN** | DevOps Engineer High Secure Platform | DevOps / Cloud · Senior | 🇳🇱 Netherlands · On-site | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163476709) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Adyen** | Salesforce Developer | Software Engineering | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8355381) |
+| **Pleo** | Staff Software Engineer | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ee1f47b7-d660-486f-9b9d-17b95f68b39c) |
+| **KPN** | Cloud Engineer/DevOps Engineer | DevOps / Cloud · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163472445) |
+| **KPN** | ML Engineer | AI / ML · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163472231) |
+| **KPN** | DevOps Engineer High Secure Platform | DevOps / Cloud · Senior | 🇳🇱 Netherlands · On-site | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163476709) |
 | **TomTom** | Platform Engineering Internship - Observability | DevOps / Cloud · Intern / Working Student | 🇳🇱 Netherlands · Hybrid | 🛂 Visa Likely · `Lever` | 6d · [Apply ↗](https://jobs.eu.lever.co/tomtom/46ed6838-5243-403b-ac44-9f4120faeda5) |
 | **TomTom** | Software Engineering Internship - API Management | Software Engineering · Intern / Working Student | 🇳🇱 Netherlands · Hybrid | 🛂 Visa Likely · `Lever` | 6d · [Apply ↗](https://jobs.eu.lever.co/tomtom/c2a190e4-8bed-431f-9e35-387271c96ded) |
-| **Adyen** | Staff Machine Learning Platform Engineer | AI / ML · Staff / Principal / Lead | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8288601) |
-| **Stripe** | Integration Engineer (Client-Facing) | Other Tech | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8405596) |
-| **KPN** | Improvement & Data Scientist Field Service Management | Data · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000162736849) |
-| **KPN** | Medior Platform Engineer OpenShift | DevOps / Cloud · Mid-Level | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000162735789) |
+| **Adyen** | Staff Machine Learning Platform Engineer | AI / ML · Staff / Principal / Lead | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8288601) |
+| **Stripe** | Integration Engineer (Client-Facing) | Other Tech | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8405596) |
+| **KPN** | Improvement & Data Scientist Field Service Management | Data · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000162736849) |
+| **KPN** | Medior Platform Engineer OpenShift | DevOps / Cloud · Mid-Level | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000162735789) |
 | **KPN** | Senior Openshift Platform Engineer | DevOps / Cloud · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000162710104) |
-| **KPN** | AI Engineer | AI / ML · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000162710219) |
 | **Mollie** | Senior Application Engineer | Other Tech · Senior | 🇳🇱 Netherlands | 🛂 Visa Likely · `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/mollie/a484a3b8-2d39-4eb0-bf31-8b5648fb73e5) |
-| **ElevenLabs** | Full-Stack Engineer - ElevenMusic | Full-Stack | 🇩🇰 Denmark +4 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096) |
-| **Bitvavo** | Product Security Engineer | Security | 🇳🇱 Netherlands | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/b444024d-694d-4821-a7d6-52eb81049a73) |
-| **Adyen** | Senior Partner Solution Engineer - Device Assurance | Other Tech · Senior | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8352766) |
+| **ElevenLabs** | Full-Stack Engineer - ElevenMusic | Full-Stack | 🇩🇰 Denmark +4 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096) |
+| **Bitvavo** | Product Security Engineer - Open to Amsterdam or London | Security | 🇳🇱 Netherlands | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/b444024d-694d-4821-a7d6-52eb81049a73) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands)
