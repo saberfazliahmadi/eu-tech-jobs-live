@@ -1,0 +1,182 @@
+"""Strict Pydantic v2 data models for companies, normalized jobs, and sync health."""
+
+from datetime import UTC, datetime
+from typing import Annotated, Literal
+
+from pydantic import BaseModel, ConfigDict, Field, HttpUrl, ValidationInfo, field_validator
+
+ATSProvider = Literal["greenhouse", "lever", "ashby", "smartrecruiters", "personio"]
+ATSRegion = Literal["eu", "us"]
+PersonioTLD = Literal["de", "com"]
+VisaStatus = Literal["confirmed", "likely", "remote_only", "unknown"]
+WorkplaceType = Literal["Remote", "Hybrid", "On-site", "Unknown"]
+DatePrecision = Literal["published", "updated", "unknown"]
+
+RoleCategory = Literal[
+    "AI / ML",
+    "Backend",
+    "Frontend",
+    "Full-Stack",
+    "Data",
+    "DevOps / Cloud",
+    "Mobile",
+    "Embedded / Robotics",
+    "Security",
+    "QA / Test",
+    "Engineering Management",
+    "Other Tech",
+]
+
+SeniorityLevel = Literal[
+    "Intern / Working Student",
+    "Junior / New Grad",
+    "Mid-Level",
+    "Senior",
+    "Staff / Principal / Lead",
+    "Manager / Director",
+    "Unspecified",
+]
+
+SupportedCountry = Literal[
+    "Germany",
+    "Netherlands",
+    "United Kingdom",
+    "Switzerland",
+    "Austria",
+    "France",
+    "Ireland",
+    "Sweden",
+    "Denmark",
+    "Norway",
+    "Finland",
+    "Iceland",
+    "Spain",
+    "Portugal",
+    "Italy",
+    "Belgium",
+    "Luxembourg",
+    "Poland",
+    "Czechia",
+    "Estonia",
+    "Lithuania",
+    "Latvia",
+    "Hungary",
+    "Romania",
+    "Croatia",
+    "Slovakia",
+    "Slovenia",
+    "Greece",
+    "Bulgaria",
+    "Remote (Europe)",
+    "Remote (Global)",
+]
+
+SLUG_PATTERN = r"^[a-z0-9]+(?:-[a-z0-9]+)*$"
+
+NonEmptyStr = Annotated[str, Field(min_length=1)]
+Slug = Annotated[str, Field(pattern=SLUG_PATTERN)]
+
+
+def _ensure_utc(value: datetime) -> datetime:
+    """Reject naive datetimes; normalize aware datetimes to UTC."""
+    if value.tzinfo is None or value.tzinfo.utcoffset(value) is None:
+        raise ValueError("datetime must be timezone-aware (naive datetimes are not allowed)")
+    return value.astimezone(UTC)
+
+
+class _StrictModel(BaseModel):
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+
+
+class CompanyConfig(_StrictModel):
+    """A company entry in the registry (one JSON file per company)."""
+
+    slug: Slug
+    name: NonEmptyStr
+    website: HttpUrl
+    ats_provider: ATSProvider
+    ats_token: NonEmptyStr
+    ats_region: ATSRegion = "us"
+    personio_tld: PersonioTLD = "de"
+    hq_country: SupportedCountry
+    visa_sponsorship: VisaStatus = "unknown"
+    visa_notes: str | None = None
+    english_friendly: bool = True
+    tags: list[str] = Field(default_factory=list)
+
+    @field_validator("tags")
+    @classmethod
+    def _normalize_tags(cls, value: list[str]) -> list[str]:
+        seen: set[str] = set()
+        result: list[str] = []
+        for raw in value:
+            tag = raw.strip()
+            if not tag:
+                continue
+            key = tag.casefold()
+            if key in seen:
+                continue
+            seen.add(key)
+            result.append(tag)
+        return result
+
+
+class NormalizedJob(_StrictModel):
+    """A single job posting normalized across all ATS providers."""
+
+    uid: NonEmptyStr
+    company_slug: NonEmptyStr
+    company_name: NonEmptyStr
+    title: NonEmptyStr
+    role_category: RoleCategory
+    seniority: SeniorityLevel = "Unspecified"
+    country: SupportedCountry
+    additional_countries: list[SupportedCountry] = Field(default_factory=list)
+    location_raw: NonEmptyStr
+    workplace_type: WorkplaceType = "Unknown"
+    visa_sponsorship: VisaStatus = "unknown"
+    salary_range: str | None = None
+    url: HttpUrl
+    published_at: datetime
+    date_precision: DatePrecision = "published"
+    ats_provider: ATSProvider
+
+    @field_validator("published_at")
+    @classmethod
+    def _published_at_utc(cls, value: datetime) -> datetime:
+        return _ensure_utc(value)
+
+    @field_validator("additional_countries")
+    @classmethod
+    def _dedupe_additional_countries(
+        cls, value: list[SupportedCountry], info: ValidationInfo
+    ) -> list[SupportedCountry]:
+        # `country` is declared before `additional_countries`, so it is already
+        # validated and present in info.data (unless it failed validation).
+        primary = info.data.get("country")
+        seen: set[str] = {primary} if primary else set()
+        deduped: list[SupportedCountry] = []
+        for country in value:
+            if country in seen:
+                continue
+            seen.add(country)
+            deduped.append(country)
+        return deduped
+
+
+class CompanySyncHealth(_StrictModel):
+    """Result of syncing one company's ATS board."""
+
+    company_slug: NonEmptyStr
+    ats_provider: ATSProvider
+    status: Literal["ok", "error"]
+    http_status: int | None = None
+    raw_jobs_count: int = Field(default=0, ge=0)
+    kept_jobs_count: int = Field(default=0, ge=0)
+    error_message: str | None = None
+    checked_at: datetime
+
+    @field_validator("checked_at")
+    @classmethod
+    def _checked_at_utc(cls, value: datetime) -> datetime:
+        return _ensure_utc(value)

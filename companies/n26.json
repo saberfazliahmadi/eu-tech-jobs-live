@@ -1,0 +1,17 @@
+{
+  "slug": "n26",
+  "name": "N26",
+  "website": "https://n26.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "n26",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": "Phase 1 seed; ATS token to be live-verified in Phase 2.",
+  "english_friendly": true,
+  "tags": [
+    "fintech",
+    "banking"
+  ]
+}
