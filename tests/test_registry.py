@@ -35,10 +35,27 @@ def write_company(directory: Path, filename: str, **overrides) -> Path:
 
 def test_real_registry_loads_and_covers_all_providers():
     companies = load_companies(COMPANIES_DIR)
-    assert len(companies) == 10
+    assert 75 <= len(companies) <= 100
     assert {c.ats_provider for c in companies} == ALL_PROVIDERS
     for provider in ALL_PROVIDERS:
-        assert sum(c.ats_provider == provider for c in companies) == 2
+        assert sum(c.ats_provider == provider for c in companies) >= 5
+
+
+def test_real_registry_files_are_canonically_formatted():
+    """2-space indent, UTF-8, LF-only, single trailing newline (matches the probe writer)."""
+    for path in sorted(COMPANIES_DIR.glob("*.json")):
+        raw = path.read_bytes()
+        assert b"\r" not in raw, f"{path.name}: CRLF line endings"
+        text = raw.decode("utf-8")
+        expected = json.dumps(json.loads(text), indent=2, ensure_ascii=False) + "\n"
+        assert text == expected, f"{path.name}: not canonically formatted"
+
+
+def test_real_registry_visa_claims_are_conservative():
+    for company in load_companies(COMPANIES_DIR):
+        assert company.visa_sponsorship in {"likely", "unknown"}, company.slug
+        if company.visa_sponsorship == "likely":
+            assert company.visa_notes, f"{company.slug}: 'likely' requires visa_notes"
 
 
 def test_real_registry_sorted_by_slug():

@@ -1,0 +1,17 @@
+{
+  "slug": "zopa",
+  "name": "Zopa",
+  "website": "https://www.zopa.com",
+  "ats_provider": "lever",
+  "ats_token": "zopa",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "United Kingdom",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "fintech",
+    "banking"
+  ]
+}

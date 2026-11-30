@@ -1,0 +1,17 @@
+{
+  "slug": "prewave",
+  "name": "Prewave",
+  "website": "https://www.prewave.com",
+  "ats_provider": "personio",
+  "ats_token": "prewave",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Austria",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "ai",
+    "supply-chain"
+  ]
+}

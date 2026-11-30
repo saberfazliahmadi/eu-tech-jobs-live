@@ -1,0 +1,17 @@
+{
+  "slug": "posthog",
+  "name": "PostHog",
+  "website": "https://posthog.com",
+  "ats_provider": "ashby",
+  "ats_token": "posthog",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Remote (Europe)",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "devtools",
+    "analytics"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "tanso",
+  "name": "Tanso",
+  "website": "https://www.tanso.de",
+  "ats_provider": "personio",
+  "ats_token": "tanso",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "climate",
+    "saas"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "iceye",
+  "name": "ICEYE",
+  "website": "https://www.iceye.com",
+  "ats_provider": "ashby",
+  "ats_token": "iceye",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Finland",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "space"
+  ]
+}

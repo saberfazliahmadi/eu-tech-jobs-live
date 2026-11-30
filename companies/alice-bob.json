@@ -1,0 +1,16 @@
+{
+  "slug": "alice-bob",
+  "name": "Alice & Bob",
+  "website": "https://alice-bob.com",
+  "ats_provider": "lever",
+  "ats_token": "alice-bob",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "France",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "quantum"
+  ]
+}

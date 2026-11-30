@@ -2,16 +2,15 @@
   "slug": "finn",
   "name": "FINN",
   "website": "https://www.finn.com",
-  "ats_provider": "personio",
+  "ats_provider": "lever",
   "ats_token": "finn",
   "ats_region": "us",
   "personio_tld": "de",
   "hq_country": "Germany",
   "visa_sponsorship": "unknown",
-  "visa_notes": "Phase 1 seed; ATS token to be live-verified in Phase 2.",
+  "visa_notes": null,
   "english_friendly": true,
   "tags": [
-    "mobility",
-    "automotive"
+    "mobility"
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "slug": "nexthink",
+  "name": "Nexthink",
+  "website": "https://www.nexthink.com",
+  "ats_provider": "smartrecruiters",
+  "ats_token": "nexthink",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Switzerland",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "saas"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "wandelbots",
+  "name": "Wandelbots",
+  "website": "https://wandelbots.com",
+  "ats_provider": "personio",
+  "ats_token": "wandelbots",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "robotics"
+  ]
+}

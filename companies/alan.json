@@ -1,0 +1,17 @@
+{
+  "slug": "alan",
+  "name": "Alan",
+  "website": "https://alan.com",
+  "ats_provider": "ashby",
+  "ats_token": "alan",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "France",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "insurtech",
+    "healthtech"
+  ]
+}

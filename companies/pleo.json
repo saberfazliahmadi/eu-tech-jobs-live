@@ -1,0 +1,16 @@
+{
+  "slug": "pleo",
+  "name": "Pleo",
+  "website": "https://www.pleo.io",
+  "ats_provider": "ashby",
+  "ats_token": "pleo",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Denmark",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "fintech"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "1komma5",
+  "name": "1KOMMA5°",
+  "website": "https://1komma5.com",
+  "ats_provider": "personio",
+  "ats_token": "1komma5grad",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "climate",
+    "energy"
+  ]
+}

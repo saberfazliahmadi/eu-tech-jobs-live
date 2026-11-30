@@ -1,0 +1,17 @@
+{
+  "slug": "perk",
+  "name": "Perk (formerly TravelPerk)",
+  "website": "https://www.perk.com",
+  "ats_provider": "ashby",
+  "ats_token": "perk",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Spain",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "travel",
+    "saas"
+  ]
+}

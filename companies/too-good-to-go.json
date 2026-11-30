@@ -1,0 +1,17 @@
+{
+  "slug": "too-good-to-go",
+  "name": "Too Good To Go",
+  "website": "https://www.toogoodtogo.com",
+  "ats_provider": "ashby",
+  "ats_token": "toogoodtogo",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Denmark",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "climate",
+    "marketplace"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "raisin",
+  "name": "Raisin",
+  "website": "https://www.raisin.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "raisin",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "fintech"
+  ]
+}

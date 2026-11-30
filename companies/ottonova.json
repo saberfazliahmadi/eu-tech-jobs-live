@@ -1,0 +1,16 @@
+{
+  "slug": "ottonova",
+  "name": "ottonova",
+  "website": "https://www.ottonova.de",
+  "ats_provider": "personio",
+  "ats_token": "ottonova",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "insurtech"
+  ]
+}

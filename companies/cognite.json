@@ -1,0 +1,17 @@
+{
+  "slug": "cognite",
+  "name": "Cognite",
+  "website": "https://www.cognite.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "cognite",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Norway",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "industrial",
+    "data"
+  ]
+}

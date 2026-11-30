@@ -1,0 +1,17 @@
+{
+  "slug": "grafana-labs",
+  "name": "Grafana Labs",
+  "website": "https://grafana.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "grafanalabs",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Remote (Global)",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "observability",
+    "open-source"
+  ]
+}

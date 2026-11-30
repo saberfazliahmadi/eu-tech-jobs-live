@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workzag-jobs>
+  <position>
+    <id>1234567</id>
+    <subcompany>Acme Robotics GmbH</subcompany>
+    <office>München</office>
+    <additionalOffices>
+      <office>Berlin</office>
+      <office>München</office>
+      <office>Remote</office>
+    </additionalOffices>
+    <department>Engineering</department>
+    <recruitingCategory>Robotics Software</recruitingCategory>
+    <name>Senior Robotics Software Engineer (f/m/d)</name>
+    <jobDescriptions>
+      <jobDescription>
+        <name>Your mission</name>
+        <value><![CDATA[<p>Discarded by the fetcher.</p>]]></value>
+      </jobDescription>
+    </jobDescriptions>
+    <employmentType>permanent</employmentType>
+    <seniority>experienced</seniority>
+    <schedule>full-time</schedule>
+    <yearsOfExperience>5-7</yearsOfExperience>
+    <keywords>ROS,C++</keywords>
+    <occupation>software_development</occupation>
+    <occupationCategory>it_software</occupationCategory>
+    <createdAt>2026-11-15T09:30:00+00:00</createdAt>
+  </position>
+  <position>
+    <id>1234568</id>
+    <office>Wien</office>
+    <department>Sales</department>
+    <name>Werkstudent Sales (m/w/d)</name>
+    <seniority>student</seniority>
+    <createdAt>2026-11-29T14:00:00+01:00</createdAt>
+  </position>
+  <position>
+    <id></id>
+    <name>Broken posting without id</name>
+  </position>
+</workzag-jobs>

@@ -1,0 +1,16 @@
+{
+  "slug": "ubisoft",
+  "name": "Ubisoft",
+  "website": "https://www.ubisoft.com",
+  "ats_provider": "smartrecruiters",
+  "ats_token": "Ubisoft2",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "France",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "gaming"
+  ]
+}

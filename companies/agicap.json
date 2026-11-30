@@ -1,0 +1,17 @@
+{
+  "slug": "agicap",
+  "name": "Agicap",
+  "website": "https://agicap.com",
+  "ats_provider": "lever",
+  "ats_token": "agicap",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "France",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "fintech",
+    "saas"
+  ]
+}

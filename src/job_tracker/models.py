@@ -164,6 +164,31 @@ class NormalizedJob(_StrictModel):
         return deduped
 
 
+class RawATSJob(_StrictModel):
+    """A job posting as fetched from an ATS, before filtering/normalization (Phase 3)."""
+
+    ats_job_id: NonEmptyStr
+    company_slug: NonEmptyStr
+    company_name: NonEmptyStr
+    ats_provider: ATSProvider
+    title: NonEmptyStr
+    location_raw: str = "Unknown"
+    additional_locations: list[str] = Field(default_factory=list)
+    department: str | None = None
+    team: str | None = None
+    workplace_hint: str | None = None
+    seniority_hint: str | None = None
+    salary_hint: str | None = None
+    url: HttpUrl
+    published_at: datetime | None = None
+    date_precision: DatePrecision = "unknown"
+
+    @field_validator("published_at")
+    @classmethod
+    def _published_at_utc(cls, value: datetime | None) -> datetime | None:
+        return None if value is None else _ensure_utc(value)
+
+
 class CompanySyncHealth(_StrictModel):
     """Result of syncing one company's ATS board."""
 

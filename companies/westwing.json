@@ -1,0 +1,16 @@
+{
+  "slug": "westwing",
+  "name": "Westwing",
+  "website": "https://www.westwing.com",
+  "ats_provider": "personio",
+  "ats_token": "Westwing",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "ecommerce"
+  ]
+}

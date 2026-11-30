@@ -1,0 +1,37 @@
+{
+  "offset": 0,
+  "limit": 100,
+  "totalFound": 3,
+  "content": [
+    {
+      "id": "744000164246859",
+      "name": "Senior Backend Engineer (Java)",
+      "uuid": "5e4b0538-794a-4ab9-805c-e34669e0ec8c",
+      "refNumber": "R9214",
+      "company": {"identifier": "AcmeGroup", "name": "Acme Group"},
+      "releasedDate": "2026-11-28T08:46:19.801Z",
+      "location": {
+        "city": "Tallinn",
+        "country": "ee",
+        "remote": false,
+        "hybrid": true,
+        "fullLocation": "Tallinn, , Estonia"
+      },
+      "industry": {"id": "financial_services", "label": "Financial Services"},
+      "department": {"id": "123", "label": "Engineering"},
+      "function": {"id": "information_technology", "label": "Information Technology"},
+      "typeOfEmployment": {"id": "permanent", "label": "Full-time"},
+      "experienceLevel": {"id": "mid_senior_level", "label": "Mid-Senior Level"},
+      "customField": []
+    },
+    {
+      "id": "744000164246860",
+      "name": "Data Engineer",
+      "releasedDate": "2026-11-27T10:00:00.000Z",
+      "location": {"city": "Munich", "region": "BY", "country": "de", "remote": true},
+      "department": {},
+      "experienceLevel": {"id": "associate", "label": "Associate"},
+      "postingUrl": "https://careers.acme.example/jobs/744000164246860"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "contentful",
+  "name": "Contentful",
+  "website": "https://www.contentful.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "contentful",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "saas",
+    "cms"
+  ]
+}

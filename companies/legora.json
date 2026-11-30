@@ -1,0 +1,17 @@
+{
+  "slug": "legora",
+  "name": "Legora",
+  "website": "https://legora.com",
+  "ats_provider": "ashby",
+  "ats_token": "legora",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Sweden",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "ai",
+    "legaltech"
+  ]
+}

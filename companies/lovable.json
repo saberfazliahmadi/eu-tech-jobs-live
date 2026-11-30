@@ -1,0 +1,17 @@
+{
+  "slug": "lovable",
+  "name": "Lovable",
+  "website": "https://lovable.dev",
+  "ats_provider": "ashby",
+  "ats_token": "lovable",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Sweden",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "ai",
+    "devtools"
+  ]
+}

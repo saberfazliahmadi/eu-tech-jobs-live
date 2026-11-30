@@ -1,0 +1,17 @@
+{
+  "slug": "proxima-fusion",
+  "name": "Proxima Fusion",
+  "website": "https://www.proximafusion.com",
+  "ats_provider": "ashby",
+  "ats_token": "proxima-fusion",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "energy",
+    "deep-tech"
+  ]
+}

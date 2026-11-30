@@ -1,0 +1,16 @@
+{
+  "slug": "rohlik",
+  "name": "Rohlik Group",
+  "website": "https://www.rohlik.group",
+  "ats_provider": "ashby",
+  "ats_token": "rohlik",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Czechia",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "ecommerce"
+  ]
+}

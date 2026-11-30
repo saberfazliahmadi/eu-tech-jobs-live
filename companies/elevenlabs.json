@@ -1,0 +1,17 @@
+{
+  "slug": "elevenlabs",
+  "name": "ElevenLabs",
+  "website": "https://elevenlabs.io",
+  "ats_provider": "ashby",
+  "ats_token": "elevenlabs",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "United Kingdom",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "ai",
+    "voice"
+  ]
+}

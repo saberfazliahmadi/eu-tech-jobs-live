@@ -1,0 +1,17 @@
+{
+  "slug": "spotify",
+  "name": "Spotify",
+  "website": "https://www.spotify.com",
+  "ats_provider": "lever",
+  "ats_token": "spotify",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Sweden",
+  "visa_sponsorship": "likely",
+  "visa_notes": "Large international employer known to support relocation/visa sponsorship for many engineering roles; always verify on the individual posting.",
+  "english_friendly": true,
+  "tags": [
+    "music",
+    "streaming"
+  ]
+}

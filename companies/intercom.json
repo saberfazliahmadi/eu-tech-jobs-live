@@ -1,0 +1,17 @@
+{
+  "slug": "intercom",
+  "name": "Intercom",
+  "website": "https://www.intercom.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "intercom",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Ireland",
+  "visa_sponsorship": "likely",
+  "visa_notes": "Large international employer known to support relocation/visa sponsorship for many engineering roles; always verify on the individual posting.",
+  "english_friendly": true,
+  "tags": [
+    "saas",
+    "ai"
+  ]
+}

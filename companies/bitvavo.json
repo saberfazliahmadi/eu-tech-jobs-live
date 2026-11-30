@@ -1,0 +1,17 @@
+{
+  "slug": "bitvavo",
+  "name": "Bitvavo",
+  "website": "https://bitvavo.com",
+  "ats_provider": "ashby",
+  "ats_token": "bitvavo",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Netherlands",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "crypto",
+    "fintech"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "wolt",
+  "name": "Wolt",
+  "website": "https://wolt.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "wolt",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Finland",
+  "visa_sponsorship": "likely",
+  "visa_notes": "Large international employer known to support relocation/visa sponsorship for many engineering roles; always verify on the individual posting.",
+  "english_friendly": true,
+  "tags": [
+    "food-delivery"
+  ]
+}

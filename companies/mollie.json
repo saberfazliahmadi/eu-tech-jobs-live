@@ -1,0 +1,17 @@
+{
+  "slug": "mollie",
+  "name": "Mollie",
+  "website": "https://www.mollie.com",
+  "ats_provider": "ashby",
+  "ats_token": "mollie",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Netherlands",
+  "visa_sponsorship": "likely",
+  "visa_notes": "Large international employer known to support relocation/visa sponsorship for many engineering roles; always verify on the individual posting.",
+  "english_friendly": true,
+  "tags": [
+    "fintech",
+    "payments"
+  ]
+}

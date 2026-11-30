@@ -1,0 +1,16 @@
+{
+  "slug": "truecaller",
+  "name": "Truecaller",
+  "website": "https://www.truecaller.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "truecaller",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Sweden",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "consumer"
+  ]
+}

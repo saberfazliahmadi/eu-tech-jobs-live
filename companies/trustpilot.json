@@ -1,0 +1,17 @@
+{
+  "slug": "trustpilot",
+  "name": "Trustpilot",
+  "website": "https://www.trustpilot.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "trustpilot",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Denmark",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "saas",
+    "reviews"
+  ]
+}

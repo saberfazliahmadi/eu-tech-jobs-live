@@ -1,0 +1,17 @@
+{
+  "slug": "snyk",
+  "name": "Snyk",
+  "website": "https://snyk.io",
+  "ats_provider": "ashby",
+  "ats_token": "snyk",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "United Kingdom",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "security",
+    "devtools"
+  ]
+}

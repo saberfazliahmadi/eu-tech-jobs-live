@@ -1,0 +1,17 @@
+{
+  "slug": "n8n",
+  "name": "n8n",
+  "website": "https://n8n.io",
+  "ats_provider": "ashby",
+  "ats_token": "n8n",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "automation",
+    "devtools"
+  ]
+}

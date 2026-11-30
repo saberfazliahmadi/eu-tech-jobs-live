@@ -1,0 +1,17 @@
+{
+  "slug": "uipath",
+  "name": "UiPath",
+  "website": "https://www.uipath.com",
+  "ats_provider": "ashby",
+  "ats_token": "uipath",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Romania",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "automation",
+    "ai"
+  ]
+}

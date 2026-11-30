@@ -1,0 +1,16 @@
+{
+  "slug": "siteimprove",
+  "name": "Siteimprove",
+  "website": "https://www.siteimprove.com",
+  "ats_provider": "lever",
+  "ats_token": "siteimprove",
+  "ats_region": "eu",
+  "personio_tld": "de",
+  "hq_country": "Denmark",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "saas"
+  ]
+}

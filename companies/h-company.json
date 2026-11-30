@@ -1,0 +1,16 @@
+{
+  "slug": "h-company",
+  "name": "H Company",
+  "website": "https://www.hcompany.ai",
+  "ats_provider": "ashby",
+  "ats_token": "hcompany",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "France",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "ai"
+  ]
+}

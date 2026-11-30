@@ -1,0 +1,17 @@
+{
+  "slug": "xentral",
+  "name": "Xentral",
+  "website": "https://xentral.com",
+  "ats_provider": "lever",
+  "ats_token": "xentral",
+  "ats_region": "eu",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "saas",
+    "erp"
+  ]
+}

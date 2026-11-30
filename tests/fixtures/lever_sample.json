@@ -1,0 +1,35 @@
+[
+  {
+    "id": "0c1f9a4e-1111-4b7e-9d3e-aaaaaaaaaaaa",
+    "text": "Staff Platform Engineer",
+    "categories": {
+      "commitment": "Full-time",
+      "department": "Engineering",
+      "location": "Amsterdam, The Netherlands",
+      "team": "Platform",
+      "allLocations": ["Amsterdam, The Netherlands", "Madrid, Spain", "Remote - Europe"]
+    },
+    "country": "NL",
+    "createdAt": 1795521600000,
+    "workplaceType": "hybrid",
+    "hostedUrl": "https://jobs.lever.co/acme/0c1f9a4e-1111-4b7e-9d3e-aaaaaaaaaaaa",
+    "applyUrl": "https://jobs.lever.co/acme/0c1f9a4e-1111-4b7e-9d3e-aaaaaaaaaaaa/apply",
+    "salaryRange": {"min": 90000, "max": 120000, "currency": "EUR", "interval": "per-year-salary"},
+    "descriptionPlain": "Discarded by the fetcher."
+  },
+  {
+    "id": "0c1f9a4e-2222-4b7e-9d3e-bbbbbbbbbbbb",
+    "text": "Data Analyst",
+    "categories": {"location": "Paris 🇫🇷", "department": "Data"},
+    "createdAt": 1795608000000,
+    "workplaceType": "unspecified",
+    "hostedUrl": "https://jobs.lever.co/acme/0c1f9a4e-2222-4b7e-9d3e-bbbbbbbbbbbb",
+    "salaryRange": {"currency": "EUR", "interval": "per-year-salary"}
+  },
+  {
+    "id": "0c1f9a4e-3333-4b7e-9d3e-cccccccccccc",
+    "categories": {"location": "Berlin"},
+    "createdAt": 1795608000000,
+    "hostedUrl": "https://jobs.lever.co/acme/0c1f9a4e-3333-4b7e-9d3e-cccccccccccc"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "slug": "supabase",
+  "name": "Supabase",
+  "website": "https://supabase.com",
+  "ats_provider": "ashby",
+  "ats_token": "supabase",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Remote (Global)",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "devtools",
+    "database"
+  ]
+}

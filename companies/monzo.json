@@ -1,0 +1,17 @@
+{
+  "slug": "monzo",
+  "name": "Monzo",
+  "website": "https://monzo.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "monzo",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "United Kingdom",
+  "visa_sponsorship": "likely",
+  "visa_notes": "Large international employer known to support relocation/visa sponsorship for many engineering roles; always verify on the individual posting.",
+  "english_friendly": true,
+  "tags": [
+    "fintech",
+    "banking"
+  ]
+}

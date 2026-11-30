@@ -1,0 +1,16 @@
+{
+  "slug": "magazino",
+  "name": "Magazino",
+  "website": "https://www.magazino.eu",
+  "ats_provider": "personio",
+  "ats_token": "magazino",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "robotics"
+  ]
+}

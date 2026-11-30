@@ -1,0 +1,17 @@
+{
+  "slug": "tomtom",
+  "name": "TomTom",
+  "website": "https://www.tomtom.com",
+  "ats_provider": "lever",
+  "ats_token": "tomtom",
+  "ats_region": "eu",
+  "personio_tld": "de",
+  "hq_country": "Netherlands",
+  "visa_sponsorship": "likely",
+  "visa_notes": "Large international employer known to support relocation/visa sponsorship for many engineering roles; always verify on the individual posting.",
+  "english_friendly": true,
+  "tags": [
+    "maps",
+    "automotive"
+  ]
+}

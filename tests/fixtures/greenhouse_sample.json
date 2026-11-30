@@ -1,0 +1,59 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acmeai/jobs/4001",
+      "data_compliance": [{"type": "gdpr", "requires_consent": false}],
+      "internal_job_id": 9001,
+      "location": {"name": "Berlin, Germany"},
+      "metadata": [
+        {"id": 3, "name": "Remote Eligible Countries", "value": ["United States", "Canada"], "value_type": "multi_select"},
+        {"id": 1, "name": "Workplace Type", "value": "Hybrid", "value_type": "single_select"},
+        {"id": 2, "name": "Cost Center", "value": "R&D", "value_type": "single_select"}
+      ],
+      "id": 4001,
+      "updated_at": "2026-11-20T08:17:30-05:00",
+      "requisition_id": "R-101",
+      "title": "Senior Machine Learning Engineer",
+      "company_name": "Acme AI",
+      "first_published": "2026-11-18T10:00:00+01:00",
+      "language": "en",
+      "content": "&lt;p&gt;Long HTML description that the fetcher discards.&lt;/p&gt;",
+      "departments": [
+        {"id": 11, "name": "Engineering", "child_ids": [], "parent_id": null},
+        {"id": 12, "name": "Machine Learning", "child_ids": [], "parent_id": 11}
+      ],
+      "offices": [
+        {"id": 21, "name": "Berlin, Germany", "location": "Berlin"},
+        {"id": 22, "name": "Munich, Germany", "location": "Munich"},
+        {"id": 23, "name": "munich, germany", "location": "Munich"}
+      ]
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acmeai/jobs/4002",
+      "location": {"name": "Remote - EMEA"},
+      "metadata": null,
+      "id": 4002,
+      "updated_at": "2026-11-25T12:00:00Z",
+      "title": "  Backend Engineer (Go)  ",
+      "first_published": null,
+      "departments": [],
+      "offices": []
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acmeai/jobs/4003",
+      "location": null,
+      "id": 4003,
+      "updated_at": null,
+      "title": "Talent Pool",
+      "first_published": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acmeai/jobs/4004",
+      "location": {"name": "London"},
+      "id": 4004,
+      "updated_at": "2026-11-25T12:00:00Z",
+      "title": ""
+    }
+  ],
+  "meta": {"total": 4}
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "delivery-hero",
+  "name": "Delivery Hero",
+  "website": "https://www.deliveryhero.com",
+  "ats_provider": "smartrecruiters",
+  "ats_token": "deliveryhero",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "likely",
+  "visa_notes": "Large international employer known to support relocation/visa sponsorship for many engineering roles; always verify on the individual posting.",
+  "english_friendly": true,
+  "tags": [
+    "food-delivery"
+  ]
+}

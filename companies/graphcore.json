@@ -1,0 +1,17 @@
+{
+  "slug": "graphcore",
+  "name": "Graphcore",
+  "website": "https://www.graphcore.ai",
+  "ats_provider": "greenhouse",
+  "ats_token": "graphcore",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "United Kingdom",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "ai",
+    "hardware"
+  ]
+}

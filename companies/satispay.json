@@ -1,0 +1,17 @@
+{
+  "slug": "satispay",
+  "name": "Satispay",
+  "website": "https://www.satispay.com",
+  "ats_provider": "ashby",
+  "ats_token": "satispay",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Italy",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "fintech",
+    "payments"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "isar-aerospace",
+  "name": "Isar Aerospace",
+  "website": "https://www.isaraerospace.com",
+  "ats_provider": "greenhouse",
+  "ats_token": "isaraerospace",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Germany",
+  "visa_sponsorship": "unknown",
+  "visa_notes": null,
+  "english_friendly": true,
+  "tags": [
+    "space"
+  ]
+}

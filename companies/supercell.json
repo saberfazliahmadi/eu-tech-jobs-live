@@ -1,0 +1,16 @@
+{
+  "slug": "supercell",
+  "name": "Supercell",
+  "website": "https://supercell.com",
+  "ats_provider": "ashby",
+  "ats_token": "supercell",
+  "ats_region": "us",
+  "personio_tld": "de",
+  "hq_country": "Finland",
+  "visa_sponsorship": "likely",
+  "visa_notes": "Large international employer known to support relocation/visa sponsorship for many engineering roles; always verify on the individual posting.",
+  "english_friendly": true,
+  "tags": [
+    "gaming"
+  ]
+}
