@@ -522,3 +522,51 @@ def test_cli_ignores_suspicious_author(tmp_path, monkeypatch):
         ["--companies-dir", str(tmp_path), "--pr-body-out", str(pr_body)], fetcher=fake_fetcher()
     )
     assert "@everyone" not in pr_body.read_text(encoding="utf-8")
+
+
+# --- Maintainer attribution ----------------------------------------------------------------
+
+OWNER = "Saber Fazliahmadi"
+GITHUB_PROFILE = "https://github.com/saberfazliahmadi"
+LINKEDIN = "https://www.linkedin.com/in/saberfazliahmadi/"
+
+
+def test_license_copyright_owner():
+    assert "Copyright (c) 2026 Saber Fazliahmadi" in (ROOT / "LICENSE").read_text(encoding="utf-8")
+
+
+def test_package_metadata_author_and_urls():
+    import tomllib
+
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    assert project["authors"] == [{"name": OWNER}]
+    assert project["urls"]["Repository"] == f"{GITHUB_PROFILE}/eu-tech-jobs-live"
+    assert (
+        project["urls"]["Live Dashboard"] == "https://saberfazliahmadi.github.io/eu-tech-jobs-live/"
+    )
+    assert set(project["urls"]) == {"Homepage", "Repository", "Issues", "Live Dashboard"}
+
+
+def test_generated_readme_has_maintainer_footer():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert OWNER in readme and LINKEDIN in readme
+    assert len(readme.encode("utf-8")) < 100_000
+
+
+def test_dashboard_author_meta_and_footer_links():
+    html = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+    assert f'<meta name="author" content="{OWNER}">' in html
+    footer = html[html.index("<footer") : html.index("</footer>")]
+    links = re.findall(r'<a href="([^"]+)" target="_blank" rel="noopener noreferrer">', footer)
+    assert GITHUB_PROFILE in links and LINKEDIN in links
+    assert f"{GITHUB_PROFILE}/eu-tech-jobs-live" in links
+    assert any(link.endswith("/LICENSE") for link in links)
+    # every external footer link opens safely in a new tab
+    assert footer.count('href="https://') == footer.count('rel="noopener noreferrer"')
+
+
+def test_social_card_byline():
+    svg = (ROOT / "docs" / "assets" / "og-card.svg").read_text(encoding="utf-8")
+    assert OWNER in svg and "github.com/saberfazliahmadi/eu-tech-jobs-live" in svg
+    png = (ROOT / "docs" / "assets" / "og-card.png").read_bytes()
+    assert png[:8] == b"\x89PNG\r\n\x1a\n" and struct.unpack(">II", png[16:24]) == (1200, 630)

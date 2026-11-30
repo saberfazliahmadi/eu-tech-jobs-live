@@ -131,5 +131,9 @@ pytest -v
 ---
 
 <div align="center">
-<sub>Last sync 2026-11-30 11:19 UTC · 12406 postings scanned · 12102 stale, ghost or off-target postings filtered · <a href="LICENSE">MIT License</a></sub>
+
+<sub>Last sync 2026-11-30 11:19 UTC · 12406 postings scanned · 12102 stale, ghost or off-target postings filtered</sub>
+
+<sub>Built & maintained by [Saber Fazliahmadi](https://github.com/saberfazliahmadi) · [LinkedIn](https://www.linkedin.com/in/saberfazliahmadi/) · [MIT License](LICENSE)</sub>
+
 </div>

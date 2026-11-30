@@ -249,6 +249,10 @@ def test_readme_render(payloads, tmp_path):
     assert "Last%20Sync-2026--11--30%2006%3A00%20UTC" in readme
     assert "demo-preview.gif" not in readme  # GIF absent -> no broken image
     assert "Why Zero Ghost Jobs?" in readme and "MIT License" in readme
+    assert (
+        "Built & maintained by [Saber Fazliahmadi](https://github.com/saberfazliahmadi)" in readme
+    )
+    assert "[LinkedIn](https://www.linkedin.com/in/saberfazliahmadi/)" in readme
 
     job_rows = _table_rows(readme, "| Company | Role |")
     assert len(job_rows) == 5
