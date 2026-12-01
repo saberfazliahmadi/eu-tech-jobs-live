@@ -177,6 +177,16 @@ def test_discussion_templates_are_zero_pii(path: Path):
     text = path.read_text(encoding="utf-8")
     assert template["title"] and template["body"]
     assert "Never post personal data" in text and "[CLOSED]" in text
+    assert "Minimal-Data" in text and "Zero-PII" not in text
+    assert "Not a recruitment agency" in text and "not verified" in text
+    assert "saber.fazliahmadi@studium.uni-hamburg.de" in text and "72 hours" in text
+    assert "work permit yes/no" not in text  # no immigration-status proxy data from candidates
+    assert "Location / relocation needed: <city or remote> (optional)" in text
+    assert (
+        "Profile: <optional public link (GitHub/LinkedIn) — or ask the referrer to reach out>"
+        in text
+    )
+    assert text.count("```") == 2  # candidate template is a closed code block
     assert not any(
         item.get("type") == "input" and "email" in item["id"] for item in template["body"]
     )
@@ -210,9 +220,23 @@ def test_issue_config_disables_blank_issues():
 
 def test_community_docs_exist():
     contributing = (ROOT / "CONTRIBUTING.md").read_text(encoding="utf-8")
-    for needle in ("Add a company", "--verify-files", "Zero-PII", "visa_sponsorship"):
+    for needle in (
+        "Add a company",
+        "--verify-files",
+        "Minimal-Data",
+        "visa_sponsorship",
+        "not a recruitment agency or employment broker",
+        "saber.fazliahmadi@studium.uni-hamburg.de",
+        "within **24 hours**",
+        "within **72 hours**",
+    ):
         assert needle in contributing
-    checklist = (ROOT / "docs" / "LAUNCH_CHECKLIST.md").read_text(encoding="utf-8")
+    assert "Zero-PII" not in contributing and "work permit yes/no" not in contributing
+    assert not (ROOT / "docs" / "LAUNCH_CHECKLIST.md").exists()  # never deployed to Pages
+    checklist = (ROOT / ".github" / "LAUNCH_CHECKLIST.md").read_text(encoding="utf-8")
+    for needle in ("Minimal-Data", "Not a recruitment agency", "72 hours", "privacy.html"):
+        assert needle in checklist
+    assert "Zero-PII" not in checklist and "work permit yes/no" not in checklist
     for slug in REFERRAL_SLUGS | {"feedback"}:
         assert f"`{slug}`" in checklist
     assert "--generate-only" in checklist and "GitHub Actions" in checklist
@@ -236,6 +260,7 @@ def test_index_html_open_graph_tags():
     assert 'property="og:image:height" content="630"' in html
     assert re.search(r'name="twitter:image" content="https://[^"]+/assets/og-card\.png"', html)
     assert "og-card.svg" not in html
+    assert "zero ghost jobs" not in html.lower()
 
 
 def test_update_social_meta_rewrites_absolute_urls(tmp_path):
@@ -570,3 +595,102 @@ def test_social_card_byline():
     assert OWNER in svg and "github.com/saberfazliahmadi/eu-tech-jobs-live" in svg
     png = (ROOT / "docs" / "assets" / "og-card.png").read_bytes()
     assert png[:8] == b"\x89PNG\r\n\x1a\n" and struct.unpack(">II", png[16:24]) == (1200, 630)
+
+
+# --- Legal & compliance hardening ------------------------------------------------------------
+
+CONTACT = "saber.fazliahmadi@studium.uni-hamburg.de"
+
+
+def test_privacy_page_content_and_link():
+    page = (ROOT / "docs" / "privacy.html").read_text(encoding="utf-8")
+    raw = (ROOT / "docs" / "privacy.html").read_bytes()
+    assert b"\r" not in raw and raw.endswith(b"\n")
+    for needle in (
+        "Saber Fazliahmadi",
+        CONTACT,
+        "GitHub Pages",
+        "IP address",
+        "localStorage",
+        "eutj-saved",
+        "eutj-applied",
+        "eutj-theme",
+        "No cookies",
+        "TDDDG",
+        "Art. 17",
+        "72 hours",
+        "24 hours",
+        "not a recruitment agency or employment broker",
+        "European Union",
+        "supervisory authority",
+        "non-commercial",
+    ):
+        assert needle in page, needle
+    assert 'href="./index.html"' in page and 'href="styles.css"' in page
+    # same-origin only: no external scripts, stylesheets, fonts or images
+    assert not re.search(r'<(?:script|link|img)[^>]+(?:src|href)="https?://', page)
+    index = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+    assert '<a href="./privacy.html">Privacy &amp; Legal</a>' in index
+
+
+def test_dashboard_disclaimer_and_filtered_kpi():
+    html = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+    assert "not affiliated with, endorsed by, or acting for any listed employer" in html
+    assert "not a recruitment agency" in html
+    assert 'id="kpi-filtered"' in html and "Filtered out" in html
+    assert "kpi-ghost-box" not in html
+    js = (ROOT / "docs" / "app.js").read_text(encoding="utf-8")
+    assert 'job.seniority !== "Intern / Working Student"' in js  # badge + Visa chip
+    assert 'notation: "compact"' in js and "ghost_and_noise_filtered" in js
+    assert "Employer-level indicator (unverified)" in js
+    assert "Employer known to support" not in js
+
+
+def test_social_card_wording():
+    svg = (ROOT / "docs" / "assets" / "og-card.svg").read_text(encoding="utf-8")
+    assert "Anti-Ghost-Job Filter" in svg and "Zero ghost jobs" not in svg
+
+
+def test_user_agent_points_to_repository():
+    from job_tracker.fetchers.base import USER_AGENT
+
+    assert (
+        USER_AGENT
+        == "eu-tech-jobs-live/0.1 (+https://github.com/saberfazliahmadi/eu-tech-jobs-live)"
+    )
+
+
+def test_no_real_third_party_ids_in_fixtures():
+    fixtures = "".join(
+        p.read_text(encoding="utf-8") for p in (ROOT / "tests" / "fixtures").iterdir()
+    )
+    for real in ("744000164246859", "5e4b0538-794a-4ab9-805c-e34669e0ec8c", "R9214", "d3bc1ced"):
+        assert real not in fixtures
+
+
+@pytest.mark.parametrize(
+    ("website", "token", "slug", "expected"),
+    [
+        ("https://acme.example/", "acmeai", "acme-ai", True),
+        ("https://www.langdock.com/", "langdock", "langdock", True),
+        ("https://careers.deepl.com/", "DeepL", "deepl", True),
+        ("https://example.com/", "langdock", "langdock", False),
+        ("https://phish-login.example/", "adyen", "adyen", False),
+    ],
+)
+def test_website_matches_board(website, token, slug, expected):
+    assert issue_to_pr.website_matches_board(website, token, slug) is expected
+
+
+def test_audit_summary_warns_on_domain_mismatch(tmp_path):
+    body = issue_body(**{"Company Website": "https://totally-different.example"})
+    result = process_issue(body, tmp_path, fetcher=fake_fetcher())
+    assert (
+        "⚠️ Reviewer check: website domain differs from ATS token — verify company identity "
+        "before merging." in result.summary
+    )
+
+
+def test_audit_summary_no_warning_when_domain_matches(tmp_path):
+    result = process_issue(issue_body(), tmp_path, fetcher=fake_fetcher())
+    assert "Reviewer check" not in result.summary

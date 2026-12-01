@@ -2,7 +2,7 @@
   "apiVersion": "1",
   "jobs": [
     {
-      "id": "d3bc1ced-0001-4086-a050-555055dbb1ff",
+      "id": "00000000-0000-4000-a000-000000000001",
       "title": "Senior / Staff Fullstack Engineer",
       "department": "Product",
       "team": "Engineering",
@@ -18,8 +18,8 @@
       "isRemote": true,
       "workplaceType": "Remote",
       "address": {"postalAddress": {"addressCountry": "European Union"}},
-      "jobUrl": "https://jobs.ashbyhq.com/acme/d3bc1ced-0001-4086-a050-555055dbb1ff",
-      "applyUrl": "https://jobs.ashbyhq.com/acme/d3bc1ced-0001-4086-a050-555055dbb1ff/application",
+      "jobUrl": "https://jobs.ashbyhq.com/acme/00000000-0000-4000-a000-000000000001",
+      "applyUrl": "https://jobs.ashbyhq.com/acme/00000000-0000-4000-a000-000000000001/application",
       "descriptionHtml": "<p>Discarded.</p>",
       "compensation": {
         "compensationTierSummary": "€80K – €110K • Offers Equity",
@@ -29,7 +29,7 @@
       }
     },
     {
-      "id": "d3bc1ced-0002-4086-a050-555055dbb1ff",
+      "id": "00000000-0000-4000-a000-000000000002",
       "title": "AI Research Scientist",
       "department": "Research",
       "location": "Munich",
@@ -37,7 +37,7 @@
       "publishedAt": "2026-11-20T09:00:00Z",
       "isListed": true,
       "isRemote": false,
-      "jobUrl": "https://jobs.ashbyhq.com/acme/d3bc1ced-0002-4086-a050-555055dbb1ff",
+      "jobUrl": "https://jobs.ashbyhq.com/acme/00000000-0000-4000-a000-000000000002",
       "compensation": {
         "compensationTierSummary": null,
         "scrapeableCompensationSalarySummary": "€95K – €130K",
@@ -46,13 +46,13 @@
       }
     },
     {
-      "id": "d3bc1ced-0003-4086-a050-555055dbb1ff",
+      "id": "00000000-0000-4000-a000-000000000003",
       "title": "Confidential Role",
       "location": "Paris",
       "publishedAt": "2026-11-21T09:00:00Z",
       "isListed": false,
       "isRemote": true,
-      "jobUrl": "https://jobs.ashbyhq.com/acme/d3bc1ced-0003-4086-a050-555055dbb1ff"
+      "jobUrl": "https://jobs.ashbyhq.com/acme/00000000-0000-4000-a000-000000000003"
     }
   ]
 }

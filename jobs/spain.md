@@ -19,10 +19,10 @@ Fresh, English-friendly tech & AI roles in Spain. **52 active jobs** · last syn
 | **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior | 🇫🇷 France +3 | `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
 | **Qonto** | Senior Android Engineer - AI Product | Mobile · Senior | 🇫🇷 France +4 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/qonto/f0e01524-39cd-4353-b26e-a7044f95dcdf) |
 | **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead | 🇫🇷 France +3 · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
-| **Celonis** | Intern Demo Experience & Applied AI | AI / ML · Intern / Working Student | 🇪🇸 Spain | 🛂 Visa Likely · `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
+| **Celonis** | Intern Demo Experience & Applied AI | AI / ML · Intern / Working Student | 🇪🇸 Spain | `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Alan** | Fullstack Software Engineer - Mo Companion | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28) |
-| **Alan** | Fullstack Software Engineer - Mo Medical | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0) |
+| **Alan** | Fullstack Software Engineer (x/f/m) - Mo Companion | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28) |
+| **Alan** | Fullstack Software Engineer (x/f/m) - Mo Medical | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0) |
 | **Ubisoft** | Data Scientist | Data · Senior | 🇪🇸 Spain · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163886979) |
 | **SumUp** | Senior Software Engineer – Observability | DevOps / Cloud · Senior | 🇩🇪 Germany +2 | `Greenhouse` | 4d · [Apply ↗](https://sumup.com/careers/positions/8842348002?gh_jid=8842348002) |
 | **ICEYE** | Senior Electronics Engineer | Embedded / Robotics · Senior | 🇪🇸 Spain · On-site | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/iceye/a6d0bba0-2219-4f01-8c79-f4d945de5af7) |
@@ -32,12 +32,12 @@ Fresh, English-friendly tech & AI roles in Spain. **52 active jobs** · last syn
 | **Proton** | Product Engineer (Windows) | Software Engineering | 🇪🇸 Spain +1 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047344101) |
 | **Proton** | Product Engineer (Linux) | Software Engineering | 🇪🇸 Spain +2 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047353101) |
 | **Proton** | Site Reliability Engineer - VPN | DevOps / Cloud | 🇪🇸 Spain +2 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047514101) |
-| **Alan** | Fullstack Software Engineer - Growth | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542) |
-| **Alan** | Product Engineer - Growth | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6) |
+| **Alan** | Fullstack Software Engineer (x/f/m) - Growth | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542) |
+| **Alan** | Product Engineer (x/f/m) - Growth | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6) |
 | **SumUp** | Senior DevOps Engineer | DevOps / Cloud · Senior | 🇪🇸 Spain +1 | `Greenhouse` | 6d · [Apply ↗](https://sumup.com/careers/positions/8959714002?gh_jid=8959714002) |
 | **Alan** | Security Engineer - Tech Foundations | Security | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/bc193dfb-3608-47eb-8bc5-b57eec25e646) |
 | **Qonto** | Senior Marketing Data Analyst | Data · Senior | 🇫🇷 France +3 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/qonto/5acea438-a2f1-44cf-80ad-9cf0ce8caef9) |
-| **Alan** | Fullstack Software Engineer | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/db5dd7b8-0468-4dfc-87ac-03337bf1a674) |
+| **Alan** | Fullstack Software Engineer (x/f/m) | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/db5dd7b8-0468-4dfc-87ac-03337bf1a674) |
 | **Proton** | Product Engineer (Full-Stack) | Full-Stack | 🇫🇷 France +3 | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5044448101) |
 | **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior | 🇮🇪 Ireland +5 | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
 | **SumUp** | Senior Embedded Software Engineer (AOSP Engineer)- Hardware | Embedded / Robotics · Senior | 🇪🇸 Spain +1 | `Greenhouse` | 7d · [Apply ↗](https://sumup.com/careers/positions/8958363002?gh_jid=8958363002) |

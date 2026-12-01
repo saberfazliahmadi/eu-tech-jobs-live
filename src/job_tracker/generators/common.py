@@ -33,6 +33,19 @@ ATS_LABELS: dict[str, str] = {
 
 VISA_POSITIVE = {"likely", "confirmed"}
 STUDENT_LEVELS = {"Intern / Working Student", "Junior / New Grad"}
+INTERN_LEVEL = "Intern / Working Student"
+MAINTAINER_EMAIL = "saber.fazliahmadi@studium.uni-hamburg.de"
+VISA_DISCLAIMER = (
+    "Employer-level indicator (unverified) — relocation/visa support varies by role; "
+    "confirm on the official posting"
+)
+
+
+def has_visa_signal(job: Any) -> bool:
+    """Show the employer-level visa indicator, never on intern / working-student roles."""
+    return job["visa_sponsorship"] in VISA_POSITIVE and job["seniority"] != INTERN_LEVEL
+
+
 AI_DATA_ROLES = {"AI / ML", "Data"}
 
 
@@ -109,6 +122,10 @@ class SiteLinks:
         return f"{self.repo_url}/discussions"
 
     @property
+    def privacy_url(self) -> str:
+        return f"{self.site_url}privacy.html"
+
+    @property
     def star_url(self) -> str:
         return f"{self.repo_url}/stargazers"
 
@@ -126,6 +143,7 @@ class SiteLinks:
             "add_company_url": self.add_company_url,
             "referral_url": self.referral_url,
             "feedback_url": self.feedback_url,
+            "privacy_url": self.privacy_url,
             "star_url": self.star_url,
         }
 

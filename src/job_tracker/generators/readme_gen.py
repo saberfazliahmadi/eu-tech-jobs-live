@@ -10,15 +10,15 @@ from typing import Any
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
-from job_tracker.filters.language import strip_gender_suffixes
 from job_tracker.generators.common import (
     AI_DATA_ROLES,
+    MAINTAINER_EMAIL,
     STUDENT_LEVELS,
-    VISA_POSITIVE,
     SiteLinks,
     age_label,
     ats_label,
     flag,
+    has_visa_signal,
     is_new_24h,
     md_cell,
     md_url,
@@ -52,7 +52,8 @@ def make_env(templates_dir: Path) -> Environment:
 
 def job_row(job: Mapping[str, Any], reference: datetime) -> dict[str, str]:
     """Pre-formatted, already-escaped cells for the 6-column job table."""
-    title = strip_gender_suffixes(job["title"]) or job["title"]
+    # Titles stay exactly as the employer posted them, incl. (m/w/d) suffixes (§ 11 AGG).
+    title = job["title"]
     level = "" if job["seniority"] == "Unspecified" else f" · {md_cell(job['seniority'])}"
     extra = len(job["additional_countries"])
     location = f"{flag(job['country'])} {md_cell(job['country'])}"
@@ -61,7 +62,7 @@ def job_row(job: Mapping[str, Any], reference: datetime) -> dict[str, str]:
     if job["workplace_type"] != "Unknown":
         location += f" · {md_cell(job['workplace_type'])}"
     signals = []
-    if job["visa_sponsorship"] in VISA_POSITIVE:
+    if has_visa_signal(job):
         signals.append("🛂 Visa Likely")
     if job.get("salary_range"):
         signals.append(f"💰 {md_cell(job['salary_range'])}")
@@ -180,6 +181,7 @@ def render_readme(
             "salary": md_url(links.dashboard(salary=1)),
         },
         ats_count=len(stats["ats_breakdown"]),
+        maintainer_email=MAINTAINER_EMAIL,
         boards=jobs_payload.get("companies_synced", headline["active_companies"]),
     )
 

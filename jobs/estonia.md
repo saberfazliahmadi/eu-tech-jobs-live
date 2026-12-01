@@ -10,7 +10,7 @@ Fresh, English-friendly tech & AI roles in Estonia. **9 active jobs** · last sy
 | **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **Wise** | ERP Engineer - MC Business central | Other Tech · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163815799) |
-| **Upvest** | Senior Fullstack Engineer | Full-Stack · Senior | 🇩🇪 Germany +1 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476) |
+| **Upvest** | Senior Fullstack Engineer (f/m/d) | Full-Stack · Senior | 🇩🇪 Germany +1 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476) |
 | **Wise** | Engineering Lead - Send Convenience | Engineering Management · Staff / Principal / Lead | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162669886) |
 | **Wise** | Senior Software Developer - Fraud Risk | Software Engineering · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162274009) |
 | **Wise** | Senior Software Engineer - Send High Volume | Software Engineering · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000162259476) |

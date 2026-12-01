@@ -19,7 +19,7 @@ Top 5 hiring companies right now:
 4. Ubisoft — 12 open roles
 5. Faculty — 11 open roles
 
-Every role links directly to the employer's own application page. No reposts, no ghost jobs.
+Every role links directly to the employer's own application page, and stale, evergreen or reposted listings are filtered out.
 
 👉 Browse and filter: https://saberfazliahmadi.github.io/eu-tech-jobs-live/
 
@@ -29,7 +29,7 @@ Every role links directly to the employer's own application page. No reposts, no
 
 🤖 AI/ML hiring in Europe this week: 41 open AI/ML roles (72 including data roles).
 
-🛂 71 roles are at employers with a track record of relocation and visa support (always confirm on the individual posting).
+🛂 67 roles carry our "Visa Likely" flag. Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting.
 
 Where the jobs are: United Kingdom (72), Germany (46), France (32).
 

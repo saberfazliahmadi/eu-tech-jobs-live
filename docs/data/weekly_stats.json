@@ -13,7 +13,7 @@
     "active_companies": 66,
     "raw_jobs_scanned": 12426,
     "ghost_and_noise_filtered": 12132,
-    "visa_likely_jobs": 71,
+    "visa_likely_jobs": 67,
     "remote_jobs": 45,
     "intern_working_student_jobs": 23,
     "junior_jobs": 1,
@@ -51,7 +51,7 @@
       "active_jobs": 23,
       "new_last_7d": 12,
       "share_pct": 7.8,
-      "visa_likely_jobs": 5,
+      "visa_likely_jobs": 4,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain"
     },
     {
@@ -67,7 +67,7 @@
       "active_jobs": 15,
       "new_last_7d": 8,
       "share_pct": 5.1,
-      "visa_likely_jobs": 6,
+      "visa_likely_jobs": 4,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands"
     },
     {
@@ -75,7 +75,7 @@
       "active_jobs": 15,
       "new_last_7d": 10,
       "share_pct": 5.1,
-      "visa_likely_jobs": 5,
+      "visa_likely_jobs": 4,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland"
     },
     {
@@ -703,6 +703,7 @@
     "add_company_url": "https://github.com/saberfazliahmadi/eu-tech-jobs-live/issues/new?template=add-company.yml",
     "referral_url": "https://github.com/saberfazliahmadi/eu-tech-jobs-live/discussions",
     "feedback_url": "https://github.com/saberfazliahmadi/eu-tech-jobs-live/discussions/categories/feedback",
+    "privacy_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html",
     "star_url": "https://github.com/saberfazliahmadi/eu-tech-jobs-live/stargazers"
   }
 }

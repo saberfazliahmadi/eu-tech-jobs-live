@@ -133,8 +133,9 @@
     return d.toISOString().replace("T", " ").slice(0, 16) + " UTC";
   }
 
+  // Employer-level, unverified indicator; never shown on intern / working-student roles.
   function isVisa(job) {
-    return VISA_POSITIVE.has(job.visa_sponsorship);
+    return VISA_POSITIVE.has(job.visa_sponsorship) && job.seniority !== "Intern / Working Student";
   }
 
   function isRemote(job) {
@@ -256,7 +257,7 @@
       isVisa(job)
         ? el("span", {
             class: "pill pill-visa",
-            title: "Employer known to support relocation / visas. Confirm on the posting.",
+            title: "Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting",
             text: "🛂 Visa Likely",
           })
         : null,
@@ -400,10 +401,13 @@
       else $(id).hidden = true;
     }
     if (stats && stats.headline) {
-      $("kpi-ghost-box").title =
-        stats.headline.ghost_and_noise_filtered.toLocaleString("en") +
-        " stale, evergreen, duplicate or off-target postings filtered out of " +
-        stats.headline.raw_jobs_scanned.toLocaleString("en") + " scanned";
+      const filteredOut = Number(stats.headline.ghost_and_noise_filtered) || 0;
+      const compact = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 });
+      $("kpi-filtered").textContent = compact.format(filteredOut);
+      $("kpi-filtered-box").title =
+        filteredOut.toLocaleString("en") + " of " +
+        (Number(stats.headline.raw_jobs_scanned) || 0).toLocaleString("en") +
+        " scanned postings filtered out: older (>14d), non-European, non-English, or off-target";
     }
   }
 

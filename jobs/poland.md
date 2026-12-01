@@ -11,10 +11,10 @@ Fresh, English-friendly tech & AI roles in Poland. **26 active jobs** · last sy
 | **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **Flix** | Senior DevOps / Cloud Infrastructure Engineer | DevOps / Cloud · Senior | 🇵🇱 Poland | `Greenhouse` | 🔥 13h · [Apply ↗](https://flix.careers/job/8964923002?gh_jid=8964923002) |
 | **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
-| **TomTom** | Software Engineering Intern | Software Engineering · Intern / Working Student | 🇵🇱 Poland · Hybrid | 🛂 Visa Likely · `Lever` | 3d · [Apply ↗](https://jobs.eu.lever.co/tomtom/d99c29a1-1a18-491c-857e-5c79a005c6fb) |
+| **TomTom** | Software Engineering Intern | Software Engineering · Intern / Working Student | 🇵🇱 Poland · Hybrid | `Lever` | 3d · [Apply ↗](https://jobs.eu.lever.co/tomtom/d99c29a1-1a18-491c-857e-5c79a005c6fb) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **HelloFresh** | Senior Data Platform Engineer, Intelligent Platforms | DevOps / Cloud · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501) |
-| **HelloFresh** | Senior Machine Learning Engineer, Growth Alliance | AI / ML · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590) |
+| **HelloFresh** | Senior Machine Learning Engineer, Growth Alliance (all genders) | AI / ML · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590) |
 | **HelloFresh** | Senior Product Analyst, Growth | Data · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8402212?gh_jid=8402212) |
 | **ICEYE** | Staff Image Processing Engineer | Software Engineering · Staff / Principal / Lead | 🇵🇱 Poland · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650) |
 | **HelloFresh** | Senior Frontend Engineer | Frontend · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8402204?gh_jid=8402204) |
@@ -31,7 +31,7 @@ Fresh, English-friendly tech & AI roles in Poland. **26 active jobs** · last sy
 | **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Payments Engineering | Full-Stack | 🇮🇪 Ireland +3 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
 | **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Platform Engineering | DevOps / Cloud | 🇮🇪 Ireland +3 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
 | **ElevenLabs** | Full-Stack Engineer - ElevenMusic | Full-Stack | 🇩🇰 Denmark +4 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096) |
-| **Bosch** | Automation Engineer for Server Hardware | Other Tech · Mid-Level | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162064399) |
-| **Bosch** | Virtual Server Engineer | Software Engineering · Mid-Level | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162015294) |
+| **Bosch** | Automation Engineer for Server Hardware (f/m) | Other Tech · Mid-Level | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162064399) |
+| **Bosch** | Virtual Server Engineer (f/m) | Software Engineering · Mid-Level | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162015294) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland)

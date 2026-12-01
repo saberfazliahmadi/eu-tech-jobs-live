@@ -5,18 +5,19 @@ body:
     attributes:
       value: |
         ### 🤝 Referrals — Rest of Europe & Remote — offer referrals at your company
-        **Referral Hub rules (Referrer-First, Zero-PII):**
+        **Referral Hub rules (Referrer-First, Minimal-Data):**
         - Only **employees who can refer** (or hiring managers) open threads. Candidates reply using the 4-line template below.
-        - **Never post personal data**: no emails, phone numbers, home addresses or CVs — here or in replies. Share contact details only through a public professional profile link (e.g. LinkedIn) and move to private channels from there.
+        - **Never post personal data**: no emails, phone numbers, home addresses, CVs or immigration / work-permit details — here or in replies. If you want to connect, use a public professional profile and move to private channels from there.
+        - **Not a recruitment agency:** this is an open-source community forum, not an employment broker. Referrer identities and employment are **not verified** by the maintainer — never pay anyone or send sensitive documents.
         - Threads auto-lock after **14 days**, or as soon as you comment `[CLOSED]`.
-        - Referrals are a favour, not a guarantee. Be kind, no spam, no paid referrals.
+        - Posted personal data by mistake? Edit or delete your comment, or email saber.fazliahmadi@studium.uni-hamburg.de — it is removed within **72 hours**.
 
         **Candidate reply template (4 lines):**
         ```
         Role: <job title + link from the dashboard>
         Fit: <1 line — your most relevant experience>
-        Location / work permit: <city or remote · EU work permit yes/no>
-        Profile: <public LinkedIn / GitHub link>
+        Location / relocation needed: <city or remote> (optional)
+        Profile: <optional public link (GitHub/LinkedIn) — or ask the referrer to reach out>
         ```
 
   - type: input
@@ -72,7 +73,7 @@ body:
     id: process
     attributes:
       label: How candidates should reach you
-      description: Public profile link only (e.g. LinkedIn). Never post an email address or phone number.
+      description: A public professional profile link (e.g. LinkedIn) or simply "reply in this thread". Never post an email address or phone number.
       placeholder: "Reply here with the 4-line template; I will connect via LinkedIn: https://www.linkedin.com/in/<you>"
     validations:
       required: true

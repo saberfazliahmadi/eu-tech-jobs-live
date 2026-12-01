@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy &amp; Legal Notice — EU Tech &amp; AI Jobs</title>
+  <meta name="author" content="Saber Fazliahmadi">
+  <meta name="description" content="Privacy and legal notice for the EU Tech &amp; AI Jobs open-source dashboard: hosting, server logs, browser-only storage, disclaimers, opt-out and GDPR rights.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var t = localStorage.getItem("eutj-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <main class="wrap legal">
+    <a class="back" href="./index.html">← Back to the dashboard</a>
+    <h1>Privacy &amp; Legal Notice</h1>
+    <p class="muted">EU Tech &amp; AI Jobs — Live · last updated 2 December 2026</p>
+
+    <h2>1. Controller &amp; contact</h2>
+    <p>
+      <strong>Saber Fazliahmadi</strong><br>
+      Email: <a href="mailto:saber.fazliahmadi@studium.uni-hamburg.de">saber.fazliahmadi@studium.uni-hamburg.de</a><br>
+      GitHub: <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live" target="_blank" rel="noopener noreferrer">github.com/saberfazliahmadi/eu-tech-jobs-live</a> ·
+      LinkedIn: <a href="https://www.linkedin.com/in/saberfazliahmadi/" target="_blank" rel="noopener noreferrer">linkedin.com/in/saberfazliahmadi</a>
+    </p>
+    <p>This is a <strong>non-commercial, ad-free, open-source project</strong> (MIT License). It sells nothing, shows no advertising and does not charge anyone.</p>
+
+    <h2>2. Hosting &amp; server logs (GDPR Art. 13)</h2>
+    <p>
+      This website is hosted on <strong>GitHub Pages</strong>, a service of GitHub, Inc. (USA). When you open the site, GitHub automatically
+      processes technical request data — including your <strong>IP address</strong>, date and time, requested page, referrer and browser
+      information — to deliver the site and keep it secure. This processing is carried out by GitHub under the
+      <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>;
+      GitHub participates in the EU–US Data Privacy Framework. The legal basis is our legitimate interest in providing a secure, working
+      website (GDPR Art. 6(1)(f)). The maintainer has no access to these logs.
+    </p>
+
+    <h2>3. Zero tracking &amp; browser-only storage (TDDDG § 25(2) No. 2)</h2>
+    <ul>
+      <li><strong>No cookies</strong>, no analytics, no advertising, no social-media plugins.</li>
+      <li><strong>No third-party requests</strong>: no external fonts, CDNs or scripts. All files, including the job data, are served from this site.</li>
+      <li>Only when <em>you</em> use these features does the dashboard store data in your browser's <code>localStorage</code>:
+        <ul>
+          <li><code>eutj-saved</code> — the IDs of jobs you saved with 🔖,</li>
+          <li><code>eutj-applied</code> — the IDs of jobs you marked as applied with ✅,</li>
+          <li><code>eutj-theme</code> — your dark / light theme choice.</li>
+        </ul>
+      </li>
+      <li>This data <strong>never leaves your browser</strong> and is never sent to us or anyone else. It is strictly necessary for the function
+        you requested and can be deleted at any time through your browser settings (clear site data).</li>
+    </ul>
+
+    <h2>4. Disclaimer — non-affiliation, no warranty, not a recruitment agency</h2>
+    <div class="callout">
+      <p><strong>Independent open-source project.</strong> Not affiliated with, endorsed by, or acting for any listed employer, any ATS provider
+        (Greenhouse, Lever, Ashby, SmartRecruiters, Personio) or the European Union. Company names are used only to identify the employer.</p>
+      <p>Listings are fetched automatically from public job boards and provided <strong>"as is"</strong>, without warranty of accuracy, availability,
+        visa sponsorship or hiring outcome. A listed role may already be filled — always verify on the employer's official posting.
+        "Visa Likely" is an employer-level indicator (unverified); relocation and visa support vary by role.</p>
+      <p>This project is <strong>not a recruitment agency or employment broker</strong>. It does not place candidates, charges no fees and does
+        not verify the identity or employment of referrers in the community Referral Hub (GitHub Discussions).</p>
+    </div>
+
+    <h2>5. Personal-data removal (GDPR Art. 17) &amp; employer opt-out</h2>
+    <ul>
+      <li><strong>Posted personal data by mistake</strong> in Discussions, Issues or pull requests? Edit or delete your post, or email
+        <a href="mailto:saber.fazliahmadi@studium.uni-hamburg.de">saber.fazliahmadi@studium.uni-hamburg.de</a> — it is removed within <strong>72 hours</strong>.
+        Discussions and Issues themselves are hosted by GitHub under its own terms.</li>
+      <li><strong>Employers — opt-out:</strong> to stop being listed, email
+        <a href="mailto:saber.fazliahmadi@studium.uni-hamburg.de">saber.fazliahmadi@studium.uni-hamburg.de</a> or
+        <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/issues" target="_blank" rel="noopener noreferrer">open an issue</a>.
+        We delete <code>companies/&lt;slug&gt;.json</code> and your listings disappear within <strong>24 hours</strong> (next daily sync).</li>
+    </ul>
+
+    <h2>6. Your rights</h2>
+    <p>Under the GDPR you have the right of <strong>access</strong> (Art. 15), <strong>rectification</strong> (Art. 16), <strong>erasure</strong> (Art. 17),
+      <strong>restriction of processing</strong> (Art. 18) and to <strong>object</strong> (Art. 21). Contact us at the email above. You also have the
+      right to <strong>lodge a complaint with a data-protection supervisory authority</strong> (Art. 77), for example the authority responsible
+      for your place of residence.</p>
+
+    <h2>7. What the job data contains</h2>
+    <p>The dashboard only shows factual metadata about job postings (title, company, location, dates, workplace type, salary range if the employer
+      published one) and links to the employer's official posting. Full job descriptions are never stored or republished, and the data contains no
+      personal data about recruiters or candidates.</p>
+
+    <p><a class="back" href="./index.html">← Back to the dashboard</a></p>
+  </main>
+</body>
+</html>

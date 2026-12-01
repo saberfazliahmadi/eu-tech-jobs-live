@@ -22,7 +22,7 @@ from job_tracker.models import ATSProvider, CompanyConfig, CompanySyncHealth, Ra
 
 logger = logging.getLogger(__name__)
 
-USER_AGENT = "eu-tech-jobs-live/0.1 (+https://github.com/eu-tech-jobs-live)"
+USER_AGENT = "eu-tech-jobs-live/0.1 (+https://github.com/saberfazliahmadi/eu-tech-jobs-live)"
 DEFAULT_TIMEOUT_SECONDS = 20.0
 DEFAULT_MAX_RETRIES = 2
 DEFAULT_BACKOFF_BASE_SECONDS = 1.0

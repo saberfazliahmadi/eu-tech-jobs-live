@@ -248,7 +248,14 @@ def test_readme_render(payloads, tmp_path):
     assert "New%20in%2024h-1-" in readme
     assert "Last%20Sync-2026--11--30%2006%3A00%20UTC" in readme
     assert "demo-preview.gif" not in readme  # GIF absent -> no broken image
-    assert "Why Zero Ghost Jobs?" in readme and "MIT License" in readme
+    assert "Why Anti-Ghost-Job Filtering?" in readme and "MIT License" in readme
+    assert "zero ghost jobs" not in readme.lower()
+    assert "Not affiliated with, endorsed by, or acting for any listed employer" in readme
+    assert "not a recruitment agency or employment broker" in readme
+    assert "saber.fazliahmadi@studium.uni-hamburg.de" in readme
+    assert "within **24 hours**" in readme and "within **72 hours**" in readme
+    assert "[Privacy & Legal](https://acme.github.io/eu-tech-jobs-live/privacy.html)" in readme
+    assert "older, non-European, non-English, or off-target postings filtered" in readme
     assert (
         "Built & maintained by [Saber Fazliahmadi](https://github.com/saberfazliahmadi)" in readme
     )
@@ -478,3 +485,46 @@ def test_app_js_passes_node_syntax_check():
         [node, "--check", str(DOCS / "app.js")], capture_output=True, text=True, check=False
     )
     assert completed.returncode == 0, completed.stderr
+
+
+def test_intern_jobs_never_show_visa_badge(payloads, tmp_path):
+    jobs_payload, health_payload = payloads
+    intern = job("acme:intern", title="Software Engineering Intern (m/w/d)",
+                 seniority="Intern / Working Student", visa_sponsorship="likely",
+                 published_at=iso(SYNC - timedelta(hours=1)))  # fmt: skip
+    payload = {**jobs_payload, "jobs": [intern, *jobs_payload["jobs"]]}
+    stats = build_weekly_stats(payload, health_payload, LINKS)
+    write_markdown(tmp_path, TEMPLATES, payload, stats, LINKS)
+    for page in ("README.md", "jobs/internships.md", "jobs/germany.md"):
+        row = next(
+            line
+            for line in (tmp_path / page).read_text(encoding="utf-8").splitlines()
+            if "Software Engineering Intern" in line
+        )
+        assert "Visa Likely" not in row, page
+    # Senior roles at the same employer keep the indicator.
+    assert stats["headline"]["visa_likely_jobs"] == 1
+    germany = next(c for c in stats["top_countries"] if c["country"] == "Germany")
+    assert germany["active_jobs"] == 3 and germany["visa_likely_jobs"] == 1
+
+
+def test_titles_keep_gender_suffixes_in_markdown(payloads, tmp_path):
+    jobs_payload, health_payload = payloads
+    suffixed = job("acme:mwd", title="Senior Data Engineer (m/w/d)",
+                   published_at=iso(SYNC - timedelta(minutes=30)))  # fmt: skip
+    payload = {**jobs_payload, "jobs": [suffixed, *jobs_payload["jobs"]]}
+    write_markdown(
+        tmp_path, TEMPLATES, payload, build_weekly_stats(payload, health_payload, LINKS), LINKS
+    )
+    assert "Senior Data Engineer (m/w/d)" in (tmp_path / "README.md").read_text(encoding="utf-8")
+    assert "Senior Data Engineer (m/w/d)" in (tmp_path / "jobs" / "germany.md").read_text(
+        encoding="utf-8"
+    )
+
+
+def test_digest_visa_wording_is_hedged(payloads):
+    jobs_payload, health_payload = payloads
+    digest = render_linkedin_digest(build_weekly_stats(jobs_payload, health_payload, LINKS), LINKS)
+    assert "Employer-level indicator (unverified)" in digest
+    assert "track record" not in digest
+    assert "no ghost jobs" not in digest.lower()

@@ -74,12 +74,21 @@ When you fix a misclassified job, add the real title or location as a regression
 
 ## 4. Referral Hub rules (Discussions)
 
-The Referral Hub is **Referrer-First and Zero-PII**:
+The Referral Hub is **Referrer-First and Minimal-Data**:
 
 - Only employees who can refer, or hiring managers, open threads, using the category templates.
-- Candidates reply with the 4-line template (role, fit, location / work permit, public profile link).
-- **Never post personal data**: no emails, phone numbers, addresses or CVs, in threads or replies. Connect through a public professional profile and continue privately.
+- Candidates reply with the 4-line template (role, fit, optional location / relocation need, optional public profile link).
+- **Never post personal data**: no emails, phone numbers, addresses, CVs or immigration / work-permit details, in threads or replies. If you want to connect, use a public professional profile and continue privately.
+- **Not a recruitment agency:** this is an open-source community forum, not an employment broker. Referrer identities and employment are **not verified** by the maintainer — never pay anyone or send sensitive documents.
 - Threads auto-lock after 14 days, or when the author comments `[CLOSED]`.
 - No spam, no paid referrals, be kind. Posts that break these rules are removed to protect everyone's privacy (GDPR).
+
+## 5. Disclaimer, privacy & removal requests
+
+> **Independent open-source project.** Not affiliated with, endorsed by, or acting for any listed employer, any ATS provider (Greenhouse, Lever, Ashby, SmartRecruiters, Personio) or the European Union. Listings are provided "as is", without warranty of accuracy, availability, visa sponsorship or hiring outcome. This project is **not a recruitment agency or employment broker**.
+
+- **Employers — opt-out / removal:** email [saber.fazliahmadi@studium.uni-hamburg.de](mailto:saber.fazliahmadi@studium.uni-hamburg.de) or open an issue; we delete `companies/<slug>.json` and the listings disappear within **24 hours** (next daily sync).
+- **Personal data posted by mistake** (Discussions, Issues, PRs): edit or delete it, or email [saber.fazliahmadi@studium.uni-hamburg.de](mailto:saber.fazliahmadi@studium.uni-hamburg.de) — removed within **72 hours** (GDPR Art. 17).
+- **Privacy & Legal notice:** [saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html](https://saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html).
 
 By contributing, you agree that your contributions are licensed under the [MIT License](LICENSE).

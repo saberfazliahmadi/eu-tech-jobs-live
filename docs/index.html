@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EU Tech &amp; AI Jobs — Live Dashboard</title>
   <meta name="author" content="Saber Fazliahmadi">
-  <meta name="description" content="Fresh, English-friendly tech &amp; AI jobs in Europe, pulled daily from 5 official ATS APIs. Zero ghost jobs.">
+  <meta name="description" content="Fresh, English-friendly tech &amp; AI jobs in Europe, pulled daily from 5 official ATS APIs and built to filter out ghost jobs.">
   <meta property="og:title" content="🇪🇺 EU Tech &amp; AI Jobs — Live">
   <meta property="og:description" content="Fresh, English-friendly tech &amp; AI jobs in Europe from Greenhouse, Lever, Ashby, SmartRecruiters and Personio. Filter by country, role, visa and salary.">
   <meta property="og:type" content="website">
@@ -55,7 +55,7 @@
       <div class="kpi"><span class="kpi-value" id="kpi-matching">–</span><span class="kpi-label">Matching jobs</span></div>
       <div class="kpi"><span class="kpi-value" id="kpi-new">–</span><span class="kpi-label">New in 24h</span></div>
       <div class="kpi"><span class="kpi-value" id="kpi-companies">–</span><span class="kpi-label">Active companies</span></div>
-      <div class="kpi" id="kpi-ghost-box"><span class="kpi-value">0</span><span class="kpi-label">Ghost jobs</span></div>
+      <div class="kpi" id="kpi-filtered-box" title="Older (&gt;14d), non-European, non-English, or off-target postings filtered out"><span class="kpi-value" id="kpi-filtered">–</span><span class="kpi-label">Filtered out</span></div>
     </section>
 
     <section class="presets" aria-label="Quick filters">
@@ -113,14 +113,18 @@
 
   <footer class="wrap footer">
     <p>Jobs come directly from employers' public Greenhouse, Lever, Ashby, SmartRecruiters and Personio boards.
-      Stale, evergreen, non-English and duplicate postings are removed. “Visa Likely” is a conservative employer-level signal — always confirm on the posting.</p>
-    <p class="muted">Saved / applied marks are stored only in this browser.</p>
+      Older, evergreen, non-European, non-English and duplicate postings are filtered out. “Visa Likely” is an employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting.</p>
+    <p class="disclaimer"><strong>Independent open-source project</strong> — not affiliated with, endorsed by, or acting for any listed employer, any ATS provider or the European Union; not a recruitment agency.
+      Listings are provided “as is” without warranty of accuracy, availability, visa sponsorship or hiring outcome — always verify on the employer’s official posting.</p>
+    <p class="muted">Saved / applied marks are stored only in this browser. No cookies, no tracking.</p>
     <p class="byline">
       <span>Built &amp; maintained by <a href="https://github.com/saberfazliahmadi" target="_blank" rel="noopener noreferrer">Saber Fazliahmadi</a></span>
       <span aria-hidden="true">·</span>
       <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live" target="_blank" rel="noopener noreferrer">GitHub</a>
       <span aria-hidden="true">·</span>
       <a href="https://www.linkedin.com/in/saberfazliahmadi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <span aria-hidden="true">·</span>
+      <a href="./privacy.html">Privacy &amp; Legal</a>
       <span aria-hidden="true">·</span>
       <a href="https://github.com/saberfazliahmadi/eu-tech-jobs-live/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>
     </p>

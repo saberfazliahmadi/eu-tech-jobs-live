@@ -289,6 +289,27 @@ def _safe(text: Any) -> str:
     return _MD_SPECIAL.sub(r"\\\1", value).replace("@", "@​")
 
 
+def _compact(value: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", value.casefold())
+
+
+def website_matches_board(website: str, token: str, slug: str) -> bool:
+    """Heuristic: does the website domain plausibly belong to the ATS board's company?
+
+    ``acme.example`` matches token ``acmeai`` / slug ``acme-ai``; ``example.com`` vs
+    ``langdock`` does not. Used only to warn the reviewer, never to reject.
+    """
+    host = (urlsplit(website).hostname or "").casefold()
+    labels = [label for label in host.split(".") if label not in {"www", "jobs", "careers"}]
+    if len(labels) < 2:
+        return False
+    name = _compact(labels[-2])
+    candidates = {_compact(token), _compact(slug)}
+    return bool(name) and any(
+        len(name) >= 3 and (name in c or (len(c) >= 3 and c in name)) for c in candidates if c
+    )
+
+
 def render_audit_summary(
     config: CompanyConfig,
     result: FetchResult,
@@ -327,6 +348,14 @@ def render_audit_summary(
         f"| Website | {config.website} |",
         "| Visa sponsorship | `unknown` (set manually only with public evidence) |",
         "",
+    ]
+    if not website_matches_board(str(config.website), config.ats_token, config.slug):
+        lines += [
+            "> ⚠️ Reviewer check: website domain differs from ATS token — verify company "
+            "identity before merging.",
+            "",
+        ]
+    lines += [
         "### 📍 Top 5 raw locations on this board",
         "",
         "_Check these first: a namesake company in the US or elsewhere shows up here immediately._",

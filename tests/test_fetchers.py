@@ -210,7 +210,7 @@ def smartrecruiters_pages() -> Handler:
         "totalFound": 3,
         "content": [
             {
-                "id": "744000164246861",
+                "id": "900000000000003",
                 "name": "Frontend Engineer",
                 "releasedDate": "2026-11-26T10:00:00Z",
                 "location": {"city": "Lisbon", "country": "pt"},
@@ -245,13 +245,13 @@ async def test_smartrecruiters_pagination_and_parsing():
     assert java.seniority_hint == "Mid-Senior Level"
     assert java.department == "Engineering"
     assert java.team == "Information Technology"
-    assert str(java.url) == "https://jobs.smartrecruiters.com/AcmeGroup/744000164246859"
+    assert str(java.url) == "https://jobs.smartrecruiters.com/AcmeGroup/900000000000001"
     assert java.published_at == datetime(2026, 11, 28, 8, 46, 19, 801000, tzinfo=UTC)
 
     assert data.location_raw == "Munich, BY, DE"
     assert data.workplace_hint == "remote"
     assert data.department is None  # empty department object
-    assert str(data.url) == "https://careers.acme.example/jobs/744000164246860"
+    assert str(data.url) == "https://careers.acme.example/jobs/900000000000002"
 
     assert frontend.location_raw == "Lisbon, PT"
     assert frontend.workplace_hint is None

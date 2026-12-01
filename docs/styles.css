@@ -110,7 +110,7 @@ a:hover { text-decoration: underline; }
 .kpi { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow); }
 .kpi-value { display: block; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .kpi-label { color: var(--muted); font-size: 12px; }
-#kpi-ghost-box .kpi-value { color: var(--green); }
+#kpi-filtered-box .kpi-value { color: var(--green); }
 
 /* --- Toolbar --------------------------------------------------------------------------- */
 .toolbar {
@@ -171,6 +171,19 @@ a:hover { text-decoration: underline; }
 .more { display: flex; justify-content: center; margin: 16px 0; }
 
 .footer { color: var(--muted); font-size: 12px; padding-top: 24px; padding-bottom: 40px; }
+.disclaimer { border-left: 3px solid var(--border); padding-left: 10px; }
+
+/* --- Legal / privacy page ------------------------------------------------------------ */
+.legal { max-width: 780px; padding-top: 28px; padding-bottom: 48px; font-size: 15px; line-height: 1.65; }
+.legal h1 { font-size: 26px; letter-spacing: -0.02em; margin: 8px 0 4px; }
+.legal h2 { font-size: 18px; margin: 28px 0 8px; padding-top: 12px; border-top: 1px solid var(--border); }
+.legal p, .legal li { color: var(--text); }
+.legal ul { padding-left: 20px; }
+.legal code { background: var(--panel-2); border: 1px solid var(--border); border-radius: 5px; padding: 1px 5px; font-size: 13px; }
+.legal .callout { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; }
+.legal .back { display: inline-block; margin-top: 4px; font-size: 13px; }
+@media (max-width: 760px) { .legal { font-size: 14px; } .legal h1 { font-size: 22px; } }
+
 .byline {
   display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 8px;
   margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border);

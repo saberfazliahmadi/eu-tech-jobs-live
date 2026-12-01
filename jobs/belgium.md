@@ -9,11 +9,11 @@ Fresh, English-friendly tech & AI roles in Belgium. **8 active jobs** · last sy
 |:--|:--|:--|:--|:--|:--|
 | **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Alan** | Fullstack Software Engineer - Mo Companion | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28) |
-| **Alan** | Fullstack Software Engineer - Mo Medical | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0) |
-| **Alan** | Fullstack Software Engineer - Growth | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542) |
-| **Alan** | Product Engineer - Growth | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6) |
+| **Alan** | Fullstack Software Engineer (x/f/m) - Mo Companion | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28) |
+| **Alan** | Fullstack Software Engineer (x/f/m) - Mo Medical | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0) |
+| **Alan** | Fullstack Software Engineer (x/f/m) - Growth | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542) |
+| **Alan** | Product Engineer (x/f/m) - Growth | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6) |
 | **Alan** | Security Engineer - Tech Foundations | Security | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/bc193dfb-3608-47eb-8bc5-b57eec25e646) |
-| **Alan** | Fullstack Software Engineer | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/db5dd7b8-0468-4dfc-87ac-03337bf1a674) |
+| **Alan** | Fullstack Software Engineer (x/f/m) | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/alan/db5dd7b8-0468-4dfc-87ac-03337bf1a674) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Belgium)

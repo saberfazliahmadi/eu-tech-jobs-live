@@ -13,7 +13,7 @@
     <circle cx="-90" cy="0" r="10"/><circle cx="-78" cy="-45" r="10"/><circle cx="-45" cy="-78" r="10"/>
   </g>
   <text x="80" y="250" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700">EU Tech &amp; AI Jobs</text>
-  <text x="80" y="330" fill="#7c8cff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="600">Live · Fresh · Zero ghost jobs</text>
+  <text x="80" y="330" fill="#7c8cff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="600">Live · Fresh · Anti-Ghost-Job Filter</text>
   <text x="80" y="420" fill="#c9cfdd" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30">Direct from Greenhouse, Lever, Ashby, SmartRecruiters &amp; Personio</text>
   <text x="80" y="470" fill="#c9cfdd" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30">Filter by country, role, visa &amp; salary — updated daily</text>
   <line x1="80" y1="548" x2="1120" y2="548" stroke="#ffcc00" stroke-opacity="0.35" stroke-width="1.5"/>

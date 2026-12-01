@@ -3,7 +3,7 @@
 
 # 🇪🇺 EU Tech & AI Jobs — Live
 
-**Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs, with zero ghost jobs.**
+**Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs and built to filter out ghost jobs.**
 
 [![Active Fresh Jobs](https://img.shields.io/badge/{{ "Active Fresh Jobs" | badge }}-{{ headline.active_fresh_jobs | string | badge }}-2ea44f?style=for-the-badge)]({{ links.site_url | url }})
 [![New in 24h](https://img.shields.io/badge/{{ "New in 24h" | badge }}-{{ headline.new_in_last_24h | string | badge }}-ff6b35?style=for-the-badge)]({{ links.dashboard(fresh="24h") | url }})
@@ -46,12 +46,22 @@
 ➡️ Search, filter, save and export in the [Interactive Dashboard]({{ links.site_url | url }}).
 {% endif %}
 
-## 🛡️ Why Zero Ghost Jobs?
+## 🛡️ Why Anti-Ghost-Job Filtering?
 
 - **Direct from 5 ATS APIs** — Greenhouse, Lever, Ashby, SmartRecruiters and Personio public boards. No scraped aggregators, no reposts; every *Apply* link goes to the employer's own posting.
 - **4-layer anti-ghost-job ledger** — evergreen "talent pool" ads are dropped, every posting is fingerprinted, a first-seen ledger catches reposts and bumped dates, and multi-city duplicates are merged. Only roles from the last {{ max_age_days }} days survive.
 - **3-layer English gate** — non-English titles are removed, and job descriptions are scanned for hidden mandatory local-language requirements (while "German is a plus" stays in).
-- **Conservative visa policy** — 🛂 *Visa Likely* is only shown for large international employers known to support relocation. We never invent sponsorship claims; always confirm on the posting.
+- **Conservative visa policy** — 🛂 *Visa Likely* is an employer-level indicator (unverified), shown only for large international employers publicly reported to support relocation and never on internship / working-student roles. Relocation and visa support vary by role; always confirm on the official posting.
+
+No automated filter is perfect: a listed role may already be filled. Every *Apply* link goes to the official posting, which is always the source of truth.
+
+## ⚖️ Disclaimer, Privacy & Opt-Out
+
+> **Independent open-source project.** Not affiliated with, endorsed by, or acting for any listed employer, any ATS provider (Greenhouse, Lever, Ashby, SmartRecruiters, Personio) or the European Union. Company names are used only to identify the employer. Listings are fetched automatically from public job boards and provided "as is", without warranty of accuracy, availability, visa sponsorship or hiring outcome — always verify on the employer's official posting. This project is **not a recruitment agency or employment broker**, and referrers in the Referral Hub are not verified.
+
+- **Employers — opt-out / removal:** don't want your company listed? Email [{{ maintainer_email }}](mailto:{{ maintainer_email }}) or open an issue — we delete `companies/<slug>.json` and your listings disappear within **24 hours** (next daily sync).
+- **Personal data removal (GDPR Art. 17):** posted personal data by mistake in Discussions, Issues or PRs? Edit or delete it, or email [{{ maintainer_email }}](mailto:{{ maintainer_email }}) — it is removed within **72 hours**.
+- **Privacy & Legal notice:** hosting, server logs, browser-only storage and your rights — see [Privacy & Legal]({{ links.privacy_url | url }}).
 
 ## 🤝 Contribute & Referral Hub
 
@@ -77,8 +87,8 @@ pytest -v
 
 <div align="center">
 
-<sub>Last sync {{ sync_label }} · {{ headline.raw_jobs_scanned }} postings scanned · {{ headline.ghost_and_noise_filtered }} stale, ghost or off-target postings filtered</sub>
+<sub>Last sync {{ sync_label }} · {{ headline.raw_jobs_scanned }} postings scanned · {{ headline.ghost_and_noise_filtered }} older, non-European, non-English, or off-target postings filtered</sub>
 
-<sub>Built & maintained by [Saber Fazliahmadi](https://github.com/saberfazliahmadi) · [LinkedIn](https://www.linkedin.com/in/saberfazliahmadi/) · [MIT License](LICENSE)</sub>
+<sub>Built & maintained by [Saber Fazliahmadi](https://github.com/saberfazliahmadi) · [LinkedIn](https://www.linkedin.com/in/saberfazliahmadi/) · [Privacy & Legal]({{ links.privacy_url | url }}) · [MIT License](LICENSE)</sub>
 
 </div>

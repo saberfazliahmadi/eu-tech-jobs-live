@@ -10,8 +10,9 @@ from typing import Any
 from job_tracker.generators.common import (
     AI_DATA_ROLES,
     STUDENT_LEVELS,
-    VISA_POSITIVE,
+    VISA_DISCLAIMER,
     SiteLinks,
+    has_visa_signal,
     iso,
     parse_ts,
 )
@@ -88,7 +89,7 @@ def build_weekly_stats(
             "active_jobs": len(items),
             "new_last_7d": sum(1 for j in items if published(j) >= start_7d),
             "share_pct": _share(len(items), total),
-            "visa_likely_jobs": sum(1 for j in items if j["visa_sponsorship"] in VISA_POSITIVE),
+            "visa_likely_jobs": sum(1 for j in items if has_visa_signal(j)),
             "dashboard_url": links.dashboard(country=country),
         }
         for country, items in sorted(by_country.items(), key=lambda kv: (-len(kv[1]), kv[0]))
@@ -130,7 +131,7 @@ def build_weekly_stats(
             "active_companies": len(by_company),
             "raw_jobs_scanned": raw_scanned,
             "ghost_and_noise_filtered": max(raw_scanned - total, 0),
-            "visa_likely_jobs": sum(1 for j in jobs if j["visa_sponsorship"] in VISA_POSITIVE),
+            "visa_likely_jobs": sum(1 for j in jobs if has_visa_signal(j)),
             "remote_jobs": sum(1 for j in jobs if _is_remote(j)),
             "intern_working_student_jobs": sum(
                 1 for j in jobs if j["seniority"] == "Intern / Working Student"
@@ -203,7 +204,8 @@ What's left: {_fmt(h["active_fresh_jobs"])} fresh, English-friendly tech roles a
 Top 5 hiring companies right now:
 {companies_lines or "—"}
 
-Every role links directly to the employer's own application page. No reposts, no ghost jobs.
+Every role links directly to the employer's own application page, and stale, evergreen or \
+reposted listings are filtered out.
 
 👉 Browse and filter: {links.site_url}
 
@@ -215,8 +217,7 @@ Every role links directly to the employer's own application page. No reposts, no
 🤖 AI/ML hiring in Europe this week: {_fmt(ai_roles)} open AI/ML roles \
 ({_fmt(h["ai_data_jobs"])} including data roles).
 
-🛂 {_fmt(h["visa_likely_jobs"])} roles are at employers with a track record of relocation and \
-visa support (always confirm on the individual posting).
+🛂 {_fmt(h["visa_likely_jobs"])} roles carry our "Visa Likely" flag. {VISA_DISCLAIMER}.
 
 Where the jobs are: {_country_list(stats)}.
 

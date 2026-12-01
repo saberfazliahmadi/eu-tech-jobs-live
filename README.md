@@ -3,7 +3,7 @@
 
 # 🇪🇺 EU Tech & AI Jobs — Live
 
-**Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs, with zero ghost jobs.**
+**Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs and built to filter out ghost jobs.**
 
 [![Active Fresh Jobs](https://img.shields.io/badge/Active%20Fresh%20Jobs-294-2ea44f?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/)
 [![New in 24h](https://img.shields.io/badge/New%20in%2024h-31-ff6b35?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?fresh=24h)
@@ -61,7 +61,7 @@
 | **Delivery Hero** | Senior Product Analyst - Quick Commerce (Fixed-term) | Data · Senior | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 🔥 7h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164336915) |
 | **ICEYE** | Senior Flight Dynamics Engineer | Software Engineering · Senior | 🇫🇮 Finland · Hybrid | `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/iceye/7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0) |
 | **TomTom** | Senior Data Scientist | Data · Senior | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 50,500 - 60,000 per year · `Lever` | 🔥 7h · [Apply ↗](https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9) |
-| **Raisin** | Senior Software Engineer - Customer Payments | Software Engineering · Senior | 🇩🇪 Germany | `Greenhouse` | 🔥 7h · [Apply ↗](https://job-boards.eu.greenhouse.io/raisin/jobs/5028493101) |
+| **Raisin** | Senior Software Engineer - Customer Payments (m/f/d) | Software Engineering · Senior | 🇩🇪 Germany | `Greenhouse` | 🔥 7h · [Apply ↗](https://job-boards.eu.greenhouse.io/raisin/jobs/5028493101) |
 | **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | 🛂 Visa Likely · `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211) |
 | **Wise** | Lead Analytics Engineer - Product | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164318689) |
 | **Graphcore** | Principal Silicon Verification Engineer | Embedded / Robotics · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 8h · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965091002) |
@@ -71,7 +71,7 @@
 | **Wise** | Staff Platform ML Engineer - Financial Crime | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164309044) |
 | **Bosch** | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) |
 | **SIXT** | Senior Software Development Engineer - Pricing | Software Engineering · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 9h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164293858) |
-| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision | AI / ML · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 🔥 9h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
+| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | AI / ML · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 🔥 9h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
 | **Wise** | Lead Analyst - IC3 - Data Platform | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164285125) |
 | **Faculty** | Frontend Engineer | Frontend | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/faculty/22fcbe11-0e26-420e-a8c6-9b35b2e867b0) |
 | **Docplanner** | Staff Platform Security Engineer (100% Remote within Poland) | Security · Staff / Principal / Lead | 🇵🇱 Poland · Remote | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb) |
@@ -82,18 +82,18 @@
 | **Delivery Hero** | Senior Data Scientist - (Global Search, Consumer) | Data · Senior | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 🔥 12h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164261846) |
 | **Qonto** | Analytics Engineer Intern | Data · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/qonto/561efbc5-8b5f-4661-afe1-19f031a5a0d6) |
 | **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **HelloFresh** | Staff Engineer, Behavioral Data & Experimentation Platform, Intelligent Platforms | Software Engineering · Staff / Principal / Lead | 🇩🇪 Germany | 🛂 Visa Likely · `Greenhouse` | 🔥 13h · [Apply ↗](https://careers.hellofresh.com/global/en/job/8411635?gh_jid=8411635) |
+| **HelloFresh** | Staff Engineer, Behavioral Data & Experimentation Platform, Intelligent Platforms (all genders) | Software Engineering · Staff / Principal / Lead | 🇩🇪 Germany | 🛂 Visa Likely · `Greenhouse` | 🔥 13h · [Apply ↗](https://careers.hellofresh.com/global/en/job/8411635?gh_jid=8411635) |
 | **Flix** | Senior DevOps / Cloud Infrastructure Engineer | DevOps / Cloud · Senior | 🇵🇱 Poland | `Greenhouse` | 🔥 13h · [Apply ↗](https://flix.careers/job/8964923002?gh_jid=8964923002) |
 | **Bitvavo** | Senior Backend Engineer - Custody | Backend · Senior | 🇳🇱 Netherlands | `Ashby` | 🔥 14h · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/ed5c5bb2-5118-447f-8193-93957cda9b2d) |
 | **Ubisoft** | Full Stack Developer (WordPress - PHP - Angular) | Full-Stack · Senior | 🇷🇴 Romania · On-site | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000164241178) |
-| **Bosch** | Extracurricular Internship: Embedded Firmware Support & GUI Developer | Embedded / Robotics · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) |
+| **Bosch** | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Embedded / Robotics · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) |
 | **Faculty** | Software Engineer | Software Engineering | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/faculty/74516bac-468a-44ad-84f6-4d4d8a0ca93f) |
 | **Faculty** | Machine Learning Engineer | AI / ML | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7a6e49b5-3f14-4d23-9abe-ec285ce7ee2e) |
 | **Wise** | Senior iOS Engineer II - Account Mobile | Mobile · Senior | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164186399) |
 | **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior | 🇬🇷 Greece +4 | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
-| **Doctolib** | Staff Data Engineer | Data · Staff / Principal / Lead | 🇫🇷 France · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79) |
+| **Doctolib** | Staff Data Engineer (x/f/m) | Data · Staff / Principal / Lead | 🇫🇷 France · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79) |
 | **GitLab** | Data Scientist, Enterprise Analytics | Data | 🇬🇧 United Kingdom +1 · Remote | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8963786002) |
-| **Doctolib** | AI Engineer Intern - Paris | AI / ML · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb) |
+| **Doctolib** | AI Engineer Intern (x/f/m) - Paris | AI / ML · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb) |
 | **Faculty** | Senior Data Scientist | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/718c905c-e996-429c-bc93-d0c9f2cbd9cc) |
 | **Faculty** | Data Scientist | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/faculty/3b2ac25e-8607-40bc-aae3-8705cd826831) |
 | **Proxima Fusion** | Computational Engineer | Other Tech | 🇩🇪 Germany · On-site | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/proxima-fusion/c0617781-c139-47a2-b754-f95f9b955eb8) |
@@ -101,12 +101,22 @@
 
 ➡️ **254 more fresh jobs** in the [Interactive Dashboard](https://saberfazliahmadi.github.io/eu-tech-jobs-live/) — search, filter, save and export.
 
-## 🛡️ Why Zero Ghost Jobs?
+## 🛡️ Why Anti-Ghost-Job Filtering?
 
 - **Direct from 5 ATS APIs** — Greenhouse, Lever, Ashby, SmartRecruiters and Personio public boards. No scraped aggregators, no reposts; every *Apply* link goes to the employer's own posting.
 - **4-layer anti-ghost-job ledger** — evergreen "talent pool" ads are dropped, every posting is fingerprinted, a first-seen ledger catches reposts and bumped dates, and multi-city duplicates are merged. Only roles from the last 14 days survive.
 - **3-layer English gate** — non-English titles are removed, and job descriptions are scanned for hidden mandatory local-language requirements (while "German is a plus" stays in).
-- **Conservative visa policy** — 🛂 *Visa Likely* is only shown for large international employers known to support relocation. We never invent sponsorship claims; always confirm on the posting.
+- **Conservative visa policy** — 🛂 *Visa Likely* is an employer-level indicator (unverified), shown only for large international employers publicly reported to support relocation and never on internship / working-student roles. Relocation and visa support vary by role; always confirm on the official posting.
+
+No automated filter is perfect: a listed role may already be filled. Every *Apply* link goes to the official posting, which is always the source of truth.
+
+## ⚖️ Disclaimer, Privacy & Opt-Out
+
+> **Independent open-source project.** Not affiliated with, endorsed by, or acting for any listed employer, any ATS provider (Greenhouse, Lever, Ashby, SmartRecruiters, Personio) or the European Union. Company names are used only to identify the employer. Listings are fetched automatically from public job boards and provided "as is", without warranty of accuracy, availability, visa sponsorship or hiring outcome — always verify on the employer's official posting. This project is **not a recruitment agency or employment broker**, and referrers in the Referral Hub are not verified.
+
+- **Employers — opt-out / removal:** don't want your company listed? Email [saber.fazliahmadi@studium.uni-hamburg.de](mailto:saber.fazliahmadi@studium.uni-hamburg.de) or open an issue — we delete `companies/<slug>.json` and your listings disappear within **24 hours** (next daily sync).
+- **Personal data removal (GDPR Art. 17):** posted personal data by mistake in Discussions, Issues or PRs? Edit or delete it, or email [saber.fazliahmadi@studium.uni-hamburg.de](mailto:saber.fazliahmadi@studium.uni-hamburg.de) — it is removed within **72 hours**.
+- **Privacy & Legal notice:** hosting, server logs, browser-only storage and your rights — see [Privacy & Legal](https://saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html).
 
 ## 🤝 Contribute & Referral Hub
 
@@ -132,8 +142,8 @@ pytest -v
 
 <div align="center">
 
-<sub>Last sync 2026-11-30 22:40 UTC · 12426 postings scanned · 12132 stale, ghost or off-target postings filtered</sub>
+<sub>Last sync 2026-11-30 22:40 UTC · 12426 postings scanned · 12132 older, non-European, non-English, or off-target postings filtered</sub>
 
-<sub>Built & maintained by [Saber Fazliahmadi](https://github.com/saberfazliahmadi) · [LinkedIn](https://www.linkedin.com/in/saberfazliahmadi/) · [MIT License](LICENSE)</sub>
+<sub>Built & maintained by [Saber Fazliahmadi](https://github.com/saberfazliahmadi) · [LinkedIn](https://www.linkedin.com/in/saberfazliahmadi/) · [Privacy & Legal](https://saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html) · [MIT License](LICENSE)</sub>
 
 </div>

@@ -49,19 +49,22 @@ Copy this into a new discussion in *Rules and Announcements*, then pin it:
 
 This hub connects candidates with **people who can refer them** at European tech & AI companies.
 
-**Rules (Referrer-First, Zero-PII)**
+**Rules (Referrer-First, Minimal-Data)**
 1. Only employees who can refer, or hiring managers, open threads, in the right category (DACH · Benelux/UK/IE · Rest of Europe & Remote · Hiring Managers).
-2. **Never post personal data**: no emails, phone numbers, addresses or CVs. Connect through a public profile (e.g. LinkedIn) and continue privately.
-3. Threads auto-lock after **14 days**, or when the author comments `[CLOSED]`.
-4. No spam, no paid referrals, be kind. Rule-breaking posts are removed.
+2. **Never post personal data**: no emails, phone numbers, addresses, CVs or immigration / work-permit details. If you want to connect, use a public profile (e.g. LinkedIn) and continue privately.
+3. **Not a recruitment agency:** this is an open-source community forum, not an employment broker. Referrer identities and employment are **not verified** — never pay anyone or send sensitive documents.
+4. Threads auto-lock after **14 days**, or when the author comments `[CLOSED]`.
+5. No spam, no paid referrals, be kind. Rule-breaking posts are removed.
+6. Posted personal data by mistake? Edit or delete it, or email saber.fazliahmadi@studium.uni-hamburg.de — it is removed within **72 hours**.
 
 **Candidates: reply to a thread with exactly 4 lines**
 Role: <job title + link from the dashboard>
 Fit: <1 line — your most relevant experience>
-Location / work permit: <city or remote · EU work permit yes/no>
-Profile: <public LinkedIn / GitHub link>
+Location / relocation needed: <city or remote> (optional)
+Profile: <optional public link (GitHub/LinkedIn) — or ask the referrer to reach out>
 
 🔎 Find roles first: https://saberfazliahmadi.github.io/eu-tech-jobs-live/
+🔒 Privacy & Legal: https://saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html
 ```
 
 ## 4. Launch-day sanity check
