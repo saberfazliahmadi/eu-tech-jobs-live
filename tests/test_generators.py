@@ -252,7 +252,7 @@ def test_readme_render(payloads, tmp_path):
     assert "zero ghost jobs" not in readme.lower()
     assert "Not affiliated with, endorsed by, or acting for any listed employer" in readme
     assert "not a recruitment agency or employment broker" in readme
-    assert "saber.fazliahmadi@studium.uni-hamburg.de" in readme
+    assert "ahmadi.saber.germany@gmail.com" in readme
     assert "within **24 hours**" in readme and "within **72 hours**" in readme
     assert "[Privacy & Legal](https://acme.github.io/eu-tech-jobs-live/privacy.html)" in readme
     assert "older, non-European, non-English, or off-target postings filtered" in readme

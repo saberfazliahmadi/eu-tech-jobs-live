@@ -87,8 +87,8 @@ The Referral Hub is **Referrer-First and Minimal-Data**:
 
 > **Independent open-source project.** Not affiliated with, endorsed by, or acting for any listed employer, any ATS provider (Greenhouse, Lever, Ashby, SmartRecruiters, Personio) or the European Union. Listings are provided "as is", without warranty of accuracy, availability, visa sponsorship or hiring outcome. This project is **not a recruitment agency or employment broker**.
 
-- **Employers — opt-out / removal:** email [saber.fazliahmadi@studium.uni-hamburg.de](mailto:saber.fazliahmadi@studium.uni-hamburg.de) or open an issue; we delete `companies/<slug>.json` and the listings disappear within **24 hours** (next daily sync).
-- **Personal data posted by mistake** (Discussions, Issues, PRs): edit or delete it, or email [saber.fazliahmadi@studium.uni-hamburg.de](mailto:saber.fazliahmadi@studium.uni-hamburg.de) — removed within **72 hours** (GDPR Art. 17).
+- **Employers — opt-out / removal:** email [ahmadi.saber.germany@gmail.com](mailto:ahmadi.saber.germany@gmail.com) or open an issue; we delete `companies/<slug>.json` and the listings disappear within **24 hours** (next daily sync).
+- **Personal data posted by mistake** (Discussions, Issues, PRs): edit or delete it, or email [ahmadi.saber.germany@gmail.com](mailto:ahmadi.saber.germany@gmail.com) — removed within **72 hours** (GDPR Art. 17).
 - **Privacy & Legal notice:** [saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html](https://saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html).
 
 By contributing, you agree that your contributions are licensed under the [MIT License](LICENSE).

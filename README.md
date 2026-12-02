@@ -114,8 +114,8 @@ No automated filter is perfect: a listed role may already be filled. Every *Appl
 
 > **Independent open-source project.** Not affiliated with, endorsed by, or acting for any listed employer, any ATS provider (Greenhouse, Lever, Ashby, SmartRecruiters, Personio) or the European Union. Company names are used only to identify the employer. Listings are fetched automatically from public job boards and provided "as is", without warranty of accuracy, availability, visa sponsorship or hiring outcome — always verify on the employer's official posting. This project is **not a recruitment agency or employment broker**, and referrers in the Referral Hub are not verified.
 
-- **Employers — opt-out / removal:** don't want your company listed? Email [saber.fazliahmadi@studium.uni-hamburg.de](mailto:saber.fazliahmadi@studium.uni-hamburg.de) or open an issue — we delete `companies/<slug>.json` and your listings disappear within **24 hours** (next daily sync).
-- **Personal data removal (GDPR Art. 17):** posted personal data by mistake in Discussions, Issues or PRs? Edit or delete it, or email [saber.fazliahmadi@studium.uni-hamburg.de](mailto:saber.fazliahmadi@studium.uni-hamburg.de) — it is removed within **72 hours**.
+- **Employers — opt-out / removal:** don't want your company listed? Email [ahmadi.saber.germany@gmail.com](mailto:ahmadi.saber.germany@gmail.com) or open an issue — we delete `companies/<slug>.json` and your listings disappear within **24 hours** (next daily sync).
+- **Personal data removal (GDPR Art. 17):** posted personal data by mistake in Discussions, Issues or PRs? Edit or delete it, or email [ahmadi.saber.germany@gmail.com](mailto:ahmadi.saber.germany@gmail.com) — it is removed within **72 hours**.
 - **Privacy & Legal notice:** hosting, server logs, browser-only storage and your rights — see [Privacy & Legal](https://saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html).
 
 ## 🤝 Contribute & Referral Hub

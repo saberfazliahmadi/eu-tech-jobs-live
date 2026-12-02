@@ -179,7 +179,7 @@ def test_discussion_templates_are_zero_pii(path: Path):
     assert "Never post personal data" in text and "[CLOSED]" in text
     assert "Minimal-Data" in text and "Zero-PII" not in text
     assert "Not a recruitment agency" in text and "not verified" in text
-    assert "saber.fazliahmadi@studium.uni-hamburg.de" in text and "72 hours" in text
+    assert "ahmadi.saber.germany@gmail.com" in text and "72 hours" in text
     assert "work permit yes/no" not in text  # no immigration-status proxy data from candidates
     assert "Location / relocation needed: <city or remote> (optional)" in text
     assert (
@@ -226,7 +226,7 @@ def test_community_docs_exist():
         "Minimal-Data",
         "visa_sponsorship",
         "not a recruitment agency or employment broker",
-        "saber.fazliahmadi@studium.uni-hamburg.de",
+        "ahmadi.saber.germany@gmail.com",
         "within **24 hours**",
         "within **72 hours**",
     ):
@@ -599,7 +599,7 @@ def test_social_card_byline():
 
 # --- Legal & compliance hardening ------------------------------------------------------------
 
-CONTACT = "saber.fazliahmadi@studium.uni-hamburg.de"
+CONTACT = "ahmadi.saber.germany@gmail.com"
 
 
 def test_privacy_page_content_and_link():

@@ -55,7 +55,7 @@ This hub connects candidates with **people who can refer them** at European tech
 3. **Not a recruitment agency:** this is an open-source community forum, not an employment broker. Referrer identities and employment are **not verified** — never pay anyone or send sensitive documents.
 4. Threads auto-lock after **14 days**, or when the author comments `[CLOSED]`.
 5. No spam, no paid referrals, be kind. Rule-breaking posts are removed.
-6. Posted personal data by mistake? Edit or delete it, or email saber.fazliahmadi@studium.uni-hamburg.de — it is removed within **72 hours**.
+6. Posted personal data by mistake? Edit or delete it, or email ahmadi.saber.germany@gmail.com — it is removed within **72 hours**.
 
 **Candidates: reply to a thread with exactly 4 lines**
 Role: <job title + link from the dashboard>

@@ -34,7 +34,7 @@ ATS_LABELS: dict[str, str] = {
 VISA_POSITIVE = {"likely", "confirmed"}
 STUDENT_LEVELS = {"Intern / Working Student", "Junior / New Grad"}
 INTERN_LEVEL = "Intern / Working Student"
-MAINTAINER_EMAIL = "saber.fazliahmadi@studium.uni-hamburg.de"
+MAINTAINER_EMAIL = "ahmadi.saber.germany@gmail.com"
 VISA_DISCLAIMER = (
     "Employer-level indicator (unverified) — relocation/visa support varies by role; "
     "confirm on the official posting"
