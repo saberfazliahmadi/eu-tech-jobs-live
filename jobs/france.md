@@ -3,13 +3,13 @@
 
 # 🇫🇷 France Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in France. **35 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh, English-friendly tech & AI roles in France. **35 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Qonto** | Senior Full-Stack Engineer (Go, React) | Full-Stack · Senior | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/qonto/455320d9-9f51-412b-a761-f71f27321401) |
-| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
-| **Qonto** | Senior Product Engineer - iOS/Swift | Mobile · Senior | 🇪🇸 Spain +2 · Remote | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035) |
+| **Qonto** | Senior Full-Stack Engineer (Go, React) | Full-Stack · Senior | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 10h · [Apply ↗](https://jobs.ashbyhq.com/qonto/455320d9-9f51-412b-a761-f71f27321401) |
+| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
+| **Qonto** | Senior Product Engineer - iOS/Swift | Mobile · Senior | 🇪🇸 Spain +2 · Remote | `Ashby` | 🔥 17h · [Apply ↗](https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035) |
 | **Doctolib** | Staff Data Engineer (x/f/m) | Data · Staff / Principal / Lead | 🇫🇷 France · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79) |
 | **Doctolib** | AI Engineer Intern (x/f/m) - Paris | AI / ML · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb) |
 | **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |

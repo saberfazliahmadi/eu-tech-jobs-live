@@ -3,12 +3,12 @@
 
 # 🇸🇪 Sweden Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Sweden. **14 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh, English-friendly tech & AI roles in Sweden. **14 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Spotify** | Security Engineering Manager - Enterprise Security | Security · Manager / Director | 🇸🇪 Sweden +1 · Remote | 🛂 Visa Likely · `Lever` | 🔥 3h · [Apply ↗](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040) |
-| **Legora** | Solutions Engineer Associate | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6) |
+| **Spotify** | Security Engineering Manager - Enterprise Security | Security · Manager / Director | 🇸🇪 Sweden +1 · Remote | 🛂 Visa Likely · `Lever` | 🔥 6h · [Apply ↗](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040) |
+| **Legora** | Solutions Engineer Associate | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6) |
 | **Truecaller** | Senior Data Scientist | Data · Senior | 🇸🇪 Sweden | `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8417004) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **Lovable** | GRC Engineer | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/lovable/d443709f-b666-4031-bbc2-12c08f6ff3d7) |

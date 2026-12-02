@@ -3,16 +3,16 @@
 
 # 🇩🇪 Germany Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Germany. **57 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh, English-friendly tech & AI roles in Germany. **57 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **1KOMMA5°** | Staff Engineer - Agentic Workflow Engine (m/f/d) | Software Engineering · Staff / Principal / Lead | 🇩🇪 Germany · Remote | `Personio` | 🔥 7h · [Apply ↗](https://1komma5grad.jobs.personio.de/job/2916697) |
-| **Qonto** | Senior Full-Stack Engineer (Go, React) | Full-Stack · Senior | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/qonto/455320d9-9f51-412b-a761-f71f27321401) |
-| **Bosch** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) |
-| **Celonis** | Technical Program Manager - Data | Other Tech | 🇩🇪 Germany | 🛂 Visa Likely · `Greenhouse` | 🔥 8h · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003) |
-| **SIXT** | Senior Automation & AI Engineer SEO (m/f/d) | AI / ML · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 12h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164540739) |
-| **Delivery Hero** | Security Engineer II - (Product Security) | Security · Mid-Level | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 15h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164496314) |
+| **1KOMMA5°** | Staff Engineer - Agentic Workflow Engine (m/f/d) | Software Engineering · Staff / Principal / Lead | 🇩🇪 Germany · Remote | `Personio` | 🔥 10h · [Apply ↗](https://1komma5grad.jobs.personio.de/job/2916697) |
+| **Qonto** | Senior Full-Stack Engineer (Go, React) | Full-Stack · Senior | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 10h · [Apply ↗](https://jobs.ashbyhq.com/qonto/455320d9-9f51-412b-a761-f71f27321401) |
+| **Bosch** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) |
+| **Celonis** | Technical Program Manager - Data | Other Tech | 🇩🇪 Germany | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003) |
+| **SIXT** | Senior Automation & AI Engineer SEO (m/f/d) | AI / ML · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164540739) |
+| **Delivery Hero** | Security Engineer II - (Product Security) | Security · Mid-Level | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164496314) |
 | **Delivery Hero** | Senior Product Analyst - Quick Commerce (Fixed-term) | Data · Senior | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164336915) |
 | **Raisin** | Senior Software Engineer - Customer Payments (m/f/d) | Software Engineering · Senior | 🇩🇪 Germany | `Greenhouse` | 1d · [Apply ↗](https://job-boards.eu.greenhouse.io/raisin/jobs/5028493101) |
 | **Bosch** | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) |
@@ -29,7 +29,7 @@ Fresh, English-friendly tech & AI roles in Germany. **57 active jobs** · last s
 | **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead | 🇫🇷 France +3 · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **SumUp** | Senior Software Engineer – Observability | DevOps / Cloud · Senior | 🇩🇪 Germany +2 | `Greenhouse` | 5d · [Apply ↗](https://sumup.com/careers/positions/8842348002?gh_jid=8842348002) |
-| **Black Forest Labs** | Creative Technologist | Frontend | 🇩🇪 Germany · On-site | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/black-forest-labs/7f3983ee-a0a5-4729-a392-e8def4e64cb7) |
+| **Black Forest Labs** | Creative Technologist | Frontend | 🇩🇪 Germany · On-site | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/black-forest-labs/7f3983ee-a0a5-4729-a392-e8def4e64cb7) |
 | **Isar Aerospace** | Full Stack Software Developer - React / Python / PostgreSQL | Full-Stack | 🇩🇪 Germany | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101) |
 | **Magazino** | Senior Software Engineer (f/m/d) DevOps & Infrastructure | DevOps / Cloud · Senior | 🇩🇪 Germany | `Personio` | 6d · [Apply ↗](https://magazino.jobs.personio.de/job/2905493) |
 | **Qonto** | Software Engineering Manager - Accounting Product | Engineering Management · Manager / Director | 🇫🇷 France +1 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/qonto/a1ba63e9-e5f7-46f5-950f-df129b012418) |

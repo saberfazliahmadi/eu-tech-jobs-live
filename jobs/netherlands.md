@@ -3,11 +3,11 @@
 
 # 🇳🇱 Netherlands Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Netherlands. **15 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh, English-friendly tech & AI roles in Netherlands. **15 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164585678) |
+| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 🔥 11h · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164585678) |
 | **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **Bitvavo** | Senior Backend Engineer - Custody | Backend · Senior | 🇳🇱 Netherlands | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/ed5c5bb2-5118-447f-8193-93957cda9b2d) |
 | **KPN** | DevOps Engineer - Connectivity | DevOps / Cloud · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164000379) |

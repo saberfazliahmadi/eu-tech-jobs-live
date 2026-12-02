@@ -3,11 +3,11 @@
 
 # 🇧🇪 Belgium Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Belgium. **8 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh, English-friendly tech & AI roles in Belgium. **8 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
+| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
 | **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **Alan** | Fullstack Software Engineer (x/f/m) - Mo Companion | Full-Stack | 🇫🇷 France +2 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28) |

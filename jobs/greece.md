@@ -3,11 +3,11 @@
 
 # 🇬🇷 Greece Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Greece. **10 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh, English-friendly tech & AI roles in Greece. **10 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164585678) |
+| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 🔥 11h · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164585678) |
 | **Elastic** | Senior Software Engineer - Node - Search Inference - Platform | AI / ML · Senior | 🇬🇧 United Kingdom +2 | 🛂 Visa Likely · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139) |
 | **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior | 🇬🇷 Greece +4 | 🛂 Visa Likely · `Greenhouse` | 3d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |

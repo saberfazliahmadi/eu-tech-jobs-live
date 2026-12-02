@@ -3,7 +3,7 @@
 
 # 🇵🇱 Poland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Poland. **22 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh, English-friendly tech & AI roles in Poland. **22 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|

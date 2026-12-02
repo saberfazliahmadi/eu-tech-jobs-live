@@ -3,20 +3,20 @@
 
 # 🇬🇧 United Kingdom Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in United Kingdom. **88 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh, English-friendly tech & AI roles in United Kingdom. **88 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Faculty** | Senior Data Engineer | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 2h · [Apply ↗](https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749) |
-| **Spotify** | Security Engineering Manager - Enterprise Security | Security · Manager / Director | 🇸🇪 Sweden +1 · Remote | 🛂 Visa Likely · `Lever` | 🔥 3h · [Apply ↗](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040) |
-| **Trustpilot** | Data Analyst - Trust | Data | 🇬🇧 United Kingdom +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
-| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
-| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
-| **Qonto** | Senior Full-Stack Engineer (Go, React) | Full-Stack · Senior | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/qonto/455320d9-9f51-412b-a761-f71f27321401) |
-| **Faculty** | Data Engineer | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a) |
-| **GitLab** | Backend Engineer (Go), Primitives: Workflow Engine | Backend | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 🔥 14h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
-| **Tide** | Principal Application Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 16h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220697003) |
-| **Tide** | Principal Product Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 16h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220696003) |
+| **Faculty** | Senior Data Engineer | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 5h · [Apply ↗](https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749) |
+| **Spotify** | Security Engineering Manager - Enterprise Security | Security · Manager / Director | 🇸🇪 Sweden +1 · Remote | 🛂 Visa Likely · `Lever` | 🔥 6h · [Apply ↗](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040) |
+| **Trustpilot** | Data Analyst - Trust | Data | 🇬🇧 United Kingdom +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
+| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
+| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
+| **Qonto** | Senior Full-Stack Engineer (Go, React) | Full-Stack · Senior | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 10h · [Apply ↗](https://jobs.ashbyhq.com/qonto/455320d9-9f51-412b-a761-f71f27321401) |
+| **Faculty** | Data Engineer | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a) |
+| **GitLab** | Backend Engineer (Go), Primitives: Workflow Engine | Backend | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 🔥 17h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
+| **Tide** | Principal Application Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 19h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220697003) |
+| **Tide** | Principal Product Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 19h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220696003) |
 | **Wise** | Lead Analytics Engineer - Product | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164318689) |
 | **Graphcore** | Principal Silicon Verification Engineer | Embedded / Robotics · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965091002) |
 | **Graphcore** | Staff Silicon Verification Engineer | Embedded / Robotics · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965088002) |

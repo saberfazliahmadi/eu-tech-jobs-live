@@ -3,12 +3,12 @@
 
 # 🎓 Internships, Working Student & Junior Tech Jobs in Europe
 
-Fresh intern, working-student and junior / new-grad tech roles. **20 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh intern, working-student and junior / new-grad tech roles. **20 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) |
-| **Wolt** | Software Engineer I, Benefits | Software Engineering · Junior / New Grad | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8420675) |
+| **Bosch** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) |
+| **Wolt** | Software Engineer I, Benefits | Software Engineering · Junior / New Grad | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8420675) |
 | **Bosch** | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) |
 | **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | AI / ML · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
 | **Bosch** | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Embedded / Robotics · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) |

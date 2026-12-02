@@ -1,6 +1,6 @@
 # LinkedIn Weekly Digest — 02 Dec 2026
 
-Auto-drafted from `data/weekly_stats.json` (window 2026-11-25T00:17:12Z → 2026-12-02T00:17:12Z). Review before posting.
+Auto-drafted from `data/weekly_stats.json` (window 2026-11-25T02:53:00Z → 2026-12-02T02:53:00Z). Review before posting.
 
 ## Post 1 — Weekly Market Pulse
 

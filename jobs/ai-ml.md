@@ -3,16 +3,16 @@
 
 # 🤖 AI, ML & Data Jobs in Europe
 
-Fresh AI / ML and Data roles across Europe. **67 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh AI / ML and Data roles across Europe. **67 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Faculty** | Senior Data Engineer | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 2h · [Apply ↗](https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749) |
-| **Trustpilot** | Data Analyst - Trust | Data | 🇬🇧 United Kingdom +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
-| **Bosch** | Senior AI Software Engineer (w/m/div.) | AI / ML · Senior | 🇦🇹 Austria · On-site | `SmartRecruiters` | 🔥 9h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164577929) |
-| **Faculty** | Data Engineer | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a) |
-| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead | 🇮🇹 Italy · Hybrid | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
-| **SIXT** | Senior Automation & AI Engineer SEO (m/f/d) | AI / ML · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 12h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164540739) |
+| **Faculty** | Senior Data Engineer | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 5h · [Apply ↗](https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749) |
+| **Trustpilot** | Data Analyst - Trust | Data | 🇬🇧 United Kingdom +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
+| **Bosch** | Senior AI Software Engineer (w/m/div.) | AI / ML · Senior | 🇦🇹 Austria · On-site | `SmartRecruiters` | 🔥 11h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164577929) |
+| **Faculty** | Data Engineer | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a) |
+| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead | 🇮🇹 Italy · Hybrid | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
+| **SIXT** | Senior Automation & AI Engineer SEO (m/f/d) | AI / ML · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164540739) |
 | **Delivery Hero** | Senior Product Analyst - Quick Commerce (Fixed-term) | Data · Senior | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164336915) |
 | **TomTom** | Senior Data Scientist | Data · Senior | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 50,500 - 60,000 per year · `Lever` | 1d · [Apply ↗](https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9) |
 | **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | 🛂 Visa Likely · `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211) |

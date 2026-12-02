@@ -8,7 +8,7 @@
 [![Active Fresh Jobs](https://img.shields.io/badge/Active%20Fresh%20Jobs-285-2ea44f?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/)
 [![New in 24h](https://img.shields.io/badge/New%20in%2024h-25-ff6b35?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?fresh=24h)
 [![Live ATS Boards](https://img.shields.io/badge/Live%20ATS%20Boards-100-1f6feb?style=for-the-badge)](companies/)
-[![Last Sync](https://img.shields.io/badge/Last%20Sync-2026--12--02%2000%3A17%20UTC-6e7681?style=for-the-badge)](data/sync_health.json)
+[![Last Sync](https://img.shields.io/badge/Last%20Sync-2026--12--02%2002%3A53%20UTC-6e7681?style=for-the-badge)](data/sync_health.json)
 
 ### [🚀 Open Interactive Dashboard](https://saberfazliahmadi.github.io/eu-tech-jobs-live/) · [➕ Add a Company](https://github.com/saberfazliahmadi/eu-tech-jobs-live/issues/new?template=add-company.yml) · [🤝 Referral Hub](https://github.com/saberfazliahmadi/eu-tech-jobs-live/discussions)
 
@@ -58,31 +58,31 @@
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Supabase** | Software Engineer - Pipelines | Software Engineering | 🌍 Remote (Global) · Remote | `Ashby` | 🔥 2h · [Apply ↗](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
-| **Faculty** | Senior Data Engineer | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 2h · [Apply ↗](https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749) |
-| **Spotify** | Security Engineering Manager - Enterprise Security | Security · Manager / Director | 🇸🇪 Sweden +1 · Remote | 🛂 Visa Likely · `Lever` | 🔥 3h · [Apply ↗](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040) |
-| **Trustpilot** | Data Analyst - Trust | Data | 🇬🇧 United Kingdom +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
-| **ICEYE** | Electronics Engineer - Avionics | Embedded / Robotics | 🇫🇮 Finland · Hybrid | `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/iceye/f57cfdfe-3f46-4488-af0e-8465b65efaaf) |
-| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
-| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
-| **1KOMMA5°** | Staff Engineer - Agentic Workflow Engine (m/f/d) | Software Engineering · Staff / Principal / Lead | 🇩🇪 Germany · Remote | `Personio` | 🔥 7h · [Apply ↗](https://1komma5grad.jobs.personio.de/job/2916697) |
-| **Qonto** | Senior Full-Stack Engineer (Go, React) | Full-Stack · Senior | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/qonto/455320d9-9f51-412b-a761-f71f27321401) |
-| **Bosch** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) |
-| **Celonis** | Technical Program Manager - Data | Other Tech | 🇩🇪 Germany | 🛂 Visa Likely · `Greenhouse` | 🔥 8h · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003) |
-| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164585678) |
-| **Wolt** | Software Engineer I, Benefits | Software Engineering · Junior / New Grad | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8420675) |
-| **Bosch** | Senior AI Software Engineer (w/m/div.) | AI / ML · Senior | 🇦🇹 Austria · On-site | `SmartRecruiters` | 🔥 9h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164577929) |
-| **Faculty** | Data Engineer | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a) |
-| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
-| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead | 🇮🇹 Italy · Hybrid | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
-| **SIXT** | Senior Automation & AI Engineer SEO (m/f/d) | AI / ML · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 12h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164540739) |
-| **Legora** | Solutions Engineer Associate | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6) |
-| **GitLab** | Backend Engineer (Go), Primitives: Workflow Engine | Backend | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 🔥 14h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
-| **Qonto** | Senior Product Engineer - iOS/Swift | Mobile · Senior | 🇪🇸 Spain +2 · Remote | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035) |
-| **Bosch** | Software Developer | Software Engineering · Mid-Level | 🇭🇺 Hungary · On-site | `SmartRecruiters` | 🔥 15h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164501653) |
-| **Delivery Hero** | Security Engineer II - (Product Security) | Security · Mid-Level | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 15h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164496314) |
-| **Tide** | Principal Application Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 16h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220697003) |
-| **Tide** | Principal Product Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 16h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220696003) |
+| **Supabase** | Software Engineer - Pipelines | Software Engineering | 🌍 Remote (Global) · Remote | `Ashby` | 🔥 5h · [Apply ↗](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
+| **Faculty** | Senior Data Engineer | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 5h · [Apply ↗](https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749) |
+| **Spotify** | Security Engineering Manager - Enterprise Security | Security · Manager / Director | 🇸🇪 Sweden +1 · Remote | 🛂 Visa Likely · `Lever` | 🔥 6h · [Apply ↗](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040) |
+| **Trustpilot** | Data Analyst - Trust | Data | 🇬🇧 United Kingdom +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
+| **ICEYE** | Electronics Engineer - Avionics | Embedded / Robotics | 🇫🇮 Finland · Hybrid | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/iceye/f57cfdfe-3f46-4488-af0e-8465b65efaaf) |
+| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
+| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
+| **1KOMMA5°** | Staff Engineer - Agentic Workflow Engine (m/f/d) | Software Engineering · Staff / Principal / Lead | 🇩🇪 Germany · Remote | `Personio` | 🔥 10h · [Apply ↗](https://1komma5grad.jobs.personio.de/job/2916697) |
+| **Qonto** | Senior Full-Stack Engineer (Go, React) | Full-Stack · Senior | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 10h · [Apply ↗](https://jobs.ashbyhq.com/qonto/455320d9-9f51-412b-a761-f71f27321401) |
+| **Bosch** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) |
+| **Celonis** | Technical Program Manager - Data | Other Tech | 🇩🇪 Germany | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003) |
+| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 🔥 11h · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164585678) |
+| **Wolt** | Software Engineer I, Benefits | Software Engineering · Junior / New Grad | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8420675) |
+| **Bosch** | Senior AI Software Engineer (w/m/div.) | AI / ML · Senior | 🇦🇹 Austria · On-site | `SmartRecruiters` | 🔥 11h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164577929) |
+| **Faculty** | Data Engineer | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a) |
+| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
+| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead | 🇮🇹 Italy · Hybrid | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
+| **SIXT** | Senior Automation & AI Engineer SEO (m/f/d) | AI / ML · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164540739) |
+| **Legora** | Solutions Engineer Associate | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6) |
+| **GitLab** | Backend Engineer (Go), Primitives: Workflow Engine | Backend | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 🔥 17h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
+| **Qonto** | Senior Product Engineer - iOS/Swift | Mobile · Senior | 🇪🇸 Spain +2 · Remote | `Ashby` | 🔥 17h · [Apply ↗](https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035) |
+| **Bosch** | Software Developer | Software Engineering · Mid-Level | 🇭🇺 Hungary · On-site | `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164501653) |
+| **Delivery Hero** | Security Engineer II - (Product Security) | Security · Mid-Level | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164496314) |
+| **Tide** | Principal Application Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 19h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220697003) |
+| **Tide** | Principal Product Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 19h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220696003) |
 | **Delivery Hero** | Senior Product Analyst - Quick Commerce (Fixed-term) | Data · Senior | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164336915) |
 | **ICEYE** | Senior Flight Dynamics Engineer | Software Engineering · Senior | 🇫🇮 Finland · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/iceye/7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0) |
 | **TomTom** | Senior Data Scientist | Data · Senior | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 50,500 - 60,000 per year · `Lever` | 1d · [Apply ↗](https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9) |
@@ -142,7 +142,7 @@ pytest -v
 
 <div align="center">
 
-<sub>Last sync 2026-12-02 00:17 UTC · 12422 postings scanned · 12137 older, non-European, non-English, or off-target postings filtered</sub>
+<sub>Last sync 2026-12-02 02:53 UTC · 12422 postings scanned · 12137 older, non-European, non-English, or off-target postings filtered</sub>
 
 <sub>Built & maintained by [Saber Fazliahmadi](https://github.com/saberfazliahmadi) · [LinkedIn](https://www.linkedin.com/in/saberfazliahmadi/) · [Privacy & Legal](https://saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html) · [MIT License](LICENSE)</sub>
 

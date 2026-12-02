@@ -3,11 +3,11 @@
 
 # 🌍 Remote (Global) Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Remote (Global). **8 active jobs** · last sync `2026-12-02T00:17:12Z`.
+Fresh, English-friendly tech & AI roles in Remote (Global). **8 active jobs** · last sync `2026-12-02T02:53:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Supabase** | Software Engineer - Pipelines | Software Engineering | 🌍 Remote (Global) · Remote | `Ashby` | 🔥 2h · [Apply ↗](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
+| **Supabase** | Software Engineer - Pipelines | Software Engineering | 🌍 Remote (Global) · Remote | `Ashby` | 🔥 5h · [Apply ↗](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
 | **Supabase** | Engineering Productivity Engineer | Software Engineering | 🌍 Remote (Global) · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5) |
 | **Supabase** | Product Security Engineer | Security | 🌍 Remote (Global) · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5) |
 | **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
