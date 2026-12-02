@@ -3,16 +3,17 @@
 
 # 🇩🇰 Denmark Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Denmark. **7 active jobs** · last sync `2026-11-30T22:40:57Z`.
+Fresh, English-friendly tech & AI roles in Denmark. **8 active jobs** · last sync `2026-12-02T00:17:12Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **Too Good To Go** | Head of Data Engineering | Data · Manager / Director | 🇩🇰 Denmark · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/93ffb3c8-da52-4916-b7a7-3092c43888b0) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Too Good To Go** | DevOps Engineer | DevOps / Cloud | 🇩🇰 Denmark | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/3b959b96-c968-4d41-8d0b-b8e97ce32a5d) |
-| **Too Good To Go** | Senior DevOps Engineer | DevOps / Cloud · Senior | 🇩🇰 Denmark | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/d1c06433-4194-4edd-8c8e-e57cbdbda7a4) |
-| **Pleo** | Staff Software Engineer | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ee1f47b7-d660-486f-9b9d-17b95f68b39c) |
-| **ElevenLabs** | Full-Stack Engineer - ElevenMusic | Full-Stack | 🇩🇰 Denmark +4 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096) |
+| **Trustpilot** | Data Analyst - Trust | Data | 🇬🇧 United Kingdom +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
+| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
+| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 7h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
+| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Too Good To Go** | Head of Data Engineering | Data · Manager / Director | 🇩🇰 Denmark · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/93ffb3c8-da52-4916-b7a7-3092c43888b0) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Too Good To Go** | DevOps Engineer | DevOps / Cloud | 🇩🇰 Denmark | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/3b959b96-c968-4d41-8d0b-b8e97ce32a5d) |
+| **Too Good To Go** | Senior DevOps Engineer | DevOps / Cloud · Senior | 🇩🇰 Denmark | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/d1c06433-4194-4edd-8c8e-e57cbdbda7a4) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark)

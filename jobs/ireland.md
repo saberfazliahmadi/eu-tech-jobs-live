@@ -3,25 +3,23 @@
 
 # 🇮🇪 Ireland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Ireland. **16 active jobs** · last sync `2026-11-30T22:40:57Z`.
+Fresh, English-friendly tech & AI roles in Ireland. **14 active jobs** · last sync `2026-12-02T00:17:12Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior | 🇬🇷 Greece +4 | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Stripe** | Solutions Architect, Velocity | Other Tech · Staff / Principal / Lead | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 4d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8417067) |
-| **Stripe** | Solutions Architect, Platforms | Other Tech · Staff / Principal / Lead | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8396176) |
-| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior | 🇮🇪 Ireland +5 | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
-| **Stripe** | Engineering Manager - Developer Tooling | Engineering Management · Manager / Director | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8407180) |
-| **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
-| **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
-| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
-| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| UK \| Remote | Engineering Management · Manager / Director | 🇬🇧 United Kingdom +2 · Remote | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267141004) |
-| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Spain \| Remote | Engineering Management · Manager / Director | 🇪🇸 Spain +2 · Remote | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267147004) |
-| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Ireland \| Remote | Engineering Management · Manager / Director | 🇮🇪 Ireland +2 · Remote | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267148004) |
-| **Elastic** | Senior Software Engineer (TypeScript) - Marketplaces, SSC | Software Engineering · Senior | 🇵🇹 Portugal +3 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8405579&gh_jid=8405579) |
-| **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Payments Engineering | Full-Stack | 🇮🇪 Ireland +3 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
-| **ElevenLabs** | Full-Stack Engineer (Backend Leaning) - Platform Engineering | DevOps / Cloud | 🇮🇪 Ireland +3 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
+| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior | 🇬🇷 Greece +4 | 🛂 Visa Likely · `Greenhouse` | 3d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Stripe** | Solutions Architect, SSMB | Other Tech · Staff / Principal / Lead | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8417067) |
+| **Stripe** | Solutions Architect, Platforms | Other Tech · Staff / Principal / Lead | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8396176) |
+| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior | 🇮🇪 Ireland +5 | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
+| **Stripe** | Engineering Manager - Developer Tooling | Engineering Management · Manager / Director | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8407180) |
+| **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
+| **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
+| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
+| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| UK \| Remote | Engineering Management · Manager / Director | 🇬🇧 United Kingdom +2 · Remote | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267141004) |
+| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Spain \| Remote | Engineering Management · Manager / Director | 🇪🇸 Spain +2 · Remote | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267147004) |
+| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Ireland \| Remote | Engineering Management · Manager / Director | 🇮🇪 Ireland +2 · Remote | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267148004) |
+| **Elastic** | Senior Software Engineer (TypeScript, Node) - SSC | Software Engineering · Senior | 🇵🇹 Portugal +3 | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8405579&gh_jid=8405579) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Ireland)

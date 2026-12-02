@@ -3,21 +3,23 @@
 
 # 🇫🇮 Finland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Finland. **12 active jobs** · last sync `2026-11-30T22:40:57Z`.
+Fresh, English-friendly tech & AI roles in Finland. **14 active jobs** · last sync `2026-12-02T00:17:12Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **ICEYE** | Senior Flight Dynamics Engineer | Software Engineering · Senior | 🇫🇮 Finland · Hybrid | `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/iceye/7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0) |
-| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **ICEYE** | Test Engineer – Satellite Real-Time Control Systems | QA / Test | 🇫🇮 Finland · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/iceye/6f4bda4b-388e-40e5-b2ef-0e8a98eb18e3) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Oura** | Senior Manager, Data and AI Platform | AI / ML · Manager / Director | 🇫🇮 Finland · Hybrid | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4516618009) |
-| **ICEYE** | Senior Platform Engineer, Infrastructure Platform | DevOps / Cloud · Senior | 🇫🇮 Finland · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/iceye/f38baf0b-6f74-47c0-a3dd-5ae19a7798f4) |
-| **Wolt** | Senior Mobile Engineer, iOS - New Verticals EMEA | Mobile · Senior | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8262171) |
-| **ICEYE** | Staff Electronics Engineer - Avionics | Embedded / Robotics · Staff / Principal / Lead | 🇫🇮 Finland · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/iceye/0b21baf2-aca9-49d5-8a8e-d49803845f14) |
-| **Wolt** | Senior Software Engineer, Backend - Global Marts | Backend · Senior | 🇫🇮 Finland +1 · Remote | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8262212) |
-| **ICEYE** | Senior/Staff GRC Engineer (Security) | Other Tech · Staff / Principal / Lead | 🇫🇮 Finland · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/iceye/e358575f-01c4-40ce-aac5-68f7255fce67) |
-| **ICEYE** | Senior Backend Software Engineer | Backend · Senior | 🇫🇮 Finland · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/iceye/de2950d6-f413-4e74-a1dd-4ef3c62b74ab) |
-| **Oura** | Tech Lead Manager - HealthOS Platform | Engineering Management · Manager / Director | 🇫🇮 Finland · Hybrid | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4473726009) |
+| **ICEYE** | Electronics Engineer - Avionics | Embedded / Robotics | 🇫🇮 Finland · Hybrid | `Ashby` | 🔥 7h · [Apply ↗](https://jobs.ashbyhq.com/iceye/f57cfdfe-3f46-4488-af0e-8465b65efaaf) |
+| **Wolt** | Software Engineer I, Benefits | Software Engineering · Junior / New Grad | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8420675) |
+| **ICEYE** | Senior Flight Dynamics Engineer | Software Engineering · Senior | 🇫🇮 Finland · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/iceye/7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0) |
+| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **ICEYE** | Test Engineer – Satellite Real-Time Control Systems | QA / Test | 🇫🇮 Finland · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/iceye/6f4bda4b-388e-40e5-b2ef-0e8a98eb18e3) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Oura** | Senior Manager, Data and AI Platform | AI / ML · Manager / Director | 🇫🇮 Finland · Hybrid | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4516618009) |
+| **ICEYE** | Senior Platform Engineer, Infrastructure Platform | DevOps / Cloud · Senior | 🇫🇮 Finland · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/iceye/f38baf0b-6f74-47c0-a3dd-5ae19a7798f4) |
+| **Wolt** | Senior Mobile Engineer, iOS - New Verticals EMEA | Mobile · Senior | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8262171) |
+| **ICEYE** | Staff Electronics Engineer - Avionics | Embedded / Robotics · Staff / Principal / Lead | 🇫🇮 Finland · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/iceye/0b21baf2-aca9-49d5-8a8e-d49803845f14) |
+| **Wolt** | Senior Software Engineer, Backend - Global Marts | Backend · Senior | 🇫🇮 Finland +1 · Remote | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8262212) |
+| **ICEYE** | Senior/Staff GRC Engineer (Security) | Other Tech · Staff / Principal / Lead | 🇫🇮 Finland · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/iceye/e358575f-01c4-40ce-aac5-68f7255fce67) |
+| **ICEYE** | Senior Backend Software Engineer | Backend · Senior | 🇫🇮 Finland · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/iceye/de2950d6-f413-4e74-a1dd-4ef3c62b74ab) |
+| **Oura** | Tech Lead Manager - HealthOS Platform | Engineering Management · Manager / Director | 🇫🇮 Finland · Hybrid | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4473726009) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland)
