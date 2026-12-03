@@ -3,12 +3,12 @@
 
 # 🇪🇺 Remote (Europe) Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Remote (Europe). **3 active jobs** · last sync `2026-12-02T02:53:00Z`.
+Fresh, English-friendly tech & AI roles in Remote (Europe). **3 active jobs** · last sync `2026-12-03T07:41:08Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
-| **Supabase** | Platform Engineer - Database | DevOps / Cloud | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9) |
-| **GitLab** | Senior Threat Research Engineer, Security Factory: Threat Research | AI / ML · Senior | 🇵🇱 Poland +2 · Remote | `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) |
+| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
+| **Supabase** | Platform Engineer - Database | DevOps / Cloud | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9) |
+| **GitLab** | Senior Threat Research Engineer, Security Factory: Threat Research | AI / ML · Senior | 🇵🇱 Poland +2 · Remote | `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Europe%29)

@@ -3,31 +3,38 @@
 
 # 🇵🇱 Poland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Poland. **22 active jobs** · last sync `2026-12-02T02:53:00Z`.
+Fresh, English-friendly tech & AI roles in Poland. **29 active jobs** · last sync `2026-12-03T07:41:08Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Docplanner** | Staff Engineer (100% Remote within Poland) | Software Engineering · Staff / Principal / Lead | 🇵🇱 Poland · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd) |
-| **Docplanner** | Staff Platform Security Engineer (100% Remote within Poland) | Security · Staff / Principal / Lead | 🇵🇱 Poland · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb) |
-| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **Flix** | Senior DevOps / Cloud Infrastructure Engineer | DevOps / Cloud · Senior | 🇵🇱 Poland | `Greenhouse` | 1d · [Apply ↗](https://flix.careers/job/8964923002?gh_jid=8964923002) |
-| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
-| **TomTom** | Software Engineering Intern | Software Engineering · Intern / Working Student | 🇵🇱 Poland · Hybrid | `Lever` | 4d · [Apply ↗](https://jobs.eu.lever.co/tomtom/d99c29a1-1a18-491c-857e-5c79a005c6fb) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **HelloFresh** | Senior Data Platform Engineer, Intelligent Platforms | DevOps / Cloud · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501) |
-| **HelloFresh** | Senior Machine Learning Engineer, Growth Alliance (all genders) | AI / ML · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590) |
-| **HelloFresh** | Senior Product Analyst, Growth | Data · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8402212?gh_jid=8402212) |
-| **ICEYE** | Staff Image Processing Engineer | Software Engineering · Staff / Principal / Lead | 🇵🇱 Poland · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650) |
-| **HelloFresh** | Senior Frontend Engineer | Frontend · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8402204?gh_jid=8402204) |
-| **ICEYE** | Staff Software Engineer (Tasking and Planning) | Software Engineering · Staff / Principal / Lead | 🇵🇱 Poland · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/iceye/002c9b1e-5d3d-4713-9ea3-7f380f3df3d6) |
-| **GitLab** | Senior Threat Research Engineer, Security Factory: Threat Research | AI / ML · Senior | 🇵🇱 Poland +2 · Remote | `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) |
-| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior | 🇮🇪 Ireland +5 | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
-| **Docplanner** | Senior Platform Engineer, Core Platform Team (100% Remote within Poland) | DevOps / Cloud · Senior | 🇵🇱 Poland · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/a28b584d-1337-4af1-97f1-c0721c7c94ac) |
-| **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
-| **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
-| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
-| **ElevenLabs** | Data Scientist - Product Analytics | Data | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/41b892ba-b530-44cb-9ae1-178908fc324c) |
-| **Flix** | Data Engineer | Data | 🇵🇱 Poland | `Greenhouse` | 12d · [Apply ↗](https://flix.careers/job/8951222002?gh_jid=8951222002) |
-| **Flix** | Identity Engineer (Cloud and Automation) | Other Tech | 🇵🇱 Poland +1 | `Greenhouse` | 13d · [Apply ↗](https://flix.careers/job/8949684002?gh_jid=8949684002) |
+| **Elastic** | Principal Software Engineer (Java) - Security - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇪🇸 Spain +2 | 🛂 Visa Likely · `Greenhouse` | 🔥 13h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487) |
+| **HelloFresh** | Senior Analytics Engineer, Growth Alliance | Data · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 🔥 14h · [Apply ↗](https://careers.hellofresh.com/global/en/job/8417381?gh_jid=8417381) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · `Greenhouse` | 🔥 15h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
+| **Bosch** | Cybersecurity Manager (f/m) | Security · Manager / Director | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164787179) |
+| **Bosch** | AI Cybersecurity Manager (f/m) | Security · Manager / Director | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164786929) |
+| **Flix** | ERP Integration Engineer | Other Tech | 🇩🇪 Germany +1 | `Greenhouse` | 🔥 19h · [Apply ↗](https://flix.careers/job/8968291002?gh_jid=8968291002) |
+| **Flix** | Senior Data Scientist – Marketing Measurement & Causal Inference (m/f/d) | AI / ML · Senior | 🇵🇱 Poland +1 | `Greenhouse` | 🔥 19h · [Apply ↗](https://flix.careers/job/8968265002?gh_jid=8968265002) |
+| **Graphcore** | Cloud Software Engineering Intern | Software Engineering · Intern / Working Student | 🇵🇱 Poland | `Greenhouse` | 🔥 22h · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |
+| **Docplanner** | Staff Engineer (100% Remote within Poland) | Software Engineering · Staff / Principal / Lead | 🇵🇱 Poland · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd) |
+| **Docplanner** | Staff Platform Security Engineer (100% Remote within Poland) | Security · Staff / Principal / Lead | 🇵🇱 Poland · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb) |
+| **ICEYE** | System Engineer | DevOps / Cloud | 🇫🇮 Finland +1 · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6) |
+| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Flix** | Senior DevOps / Cloud Infrastructure Engineer | DevOps / Cloud · Senior | 🇵🇱 Poland | `Greenhouse` | 2d · [Apply ↗](https://flix.careers/job/8964923002?gh_jid=8964923002) |
+| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **HelloFresh** | Senior Data Platform Engineer, Intelligent Platforms | DevOps / Cloud · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501) |
+| **HelloFresh** | Senior Machine Learning Engineer, Growth Alliance (all genders) | AI / ML · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590) |
+| **HelloFresh** | Senior Product Analyst, Growth | Data · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8402212?gh_jid=8402212) |
+| **ICEYE** | Staff Image Processing Engineer | Software Engineering · Staff / Principal / Lead | 🇵🇱 Poland · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650) |
+| **HelloFresh** | Senior Frontend Product Engineer (all genders) | Frontend · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8402204?gh_jid=8402204) |
+| **ICEYE** | Staff Software Engineer (Tasking and Planning) | Software Engineering · Staff / Principal / Lead | 🇵🇱 Poland · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/iceye/002c9b1e-5d3d-4713-9ea3-7f380f3df3d6) |
+| **GitLab** | Senior Threat Research Engineer, Security Factory: Threat Research | AI / ML · Senior | 🇵🇱 Poland +2 · Remote | `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) |
+| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior | 🇮🇪 Ireland +5 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
+| **Docplanner** | Senior Platform Engineer, Core Platform Team (100% Remote within Poland) | DevOps / Cloud · Senior | 🇵🇱 Poland · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/a28b584d-1337-4af1-97f1-c0721c7c94ac) |
+| **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
+| **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
+| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
+| **ElevenLabs** | Data Scientist - Product Analytics | Data | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/41b892ba-b530-44cb-9ae1-178908fc324c) |
+| **Flix** | Data Engineer | Data | 🇵🇱 Poland | `Greenhouse` | 13d · [Apply ↗](https://flix.careers/job/8951222002?gh_jid=8951222002) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland)

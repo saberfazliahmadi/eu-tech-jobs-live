@@ -5,10 +5,10 @@
 
 **Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs and built to filter out ghost jobs.**
 
-[![Active Fresh Jobs](https://img.shields.io/badge/Active%20Fresh%20Jobs-285-2ea44f?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/)
-[![New in 24h](https://img.shields.io/badge/New%20in%2024h-25-ff6b35?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?fresh=24h)
+[![Active Fresh Jobs](https://img.shields.io/badge/Active%20Fresh%20Jobs-306-2ea44f?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/)
+[![New in 24h](https://img.shields.io/badge/New%20in%2024h-47-ff6b35?style=for-the-badge)](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?fresh=24h)
 [![Live ATS Boards](https://img.shields.io/badge/Live%20ATS%20Boards-100-1f6feb?style=for-the-badge)](companies/)
-[![Last Sync](https://img.shields.io/badge/Last%20Sync-2026--12--02%2002%3A53%20UTC-6e7681?style=for-the-badge)](data/sync_health.json)
+[![Last Sync](https://img.shields.io/badge/Last%20Sync-2026--12--03%2007%3A41%20UTC-6e7681?style=for-the-badge)](data/sync_health.json)
 
 ### [🚀 Open Interactive Dashboard](https://saberfazliahmadi.github.io/eu-tech-jobs-live/) · [➕ Add a Company](https://github.com/saberfazliahmadi/eu-tech-jobs-live/issues/new?template=add-company.yml) · [🤝 Referral Hub](https://github.com/saberfazliahmadi/eu-tech-jobs-live/discussions)
 
@@ -22,32 +22,32 @@
 
 | Country | Active Jobs | New 24h | Markdown List | Dashboard |
 |:--|--:|--:|:--|:--|
-| 🇬🇧 United Kingdom | 88 | 10 | [jobs/united-kingdom.md](jobs/united-kingdom.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom) |
-| 🇩🇪 Germany | 57 | 6 | [jobs/germany.md](jobs/germany.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany) |
-| 🇪🇸 Spain | 53 | 3 | [jobs/spain.md](jobs/spain.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain) |
-| 🇫🇷 France | 35 | 3 | [jobs/france.md](jobs/france.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France) |
-| 🇵🇹 Portugal | 26 | 0 | [jobs/portugal.md](jobs/portugal.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Portugal) |
-| 🇵🇱 Poland | 22 | 0 | [jobs/poland.md](jobs/poland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland) |
-| 🇳🇱 Netherlands | 15 | 1 | [jobs/netherlands.md](jobs/netherlands.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands) |
-| 🇫🇮 Finland | 14 | 2 | [jobs/finland.md](jobs/finland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland) |
-| 🇮🇪 Ireland | 14 | 0 | [jobs/ireland.md](jobs/ireland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Ireland) |
-| 🇸🇪 Sweden | 14 | 2 | [jobs/sweden.md](jobs/sweden.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Sweden) |
-| 🇮🇹 Italy | 13 | 3 | [jobs/italy.md](jobs/italy.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy) |
-| 🇭🇺 Hungary | 11 | 1 | [jobs/hungary.md](jobs/hungary.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Hungary) |
-| 🇨🇭 Switzerland | 11 | 0 | [jobs/switzerland.md](jobs/switzerland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland) |
-| 🇬🇷 Greece | 10 | 1 | [jobs/greece.md](jobs/greece.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Greece) |
+| 🇬🇧 United Kingdom | 106 | 22 | [jobs/united-kingdom.md](jobs/united-kingdom.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom) |
+| 🇩🇪 Germany | 77 | 23 | [jobs/germany.md](jobs/germany.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany) |
+| 🇪🇸 Spain | 68 | 20 | [jobs/spain.md](jobs/spain.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain) |
+| 🇫🇷 France | 41 | 7 | [jobs/france.md](jobs/france.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France) |
+| 🇵🇱 Poland | 29 | 8 | [jobs/poland.md](jobs/poland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland) |
+| 🇸🇪 Sweden | 29 | 15 | [jobs/sweden.md](jobs/sweden.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Sweden) |
+| 🇮🇪 Ireland | 27 | 13 | [jobs/ireland.md](jobs/ireland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Ireland) |
+| 🇵🇹 Portugal | 22 | 2 | [jobs/portugal.md](jobs/portugal.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Portugal) |
+| 🇳🇱 Netherlands | 16 | 1 | [jobs/netherlands.md](jobs/netherlands.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands) |
+| 🇫🇮 Finland | 14 | 0 | [jobs/finland.md](jobs/finland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland) |
+| 🇮🇹 Italy | 14 | 1 | [jobs/italy.md](jobs/italy.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy) |
+| 🇨🇭 Switzerland | 14 | 3 | [jobs/switzerland.md](jobs/switzerland.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland) |
+| 🇬🇷 Greece | 12 | 1 | [jobs/greece.md](jobs/greece.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Greece) |
+| 🇷🇴 Romania | 11 | 2 | [jobs/romania.md](jobs/romania.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Romania) |
+| 🌍 Remote (Global) | 10 | 3 | [jobs/remote-global.md](jobs/remote-global.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Global%29) |
 | 🇧🇬 Bulgaria | 9 | 0 | [jobs/bulgaria.md](jobs/bulgaria.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Bulgaria) |
-| 🇷🇴 Romania | 9 | 0 | [jobs/romania.md](jobs/romania.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Romania) |
-| 🇧🇪 Belgium | 8 | 1 | [jobs/belgium.md](jobs/belgium.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Belgium) |
-| 🇩🇰 Denmark | 8 | 3 | [jobs/denmark.md](jobs/denmark.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark) |
-| 🇪🇪 Estonia | 8 | 0 | [jobs/estonia.md](jobs/estonia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Estonia) |
-| 🌍 Remote (Global) | 8 | 1 | [jobs/remote-global.md](jobs/remote-global.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Global%29) |
+| 🇧🇪 Belgium | 8 | 0 | [jobs/belgium.md](jobs/belgium.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Belgium) |
+| 🇩🇰 Denmark | 8 | 0 | [jobs/denmark.md](jobs/denmark.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark) |
+| 🇭🇺 Hungary | 8 | 0 | [jobs/hungary.md](jobs/hungary.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Hungary) |
+| 🇪🇪 Estonia | 6 | 0 | [jobs/estonia.md](jobs/estonia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Estonia) |
 | 🇱🇹 Lithuania | 6 | 0 | [jobs/lithuania.md](jobs/lithuania.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Lithuania) |
-| 🇳🇴 Norway | 6 | 0 | [jobs/norway.md](jobs/norway.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Norway) |
-| 🇦🇹 Austria | 4 | 1 | [jobs/austria.md](jobs/austria.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Austria) |
-| 🇨🇿 Czechia | 3 | 0 | [jobs/czechia.md](jobs/czechia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Czechia) |
+| 🇳🇴 Norway | 6 | 1 | [jobs/norway.md](jobs/norway.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Norway) |
+| 🇦🇹 Austria | 4 | 0 | [jobs/austria.md](jobs/austria.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Austria) |
 | 🇪🇺 Remote (Europe) | 3 | 0 | [jobs/remote-europe.md](jobs/remote-europe.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Europe%29) |
 | 🇭🇷 Croatia | 2 | 0 | [jobs/croatia.md](jobs/croatia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Croatia) |
+| 🇨🇿 Czechia | 2 | 0 | [jobs/czechia.md](jobs/czechia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Czechia) |
 | 🇱🇻 Latvia | 2 | 0 | [jobs/latvia.md](jobs/latvia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Latvia) |
 | 🇸🇮 Slovenia | 2 | 0 | [jobs/slovenia.md](jobs/slovenia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Slovenia) |
 | 🇸🇰 Slovakia | 1 | 0 | [jobs/slovakia.md](jobs/slovakia.md) | [Open filtered ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Slovakia) |
@@ -58,48 +58,48 @@
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Supabase** | Software Engineer - Pipelines | Software Engineering | 🌍 Remote (Global) · Remote | `Ashby` | 🔥 5h · [Apply ↗](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
-| **Faculty** | Senior Data Engineer | Data · Senior | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 5h · [Apply ↗](https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749) |
-| **Spotify** | Security Engineering Manager - Enterprise Security | Security · Manager / Director | 🇸🇪 Sweden +1 · Remote | 🛂 Visa Likely · `Lever` | 🔥 6h · [Apply ↗](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040) |
-| **Trustpilot** | Data Analyst - Trust | Data | 🇬🇧 United Kingdom +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
-| **ICEYE** | Electronics Engineer - Avionics | Embedded / Robotics | 🇫🇮 Finland · Hybrid | `Ashby` | 🔥 9h · [Apply ↗](https://jobs.ashbyhq.com/iceye/f57cfdfe-3f46-4488-af0e-8465b65efaaf) |
-| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
-| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior | 🇩🇰 Denmark +1 | `Greenhouse` | 🔥 9h · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
-| **1KOMMA5°** | Staff Engineer - Agentic Workflow Engine (m/f/d) | Software Engineering · Staff / Principal / Lead | 🇩🇪 Germany · Remote | `Personio` | 🔥 10h · [Apply ↗](https://1komma5grad.jobs.personio.de/job/2916697) |
-| **Qonto** | Senior Full-Stack Engineer (Go, React) | Full-Stack · Senior | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 10h · [Apply ↗](https://jobs.ashbyhq.com/qonto/455320d9-9f51-412b-a761-f71f27321401) |
-| **Bosch** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) |
-| **Celonis** | Technical Program Manager - Data | Other Tech | 🇩🇪 Germany | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003) |
-| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 🔥 11h · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164585678) |
-| **Wolt** | Software Engineer I, Benefits | Software Engineering · Junior / New Grad | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8420675) |
-| **Bosch** | Senior AI Software Engineer (w/m/div.) | AI / ML · Senior | 🇦🇹 Austria · On-site | `SmartRecruiters` | 🔥 11h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164577929) |
-| **Faculty** | Data Engineer | Data | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a) |
-| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering | 🇫🇷 France +2 · Remote | `Ashby` | 🔥 11h · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
-| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead | 🇮🇹 Italy · Hybrid | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
-| **SIXT** | Senior Automation & AI Engineer SEO (m/f/d) | AI / ML · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164540739) |
-| **Legora** | Solutions Engineer Associate | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6) |
-| **GitLab** | Backend Engineer (Go), Primitives: Workflow Engine | Backend | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 🔥 17h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8962191002) |
-| **Qonto** | Senior Product Engineer - iOS/Swift | Mobile · Senior | 🇪🇸 Spain +2 · Remote | `Ashby` | 🔥 17h · [Apply ↗](https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035) |
-| **Bosch** | Software Developer | Software Engineering · Mid-Level | 🇭🇺 Hungary · On-site | `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164501653) |
-| **Delivery Hero** | Security Engineer II - (Product Security) | Security · Mid-Level | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164496314) |
-| **Tide** | Principal Application Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 19h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220697003) |
-| **Tide** | Principal Product Security Engineer | Security · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 19h · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220696003) |
-| **Delivery Hero** | Senior Product Analyst - Quick Commerce (Fixed-term) | Data · Senior | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164336915) |
-| **ICEYE** | Senior Flight Dynamics Engineer | Software Engineering · Senior | 🇫🇮 Finland · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/iceye/7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0) |
-| **TomTom** | Senior Data Scientist | Data · Senior | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 50,500 - 60,000 per year · `Lever` | 1d · [Apply ↗](https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9) |
-| **Raisin** | Senior Software Engineer - Customer Payments (m/f/d) | Software Engineering · Senior | 🇩🇪 Germany | `Greenhouse` | 1d · [Apply ↗](https://job-boards.eu.greenhouse.io/raisin/jobs/5028493101) |
-| **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | 🛂 Visa Likely · `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211) |
-| **Wise** | Lead Analytics Engineer - Product | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164318689) |
-| **Graphcore** | Principal Silicon Verification Engineer | Embedded / Robotics · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965091002) |
-| **Graphcore** | Staff Silicon Verification Engineer | Embedded / Robotics · Staff / Principal / Lead | 🇬🇧 United Kingdom | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965088002) |
-| **Graphcore** | Senior Silicon Verification Engineer | Embedded / Robotics · Senior | 🇬🇧 United Kingdom | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965086002) |
-| **Graphcore** | Silicon Verification Engineer | Embedded / Robotics | 🇬🇧 United Kingdom | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8965084002) |
-| **Wise** | Staff Platform ML Engineer - Financial Crime | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164309044) |
-| **Bosch** | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) |
-| **SIXT** | Senior Software Development Engineer - Pricing | Software Engineering · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164293858) |
-| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | AI / ML · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
-| **Wise** | Lead Analyst - IC3 - Data Platform | Data · Staff / Principal / Lead | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164285125) |
+| **SIXT** | (Senior) AI Engineer Pricing & Yield Manager (m/f/d) | AI / ML · Manager / Director | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 1h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164956989) |
+| **Supabase** | Engineering Manager - Data API | Engineering Management · Manager / Director | 🌍 Remote (Global) · Remote | `Ashby` | 🔥 6h · [Apply ↗](https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc) |
+| **Supabase** | Engineering Manager - Warehouse | Engineering Management · Manager / Director | 🌍 Remote (Global) · Remote | `Ashby` | 🔥 6h · [Apply ↗](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Australia \| Remote | AI / ML · Senior | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Senior | 🇮🇪 Ireland +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Senior | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Spain \| Remote | AI / ML · Senior | 🇪🇸 Spain +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| United Kingdom \| Remote | AI / ML · Senior | 🇬🇧 United Kingdom +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| United Kingdom \| Remote | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Spain \| Remote | AI / ML · Staff / Principal / Lead | 🇪🇸 Spain +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Staff / Principal / Lead | 🇮🇪 Ireland +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Staff / Principal / Lead | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Sweden \| Remote | AI / ML · Staff / Principal / Lead | 🇸🇪 Sweden +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004) |
+| **Nexthink** | Data Analytics Lead (Product Intelligence) | Data · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 🔥 11h · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000164888749) |
+| **GitLab** | Solutions Architect | Other Tech · Staff / Principal / Lead | 🌍 Remote (Global) · Remote | `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8943104002) |
+| **Proton** | Engineering Manager | Engineering Management · Manager / Director | 🇪🇸 Spain +2 | `Greenhouse` | 🔥 13h · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5056937101) |
+| **Elastic** | Principal Software Engineer (Java) - Security - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇪🇸 Spain +2 | 🛂 Visa Likely · `Greenhouse` | 🔥 13h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487) |
+| **Pennylane** | Software Engineering Internship (CI, AI Security & Engineering Factory) | Software Engineering · Intern / Working Student | 🇫🇷 France · Hybrid | `Ashby` | 🔥 13h · [Apply ↗](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) |
+| **UiPath** | Senior Director of Engineering, SRE | DevOps / Cloud · Manager / Director | 🇷🇴 Romania · On-site | `Ashby` | 🔥 13h · [Apply ↗](https://jobs.ashbyhq.com/uipath/29d24bec-b56d-4768-9d04-623cd1523551) |
+| **HelloFresh** | Senior Analytics Engineer, Growth Alliance | Data · Senior | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 🔥 14h · [Apply ↗](https://careers.hellofresh.com/global/en/job/8417381?gh_jid=8417381) |
+| **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce | Mobile · Junior / New Grad | 🇪🇸 Spain · On-site | 🛂 Visa Likely · `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164846989) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · `Greenhouse` | 🔥 15h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
+| **TomTom** | Software & Data Engineer Internship | Data · Intern / Working Student | 🇳🇱 Netherlands · Hybrid | `Lever` | 🔥 15h · [Apply ↗](https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4) |
+| **SIXT** | Senior Full Stack Engineer — Fleet Management (m/f/d) | Full-Stack · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 15h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164827399) |
+| **H Company** | Developer Experience Engineer - Paris | DevOps / Cloud | 🇫🇷 France +1 · Hybrid | `Ashby` | 🔥 17h · [Apply ↗](https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2) |
+| **H Company** | Developer Experience Engineer - London | DevOps / Cloud | 🇬🇧 United Kingdom +1 · Hybrid | `Ashby` | 🔥 17h · [Apply ↗](https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357) |
+| **H Company** | Security Engineer - London | Security | 🇬🇧 United Kingdom +1 · Hybrid | `Ashby` | 🔥 17h · [Apply ↗](https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e) |
+| **H Company** | Security Engineer - Paris | Security | 🇫🇷 France +1 · Hybrid | `Ashby` | 🔥 17h · [Apply ↗](https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a) |
+| **SIXT** | Senior Go Developer (m/f/d) | Backend · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 17h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164800833) |
+| **Deliveroo** | Software Engineer - AI Tooling Core + Applications | Software Engineering | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 18h · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8437737) |
+| **Bosch** | Cybersecurity Manager (f/m) | Security · Manager / Director | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164787179) |
+| **Bosch** | AI Cybersecurity Manager (f/m) | Security · Manager / Director | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164786929) |
+| **Helsing** | Computational Aerodynamics Engineer | Software Engineering | 🇩🇪 Germany | `Greenhouse` | 🔥 19h · [Apply ↗](https://helsing.ai/jobs/5012702101?gh_jid=5012702101) |
+| **Flix** | ERP Integration Engineer | Other Tech | 🇩🇪 Germany +1 | `Greenhouse` | 🔥 19h · [Apply ↗](https://flix.careers/job/8968291002?gh_jid=8968291002) |
+| **Flix** | Senior Data Scientist – Marketing Measurement & Causal Inference (m/f/d) | AI / ML · Senior | 🇵🇱 Poland +1 | `Greenhouse` | 🔥 19h · [Apply ↗](https://flix.careers/job/8968265002?gh_jid=8968265002) |
+| **Graphcore** | Machine Learning Engineering Manager | AI / ML · Manager / Director | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 20h · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8968201002) |
+| **GitLab** | Professional Services Technical Architect, EMEA | Other Tech · Staff / Principal / Lead | 🇫🇷 France +1 · Remote | `Greenhouse` | 🔥 20h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8961873002) |
+| **SumUp** | Analytics Engineer - Global Fraud Prevention | Data | 🇩🇪 Germany · Remote | `Greenhouse` | 🔥 20h · [Apply ↗](https://sumup.com/careers/positions/8938524002?gh_jid=8938524002) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Sweden \| Remote | DevOps / Cloud · Senior | 🇸🇪 Sweden +3 · Remote | `Greenhouse` | 🔥 21h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Gemany \| Remote | DevOps / Cloud · Senior | 🇩🇪 Germany +3 · Remote | `Greenhouse` | 🔥 21h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004) |
 
-➡️ **245 more fresh jobs** in the [Interactive Dashboard](https://saberfazliahmadi.github.io/eu-tech-jobs-live/) — search, filter, save and export.
+➡️ **266 more fresh jobs** in the [Interactive Dashboard](https://saberfazliahmadi.github.io/eu-tech-jobs-live/) — search, filter, save and export.
 
 ## 🛡️ Why Anti-Ghost-Job Filtering?
 
@@ -142,7 +142,7 @@ pytest -v
 
 <div align="center">
 
-<sub>Last sync 2026-12-02 02:53 UTC · 12422 postings scanned · 12137 older, non-European, non-English, or off-target postings filtered</sub>
+<sub>Last sync 2026-12-03 07:41 UTC · 11897 postings scanned · 11591 older, non-European, non-English, or off-target postings filtered</sub>
 
 <sub>Built & maintained by [Saber Fazliahmadi](https://github.com/saberfazliahmadi) · [LinkedIn](https://www.linkedin.com/in/saberfazliahmadi/) · [Privacy & Legal](https://saberfazliahmadi.github.io/eu-tech-jobs-live/privacy.html) · [MIT License](LICENSE)</sub>
 

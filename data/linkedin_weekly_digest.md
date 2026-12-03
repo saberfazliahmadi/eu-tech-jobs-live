@@ -1,23 +1,23 @@
-# LinkedIn Weekly Digest — 02 Dec 2026
+# LinkedIn Weekly Digest — 03 Dec 2026
 
-Auto-drafted from `data/weekly_stats.json` (window 2026-11-25T02:53:00Z → 2026-12-02T02:53:00Z). Review before posting.
+Auto-drafted from `data/weekly_stats.json` (window 2026-11-26T07:41:08Z → 2026-12-03T07:41:08Z). Review before posting.
 
 ## Post 1 — Weekly Market Pulse
 
-🇪🇺 EU Tech & AI job market — week of 02 Dec 2026
+🇪🇺 EU Tech & AI job market — week of 03 Dec 2026
 
-This week we scanned 12,422 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
+This week we scanned 11,897 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
 
-12,137 of them (97.7%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
+11,591 of them (97.4%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
 
-What's left: 285 fresh, English-friendly tech roles across 65 companies — 137 of them new in the last 7 days.
+What's left: 306 fresh, English-friendly tech roles across 63 companies — 162 of them new in the last 7 days.
 
 Top 5 hiring companies right now:
-1. Bosch — 31 open roles
+1. Bosch — 27 open roles
 2. Wise — 21 open roles
-3. Faculty — 14 open roles
-4. ICEYE — 14 open roles
-5. Ubisoft — 12 open roles
+3. Grafana Labs — 18 open roles
+4. Faculty — 14 open roles
+5. ICEYE — 14 open roles
 
 Every role links directly to the employer's own application page, and stale, evergreen or reposted listings are filtered out.
 
@@ -27,11 +27,11 @@ Every role links directly to the employer's own application page, and stale, eve
 
 ## Post 2 — AI/ML & Visa Sponsorship Spotlight
 
-🤖 AI/ML hiring in Europe this week: 36 open AI/ML roles (67 including data roles).
+🤖 AI/ML hiring in Europe this week: 48 open AI/ML roles (82 including data roles).
 
-🛂 64 roles carry our "Visa Likely" flag. Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting.
+🛂 68 roles carry our "Visa Likely" flag. Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting.
 
-Where the jobs are: United Kingdom (72), Germany (45), France (27).
+Where the jobs are: United Kingdom (75), Germany (55), France (30).
 
 💰 3 postings disclose salary. A few highlights:
 • Senior Data Scientist @ TomTom (Spain): EUR 50,500 - 60,000 per year
@@ -45,14 +45,14 @@ Where the jobs are: United Kingdom (72), Germany (45), France (27).
 
 ## Post 3 — Intern / Working Student & Junior Spotlight
 
-🎓 Students and new grads: 20 fresh internship, working-student and junior tech roles are open in Europe right now (18 intern / working student, 2 junior).
+🎓 Students and new grads: 19 fresh internship, working-student and junior tech roles are open in Europe right now (17 intern / working student, 2 junior).
 
 Freshest picks:
+• Software Engineering Internship (CI, AI Security & Engineering Factory) @ Pennylane (France)
+• Android Engineer I, Local Shops - Quick Commerce @ Delivery Hero (Spain)
+• Software & Data Engineer Internship @ TomTom (Netherlands)
+• Cloud Software Engineering Intern @ Graphcore (Poland)
 • Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools @ Bosch (Germany)
-• Software Engineer I, Benefits @ Wolt (Finland)
-• Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems @ Bosch (Germany)
-• Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) @ Bosch (Portugal)
-• Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) @ Bosch (Portugal)
 
 All roles are English-friendly and posted within the last 14 days.
 
