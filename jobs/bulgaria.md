@@ -3,18 +3,17 @@
 
 # 🇧🇬 Bulgaria Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Bulgaria. **9 active jobs** · last sync `2026-12-03T07:41:08Z`.
+Fresh, English-friendly tech & AI roles in Bulgaria. **8 active jobs** · last sync `2026-12-03T20:51:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Tide** | IT Platforms Engineer | Other Tech | 🇧🇬 Bulgaria +1 | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220799003) |
-| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **SumUp** | Senior Software Engineer – Observability | DevOps / Cloud · Senior | 🇩🇪 Germany +2 | `Greenhouse` | 6d · [Apply ↗](https://sumup.com/careers/positions/8842348002?gh_jid=8842348002) |
+| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior | 🇩🇪 Germany +3 | `Greenhouse` | 2d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
+| **Tide** | IT Platforms Engineer | Other Tech | 🇧🇬 Bulgaria +1 | `Greenhouse` | 3d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220799003) |
+| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **SumUp** | Senior Software Engineer – Observability | DevOps / Cloud · Senior | 🇩🇪 Germany +2 | `Greenhouse` | 7d · [Apply ↗](https://sumup.com/careers/positions/8842348002?gh_jid=8842348002) |
 | **Tide** | Staff IT Platform Architect | DevOps / Cloud · Staff / Principal / Lead | 🇱🇹 Lithuania +1 | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8215099003) |
 | **Tide** | Staff Workplace Engineer | Other Tech · Staff / Principal / Lead | 🇱🇹 Lithuania +1 | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8215098003) |
-| **Tide** | Staff Engineer - Ledger | Software Engineering · Staff / Principal / Lead | 🇱🇹 Lithuania +1 | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8210388003) |
-| **ElevenLabs** | Data Scientist - Product Analytics | Data | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/41b892ba-b530-44cb-9ae1-178908fc324c) |
-| **Tide** | Senior Security Operations Responder | Security · Senior | 🇱🇹 Lithuania +1 | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8209101003) |
+| **Tide** | Staff Engineer - Ledger | Software Engineering · Staff / Principal / Lead | 🇱🇹 Lithuania +1 | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8210388003) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Bulgaria)

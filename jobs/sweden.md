@@ -3,38 +3,38 @@
 
 # 🇸🇪 Sweden Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Sweden. **29 active jobs** · last sync `2026-12-03T07:41:08Z`.
+Fresh, English-friendly tech & AI roles in Sweden. **29 active jobs** · last sync `2026-12-03T20:51:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Australia \| Remote | AI / ML · Senior | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004) |
-| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Senior | 🇮🇪 Ireland +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004) |
-| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Senior | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004) |
-| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Spain \| Remote | AI / ML · Senior | 🇪🇸 Spain +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004) |
-| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| United Kingdom \| Remote | AI / ML · Senior | 🇬🇧 United Kingdom +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004) |
-| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| United Kingdom \| Remote | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004) |
-| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Spain \| Remote | AI / ML · Staff / Principal / Lead | 🇪🇸 Spain +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004) |
-| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Staff / Principal / Lead | 🇮🇪 Ireland +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004) |
-| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Staff / Principal / Lead | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004) |
-| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Sweden \| Remote | AI / ML · Staff / Principal / Lead | 🇸🇪 Sweden +4 · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004) |
-| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Sweden \| Remote | DevOps / Cloud · Senior | 🇸🇪 Sweden +3 · Remote | `Greenhouse` | 🔥 21h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004) |
-| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Gemany \| Remote | DevOps / Cloud · Senior | 🇩🇪 Germany +3 · Remote | `Greenhouse` | 🔥 21h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004) |
-| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Spain \| Remote | DevOps / Cloud · Senior | 🇪🇸 Spain +3 · Remote | `Greenhouse` | 🔥 21h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277262004) |
-| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Ireland \| Remote | DevOps / Cloud · Senior | 🇮🇪 Ireland +4 · Remote | `Greenhouse` | 🔥 21h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004) |
-| **Grafana Labs** | Senior Software Engineer - Databases SRE \| UK \| Remote | DevOps / Cloud · Senior | 🇬🇧 United Kingdom +3 · Remote | `Greenhouse` | 🔥 21h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6230937004) |
-| **Spotify** | Security Engineering Manager - Enterprise Security | Security · Manager / Director | 🇸🇪 Sweden +1 · Remote | 🛂 Visa Likely · `Lever` | 1d · [Apply ↗](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040) |
-| **Spotify** | Security Engineer - Incident Management | Security | 🇬🇧 United Kingdom +1 · Remote | 🛂 Visa Likely · `Lever` | 1d · [Apply ↗](https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0) |
-| **Legora** | Solutions Engineer Associate | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6) |
-| **Truecaller** | Senior Data Scientist | Data · Senior | 🇸🇪 Sweden | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8417004) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Lovable** | GRC Engineer | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/lovable/d443709f-b666-4031-bbc2-12c08f6ff3d7) |
-| **Lovable** | Security Engineer, Corporate | Security | 🇸🇪 Sweden · On-site | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/lovable/e826f9a8-e380-4c6b-a869-4b92e42d3f5a) |
-| **Ubisoft** | Graphics Programmer \[Snowdrop\] | Software Engineering · Senior | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163692459) |
-| **Ubisoft** | Senior Engine Programmer \[Snowdrop\] | Software Engineering · Senior | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163678909) |
-| **Legora** | Senior Software Engineer - Product Engineering | Software Engineering · Senior | 🇸🇪 Sweden · On-site | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/legora/cbc278ab-57d5-4009-a928-ca92f896517f) |
-| **Spotify** | Senior C++ Engineer - Developer Tools | Backend · Senior | 🇸🇪 Sweden +1 · Hybrid | 🛂 Visa Likely · `Lever` | 8d · [Apply ↗](https://jobs.lever.co/spotify/99bb307d-40e7-4559-ab85-a7fbe6c9093f) |
-| **Lovable** | Senior Security Engineer, Cloud | Security · Senior | 🇸🇪 Sweden · On-site | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/lovable/6cda61dd-7c40-453e-9f75-7fd199c06f02) |
-| **Legora** | Staff Design Engineer | Frontend · Staff / Principal / Lead | 🇸🇪 Sweden · On-site | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/legora/bb0aaeaa-d380-4e88-be7a-12f738af574d) |
-| **Bosch** | Master Thesis - AgentOPS frameworks and infrastructure | DevOps / Cloud · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162509907) |
+| **GitLab** | Senior Solutions Architect - SWE | Other Tech · Staff / Principal / Lead | 🇸🇪 Sweden · Remote | `Greenhouse` | 🔥 1h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8970747002) |
+| **Spotify** | Staff Machine Learning Engineer - Content Intelligence | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom +1 · Hybrid | 🛂 Visa Likely · `Lever` | 🔥 5h · [Apply ↗](https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Australia \| Remote | AI / ML · Senior | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 🔥 22h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Senior | 🇮🇪 Ireland +4 · Remote | `Greenhouse` | 🔥 22h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Senior | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 🔥 22h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Spain \| Remote | AI / ML · Senior | 🇪🇸 Spain +4 · Remote | `Greenhouse` | 🔥 22h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004) |
+| **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| United Kingdom \| Remote | AI / ML · Senior | 🇬🇧 United Kingdom +4 · Remote | `Greenhouse` | 🔥 22h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| United Kingdom \| Remote | AI / ML · Staff / Principal / Lead | 🇬🇧 United Kingdom +4 · Remote | `Greenhouse` | 🔥 22h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Spain \| Remote | AI / ML · Staff / Principal / Lead | 🇪🇸 Spain +4 · Remote | `Greenhouse` | 🔥 22h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Staff / Principal / Lead | 🇮🇪 Ireland +4 · Remote | `Greenhouse` | 🔥 23h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Staff / Principal / Lead | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 🔥 23h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004) |
+| **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Sweden \| Remote | AI / ML · Staff / Principal / Lead | 🇸🇪 Sweden +4 · Remote | `Greenhouse` | 🔥 23h · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Sweden \| Remote | DevOps / Cloud · Senior | 🇸🇪 Sweden +3 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Gemany \| Remote | DevOps / Cloud · Senior | 🇩🇪 Germany +3 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Spain \| Remote | DevOps / Cloud · Senior | 🇪🇸 Spain +3 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277262004) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Ireland \| Remote | DevOps / Cloud · Senior | 🇮🇪 Ireland +4 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| UK \| Remote | DevOps / Cloud · Senior | 🇬🇧 United Kingdom +3 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6230937004) |
+| **Spotify** | Security Engineering Manager - Enterprise Security | Security · Manager / Director | 🇸🇪 Sweden +1 · Remote | 🛂 Visa Likely · `Lever` | 2d · [Apply ↗](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040) |
+| **Spotify** | Security Engineer - Incident Management | Security | 🇬🇧 United Kingdom +1 · Remote | 🛂 Visa Likely · `Lever` | 2d · [Apply ↗](https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0) |
+| **Legora** | Solutions Engineer Associate | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6) |
+| **Truecaller** | Senior Data Scientist | Data · Senior | 🇸🇪 Sweden | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8417004) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Lovable** | GRC Engineer | Other Tech | 🇸🇪 Sweden · On-site | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/lovable/d443709f-b666-4031-bbc2-12c08f6ff3d7) |
+| **Lovable** | Security Engineer, Corporate | Security | 🇸🇪 Sweden · On-site | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/lovable/e826f9a8-e380-4c6b-a869-4b92e42d3f5a) |
+| **Ubisoft** | Senior Engine Programmer \[Snowdrop\] | Software Engineering · Senior | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163678909) |
+| **Legora** | Senior Software Engineer - Product Engineering | Software Engineering · Senior | 🇸🇪 Sweden · On-site | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/legora/cbc278ab-57d5-4009-a928-ca92f896517f) |
+| **Spotify** | Senior C++ Engineer - Developer Tools | Backend · Senior | 🇸🇪 Sweden +1 · Hybrid | 🛂 Visa Likely · `Lever` | 9d · [Apply ↗](https://jobs.lever.co/spotify/99bb307d-40e7-4559-ab85-a7fbe6c9093f) |
+| **Lovable** | Senior Security Engineer, Cloud | Security · Senior | 🇸🇪 Sweden · On-site | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/lovable/6cda61dd-7c40-453e-9f75-7fd199c06f02) |
+| **Legora** | Staff Design Engineer | Frontend · Staff / Principal / Lead | 🇸🇪 Sweden · On-site | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/legora/bb0aaeaa-d380-4e88-be7a-12f738af574d) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Sweden)

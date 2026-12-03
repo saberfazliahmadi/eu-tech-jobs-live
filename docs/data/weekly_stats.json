@@ -1,120 +1,120 @@
 {
-  "generated_at": "2026-12-03T07:41:08Z",
+  "generated_at": "2026-12-03T20:51:28Z",
   "window": {
-    "start_utc": "2026-11-26T07:41:08Z",
-    "end_utc": "2026-12-03T07:41:08Z",
+    "start_utc": "2026-11-26T20:51:28Z",
+    "end_utc": "2026-12-03T20:51:28Z",
     "days": 7
   },
   "max_age_days": 14,
   "headline": {
-    "active_fresh_jobs": 306,
-    "new_in_last_7d": 162,
-    "new_in_last_24h": 47,
-    "active_companies": 63,
-    "raw_jobs_scanned": 11897,
-    "ghost_and_noise_filtered": 11591,
-    "visa_likely_jobs": 68,
+    "active_fresh_jobs": 304,
+    "new_in_last_7d": 166,
+    "new_in_last_24h": 33,
+    "active_companies": 61,
+    "raw_jobs_scanned": 11935,
+    "ghost_and_noise_filtered": 11631,
+    "visa_likely_jobs": 70,
     "remote_jobs": 64,
-    "intern_working_student_jobs": 17,
+    "intern_working_student_jobs": 16,
     "junior_jobs": 2,
-    "salary_disclosed_jobs": 3,
+    "salary_disclosed_jobs": 2,
     "ai_ml_jobs": 48,
-    "ai_data_jobs": 82
+    "ai_data_jobs": 84
   },
   "top_countries": [
     {
       "country": "United Kingdom",
-      "active_jobs": 75,
-      "new_last_7d": 45,
-      "share_pct": 24.5,
+      "active_jobs": 72,
+      "new_last_7d": 48,
+      "share_pct": 23.7,
       "visa_likely_jobs": 28,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom"
     },
     {
       "country": "Germany",
-      "active_jobs": 55,
-      "new_last_7d": 30,
-      "share_pct": 18.0,
-      "visa_likely_jobs": 8,
+      "active_jobs": 50,
+      "new_last_7d": 28,
+      "share_pct": 16.4,
+      "visa_likely_jobs": 7,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany"
     },
     {
       "country": "France",
-      "active_jobs": 30,
-      "new_last_7d": 18,
-      "share_pct": 9.8,
+      "active_jobs": 31,
+      "new_last_7d": 14,
+      "share_pct": 10.2,
       "visa_likely_jobs": 0,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France"
     },
     {
       "country": "Spain",
-      "active_jobs": 26,
-      "new_last_7d": 15,
-      "share_pct": 8.5,
-      "visa_likely_jobs": 4,
+      "active_jobs": 27,
+      "new_last_7d": 13,
+      "share_pct": 8.9,
+      "visa_likely_jobs": 5,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain"
     },
     {
       "country": "Poland",
-      "active_jobs": 17,
-      "new_last_7d": 8,
-      "share_pct": 5.6,
-      "visa_likely_jobs": 5,
+      "active_jobs": 19,
+      "new_last_7d": 11,
+      "share_pct": 6.2,
+      "visa_likely_jobs": 6,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland"
+    },
+    {
+      "country": "Finland",
+      "active_jobs": 16,
+      "new_last_7d": 9,
+      "share_pct": 5.3,
+      "visa_likely_jobs": 5,
+      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland"
     },
     {
       "country": "Netherlands",
       "active_jobs": 14,
-      "new_last_7d": 4,
+      "new_last_7d": 5,
       "share_pct": 4.6,
-      "visa_likely_jobs": 5,
+      "visa_likely_jobs": 4,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands"
     },
     {
       "country": "Sweden",
-      "active_jobs": 14,
+      "active_jobs": 13,
       "new_last_7d": 6,
-      "share_pct": 4.6,
+      "share_pct": 4.3,
       "visa_likely_jobs": 2,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Sweden"
     },
     {
-      "country": "Finland",
-      "active_jobs": 12,
-      "new_last_7d": 5,
-      "share_pct": 3.9,
-      "visa_likely_jobs": 3,
-      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland"
-    },
-    {
       "country": "Portugal",
-      "active_jobs": 12,
-      "new_last_7d": 5,
-      "share_pct": 3.9,
-      "visa_likely_jobs": 3,
-      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Portugal"
-    },
-    {
-      "country": "Remote (Global)",
       "active_jobs": 9,
-      "new_last_7d": 4,
-      "share_pct": 2.9,
-      "visa_likely_jobs": 1,
-      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Global%29"
+      "new_last_7d": 6,
+      "share_pct": 3.0,
+      "visa_likely_jobs": 2,
+      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Portugal"
     },
     {
       "country": "Ireland",
       "active_jobs": 8,
-      "new_last_7d": 4,
+      "new_last_7d": 3,
       "share_pct": 2.6,
       "visa_likely_jobs": 4,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Ireland"
     },
     {
+      "country": "Remote (Global)",
+      "active_jobs": 8,
+      "new_last_7d": 4,
+      "share_pct": 2.6,
+      "visa_likely_jobs": 1,
+      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Global%29"
+    },
+    {
       "country": "Romania",
-      "active_jobs": 6,
-      "new_last_7d": 2,
-      "share_pct": 2.0,
+      "active_jobs": 8,
+      "new_last_7d": 4,
+      "share_pct": 2.6,
       "visa_likely_jobs": 0,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Romania"
     },
@@ -129,18 +129,26 @@
     {
       "country": "Italy",
       "active_jobs": 5,
-      "new_last_7d": 3,
+      "new_last_7d": 2,
       "share_pct": 1.6,
       "visa_likely_jobs": 0,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy"
     },
     {
-      "country": "Lithuania",
+      "country": "Hungary",
       "active_jobs": 4,
-      "new_last_7d": 0,
+      "new_last_7d": 2,
       "share_pct": 1.3,
-      "visa_likely_jobs": 0,
-      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Lithuania"
+      "visa_likely_jobs": 1,
+      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Hungary"
+    },
+    {
+      "country": "Switzerland",
+      "active_jobs": 4,
+      "new_last_7d": 3,
+      "share_pct": 1.3,
+      "visa_likely_jobs": 1,
+      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland"
     },
     {
       "country": "Estonia",
@@ -151,20 +159,12 @@
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Estonia"
     },
     {
-      "country": "Switzerland",
+      "country": "Lithuania",
       "active_jobs": 3,
-      "new_last_7d": 3,
+      "new_last_7d": 0,
       "share_pct": 1.0,
-      "visa_likely_jobs": 1,
-      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland"
-    },
-    {
-      "country": "Austria",
-      "active_jobs": 2,
-      "new_last_7d": 1,
-      "share_pct": 0.7,
       "visa_likely_jobs": 0,
-      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Austria"
+      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Lithuania"
     },
     {
       "country": "Greece",
@@ -175,12 +175,12 @@
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Greece"
     },
     {
-      "country": "Hungary",
-      "active_jobs": 2,
+      "country": "Austria",
+      "active_jobs": 1,
       "new_last_7d": 1,
-      "share_pct": 0.7,
+      "share_pct": 0.3,
       "visa_likely_jobs": 0,
-      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Hungary"
+      "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Austria"
     },
     {
       "country": "Bulgaria",
@@ -193,7 +193,7 @@
     {
       "country": "Remote (Europe)",
       "active_jobs": 1,
-      "new_last_7d": 1,
+      "new_last_7d": 0,
       "share_pct": 0.3,
       "visa_likely_jobs": 0,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Europe%29"
@@ -205,7 +205,7 @@
       "company_name": "Bosch",
       "hq_country": "Germany",
       "active_fresh_jobs": 27,
-      "new_last_7d": 11,
+      "new_last_7d": 15,
       "top_roles": [
         "AI / ML",
         "Embedded / Robotics",
@@ -216,8 +216,8 @@
       "company_slug": "wise",
       "company_name": "Wise",
       "hq_country": "United Kingdom",
-      "active_fresh_jobs": 21,
-      "new_last_7d": 10,
+      "active_fresh_jobs": 22,
+      "new_last_7d": 15,
       "top_roles": [
         "Software Engineering",
         "Data",
@@ -237,51 +237,62 @@
       ]
     },
     {
-      "company_slug": "faculty",
-      "company_name": "Faculty",
-      "hq_country": "United Kingdom",
-      "active_fresh_jobs": 14,
-      "new_last_7d": 13,
-      "top_roles": [
-        "AI / ML",
-        "Data",
-        "Software Engineering"
-      ]
-    },
-    {
       "company_slug": "iceye",
       "company_name": "ICEYE",
       "hq_country": "Finland",
-      "active_fresh_jobs": 14,
-      "new_last_7d": 6,
+      "active_fresh_jobs": 16,
+      "new_last_7d": 7,
       "top_roles": [
         "Software Engineering",
-        "Embedded / Robotics",
-        "DevOps / Cloud"
+        "DevOps / Cloud",
+        "Embedded / Robotics"
+      ]
+    },
+    {
+      "company_slug": "faculty",
+      "company_name": "Faculty",
+      "hq_country": "United Kingdom",
+      "active_fresh_jobs": 13,
+      "new_last_7d": 10,
+      "top_roles": [
+        "Data",
+        "AI / ML",
+        "Software Engineering"
       ]
     },
     {
       "company_slug": "elastic",
       "company_name": "Elastic",
       "hq_country": "Remote (Global)",
-      "active_fresh_jobs": 10,
-      "new_last_7d": 4,
+      "active_fresh_jobs": 9,
+      "new_last_7d": 3,
       "top_roles": [
         "Software Engineering",
-        "AI / ML",
         "Engineering Management"
       ]
     },
     {
-      "company_slug": "ubisoft",
-      "company_name": "Ubisoft",
-      "hq_country": "France",
+      "company_slug": "gitlab",
+      "company_name": "GitLab",
+      "hq_country": "Remote (Global)",
       "active_fresh_jobs": 9,
-      "new_last_7d": 3,
+      "new_last_7d": 8,
       "top_roles": [
-        "Data",
-        "DevOps / Cloud",
-        "Software Engineering"
+        "Other Tech",
+        "Backend",
+        "AI / ML"
+      ]
+    },
+    {
+      "company_slug": "proton",
+      "company_name": "Proton",
+      "hq_country": "Switzerland",
+      "active_fresh_jobs": 9,
+      "new_last_7d": 2,
+      "top_roles": [
+        "Engineering Management",
+        "Full-Stack",
+        "Mobile"
       ]
     },
     {
@@ -289,11 +300,23 @@
       "company_name": "Alan",
       "hq_country": "France",
       "active_fresh_jobs": 8,
-      "new_last_7d": 4,
+      "new_last_7d": 2,
       "top_roles": [
         "Full-Stack",
         "Software Engineering",
         "Data"
+      ]
+    },
+    {
+      "company_slug": "doctolib",
+      "company_name": "Doctolib",
+      "hq_country": "France",
+      "active_fresh_jobs": 8,
+      "new_last_7d": 4,
+      "top_roles": [
+        "AI / ML",
+        "Data",
+        "Engineering Management"
       ]
     },
     {
@@ -309,63 +332,27 @@
       ]
     },
     {
-      "company_slug": "proton",
-      "company_name": "Proton",
-      "hq_country": "Switzerland",
-      "active_fresh_jobs": 8,
-      "new_last_7d": 3,
-      "top_roles": [
-        "Full-Stack",
-        "Mobile",
-        "Software Engineering"
-      ]
-    },
-    {
-      "company_slug": "qonto",
-      "company_name": "Qonto",
-      "hq_country": "France",
-      "active_fresh_jobs": 8,
-      "new_last_7d": 5,
-      "top_roles": [
-        "Mobile",
-        "AI / ML",
-        "Backend"
-      ]
-    },
-    {
-      "company_slug": "supabase",
-      "company_name": "Supabase",
-      "hq_country": "Remote (Global)",
+      "company_slug": "hellofresh",
+      "company_name": "HelloFresh",
+      "hq_country": "Germany",
       "active_fresh_jobs": 8,
       "new_last_7d": 4,
       "top_roles": [
-        "DevOps / Cloud",
-        "Engineering Management",
-        "Software Engineering"
-      ]
-    },
-    {
-      "company_slug": "tide",
-      "company_name": "Tide",
-      "hq_country": "United Kingdom",
-      "active_fresh_jobs": 8,
-      "new_last_7d": 4,
-      "top_roles": [
-        "Security",
-        "Other Tech",
-        "DevOps / Cloud"
-      ]
-    },
-    {
-      "company_slug": "doctolib",
-      "company_name": "Doctolib",
-      "hq_country": "France",
-      "active_fresh_jobs": 7,
-      "new_last_7d": 3,
-      "top_roles": [
-        "AI / ML",
         "Data",
-        "Full-Stack"
+        "Frontend",
+        "AI / ML"
+      ]
+    },
+    {
+      "company_slug": "ubisoft",
+      "company_name": "Ubisoft",
+      "hq_country": "France",
+      "active_fresh_jobs": 8,
+      "new_last_7d": 2,
+      "top_roles": [
+        "Data",
+        "DevOps / Cloud",
+        "AI / ML"
       ]
     },
     {
@@ -378,51 +365,63 @@
         "DevOps / Cloud",
         "Data"
       ]
+    },
+    {
+      "company_slug": "sixt",
+      "company_name": "SIXT",
+      "hq_country": "Germany",
+      "active_fresh_jobs": 7,
+      "new_last_7d": 7,
+      "top_roles": [
+        "Full-Stack",
+        "AI / ML",
+        "Backend"
+      ]
     }
   ],
   "role_breakdown": [
     {
       "name": "Software Engineering",
-      "count": 60,
-      "share_pct": 19.6
+      "count": 58,
+      "share_pct": 19.1
     },
     {
       "name": "AI / ML",
       "count": 48,
-      "share_pct": 15.7
-    },
-    {
-      "name": "DevOps / Cloud",
-      "count": 39,
-      "share_pct": 12.7
+      "share_pct": 15.8
     },
     {
       "name": "Data",
-      "count": 34,
-      "share_pct": 11.1
+      "count": 36,
+      "share_pct": 11.8
+    },
+    {
+      "name": "DevOps / Cloud",
+      "count": 36,
+      "share_pct": 11.8
     },
     {
       "name": "Other Tech",
-      "count": 31,
-      "share_pct": 10.1
-    },
-    {
-      "name": "Full-Stack",
-      "count": 18,
-      "share_pct": 5.9
-    },
-    {
-      "name": "Security",
-      "count": 16,
-      "share_pct": 5.2
+      "count": 32,
+      "share_pct": 10.5
     },
     {
       "name": "Backend",
-      "count": 15,
-      "share_pct": 4.9
+      "count": 17,
+      "share_pct": 5.6
     },
     {
       "name": "Engineering Management",
+      "count": 17,
+      "share_pct": 5.6
+    },
+    {
+      "name": "Full-Stack",
+      "count": 17,
+      "share_pct": 5.6
+    },
+    {
+      "name": "Security",
       "count": 15,
       "share_pct": 4.9
     },
@@ -433,13 +432,13 @@
     },
     {
       "name": "Mobile",
-      "count": 11,
-      "share_pct": 3.6
+      "count": 8,
+      "share_pct": 2.6
     },
     {
       "name": "Frontend",
-      "count": 4,
-      "share_pct": 1.3
+      "count": 5,
+      "share_pct": 1.6
     },
     {
       "name": "QA / Test",
@@ -450,33 +449,33 @@
   "seniority_breakdown": [
     {
       "name": "Senior",
-      "count": 123,
-      "share_pct": 40.2
+      "count": 121,
+      "share_pct": 39.8
     },
     {
       "name": "Unspecified",
-      "count": 70,
-      "share_pct": 22.9
+      "count": 68,
+      "share_pct": 22.4
     },
     {
       "name": "Staff / Principal / Lead",
-      "count": 64,
-      "share_pct": 20.9
+      "count": 65,
+      "share_pct": 21.4
     },
     {
       "name": "Manager / Director",
-      "count": 22,
-      "share_pct": 7.2
+      "count": 25,
+      "share_pct": 8.2
     },
     {
       "name": "Intern / Working Student",
-      "count": 17,
-      "share_pct": 5.6
+      "count": 16,
+      "share_pct": 5.3
     },
     {
       "name": "Mid-Level",
-      "count": 8,
-      "share_pct": 2.6
+      "count": 7,
+      "share_pct": 2.3
     },
     {
       "name": "Junior / New Grad",
@@ -487,45 +486,45 @@
   "workplace_breakdown": [
     {
       "name": "Hybrid",
-      "count": 105,
-      "share_pct": 34.3
+      "count": 110,
+      "share_pct": 36.2
     },
     {
       "name": "Unknown",
-      "count": 86,
-      "share_pct": 28.1
+      "count": 82,
+      "share_pct": 27.0
     },
     {
       "name": "Remote",
       "count": 64,
-      "share_pct": 20.9
+      "share_pct": 21.1
     },
     {
       "name": "On-site",
-      "count": 51,
-      "share_pct": 16.7
+      "count": 48,
+      "share_pct": 15.8
     }
   ],
   "ats_breakdown": [
     {
       "name": "greenhouse",
       "count": 107,
-      "share_pct": 35.0
+      "share_pct": 35.2
     },
     {
       "name": "ashby",
-      "count": 102,
-      "share_pct": 33.3
+      "count": 99,
+      "share_pct": 32.6
     },
     {
       "name": "smartrecruiters",
-      "count": 78,
-      "share_pct": 25.5
+      "count": 77,
+      "share_pct": 25.3
     },
     {
       "name": "lever",
-      "count": 11,
-      "share_pct": 3.6
+      "count": 13,
+      "share_pct": 4.3
     },
     {
       "name": "personio",
@@ -546,17 +545,6 @@
       "published_at": "2026-11-30T15:09:11.509000Z"
     },
     {
-      "uid": "mollie:4ec43d2c-aa63-47e0-92f4-17d07cb60f9d",
-      "title": "Platform Engineer II - Observability",
-      "company_name": "Mollie",
-      "country": "Portugal",
-      "role_category": "DevOps / Cloud",
-      "seniority": "Mid-Level",
-      "salary_range": "€54K – €61K • 10 % variable company bonus",
-      "url": "https://jobs.ashbyhq.com/mollie/4ec43d2c-aa63-47e0-92f4-17d07cb60f9d",
-      "published_at": "2026-11-30T10:54:58Z"
-    },
-    {
       "uid": "legora:5a51ffc6-f780-4c55-b130-5fc9ad51c31f",
       "title": "Solutions Engineer - Milan",
       "company_name": "Legora",
@@ -569,6 +557,39 @@
     }
   ],
   "student_and_junior_spotlight": [
+    {
+      "uid": "bosch:744000165091479",
+      "title": "Data Engineer gyakornok",
+      "company_name": "Bosch",
+      "country": "Hungary",
+      "role_category": "Data",
+      "seniority": "Intern / Working Student",
+      "salary_range": null,
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165091479",
+      "published_at": "2026-12-03T16:52:30.329000Z"
+    },
+    {
+      "uid": "alice-bob:65e91543-1a98-4702-8a0d-9ea22ab9cd88",
+      "title": "C&B Data Analyst Intern F/M",
+      "company_name": "Alice & Bob",
+      "country": "France",
+      "role_category": "Data",
+      "seniority": "Intern / Working Student",
+      "salary_range": null,
+      "url": "https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88",
+      "published_at": "2026-12-03T16:17:24.091000Z"
+    },
+    {
+      "uid": "bosch:744000164981395",
+      "title": "Mandatory Internship Data Analysis & Quality Management in Automotive",
+      "company_name": "Bosch",
+      "country": "Germany",
+      "role_category": "Data",
+      "seniority": "Intern / Working Student",
+      "salary_range": null,
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164981395",
+      "published_at": "2026-12-03T09:09:49.653000Z"
+    },
     {
       "uid": "pennylane:89761a58-17dc-46a1-a5ce-ecc1e6aec93c",
       "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
@@ -626,10 +647,10 @@
     },
     {
       "uid": "wolt:8420675",
-      "title": "Software Engineer I, Benefits",
+      "title": "Software Engineer I (Backend) - Benefits",
       "company_name": "Wolt",
       "country": "Finland",
-      "role_category": "Software Engineering",
+      "role_category": "Backend",
       "seniority": "Junior / New Grad",
       "salary_range": null,
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8420675",
@@ -645,39 +666,6 @@
       "salary_range": null,
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164305545",
       "published_at": "2026-11-30T13:51:38.178000Z"
-    },
-    {
-      "uid": "bosch:744000164291879",
-      "title": "Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.)",
-      "company_name": "Bosch",
-      "country": "Portugal",
-      "role_category": "AI / ML",
-      "seniority": "Intern / Working Student",
-      "salary_range": null,
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164291879",
-      "published_at": "2026-11-30T12:41:29.017000Z"
-    },
-    {
-      "uid": "bosch:744000164239489",
-      "title": "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)",
-      "company_name": "Bosch",
-      "country": "Portugal",
-      "role_category": "Embedded / Robotics",
-      "seniority": "Intern / Working Student",
-      "salary_range": null,
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164239489",
-      "published_at": "2026-11-30T08:03:16.955000Z"
-    },
-    {
-      "uid": "doctolib:4588a32b-f865-48ec-a2b3-2c89d735c7cb",
-      "title": "AI Engineer Intern (x/f/m) - Paris",
-      "company_name": "Doctolib",
-      "country": "France",
-      "role_category": "AI / ML",
-      "seniority": "Intern / Working Student",
-      "salary_range": null,
-      "url": "https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb",
-      "published_at": "2026-11-27T18:35:38.789000Z"
     }
   ],
   "links": {
