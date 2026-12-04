@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T00:12:13Z</updated>
+  <updated>2026-12-04T11:46:50Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -11,6 +11,33 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8446124&amp;gh_jid=8446124</id>
+    <title>Full Stack Engineer II - Observability — Elastic (Portugal)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8446124&amp;gh_jid=8446124" />
+    <published>2026-12-04T11:20:32Z</published>
+    <updated>2026-12-04T11:20:32Z</updated>
+    <summary type="text">DevOps / Cloud · Mid-Level · Portugal (+2) · Salary: €46.5K – €73.6K / year · Visa likely (employer-level, unverified) · Stack: TypeScript, React, Node.js · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Node.js" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8446116&amp;gh_jid=8446116</id>
+    <title>Software Engineer II (Go) - Observability - Integrations — Elastic (Portugal)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8446116&amp;gh_jid=8446116" />
+    <published>2026-12-04T11:12:45Z</published>
+    <updated>2026-12-04T11:12:45Z</updated>
+    <summary type="text">DevOps / Cloud · Mid-Level · Portugal (+2) · Salary: €46.5K – €73.6K / year · Visa likely (employer-level, unverified) · Stack: Go, CI/CD, TypeScript, React, Node.js, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Go" />
+    <category term="CI/CD" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Node.js" />
+    <category term="Kubernetes" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035</id>
     <title>Senior Engineering Manager - Platform Infrastructure — Elastic (Greece)</title>
@@ -653,31 +680,5 @@
     <category term="DevOps / Cloud" />
     <category term="Linux" />
     <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542</id>
-    <title>Fullstack Software Engineer  (x/f/m) - Growth — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542" />
-    <published>2026-11-24T12:53:55.977000Z</published>
-    <updated>2026-11-24T12:53:55.977000Z</updated>
-    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6</id>
-    <title>Product Engineer  (x/f/m) - Growth — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6" />
-    <published>2026-11-24T12:52:58.872000Z</published>
-    <updated>2026-11-24T12:52:58.872000Z</updated>
-    <summary type="text">Software Engineering · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="React" />
-    <category term="PostgreSQL" />
   </entry>
 </feed>

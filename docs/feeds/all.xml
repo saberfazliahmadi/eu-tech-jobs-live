@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml</id>
   <title>EU Tech &amp; AI Jobs — All fresh EU tech &amp; AI jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T00:12:13Z</updated>
+  <updated>2026-12-04T11:46:50Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/" />
   <author>
@@ -11,6 +11,118 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000165220269</id>
+    <title>Senior Security Engineer — Delivery Hero (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000165220269" />
+    <published>2026-12-04T11:33:44.449000Z</published>
+    <updated>2026-12-04T11:33:44.449000Z</updated>
+    <summary type="text">Security · Senior · Greece · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8446124&amp;gh_jid=8446124</id>
+    <title>Full Stack Engineer II - Observability — Elastic (Portugal)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8446124&amp;gh_jid=8446124" />
+    <published>2026-12-04T11:20:32Z</published>
+    <updated>2026-12-04T11:20:32Z</updated>
+    <summary type="text">DevOps / Cloud · Mid-Level · Portugal (+2) · Salary: €46.5K – €73.6K / year · Visa likely (employer-level, unverified) · Stack: TypeScript, React, Node.js · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Node.js" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8446116&amp;gh_jid=8446116</id>
+    <title>Software Engineer II (Go) - Observability - Integrations — Elastic (Portugal)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8446116&amp;gh_jid=8446116" />
+    <published>2026-12-04T11:12:45Z</published>
+    <updated>2026-12-04T11:12:45Z</updated>
+    <summary type="text">DevOps / Cloud · Mid-Level · Portugal (+2) · Salary: €46.5K – €73.6K / year · Visa likely (employer-level, unverified) · Stack: Go, CI/CD, TypeScript, React, Node.js, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Go" />
+    <category term="CI/CD" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Node.js" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165213091</id>
+    <title>Software Engineer - GBP — Wise (Estonia)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165213091" />
+    <published>2026-12-04T10:52:44.917000Z</published>
+    <updated>2026-12-04T10:52:44.917000Z</updated>
+    <summary type="text">Software Engineering · Senior · Estonia · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165195953</id>
+    <title>Junior Software Developer (React) (f/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165195953" />
+    <published>2026-12-04T09:52:31.654000Z</published>
+    <updated>2026-12-04T09:52:31.654000Z</updated>
+    <summary type="text">Frontend · Junior / New Grad · Poland · Hybrid · Stack: React · Apply directly via smartrecruiters</summary>
+    <category term="Frontend" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01</id>
+    <title>Data Sourcing Intern — TomTom (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01" />
+    <published>2026-12-04T09:29:55.670000Z</published>
+    <updated>2026-12-04T09:29:55.670000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Netherlands · Hybrid · Apply directly via lever</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/alice-bob/c2b4e234-494d-417a-9610-1ca74db5491d</id>
+    <title>Senior RF &amp; Electronics Engineer — Alice &amp; Bob (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/alice-bob/c2b4e234-494d-417a-9610-1ca74db5491d" />
+    <published>2026-12-04T09:20:14.148000Z</published>
+    <updated>2026-12-04T09:20:14.148000Z</updated>
+    <summary type="text">Embedded / Robotics · Senior · France · Hybrid · Stack: Python · Apply directly via lever</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Python" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165189311</id>
+    <title>Working Student - Data Integration Analyst — Bosch (Romania)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165189311" />
+    <published>2026-12-04T09:13:51.891000Z</published>
+    <updated>2026-12-04T09:13:51.891000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Romania · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/iceye/0a262d9e-0837-45d1-93a6-50329b964935</id>
+    <title>QA Engineer - Sovereign Ground Systems — ICEYE (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/0a262d9e-0837-45d1-93a6-50329b964935" />
+    <published>2026-12-04T08:42:03.155000Z</published>
+    <updated>2026-12-04T08:42:03.155000Z</updated>
+    <summary type="text">QA / Test · Finland · Hybrid · Stack: Kubernetes, Docker, AWS, Linux, CI/CD · Apply directly via ashby</summary>
+    <category term="QA / Test" />
+    <category term="Kubernetes" />
+    <category term="Docker" />
+    <category term="AWS" />
+    <category term="Linux" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/iceye/8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa</id>
+    <title>Senior QA Engineer - Sovereign Ground Systems — ICEYE (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa" />
+    <published>2026-12-04T08:41:49.301000Z</published>
+    <updated>2026-12-04T08:41:49.301000Z</updated>
+    <summary type="text">QA / Test · Senior · Finland · Hybrid · Stack: Kubernetes, Docker, AWS, Linux, CI/CD · Apply directly via ashby</summary>
+    <category term="QA / Test" />
+    <category term="Kubernetes" />
+    <category term="Docker" />
+    <category term="AWS" />
+    <category term="Linux" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c</id>
     <title>Member of Technical Staff - Research Engineer — Black Forest Labs (Germany)</title>
@@ -117,23 +229,6 @@
     <category term="PyTorch" />
     <category term="TensorFlow" />
     <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064</id>
-    <title>Senior Analytics Engineer — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064" />
-    <published>2026-12-03T14:37:55Z</published>
-    <updated>2026-12-03T14:37:55Z</updated>
-    <summary type="text">Data · Senior · Poland (+1) · Visa likely (employer-level, unverified) · Stack: Databricks, CI/CD, Python, SQL, LLM, Spark, dbt, Airflow · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Databricks" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="LLM" />
-    <category term="Spark" />
-    <category term="dbt" />
-    <category term="Airflow" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/wolt/jobs/8441755</id>
@@ -530,103 +625,5 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8428870?gh_jid=8428870</id>
-    <title>Senior Frontend Product Engineer, Good Chop (all genders) — HelloFresh (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8428870?gh_jid=8428870" />
-    <published>2026-12-02T17:18:26Z</published>
-    <updated>2026-12-02T17:18:26Z</updated>
-    <summary type="text">Frontend · Senior · Germany · Visa likely (employer-level, unverified) · Stack: React, TypeScript, Next.js · Apply directly via greenhouse</summary>
-    <category term="Frontend" />
-    <category term="React" />
-    <category term="TypeScript" />
-    <category term="Next.js" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000164846989</id>
-    <title>Android Engineer I, Local Shops - Quick Commerce — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164846989" />
-    <published>2026-12-02T17:00:03.127000Z</published>
-    <updated>2026-12-02T17:00:03.127000Z</updated>
-    <summary type="text">Mobile · Junior / New Grad · Spain · On-site · Visa likely (employer-level, unverified) · Stack: Android · Apply directly via smartrecruiters</summary>
-    <category term="Mobile" />
-    <category term="Android" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8438073&amp;gh_jid=8438073</id>
-    <title>Software Engineering Manager - Search Relevance - Elasticsearch — Elastic (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8438073&amp;gh_jid=8438073" />
-    <published>2026-12-02T16:39:31Z</published>
-    <updated>2026-12-02T16:39:31Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Switzerland (+8) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-    <category term="Java" />
-  </entry>
-  <entry>
-    <id>https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4</id>
-    <title>Software &amp; Data Engineer Internship — TomTom (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4" />
-    <published>2026-12-02T16:06:47.640000Z</published>
-    <updated>2026-12-02T16:06:47.640000Z</updated>
-    <summary type="text">Data · Intern / Working Student · Netherlands · Hybrid · Stack: SQL, Python, Java, Scala, Spark, AWS, GCP, Azure · Apply directly via lever</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="Python" />
-    <category term="Java" />
-    <category term="Scala" />
-    <category term="Spark" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000164827399</id>
-    <title>Senior Full Stack Engineer — Fleet Management (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000164827399" />
-    <published>2026-12-02T15:50:57.823000Z</published>
-    <updated>2026-12-02T15:50:57.823000Z</updated>
-    <summary type="text">Full-Stack · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Full-Stack" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2</id>
-    <title>Developer Experience Engineer - Paris — H Company (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2" />
-    <published>2026-12-02T14:37:47.409000Z</published>
-    <updated>2026-12-02T14:37:47.409000Z</updated>
-    <summary type="text">DevOps / Cloud · France (+1) · Hybrid · Stack: CI/CD · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357</id>
-    <title>Developer Experience Engineer - London — H Company (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357" />
-    <published>2026-12-02T14:37:45.561000Z</published>
-    <updated>2026-12-02T14:37:45.561000Z</updated>
-    <summary type="text">DevOps / Cloud · United Kingdom (+1) · Hybrid · Stack: CI/CD · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e</id>
-    <title>Security Engineer - London — H Company (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e" />
-    <published>2026-12-02T14:37:03.035000Z</published>
-    <updated>2026-12-02T14:37:03.035000Z</updated>
-    <summary type="text">Security · United Kingdom (+1) · Hybrid · Stack: Security · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a</id>
-    <title>Security Engineer - Paris — H Company (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a" />
-    <published>2026-12-02T14:37:00.947000Z</published>
-    <updated>2026-12-02T14:37:00.947000Z</updated>
-    <summary type="text">Security · France (+1) · Hybrid · Stack: Security · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
   </entry>
 </feed>

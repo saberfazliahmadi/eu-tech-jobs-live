@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T00:12:13Z</updated>
+  <updated>2026-12-04T11:46:50Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -11,6 +11,24 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01</id>
+    <title>Data Sourcing Intern — TomTom (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01" />
+    <published>2026-12-04T09:29:55.670000Z</published>
+    <updated>2026-12-04T09:29:55.670000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Netherlands · Hybrid · Apply directly via lever</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165189311</id>
+    <title>Working Student - Data Integration Analyst — Bosch (Romania)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165189311" />
+    <published>2026-12-04T09:13:51.891000Z</published>
+    <updated>2026-12-04T09:13:51.891000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Romania · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c</id>
     <title>Member of Technical Staff - Research Engineer — Black Forest Labs (Germany)</title>
@@ -52,23 +70,6 @@
     <category term="PyTorch" />
     <category term="TensorFlow" />
     <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064</id>
-    <title>Senior Analytics Engineer — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064" />
-    <published>2026-12-03T14:37:55Z</published>
-    <updated>2026-12-03T14:37:55Z</updated>
-    <summary type="text">Data · Senior · Poland (+1) · Visa likely (employer-level, unverified) · Stack: Databricks, CI/CD, Python, SQL, LLM, Spark, dbt, Airflow · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Databricks" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="LLM" />
-    <category term="Spark" />
-    <category term="dbt" />
-    <category term="Airflow" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/deliveroo/jobs/8441622</id>
@@ -280,6 +281,20 @@
     <category term="Data" />
   </entry>
   <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8417381?gh_jid=8417381</id>
+    <title>Senior Analytics Engineer, Growth Alliance — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8417381?gh_jid=8417381" />
+    <published>2026-12-02T17:31:57Z</published>
+    <updated>2026-12-02T17:31:57Z</updated>
+    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Python, SQL, LLM, dbt, Databricks · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="LLM" />
+    <category term="dbt" />
+    <category term="Databricks" />
+  </entry>
+  <entry>
     <id>https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4</id>
     <title>Software &amp; Data Engineer Internship — TomTom (Netherlands)</title>
     <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4" />
@@ -295,20 +310,6 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8417385?gh_jid=8417385</id>
-    <title>Senior Analytics Engineer, Growth Alliance — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8417385?gh_jid=8417385" />
-    <published>2026-12-02T14:25:53Z</published>
-    <updated>2026-12-02T14:25:53Z</updated>
-    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Python, SQL, LLM, dbt, Databricks · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="LLM" />
-    <category term="dbt" />
-    <category term="Databricks" />
   </entry>
   <entry>
     <id>https://flix.careers/job/8968265002?gh_jid=8968265002</id>
@@ -567,6 +568,19 @@
     <category term="React" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/faculty/0b52cd82-02b2-46c2-aa1b-9fbe08f2875a</id>
+    <title>Data Scientist — Faculty (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/0b52cd82-02b2-46c2-aa1b-9fbe08f2875a" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Data · United Kingdom · Hybrid · Stack: Python, PyTorch, TensorFlow, NLP · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="PyTorch" />
+    <category term="TensorFlow" />
+    <category term="NLP" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/faculty/a3cebc63-07df-426b-8156-4526481f488c</id>
     <title>Lead Data Scientist — Faculty (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/a3cebc63-07df-426b-8156-4526481f488c" />
@@ -621,38 +635,5 @@
     <category term="Kubernetes" />
     <category term="AWS" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79</id>
-    <title>Staff Data Engineer (x/f/m) — Doctolib (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79" />
-    <published>2026-11-28T16:08:37.079000Z</published>
-    <updated>2026-11-28T16:08:37.079000Z</updated>
-    <summary type="text">Data · Staff / Principal / Lead · France · Hybrid · Stack: dbt, Python, TypeScript, Java, Kotlin, Ruby, Swift, SQL · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="dbt" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Ruby" />
-    <category term="Swift" />
-    <category term="SQL" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8963786002</id>
-    <title>Data Scientist, Enterprise Analytics — GitLab (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8963786002" />
-    <published>2026-11-27T23:05:12Z</published>
-    <updated>2026-11-27T23:05:12Z</updated>
-    <summary type="text">Data · United Kingdom · Remote · Stack: SQL, Python, MLOps, Scikit-learn, Snowflake, CI/CD, Security · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="Python" />
-    <category term="MLOps" />
-    <category term="Scikit-learn" />
-    <category term="Snowflake" />
-    <category term="CI/CD" />
-    <category term="Security" />
   </entry>
 </feed>

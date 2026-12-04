@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T00:12:13Z</updated>
+  <updated>2026-12-04T11:46:50Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -625,23 +625,6 @@
     <category term="Redis" />
   </entry>
   <entry>
-    <id>https://jobs.ashbyhq.com/qonto/a1ba63e9-e5f7-46f5-950f-df129b012418</id>
-    <title>Software Engineering Manager - Accounting Product — Qonto (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/a1ba63e9-e5f7-46f5-950f-df129b012418" />
-    <published>2026-11-25T12:23:34.813000Z</published>
-    <updated>2026-11-25T12:23:34.813000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · France (+1) · Remote · Stack: Go, Kotlin, Ruby, Swift, React, PostgreSQL, Kafka, Kubernetes · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-    <category term="Go" />
-    <category term="Kotlin" />
-    <category term="Ruby" />
-    <category term="Swift" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-    <category term="Kafka" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/monzo/jobs/8392560</id>
     <title>Staff Backend Engineer — Monzo (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/monzo/jobs/8392560" />
@@ -711,6 +694,19 @@
     <updated>2026-11-24T12:53:55.977000Z</updated>
     <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, React, PostgreSQL · Apply directly via ashby</summary>
     <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="React" />
+    <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6</id>
+    <title>Product Engineer  (x/f/m) - Growth — Alan (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6" />
+    <published>2026-11-24T12:52:58.872000Z</published>
+    <updated>2026-11-24T12:52:58.872000Z</updated>
+    <summary type="text">Software Engineering · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, React, PostgreSQL · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
     <category term="Python" />
     <category term="LLM" />
     <category term="React" />

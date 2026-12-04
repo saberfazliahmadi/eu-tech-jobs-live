@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T00:12:13Z</updated>
+  <updated>2026-12-04T11:46:50Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
   <author>
@@ -11,6 +11,15 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01</id>
+    <title>Data Sourcing Intern — TomTom (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01" />
+    <published>2026-12-04T09:29:55.670000Z</published>
+    <updated>2026-12-04T09:29:55.670000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Netherlands · Hybrid · Apply directly via lever</summary>
+    <category term="Data" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8970731002</id>
     <title>Senior Solutions Architect - NL — GitLab (Netherlands)</title>
@@ -190,15 +199,6 @@
     <published>2026-11-20T13:35:07.212000Z</published>
     <updated>2026-11-20T13:35:07.212000Z</updated>
     <summary type="text">DevOps / Cloud · Mid-Level · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/KPN/744000162710104</id>
-    <title>Senior Openshift Platform Engineer — KPN (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000162710104" />
-    <published>2026-11-20T11:13:47.260000Z</published>
-    <updated>2026-11-20T11:13:47.260000Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="DevOps / Cloud" />
   </entry>
 </feed>

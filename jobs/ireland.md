@@ -3,11 +3,11 @@
 
 # 🇮🇪 Ireland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Ireland. **28 active jobs** · last sync `2026-12-04T00:12:13Z`.
+Fresh, English-friendly tech & AI roles in Ireland. **27 active jobs** · last sync `2026-12-04T11:46:50Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +6 | 🛂 Visa Likely · 💰 €88.4K – €109.5K / year · `Greenhouse` | 🔥 2h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035) |
+| **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +6 | 🛂 Visa Likely · 💰 €88.4K – €109.5K / year · `Greenhouse` | 🔥 14h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Australia \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇮🇪 Ireland +4 · Remote | 💰 €107.1K – €133.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | 💰 €99.9K – €124.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004) |
@@ -20,8 +20,8 @@ Fresh, English-friendly tech & AI roles in Ireland. **28 active jobs** · last s
 | **Grafana Labs** | Staff AI Engineer - Grafana AI/ML \| Sweden \| Remote | AI / ML · Staff / Principal / Lead · `LLM`, `Docker`, `Kubernetes` | 🇸🇪 Sweden +4 · Remote | 💰 SEK 922.5K – 1,153.1K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004) |
 | **Elastic** | Principal Software Engineer (Java) - Security - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `Security` | 🇪🇸 Spain +2 | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487) |
 | **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
-| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Ireland \| Remote | DevOps / Cloud · Senior · `AWS`, `GCP`, `Azure` | 🇮🇪 Ireland +4 · Remote | 💰 €107.1K – €128.5K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Ireland \| Remote | DevOps / Cloud · Senior · `AWS`, `GCP`, `Azure` | 🇮🇪 Ireland +4 · Remote | 💰 €107.1K – €128.5K / year · `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior · `Kubernetes`, `Go`, `AWS` | 🇬🇷 Greece +4 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **Stripe** | Solutions Architect, Startups & SMB | Other Tech · Staff / Principal / Lead · `Go`, `Python`, `JavaScript` | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8417067) |
@@ -34,6 +34,5 @@ Fresh, English-friendly tech & AI roles in Ireland. **28 active jobs** · last s
 | **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| UK \| Remote | Engineering Management · Manager / Director · `Kubernetes`, `AWS`, `GCP` | 🇬🇧 United Kingdom +2 · Remote | 💰 £107.1K – £128.5K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267141004) |
 | **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Spain \| Remote | Engineering Management · Manager / Director · `Kubernetes`, `AWS`, `GCP` | 🇪🇸 Spain +2 · Remote | 💰 €96.8K – €116.2K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267147004) |
 | **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Ireland \| Remote | Engineering Management · Manager / Director · `Kubernetes`, `AWS`, `GCP` | 🇮🇪 Ireland +2 · Remote | 💰 €121.1K – €145.4K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267148004) |
-| **Elastic** | Senior Software Engineer (TypeScript, Node) - SSC | Software Engineering · Senior · `TypeScript`, `JavaScript`, `React` | 🇵🇹 Portugal +3 | 🛂 Visa Likely · 💰 €55.8K – €88.3K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8405579&gh_jid=8405579) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Ireland)

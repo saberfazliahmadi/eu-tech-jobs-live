@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T00:12:13Z</updated>
+  <updated>2026-12-04T11:46:50Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -11,6 +11,16 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.lever.co/alice-bob/c2b4e234-494d-417a-9610-1ca74db5491d</id>
+    <title>Senior RF &amp; Electronics Engineer — Alice &amp; Bob (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/alice-bob/c2b4e234-494d-417a-9610-1ca74db5491d" />
+    <published>2026-12-04T09:20:14.148000Z</published>
+    <updated>2026-12-04T09:20:14.148000Z</updated>
+    <summary type="text">Embedded / Robotics · Senior · France · Hybrid · Stack: Python · Apply directly via lever</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Python" />
+  </entry>
   <entry>
     <id>https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88</id>
     <title>C&amp;B Data Analyst Intern F/M — Alice &amp; Bob (France)</title>
@@ -346,23 +356,6 @@
     <category term="Ruby" />
     <category term="Swift" />
     <category term="LangChain" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/qonto/a1ba63e9-e5f7-46f5-950f-df129b012418</id>
-    <title>Software Engineering Manager - Accounting Product — Qonto (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/a1ba63e9-e5f7-46f5-950f-df129b012418" />
-    <published>2026-11-25T12:23:34.813000Z</published>
-    <updated>2026-11-25T12:23:34.813000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · France (+1) · Remote · Stack: Go, Kotlin, Ruby, Swift, React, PostgreSQL, Kafka, Kubernetes · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-    <category term="Go" />
-    <category term="Kotlin" />
-    <category term="Ruby" />
-    <category term="Swift" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-    <category term="Kafka" />
-    <category term="Kubernetes" />
   </entry>
   <entry>
     <id>https://jobs.lever.co/kpler/b00e4198-1c2d-4862-8b97-f0d14a125237</id>

@@ -3,7 +3,7 @@
 
 # 🇳🇴 Norway Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Norway. **6 active jobs** · last sync `2026-12-04T00:12:13Z`.
+Fresh, English-friendly tech & AI roles in Norway. **6 active jobs** · last sync `2026-12-04T11:46:50Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|

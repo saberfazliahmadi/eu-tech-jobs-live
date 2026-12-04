@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T00:12:13Z</updated>
+  <updated>2026-12-04T11:46:50Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -37,23 +37,6 @@
     <category term="Python" />
     <category term="Go" />
     <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064</id>
-    <title>Senior Analytics Engineer — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064" />
-    <published>2026-12-03T14:37:55Z</published>
-    <updated>2026-12-03T14:37:55Z</updated>
-    <summary type="text">Data · Senior · Poland (+1) · Visa likely (employer-level, unverified) · Stack: Databricks, CI/CD, Python, SQL, LLM, Spark, dbt, Airflow · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Databricks" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="LLM" />
-    <category term="Spark" />
-    <category term="dbt" />
-    <category term="Airflow" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/wolt/jobs/8441755</id>
@@ -262,18 +245,6 @@
     <category term="Azure" />
   </entry>
   <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8428870?gh_jid=8428870</id>
-    <title>Senior Frontend Product Engineer, Good Chop (all genders) — HelloFresh (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8428870?gh_jid=8428870" />
-    <published>2026-12-02T17:18:26Z</published>
-    <updated>2026-12-02T17:18:26Z</updated>
-    <summary type="text">Frontend · Senior · Germany · Visa likely (employer-level, unverified) · Stack: React, TypeScript, Next.js · Apply directly via greenhouse</summary>
-    <category term="Frontend" />
-    <category term="React" />
-    <category term="TypeScript" />
-    <category term="Next.js" />
-  </entry>
-  <entry>
     <id>https://jobs.smartrecruiters.com/Sixt/744000164827399</id>
     <title>Senior Full Stack Engineer — Fleet Management (m/f/d) — SIXT (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000164827399" />
@@ -370,15 +341,6 @@
     <category term="Kubernetes" />
     <category term="Terraform" />
     <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164747079</id>
-    <title>ASIC Digital Lead - ATPG &amp; Methodology (f/m/div.) — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164747079" />
-    <published>2026-12-02T09:01:38.872000Z</published>
-    <updated>2026-12-02T09:01:38.872000Z</updated>
-    <summary type="text">Embedded / Robotics · Staff / Principal / Lead · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Embedded / Robotics" />
   </entry>
   <entry>
     <id>https://helsing.ai/jobs/5035676101?gh_jid=5035676101</id>
@@ -481,6 +443,17 @@
     <updated>2026-11-30T13:51:38.178000Z</updated>
     <summary type="text">AI / ML · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8066655?gh_jid=8066655</id>
+    <title>Senior IT Engineer, MDM Tech — HelloFresh (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8066655?gh_jid=8066655" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Germany · Visa likely (employer-level, unverified) · Stack: iOS, Android · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="iOS" />
+    <category term="Android" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Sixt/744000164806349</id>
@@ -647,5 +620,31 @@
     <category term="CI/CD" />
     <category term="Security" />
     <category term="FastAPI" />
+  </entry>
+  <entry>
+    <id>https://magazino.jobs.personio.de/job/2905493</id>
+    <title>Senior Software Engineer (f/m/d) DevOps &amp; Infrastructure — Magazino (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://magazino.jobs.personio.de/job/2905493" />
+    <published>2026-11-25T13:46:17Z</published>
+    <updated>2026-11-25T13:46:17Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Germany · Stack: CI/CD, Python, Linux, Go, Rust, Kubernetes, AWS, GCP · Apply directly via personio</summary>
+    <category term="DevOps / Cloud" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="Linux" />
+    <category term="Go" />
+    <category term="Rust" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000163483948</id>
+    <title>Senior Developer (w/m/div.) – Feldbus einer Gefahrenmeldeanlage — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000163483948" />
+    <published>2026-11-24T15:15:20.428000Z</published>
+    <updated>2026-11-24T15:15:20.428000Z</updated>
+    <summary type="text">Software Engineering · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
   </entry>
 </feed>

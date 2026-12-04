@@ -3,16 +3,16 @@
 
 # 🌍 Remote (Global) Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Remote (Global). **8 active jobs** · last sync `2026-12-04T00:12:13Z`.
+Fresh, English-friendly tech & AI roles in Remote (Global). **8 active jobs** · last sync `2026-12-04T11:46:50Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Supabase** | Engineering Manager - Data API | Engineering Management · Manager / Director · `PostgreSQL`, `SQL` | 🌍 Remote (Global) · Remote | `Ashby` | 🔥 22h · [Apply ↗](https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc) |
-| **Supabase** | Engineering Manager - Warehouse | Engineering Management · Manager / Director · `Rust`, `PostgreSQL` | 🌍 Remote (Global) · Remote | `Ashby` | 🔥 22h · [Apply ↗](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba) |
+| **Supabase** | Engineering Manager - Data API | Engineering Management · Manager / Director · `PostgreSQL`, `SQL` | 🌍 Remote (Global) · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc) |
+| **Supabase** | Engineering Manager - Warehouse | Engineering Management · Manager / Director · `Rust`, `PostgreSQL` | 🌍 Remote (Global) · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba) |
 | **GitLab** | Solutions Architect | Other Tech · Staff / Principal / Lead · `CI/CD`, `Security` | 🌍 Remote (Global) · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8943104002) |
 | **Supabase** | Software Engineer - Pipelines | Software Engineering · `Rust`, `PostgreSQL`, `Snowflake` | 🌍 Remote (Global) · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
 | **Supabase** | Engineering Productivity Engineer | Software Engineering · `Python`, `TypeScript`, `Go` | 🌍 Remote (Global) · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5) |
-| **Supabase** | Product Security Engineer | Security · `Security`, `PostgreSQL`, `Kubernetes` | 🌍 Remote (Global) · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5) |
+| **Supabase** | Product Security Engineer | Security · `Security`, `PostgreSQL`, `Kubernetes` | 🌍 Remote (Global) · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5) |
 | **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `PostgreSQL`, `CI/CD` | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
 | **Elastic** | Principal Software Developer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `PostgreSQL`, `CI/CD` | 🌍 Remote (Global) · Remote | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407510&gh_jid=8407510) |
 
