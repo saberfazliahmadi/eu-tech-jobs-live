@@ -2,7 +2,7 @@
 
 Outputs (both seamless ``loop=0`` GIFs, frame 0 fully drawn so it works as a thumbnail):
 
-* ``exports/linkedin-infographic.gif``  1080x1080 social card (git-ignored)
+* ``exports/linkedin-infographic.gif``  1080x1350 (4:5) LinkedIn portrait card (git-ignored)
 * ``docs/assets/demo-preview.gif``      1200x675 README hero animation
 * ``exports/linkedin-infographic.mp4``  optional, only when ``ffmpeg`` is on PATH
 
@@ -61,8 +61,8 @@ class Layout:
 
 
 LAYOUTS = (
-    Layout("square", 1080, 1080, ROOT / "exports" / "linkedin-infographic.gif", 4_500_000),
-    Layout("landscape", 1200, 675, ROOT / "docs" / "assets" / "demo-preview.gif", 2_500_000),
+    Layout("portrait", 1080, 1350, ROOT / "exports" / "linkedin-infographic.gif", 3_500_000),
+    Layout("landscape", 1200, 675, ROOT / "docs" / "assets" / "demo-preview.gif", 2_000_000),
 )
 
 
@@ -97,136 +97,224 @@ def load_numbers(path: Path = STATS_FILE, health_file: Path = HEALTH_FILE) -> di
         "raw": f"{int(head['raw_jobs_scanned']):,}",
         "active": f"{active:,}",
         "boards": f"{scanned_boards(health_file):,}",
-        "filtered": f"{int(head['ghost_and_noise_filtered']):,}",
+        "dropped": f"{int(head['ghost_and_noise_filtered']):,}",
         "hidden_lang": f"{int(head['hidden_local_lang_filtered']):,}",
         "pay_pct": pay_text,
         "max_age": str(int(stats.get("max_age_days", 14))),
     }
 
 
+# Vector icons (24x24 grid, 2px round strokes) so nothing depends on bitmap emoji fonts.
+ICONS = {
+    "building": '<rect x="4" y="3" width="16" height="18" rx="2"/>'
+    '<path d="M9 21v-4h6v4M8.5 7.5h.01M12 7.5h.01M15.5 7.5h.01M8.5 11.5h.01M12 11.5h.01'
+    'M15.5 11.5h.01"/>',
+    "banknote": '<rect x="2.5" y="6" width="19" height="12" rx="2"/>'
+    '<circle cx="12" cy="12" r="2.6"/><path d="M6 9.5h.01M18 14.5h.01"/>',
+    "passport": '<rect x="5" y="2.5" width="14" height="19" rx="2"/>'
+    '<circle cx="12" cy="10" r="3.4"/><path d="M8.6 10h6.8M12 6.6c-1.4 1.9-1.4 4.9 0 6.8'
+    'M12 6.6c1.4 1.9 1.4 4.9 0 6.8M9 17.5h6"/>',
+    "verified": '<path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L3.5 21l1.5-4.6A8.5 8.5 0 1 1 21 12z"/>'
+    '<path d="m8.8 12 2.2 2.2 4.4-4.4"/>',
+    "x-circle": '<circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/>',
+    "lock": '<rect x="4.5" y="10.5" width="15" height="10.5" rx="2.2"/>'
+    '<path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/>',
+    "sparkle": '<path d="M12 3.5l1.8 4.9 4.9 1.8-4.9 1.8L12 16.9l-1.8-4.9-4.9-1.8 4.9-1.8z"/>'
+    '<path d="M19 15.5v4M17 17.5h4"/>',
+    "dashboard": '<rect x="3" y="3" width="7.5" height="9" rx="1.6"/>'
+    '<rect x="13.5" y="3" width="7.5" height="5" rx="1.6"/>'
+    '<rect x="13.5" y="11" width="7.5" height="10" rx="1.6"/>'
+    '<rect x="3" y="15" width="7.5" height="6" rx="1.6"/>',
+    "rss": '<path d="M4.5 11a8.5 8.5 0 0 1 8.5 8.5M4.5 4.5a15 15 0 0 1 15 15"/>'
+    '<circle cx="5.5" cy="18.5" r="1.4" fill="currentColor"/>',
+    "check-circle": '<circle cx="12" cy="12" r="9"/><path d="m8 12.4 2.8 2.8 5.4-5.6"/>',
+    "file": '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>'
+    '<path d="M14 3v5h5M9 13h6M9 17h4"/>',
+    "zap": '<path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"/>',
+    "shield": '<path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.4-7.5 9.5-4.3-1.1-7.5-4.9-7.5-9.5V6z"/>'
+    '<path d="m9 12 2.2 2.2L15.5 10"/>',
+    "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    "arrow-down": '<path d="M12 4.5v15M6 13.5l6 6 6-6"/>',
+    "star": '<path fill="currentColor" d="M12 2.8l2.85 5.78 6.38.93-4.62 4.5 1.09 6.35'
+    'L12 17.36l-5.7 3 1.09-6.35-4.62-4.5 6.38-.93z"/>',
+}
+
+
+def icon(name: str, size: int, cls: str = "") -> str:
+    return (
+        f'<svg class="i {cls}" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" '
+        'stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+        f"{ICONS[name]}</svg>"
+    )
+
+
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:100%;height:100%;overflow:hidden}
-body{background:#0b0d12;color:#e8edf7;
-  font-family:"Segoe UI",Inter,-apple-system,BlinkMacSystemFont,Arial,sans-serif;
+body{background-color:#fff;color:#0F172A;
+  background-image:radial-gradient(circle,#E2E8F0 1.5px,rgba(255,255,255,0) 1.7px);
+  background-size:24px 24px;background-position:12px 12px;
+  font-family:Inter,"Segoe UI",-apple-system,BlinkMacSystemFont,Arial,sans-serif;
   -webkit-font-smoothing:antialiased}
-#bg{position:absolute;inset:0;background:radial-gradient(ellipse 72% 58% at 50% 44%,
-  #141d38 0%,rgba(20,29,56,.6) 42%,rgba(11,13,18,0) 82%)}
 #stage{position:relative;width:100%;height:100%;display:grid}
 #wires{position:absolute;inset:0;width:100%;height:100%;z-index:3;overflow:visible}
-.head{grid-area:head;display:flex;align-items:center}
-.ring{flex:none}
-.title{font-weight:800;letter-spacing:-.02em;line-height:1.08;color:#fff}
-.title .live{color:#34d399;font-weight:700}
-.dot{display:inline-block;border-radius:50%;background:#34d399;vertical-align:middle}
-.sub{color:#a9b4cc;font-weight:500}
-.sub .nb{color:#60a5fa;font-weight:800}.sub .ng{color:#34d399;font-weight:800}
-.card{position:relative;z-index:1;background:#131926;border:1.5px solid #26334d;
-  border-radius:18px;--g:0;--acc:96,165,250;
-  border-color:color-mix(in srgb,rgb(var(--acc)) calc(var(--g)*85%),#26334d);
-  box-shadow:0 0 calc(2px + var(--g)*34px) rgba(var(--acc),calc(var(--g)*.42)),
-    inset 0 1px 0 rgba(255,255,255,.035)}
-.blue{--acc:96,165,250}.red{--acc:248,113,113}.gold{--acc:250,204,21}.green{--acc:52,211,153}
-.label{font-weight:800;letter-spacing:.07em;color:rgb(var(--acc))}
-.pills{display:flex;flex-wrap:wrap}
-.pill{display:inline-flex;align-items:center;border:1.5px solid rgba(96,165,250,.5);
-  background:rgba(59,130,246,.13);color:#dbeafe;border-radius:999px;font-weight:650}
+.i{display:block;flex:none}
+.ico{display:inline-flex;align-items:center;justify-content:center;flex:none;border-radius:12px}
+.head{grid-area:head}
+.tag{display:inline-block;background:#EFF6FF;color:#1D4ED8;border:1px solid #BFDBFE;
+  border-radius:999px;font-weight:700;letter-spacing:.08em}
+.title-row{display:flex;align-items:center}
+.title{font-weight:800;letter-spacing:-.025em;line-height:1.05}
+.title .live{color:#059669}
+.hook{color:#475569;font-weight:500}
+.hook .nb{color:#2563EB;font-weight:800}.hook .ng{color:#059669;font-weight:800}
+.card{position:relative;z-index:1;border-radius:20px;border:1.5px solid var(--bd);
+  background:var(--bgc);--g:0;
+  border-color:color-mix(in srgb,rgb(var(--acc)) calc(var(--g)*100%),var(--bd));
+  box-shadow:0 0 0 calc(var(--g)*5px) rgba(var(--acc),calc(var(--g)*.10)),
+    0 1px 2px rgba(15,23,42,.05),0 10px 28px rgba(15,23,42,.06)}
+#s1{grid-area:s1;--bgc:#EFF6FF;--bd:#BFDBFE;--acc:37,99,235}
+#s2{grid-area:s2;--bgc:#FFFFFF;--bd:#CBD5E1;--acc:79,70,229}
+#drop{grid-area:drop;--bgc:#FFF1F2;--bd:#FECDD3;--acc:225,29,72}
+#s3{grid-area:s3;--bgc:#ECFDF5;--bd:#6EE7B7;--acc:5,150,105}
+.eyebrow{font-weight:800;letter-spacing:.08em;color:rgb(var(--acc))}
+#s1 .eyebrow{color:#1D4ED8}#s3 .eyebrow{color:#047857}
 .metrics{display:flex}
-.metric{display:flex;align-items:baseline;background:#0f1422;border:1.5px solid #26334d;
-  border-radius:12px}
-.metric .n{font-weight:800;color:#60a5fa}.metric .t{color:#c9d3e6;font-weight:600}
-.h{font-weight:750;color:#fff;line-height:1.2}
-.items{list-style:none}
-.items li{color:#d7deea;font-weight:550;line-height:1.25}
-.x{color:#f87171;font-weight:900}
-.hl{color:#facc15;font-weight:800}
-.note{color:#8b96ad;font-weight:500}
-.chip{display:inline-block;border-radius:999px;font-weight:700;white-space:nowrap}
-.chip.gold{background:rgba(250,204,21,.12);color:#facc15;border:1px solid rgba(250,204,21,.45)}
-.chip.green{background:rgba(52,211,153,.13);color:#34d399;border:1px solid rgba(52,211,153,.5)}
-.filt{text-align:center;color:#f87171;font-weight:800;white-space:nowrap}
-.s3h{font-weight:800;color:#fff}
-.s3h .ng{color:#34d399}
-.outs{display:grid}
-.out{background:#0f1422;border:1.5px solid #26334d;border-radius:14px}
-.out .ot{font-weight:750;color:#fff}
-.out.local{border-color:rgba(52,211,153,.55)}
-.out.local .ot{color:#34d399}
-.out .od{color:#a9b4cc;font-weight:500;line-height:1.3}
+.metric{display:flex;align-items:baseline}
+.metric .n{font-weight:800;letter-spacing:-.02em;color:#0F172A}
+.metric .t{color:#334155;font-weight:600}
+.sources{color:#64748B;font-weight:500}
+.rows{display:grid}
+.row{display:flex;align-items:center}
+.row .ico{background:#EEF2FF;color:#4F46E5}
+.rt{font-weight:750;color:#0F172A;line-height:1.2}
+.rs{color:#64748B;font-weight:500}.rs b{color:#4F46E5;font-weight:800}
+.dh{display:flex;align-items:center;color:#BE123C;font-weight:800;white-space:nowrap}
+.dl{list-style:none;color:#9F1239;font-weight:500}
+.dl li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
+  background:#FB7185;margin-right:9px;vertical-align:middle}
+.hero{display:flex;align-items:center;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.hero .i{color:#059669}.hero .ng{color:#059669}
+.spot{background:#fff;border:1.5px solid #10B981;border-radius:16px;display:grid;
+  align-items:center;box-shadow:0 4px 14px rgba(5,150,105,.08)}
+.spot-head{grid-area:sh;display:flex;align-items:center;font-weight:800;color:#065F46}
+.spot-head .pair{display:flex;color:#059669}
+.flow{grid-area:flow;display:flex;align-items:center}
+.fp{display:inline-flex;align-items:center;background:#F8FAFC;border:1px solid #E2E8F0;
+  border-radius:999px;font-weight:650;color:#0F172A;white-space:nowrap}
+.fp .i{color:#475569}.fp.fast .i{color:#059669}
+.farrow{color:#059669}
+.badge{grid-area:badge;display:inline-flex;align-items:center;justify-self:start;
+  background:#D1FAE5;color:#047857;border:1px solid #6EE7B7;border-radius:999px;
+  font-weight:700;white-space:nowrap}
+.minis{display:grid}
+.mini{display:flex;align-items:center;background:#fff;border:1px solid #A7F3D0;border-radius:14px}
+.mini .ico{background:#ECFDF5;color:#059669}
+.mt{font-weight:750;line-height:1.2}.ms{color:#64748B;font-weight:500}
 .nw{white-space:nowrap}
-.foot{grid-area:foot;align-self:end;color:#8b96ad;text-align:center;
-  border-top:1px solid #1f2a40;font-weight:500}
-.foot b{color:#e8edf7;font-weight:700}.foot .gh{color:#60a5fa;font-weight:600}
-#s1{grid-area:s1}#gate{grid-area:gate}#xray{grid-area:xray}#filt{grid-area:filt}#s3{grid-area:s3}
+.cta{grid-area:cta;position:relative;z-index:1;display:flex;align-items:center;
+  justify-content:space-between;background:#0F172A;color:#fff;border-radius:16px;
+  box-shadow:0 2px 4px rgba(15,23,42,.10),0 14px 32px rgba(15,23,42,.18)}
+.cta-l{display:flex;align-items:center}
+.cta-l .i{color:#FACC15}
+.cta-h{font-weight:800;letter-spacing:-.01em;white-space:nowrap}
+.cta-s{color:#94A3B8;font-weight:500;white-space:nowrap}
+.cta-btn{display:inline-flex;align-items:center;background:#10B981;color:#fff;
+  font-weight:800;border-radius:999px;white-space:nowrap;
+  box-shadow:0 6px 16px rgba(16,185,129,.30)}
+#cta-arrow{display:inline-flex}
+.foot{grid-area:foot;text-align:center;color:#64748B;font-weight:500}
+.foot b{color:#0F172A;font-weight:700}.foot .gh{color:#2563EB;font-weight:600}
 
-/* --- Square 1080x1080: top-to-bottom story ------------------------------------------------ */
-body.square #stage{padding:28px 46px 20px;grid-template-columns:1fr 1fr;column-gap:66px;
-  grid-template-rows:auto auto auto 134px auto 1fr auto;
-  grid-template-areas:"head head" "s1 s1" "gate xray" "filt ." "s3 s3" ". ." "foot foot"}
-.square .head{gap:22px;margin-bottom:14px}
-.square .title{font-size:52px}.square .dot{width:14px;height:14px;margin:0 6px 6px 10px}
-.square .sub{font-size:25px;margin-top:8px}
-.square #s1{padding:18px 26px 20px}
-.square .label{font-size:17px}
-.square .pills{gap:11px;margin:12px 0 14px}
-.square .pill{font-size:23px;padding:7px 19px}
-.square .metrics{gap:14px}
-.square .metric{gap:10px;padding:9px 18px}
-.square .metric .n{font-size:30px}.square .metric .t{font-size:21px}
-.square #gate,.square #xray{margin-top:50px;padding:16px 22px 18px}
-.square .h{font-size:25px;margin:8px 0 12px}
-.square .items li{font-size:22px;margin-top:9px}
-.square .note{font-size:17px}
-.square .chip{font-size:16px;padding:3px 11px;margin-left:6px;vertical-align:3px}
-.square #filt{align-self:end;justify-self:center;margin-bottom:10px;font-size:24px;
-  padding:8px 26px}
-.square #s3{padding:16px 22px 17px}
-.square .s3h{font-size:26px;margin:4px 0 12px}
-.square .outs{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.square .out{padding:12px 16px 13px}
-.square .out .ot{font-size:22px}.square .out .od{font-size:18px;margin-top:6px}
-.square .out .chip{font-size:15px;padding:2px 9px;margin:8px 0 0}
-.square .foot{font-size:19px;padding-top:8px;line-height:1.35}
+/* --- Portrait 1080x1350 (LinkedIn): strict top -> bottom spine ---------------------------- */
+body.portrait #stage{padding:56px;grid-template-columns:minmax(0,1fr) 76px 282px;
+  grid-template-rows:auto auto 61px auto 61px auto auto 1fr auto;
+  grid-template-areas:"head head head" "s1 s1 s1" ". . ." "s2 . drop" ". . ." "s3 s3 s3"
+    "cta cta cta" ". . ." "foot foot foot"}
+.portrait .head{margin-bottom:22px}
+.portrait .tag{font-size:16px;padding:6px 15px}
+.portrait .title-row{gap:18px;margin-top:10px}
+.portrait .title{font-size:54px}
+.portrait .hook{font-size:25px;margin-top:10px}
+.portrait .card{padding:23px 30px}
+.portrait .eyebrow{font-size:16px}
+.portrait .metrics{gap:48px;margin:10px 0 9px}
+.portrait .metric{gap:12px}
+.portrait .metric .n{font-size:46px}.portrait .metric .t{font-size:22px}
+.portrait .sources{font-size:19px}
+.portrait .rows{gap:12px;margin-top:14px}
+.portrait .row{gap:16px}
+.portrait .row .ico{width:50px;height:50px}
+.portrait .rt{font-size:23px}.portrait .rs{font-size:18px;margin-top:3px}
+.portrait #drop{align-self:center;padding:22px 24px}
+.portrait .dh{font-size:25px;gap:10px}
+.portrait .dl{font-size:17.5px;margin-top:12px;line-height:1.6}
+.portrait #s3{padding:23px 30px 24px}
+.portrait .hero{font-size:37px;gap:13px;margin:6px 0 12px}
+.portrait .spot{padding:15px 22px;grid-template-columns:1fr auto;
+  grid-template-areas:"sh badge" "flow flow";row-gap:10px}
+.portrait .spot-head{font-size:25px;gap:12px}
+.portrait .flow{gap:14px}
+.portrait .fp{font-size:20px;padding:9px 18px;gap:9px}
+.portrait .badge{font-size:17px;padding:7px 15px;gap:7px}
+.portrait .minis{grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}
+.portrait .mini{padding:12px 18px;gap:14px}
+.portrait .mini .ico{width:46px;height:46px}
+.portrait .mt{font-size:21px}.portrait .ms{font-size:16.5px;margin-top:3px}
+.portrait .foot{font-size:18px;line-height:1.4}
+.portrait .cta{margin-top:22px;padding:17px 22px 17px 26px;gap:20px}
+.portrait .cta-l{gap:16px}
+.portrait .cta-h{font-size:26px}
+.portrait .cta-s{font-size:17px;margin-top:4px}
+.portrait .cta-btn{font-size:19px;padding:13px 22px 13px 24px;gap:10px}
 
-/* --- Landscape 1200x675: left-to-right story ---------------------------------------------- */
-body.landscape #stage{padding:22px 30px 14px;grid-template-columns:278px minmax(0,1fr) 344px;
-  column-gap:46px;grid-template-rows:auto 1fr auto auto auto 1fr auto;
-  grid-template-areas:"head head head" ". . ." "s1 gate s3" "s1 xray s3" "filt xray s3" ". . ."
-    "foot foot foot"}
-.landscape .head{gap:16px;margin-bottom:6px}
-.landscape .title{font-size:37px}.landscape .dot{width:10px;height:10px;margin:0 4px 4px 8px}
-.landscape .sub{font-size:20px;margin-top:4px}
-.landscape #s1{padding:15px 17px 17px;align-self:start}
-.landscape .label{font-size:13.5px}
-.landscape .pills{gap:7px;margin:11px 0 13px}
-.landscape .pill{font-size:16.5px;padding:5px 13px}
-.landscape .metrics{flex-direction:column;gap:8px}
-.landscape .metric{gap:8px;padding:6px 11px}
-.landscape .metric .n{font-size:22.5px}.landscape .metric .t{font-size:15.5px;white-space:nowrap}
-.landscape #gate,.landscape #xray{padding:14px 18px 16px;align-self:start}
-.landscape #xray{margin-top:44px}
-.landscape .h{font-size:20.5px;margin:7px 0 6px}
-.landscape .items li{font-size:18px;margin-top:7px}
-.landscape .note{font-size:14px}
-.landscape .chip{font-size:13px;padding:2px 8px;margin-left:5px;vertical-align:2px}
-.landscape #filt{align-self:end;margin-top:22px;font-size:20px;padding:11px 12px}
-.landscape #s3{align-self:start;padding:14px 16px 16px}
-.landscape .s3h{font-size:19px;margin:6px 0 12px;line-height:1.3}
-.landscape .s3h .then{display:block;color:#a9b4cc;font-size:17.5px;font-weight:650}
-.landscape .outs{gap:11px}
-.landscape .out{padding:11px 14px 12px}
-.landscape .out .ot{font-size:19px}.landscape .out .od{font-size:15.5px;margin-top:3px}
-.landscape .out .chip{font-size:12.5px;padding:1px 7px;margin-left:4px}
-.landscape .foot{font-size:15.5px;padding-top:9px}
+/* --- Landscape 1200x675 (README): strict left -> right spine ------------------------------ */
+body.landscape #stage{padding:36px 48px 20px;
+  grid-template-columns:262px 56px 318px 56px minmax(0,1fr);
+  grid-template-rows:auto 1fr auto auto 1fr auto;
+  grid-template-areas:"head head head head head" ". . . . ." "s1 . s2 . s3" ". . drop . s3"
+    ". . . . ." "foot foot foot foot foot"}
+.landscape .head{}
+.landscape .tag{font-size:12px;padding:4px 11px}
+.landscape .title-row{gap:12px;margin-top:10px}
+.landscape .title{font-size:34px}
+.landscape .hook{font-size:17.5px;margin-top:4px}
+.landscape .card{padding:17px 19px;align-self:start}
+.landscape .eyebrow{font-size:11.5px;letter-spacing:.06em;white-space:nowrap}
+.landscape .metrics{flex-direction:column;gap:6px;margin:12px 0 12px}
+.landscape .metric{gap:8px}
+.landscape .metric .n{font-size:28px}.landscape .metric .t{font-size:15px;white-space:nowrap}
+.landscape .sources{font-size:13px;line-height:1.45}
+.landscape .rows{gap:12px;margin-top:13px}
+.landscape .row{gap:11px}
+.landscape .row .ico{width:38px;height:38px;border-radius:10px}
+.landscape .rt{font-size:15.5px;white-space:nowrap}.landscape .rs{font-size:13px;margin-top:1px}
+.landscape #drop{margin-top:52px;padding:12px 16px}
+.landscape .dh{font-size:18px;gap:8px}
+.landscape .dl{font-size:13px;margin-top:6px;line-height:1.5}
+.landscape .dl li::before{width:5px;height:5px;margin-right:7px}
+.landscape #s3{padding:17px 19px 19px}
+.landscape .hero{font-size:22.5px;gap:9px;margin:9px 0 12px;white-space:nowrap}
+.landscape .spot{padding:12px 14px;grid-template-columns:1fr;
+  grid-template-areas:"sh" "flow" "badge";row-gap:9px}
+.landscape .spot-head{font-size:17px;gap:9px}
+.landscape .flow{gap:8px}
+.landscape .fp{font-size:14px;padding:5px 11px;gap:6px}
+.landscape .badge{font-size:12.5px;padding:3px 10px;gap:5px}
+.landscape .minis{gap:9px;margin-top:10px}
+.landscape .mini{padding:9px 12px;gap:11px}
+.landscape .mini .ico{width:34px;height:34px;border-radius:9px}
+.landscape .mt{font-size:15.5px}.landscape .ms{font-size:12.5px;margin-top:1px}
+.landscape .foot{font-size:13.5px}
 .landscape .foot br{display:none}
 """
 
 SCRIPT = r"""
 const NS = 'http://www.w3.org/2000/svg';
-const COLORS = {blue: '#60a5fa', green: '#34d399', red: '#f87171'};
-const DASH = 18, DASH_CYCLES = 6;
+const COLORS = {blue: '#2563EB', red: '#E11D48', green: '#059669'};
+const DASH = 15, DASH_CYCLES = 6;
 const conns = [];
-const glows = [['s1', 0], ['gate', 0.3], ['filt', 0.36], ['xray', 0.42], ['s3', 0.66]];
+const glows = [['s1', 0], ['s2', 0.33], ['drop', 0.42], ['s3', 0.66]];
 function el(tag, attrs, parent) {
   const node = document.createElementNS(NS, tag);
   for (const k in attrs) node.setAttribute(k, attrs[k]);
@@ -238,54 +326,45 @@ function box(id) {
   return {l: r.left, t: r.top, r: r.right, b: r.bottom, cx: (r.left + r.right) / 2,
           cy: (r.top + r.bottom) / 2};
 }
-function curve(p0, d0, p1, d1) {
-  const k = Math.max(18, 0.45 * Math.hypot(p1[0] - p0[0], p1[1] - p0[1]));
-  return `M${p0[0]},${p0[1]} C${p0[0] + d0[0] * k},${p0[1] + d0[1] * k} ` +
-         `${p1[0] - d1[0] * k},${p1[1] - d1[1] * k} ${p1[0]},${p1[1]}`;
-}
+const overlapY = (a, b) => Math.round((Math.max(a.t, b.t) + Math.min(a.b, b.b)) / 2);
 function build() {
   const svg = document.getElementById('wires');
   const defs = el('defs', {}, svg);
-  const blur = el('filter', {id: 'blur', x: '-1', y: '-1', width: '3', height: '3'}, defs);
-  el('feGaussianBlur', {stdDeviation: '4'}, blur);
   for (const [name, color] of Object.entries(COLORS)) {
-    const m = el('marker', {id: 'arrow-' + name, viewBox: '0 0 10 10', refX: '8', refY: '5',
-      markerWidth: '13', markerHeight: '13', markerUnits: 'userSpaceOnUse',
+    const m = el('marker', {id: 'arrow-' + name, viewBox: '0 0 10 10', refX: '8.5', refY: '5',
+      markerWidth: '12', markerHeight: '12', markerUnits: 'userSpaceOnUse',
       orient: 'auto'}, defs);
-    el('path', {d: 'M0,0 L10,5 L0,10 z', fill: color}, m);
+    el('path', {d: 'M0,0.8 L9.5,5 L0,9.2 z', fill: color}, m);
   }
-  const s1 = box('s1'), g = box('gate'), x = box('xray'), f = box('filt'), s3 = box('s3');
-  const D = [0, 1], R = [1, 0], L = [-1, 0];
-  const square = document.body.classList.contains('square');
-  const spec = square ? [
-    ['blue', [g.cx, s1.b + 5], D, [g.cx, g.t - 7], D, 2, 2, 6],
-    ['blue', [g.r + 5, g.cy], R, [x.l - 7, x.cy], R, 2, 2, 6],
-    ['green', [x.cx, x.b + 5], D, [x.cx, s3.t - 7], D, 2, 2, 6],
-    ['red', [g.cx, g.b + 5], D, [f.cx, f.t - 7], D, 2, 2, 4.5],
+  const s1 = box('s1'), s2 = box('s2'), dr = box('drop'), s3 = box('s3');
+  const gap = 5, tip = 6;
+  const spec = document.body.classList.contains('portrait') ? [
+    ['blue', [s2.cx, s1.b + gap], [s2.cx, s2.t - tip]],
+    ['red', [s2.r + gap, overlapY(s2, dr)], [dr.l - tip, overlapY(s2, dr)]],
+    ['green', [s2.cx, s2.b + gap], [s2.cx, s3.t - tip]],
   ] : [
-    ['blue', [s1.r + 5, g.cy], R, [g.l - 7, g.cy], R, 2, 2, 5],
-    ['blue', [g.cx, g.b + 5], D, [x.cx, x.t - 7], D, 2, 2, 5],
-    ['green', [x.r + 5, x.cy], R, [s3.l - 7, x.cy], R, 2, 2, 5],
-    ['red', [g.l - 5, g.b - 22], L, [f.r + 7, f.cy], L, 2, 2, 4],
+    ['blue', [s1.r + gap, overlapY(s1, s2)], [s2.l - tip, overlapY(s1, s2)]],
+    ['red', [s2.cx, s2.b + gap], [s2.cx, dr.t - tip]],
+    ['green', [s2.r + gap, overlapY(s2, s3)], [s3.l - tip, overlapY(s2, s3)]],
   ];
-  for (const [color, p0, d0, p1, d1, n, m, r] of spec) {
-    const d = curve(p0, d0, p1, d1), c = COLORS[color];
-    el('path', {d, fill: 'none', stroke: c, 'stroke-width': '9', 'stroke-opacity': '0.10',
+  for (const [color, p0, p1] of spec) {
+    const d = `M${p0[0]},${p0[1]} L${p1[0]},${p1[1]}`, c = COLORS[color];
+    el('path', {d, fill: 'none', stroke: c, 'stroke-width': '7', 'stroke-opacity': '0.09',
                 'stroke-linecap': 'round'}, svg);
-    const dash = el('path', {d, fill: 'none', stroke: c, 'stroke-width': '3',
-      'stroke-dasharray': '10 8', 'stroke-linecap': 'round',
+    const dash = el('path', {d, fill: 'none', stroke: c, 'stroke-width': '2.5',
+      'stroke-dasharray': '8 7', 'stroke-linecap': 'round',
       'marker-end': `url(#arrow-${color})`}, svg);
     const packets = [];
-    for (let i = 0; i < n; i++) {
+    for (let i = 0; i < 2; i++) {
       const p = el('g', {}, svg);
-      el('circle', {r: r * 2.3, fill: c, opacity: '0.45', filter: 'url(#blur)'}, p);
-      el('circle', {r, fill: c}, p);
-      el('circle', {r: r * 0.45, fill: '#ffffff', opacity: '0.9'}, p);
+      el('circle', {r: 12, fill: c, opacity: '0.14'}, p);
+      el('circle', {r: 6, fill: c}, p);
+      el('circle', {r: 2.4, fill: '#ffffff'}, p);
       packets.push(p);
     }
-    conns.push({dash, packets, n, m, len: dash.getTotalLength()});
-    window.__lengths = conns.map(c => Math.round(c.len));
+    conns.push({dash, packets, n: 2, m: 2, len: dash.getTotalLength()});
   }
+  window.__lengths = conns.map(c => Math.round(c.len));
 }
 window.setFrame = function (t) {
   t = ((t % 1) + 1) % 1;
@@ -295,96 +374,114 @@ window.setFrame = function (t) {
       const u = (t * c.m + i / c.n) % 1;
       const pt = c.dash.getPointAtLength(u * c.len);
       p.setAttribute('transform', `translate(${pt.x.toFixed(2)},${pt.y.toFixed(2)})`);
-      p.setAttribute('opacity', Math.min(1, 1.7 * Math.sin(Math.PI * u)).toFixed(3));
+      p.setAttribute('opacity', Math.min(1, 2 * Math.sin(Math.PI * u)).toFixed(3));
     });
   }
   for (const [id, phase] of glows) {
     const g = Math.pow(0.5 + 0.5 * Math.cos(2 * Math.PI * (t - phase)), 3);
     document.getElementById(id).style.setProperty('--g', g.toFixed(3));
   }
-  document.getElementById('stars').setAttribute('transform', `rotate(${(30 * t).toFixed(3)})`);
-  document.getElementById('live').style.opacity =
-    (0.55 + 0.45 * Math.cos(2 * Math.PI * t)).toFixed(3);
+  const arrow = document.getElementById('cta-arrow');
+  if (arrow) {
+    arrow.style.transform = `translateY(${(3 * Math.sin(2 * Math.PI * t)).toFixed(2)}px)`;
+  }
 };
 window.__ready = document.fonts.ready.then(() => { build(); window.setFrame(0); return true; });
 """
 
 
 def _ring(size: int) -> str:
-    dots = []
-    for i in range(12):
-        dots.append(f'<circle transform="rotate({i * 30}) translate(0,-36)" r="5.2"/>')
+    dots = "".join(
+        f'<circle transform="rotate({i * 30}) translate(0,-38)" r="5.6"/>' for i in range(12)
+    )
     return (
-        f'<svg class="ring" width="{size}" height="{size}" viewBox="-50 -50 100 100">'
-        '<circle r="48" fill="#003399" opacity="0.9"/>'
-        f'<g id="stars" fill="#facc15">{"".join(dots)}</g></svg>'
+        f'<svg class="i" width="{size}" height="{size}" viewBox="-50 -50 100 100">'
+        f'<circle r="49" fill="#1E3A8A"/><g fill="#FACC15">{dots}</g></svg>'
     )
 
 
 def build_html(nums: dict[str, str], layout: Layout) -> str:
     n = {k: html.escape(v) for k, v in nums.items()}
-    ring = _ring(80 if layout.name == "square" else 54)
-    pills = "".join(
-        f'<span class="pill">{p}</span>'
-        for p in ("Greenhouse", "Ashby", "Lever", "SmartRecruiters", "Personio")
+    big = layout.name == "portrait"
+    s = 26 if big else 20  # row icon size
+    # LinkedIn card: CTA towards GitHub and the post's comments. README: already on GitHub.
+    cta = (
+        f'<aside class="cta"><div class="cta-l">{icon("star", 38)}<div>'
+        '<div class="cta-h">Try it free &amp; Star on GitHub</div>'
+        '<div class="cta-s">github.com/saberfazliahmadi/eu-tech-jobs-live</div></div></div>'
+        '<span class="cta-btn">Direct links in comments'
+        f'<span id="cta-arrow">{icon("arrow-down", 22)}</span></span></aside>'
+        if big
+        else ""
+    )
+    url = (
+        "" if big else (' · <span class="gh">github.com/saberfazliahmadi/eu-tech-jobs-live</span>')
     )
     body = f"""
-<div id="bg"></div>
 <div id="stage">
   <svg id="wires"></svg>
-  <header class="head">{ring}<div>
-    <h1 class="title">EU Tech &amp; AI Jobs <span class="live">— Live</span>
-      <span class="dot" id="live"></span></h1>
-    <p class="sub">How <span class="nb">{n["raw"]}</span> raw ATS postings become
-      <span class="ng">{n["active"]}</span> verified roles daily</p></div>
+  <header class="head">
+    <span class="tag">OPEN-SOURCE · UPDATED DAILY</span>
+    <div><div class="title-row">{_ring(60 if big else 40)}
+      <h1 class="title">EU Tech &amp; AI Jobs <span class="live">— Live</span></h1></div>
+    <p class="hook"><span class="nb">{n["raw"]}</span> raw ATS postings →
+      <span class="ng">{n["active"]}</span> real roles, matched to your CV locally</p></div>
   </header>
-  <section id="s1" class="card blue">
-    <div class="label">STAGE 1 · DIRECT OFFICIAL ATS APIs · NO SCRAPING</div>
-    <div class="pills">{pills}</div>
+  <section id="s1" class="card">
+    <div class="eyebrow">1 · DIRECT FROM OFFICIAL BOARDS</div>
     <div class="metrics">
       <div class="metric"><span class="n">{n["boards"]}</span>
         <span class="t">EU Tech &amp; AI Companies</span></div>
       <div class="metric"><span class="n">{n["raw"]}</span>
-        <span class="t">Raw Postings / Day</span></div>
+        <span class="t">Raw Ads / Day</span></div>
+    </div>
+    <div class="sources"><span class="nw">Greenhouse · Ashby · Lever ·</span>
+      <span class="nw">SmartRecruiters · Personio</span> <span class="nw">(No Scraping)</span></div>
+  </section>
+  <section id="s2" class="card">
+    <div class="eyebrow">2 · FILTER &amp; POSTING X-RAY (IN RAM)</div>
+    <div class="rows">
+      <div class="row"><span class="ico">{icon("banknote", s)}</span><div>
+        <div class="rt">Pay Extracted</div><div class="rs"><b>{n["pay_pct"]}%</b> show salary</div>
+      </div></div>
+      <div class="row"><span class="ico">{icon("passport", s)}</span><div>
+        <div class="rt">Visa &amp; No-Sponsorship Check</div><div class="rs">read per ad</div>
+      </div></div>
+      <div class="row"><span class="ico">{icon("verified", s)}</span><div>
+        <div class="rt">English Verified + Tech Stack</div><div class="rs">zero JDs saved</div>
+      </div></div>
     </div>
   </section>
-  <section id="gate" class="card red">
-    <div class="label">STAGE 2 · DETERMINISTIC ENGINE</div>
-    <div class="h">🛡️ Anti-Ghost-Job &amp; English Gate</div>
-    <ul class="items">
-      <li><span class="x">✕</span> Reposts &amp; Stale (&gt;{n["max_age"]}d)
-        <span class="note">· first-seen ledger</span></li>
-      <li><span class="x">✕</span> Non-EU &amp; Non-Tech Noise</li>
-      <li><span class="x">✕</span> {n["hidden_lang"]} Hidden Local-Lang Ads</li>
-    </ul>
-  </section>
-  <section id="xray" class="card gold">
-    <div class="label">STAGE 2 · POSTING X-RAY</div>
-    <div class="h">🔬 Posting X-Ray<span class="chip gold">RAM only · zero JDs saved</span></div>
-    <ul class="items">
-      <li>💰 Salary Parsed <span class="hl">({n["pay_pct"]}% pay coverage)</span></li>
-      <li>🛂 Visa Offered / 🚫 No Sponsorship</li>
-      <li>🗣️ English Verified + Tech Stack Tags</li>
-    </ul>
-  </section>
-  <div id="filt" class="card red filt">🗑️ Filtered Out ({n["filtered"]})</div>
-  <section id="s3" class="card green">
-    <div class="label">STAGE 3 · ZERO-LOGIN OUTPUTS</div>
-    <div class="s3h">✅ <span class="ng">{n["active"]}</span> Fresh, Verified EU Roles
-      <span class="then">→ 3 Zero-Login Outputs</span></div>
-    <div class="outs">
-      <div class="out local"><div class="ot">⚡ 100% Local CV Match</div>
-        <div class="od">Paste CV/skills → <span class="nw">ranked in &lt;15ms</span></div>
-        <span class="chip green">🔒 Never leaves browser</span></div>
-      <div class="out"><div class="ot">🚀 Live Dashboard</div>
-        <div class="od">Filter by Country, AI/ML, Pay, Visa &amp; Internships</div></div>
-      <div class="out"><div class="ot">📡 Zero-Email Feeds</div>
-        <div class="od">Subscribe via Atom / RSS in Slack or Discord</div></div>
+  <aside id="drop" class="card">
+    <div class="dh">{icon("x-circle", 28 if big else 20)}{n["dropped"]} Dropped</div>
+    <ul class="dl"><li>Reposts &amp; &gt;{n["max_age"]}d stale</li><li>Non-EU / noise</li>
+      <li>{n["hidden_lang"]} hidden local-lang</li></ul>
+  </aside>
+  <section id="s3" class="card">
+    <div class="eyebrow">3 · READY IN SECONDS — ZERO LOGIN</div>
+    <div class="hero">{icon("check-circle", 40 if big else 26)}
+      <span><span class="ng">{n["active"]}</span> Fresh, Verified EU Roles</span></div>
+    <div class="spot">
+      <div class="spot-head"><span class="pair">{icon("lock", 26 if big else 19)}
+        {icon("sparkle", 26 if big else 19)}</span>100% Local CV Match</div>
+      <div class="flow"><span class="fp">{icon("file", 20 if big else 15)}Paste CV / Skills</span>
+        <span class="farrow">{icon("arrow", 24 if big else 17)}</span>
+        <span class="fp fast">{icon("zap", 20 if big else 15)}Ranked in &lt;15ms</span></div>
+      <span class="badge">{icon("shield", 18 if big else 14)}Never leaves browser</span>
+    </div>
+    <div class="minis">
+      <div class="mini"><span class="ico">{icon("dashboard", 24 if big else 18)}</span><div>
+        <div class="mt">Live Dashboard</div>
+        <div class="ms">Country · AI/ML · Pay · Visa · Interns</div>
+      </div></div>
+      <div class="mini"><span class="ico">{icon("rss", 24 if big else 18)}</span><div>
+        <div class="mt">Zero-Email Feeds</div>
+        <div class="ms">Atom / RSS for Slack &amp; Discord</div>
+      </div></div>
     </div>
   </section>
-  <footer class="foot">100% Open Source · Free · Zero Tracking · Built by
-    <b>Saber Fazliahmadi</b> ·<br>
-    <span class="gh">github.com/saberfazliahmadi/eu-tech-jobs-live</span>
+  {cta}
+  <footer class="foot">Free · Open Source · Zero Tracking · Built by <b>Saber Fazliahmadi</b>{url}
   </footer>
 </div>"""
     return (
@@ -688,7 +785,7 @@ def main(argv: list[str] | None = None) -> int:
                     f", {FRAMES} frames, {FRAMES * FRAME_MS / 1000:.1f}s loop, {size:,} bytes"
                     f" ({'OK' if within else 'OVER'} < {layout.max_bytes:,})"
                 )
-                if layout.name == "square" and not args.no_mp4:
+                if layout.name == "portrait" and not args.no_mp4:
                     if not shutil.which("ffmpeg"):
                         print("ffmpeg not found: skipped the optional MP4 export")
                         continue
