@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-03T23:50:55Z</updated>
+  <updated>2026-12-04T00:12:13Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -550,15 +550,6 @@
     <category term="Python" />
   </entry>
   <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1</id>
-    <title>Developer Advocate — ElevenLabs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1" />
-    <published>2026-11-27T17:15:29.668000Z</published>
-    <updated>2026-11-27T17:15:29.668000Z</updated>
-    <summary type="text">Other Tech · United Kingdom (+6) · Remote · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
     <id>https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0</id>
     <title>Senior AI Engineer — Qonto (France)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0" />
@@ -639,5 +630,22 @@
     <summary type="text">Frontend · Germany · On-site · Stack: Python · Apply directly via ashby</summary>
     <category term="Frontend" />
     <category term="Python" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101</id>
+    <title>Full Stack Software Developer - React / Python / PostgreSQL — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101" />
+    <published>2026-11-25T16:40:42Z</published>
+    <updated>2026-11-25T16:40:42Z</updated>
+    <summary type="text">Full-Stack · Germany · Stack: Python, React, PostgreSQL, TypeScript, Linux, CI/CD, Security, FastAPI · Apply directly via greenhouse</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="React" />
+    <category term="PostgreSQL" />
+    <category term="TypeScript" />
+    <category term="Linux" />
+    <category term="CI/CD" />
+    <category term="Security" />
+    <category term="FastAPI" />
   </entry>
 </feed>

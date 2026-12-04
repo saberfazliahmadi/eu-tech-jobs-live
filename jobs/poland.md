@@ -3,12 +3,12 @@
 
 # 🇵🇱 Poland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Poland. **31 active jobs** · last sync `2026-12-03T23:50:55Z`.
+Fresh, English-friendly tech & AI roles in Poland. **30 active jobs** · last sync `2026-12-04T00:12:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
 | **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +6 | 🛂 Visa Likely · 💰 €88.4K – €109.5K / year · `Greenhouse` | 🔥 2h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035) |
-| **GitLab** | Senior Solutions Architect - PL | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD`, `Kubernetes` | 🇵🇱 Poland · Remote | `Greenhouse` | 🔥 4h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8970755002) |
+| **GitLab** | Senior Solutions Architect - PL | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD`, `Kubernetes` | 🇵🇱 Poland · Remote | `Greenhouse` | 🔥 5h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8970755002) |
 | **HelloFresh** | Senior Analytics Engineer | Data · Senior · `Databricks`, `CI/CD`, `Python` | 🇵🇱 Poland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 9h · [Apply ↗](https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064) |
 | **Elastic** | Principal Software Engineer (Java) - Security - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `Security` | 🇪🇸 Spain +2 | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487) |
 | **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
@@ -24,7 +24,6 @@ Fresh, English-friendly tech & AI roles in Poland. **31 active jobs** · last sy
 | **ICEYE** | System Engineer | DevOps / Cloud · `Kubernetes`, `Embedded` | 🇫🇮 Finland +1 · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6) |
 | **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **Flix** | Senior DevOps / Cloud Infrastructure Engineer | DevOps / Cloud · Senior · `Terraform`, `AWS`, `Linux` | 🇵🇱 Poland | 💰 PLN 136 – 172 / hour · `Greenhouse` | 3d · [Apply ↗](https://flix.careers/job/8964923002?gh_jid=8964923002) |
-| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **HelloFresh** | Senior Data Platform Engineer, Intelligent Platforms | DevOps / Cloud · Senior · `Kafka`, `Terraform`, `Python` | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501) |
 | **HelloFresh** | Senior Machine Learning Engineer, Growth Alliance (all genders) | AI / ML · Senior · `Databricks`, `Python`, `SQL` | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590) |

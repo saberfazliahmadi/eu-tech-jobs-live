@@ -3,13 +3,13 @@
 
 # 🇫🇮 Finland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Finland. **18 active jobs** · last sync `2026-12-03T23:50:55Z`.
+Fresh, English-friendly tech & AI roles in Finland. **18 active jobs** · last sync `2026-12-04T00:12:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
 | **ICEYE** | Senior Cloud Network Engineer | DevOps / Cloud · Senior · `AWS`, `Terraform`, `CI/CD` | 🇫🇮 Finland +1 · Hybrid | `Ashby` | 🔥 3h · [Apply ↗](https://jobs.ashbyhq.com/iceye/65672a82-d0bd-4f86-99d6-5d35432453fd) |
-| **Wolt** | Software Engineer III (Backend) - Growth Platform | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 10h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441755) |
-| **Wolt** | Software Engineer III (Backend) - Wolt+ | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 10h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441740) |
+| **Wolt** | Software Engineer III (Backend) - Growth Platform | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441755) |
+| **Wolt** | Software Engineer III (Backend) - Wolt+ | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441740) |
 | **ICEYE** | Security Engineer - HW | Security · `Security`, `Linux`, `Embedded` | 🇫🇮 Finland · Hybrid | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2) |
 | **ICEYE** | Electronics Engineer - Avionics | Embedded / Robotics · `Python`, `Linux` | 🇫🇮 Finland · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/iceye/f57cfdfe-3f46-4488-af0e-8465b65efaaf) |
 | **Wolt** | Software Engineer I (Backend) - Benefits | Backend · Junior / New Grad · `Go`, `Kotlin`, `PostgreSQL` | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8420675) |

@@ -3,19 +3,19 @@
 
 # 🤖 AI, ML & Data Jobs in Europe
 
-Fresh AI / ML and Data roles across Europe. **85 active jobs** · last sync `2026-12-03T23:50:55Z`.
+Fresh AI / ML and Data roles across Europe. **85 active jobs** · last sync `2026-12-04T00:12:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
 | **Black Forest Labs** | Member of Technical Staff - Research Engineer | AI / ML · Staff / Principal / Lead · `PyTorch`, `LLM`, `CUDA` | 🇩🇪 Germany · On-site | 💰 €130K – €240K / year · `Ashby` | 🔥 1h · [Apply ↗](https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c) |
-| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 🔥 6h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
+| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 🔥 7h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
 | **Alice & Bob** | C&B Data Analyst Intern F/M | Data · Intern / Working Student | 🇫🇷 France · Hybrid | `Lever` | 🔥 7h · [Apply ↗](https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88) |
 | **Spotify** | Staff Machine Learning Engineer - Content Intelligence | AI / ML · Staff / Principal / Lead · `PyTorch`, `TensorFlow`, `LLM` | 🇬🇧 United Kingdom +1 · Hybrid | 🛂 Visa Likely · `Lever` | 🔥 8h · [Apply ↗](https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2) |
 | **HelloFresh** | Senior Analytics Engineer | Data · Senior · `Databricks`, `CI/CD`, `Python` | 🇵🇱 Poland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 9h · [Apply ↗](https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064) |
 | **Deliveroo** | Senior Machine Learning Engineer - Search | AI / ML · Senior · `Python`, `NLP` | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 12h · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8441622) |
-| **Spotify** | Data Scientist - Audiobooks Analytics | Data · `Python`, `SQL` | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `Lever` | 🔥 12h · [Apply ↗](https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1) |
-| **Bosch** | Mandatory Internship Data Analysis & Quality Management in Automotive | Data · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
-| **SIXT** | (Senior) AI Engineer Pricing & Yield Manager (m/f/d) | AI / ML · Manager / Director | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 17h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164956989) |
+| **Spotify** | Data Scientist - Audiobooks Analytics | Data · `Python`, `SQL` | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `Lever` | 🔥 13h · [Apply ↗](https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1) |
+| **Bosch** | Mandatory Internship Data Analysis & Quality Management in Automotive | Data · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 🔥 15h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
+| **SIXT** | (Senior) AI Engineer Pricing & Yield Manager (m/f/d) | AI / ML · Manager / Director | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164956989) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Australia \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇮🇪 Ireland +4 · Remote | 💰 €107.1K – €133.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | 💰 €99.9K – €124.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004) |

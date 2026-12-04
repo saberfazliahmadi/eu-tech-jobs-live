@@ -3,7 +3,7 @@
 
 # 🇦🇹 Austria Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Austria. **3 active jobs** · last sync `2026-12-03T23:50:55Z`.
+Fresh, English-friendly tech & AI roles in Austria. **3 active jobs** · last sync `2026-12-04T00:12:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|

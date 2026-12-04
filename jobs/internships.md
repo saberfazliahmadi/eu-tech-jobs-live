@@ -3,13 +3,13 @@
 
 # 🎓 Internships, Working Student & Junior Tech Jobs in Europe
 
-Fresh intern, working-student and junior / new-grad tech roles. **18 active jobs** · last sync `2026-12-03T23:50:55Z`.
+Fresh intern, working-student and junior / new-grad tech roles. **18 active jobs** · last sync `2026-12-04T00:12:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 🔥 6h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
+| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 🔥 7h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
 | **Alice & Bob** | C&B Data Analyst Intern F/M | Data · Intern / Working Student | 🇫🇷 France · Hybrid | `Lever` | 🔥 7h · [Apply ↗](https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88) |
-| **Bosch** | Mandatory Internship Data Analysis & Quality Management in Automotive | Data · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
+| **Bosch** | Mandatory Internship Data Analysis & Quality Management in Automotive | Data · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 🔥 15h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
 | **Pennylane** | Software Engineering Internship (CI, AI Security & Engineering Factory) | Software Engineering · Intern / Working Student · `Ruby`, `Rust`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) |
 | **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce | Mobile · Junior / New Grad · `Android` | 🇪🇸 Spain · On-site | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164846989) |
 | **TomTom** | Software & Data Engineer Internship | Data · Intern / Working Student · `SQL`, `Python`, `Java` | 🇳🇱 Netherlands · Hybrid | `Lever` | 1d · [Apply ↗](https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4) |

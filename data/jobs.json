@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T23:50:55Z",
+  "generated_at": "2026-12-04T00:12:13Z",
   "max_age_days": 14,
-  "total_jobs": 303,
+  "total_jobs": 302,
   "companies_synced": 100,
   "jobs": [
     {
@@ -4518,37 +4518,6 @@
       "tech_tags": [
         "Python"
       ],
-      "employment_type": "full_time"
-    },
-    {
-      "uid": "elevenlabs:969bbf7d-037c-4965-812e-442105ce58c1",
-      "company_slug": "elevenlabs",
-      "company_name": "ElevenLabs",
-      "title": "Developer Advocate",
-      "role_category": "Other Tech",
-      "seniority": "Unspecified",
-      "country": "United Kingdom",
-      "additional_countries": [
-        "Spain",
-        "Remote (Europe)",
-        "Germany",
-        "Italy",
-        "Poland",
-        "France"
-      ],
-      "location_raw": "United Kingdom",
-      "workplace_type": "Remote",
-      "visa_sponsorship": "unknown",
-      "salary_range": null,
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1",
-      "published_at": "2026-11-27T17:15:29.668000Z",
-      "date_precision": "published",
-      "ats_provider": "ashby",
-      "salary_source": null,
-      "visa_evidence": "unknown",
-      "relocation_support": null,
-      "language_check": "description_verified",
-      "tech_tags": [],
       "employment_type": "full_time"
     },
     {

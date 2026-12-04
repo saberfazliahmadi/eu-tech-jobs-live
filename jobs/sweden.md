@@ -3,11 +3,11 @@
 
 # 🇸🇪 Sweden Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Sweden. **29 active jobs** · last sync `2026-12-03T23:50:55Z`.
+Fresh, English-friendly tech & AI roles in Sweden. **29 active jobs** · last sync `2026-12-04T00:12:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **GitLab** | Senior Solutions Architect - SWE | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD`, `Kubernetes` | 🇸🇪 Sweden · Remote | `Greenhouse` | 🔥 4h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8970747002) |
+| **GitLab** | Senior Solutions Architect - SWE | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD`, `Kubernetes` | 🇸🇪 Sweden · Remote | `Greenhouse` | 🔥 5h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8970747002) |
 | **Spotify** | Staff Machine Learning Engineer - Content Intelligence | AI / ML · Staff / Principal / Lead · `PyTorch`, `TensorFlow`, `LLM` | 🇬🇧 United Kingdom +1 · Hybrid | 🛂 Visa Likely · `Lever` | 🔥 8h · [Apply ↗](https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Australia \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇮🇪 Ireland +4 · Remote | 💰 €107.1K – €133.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004) |

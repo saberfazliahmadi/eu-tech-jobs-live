@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-03T23:50:55Z",
+  "generated_at": "2026-12-04T00:12:13Z",
   "window": {
-    "start_utc": "2026-11-26T23:50:55Z",
-    "end_utc": "2026-12-03T23:50:55Z",
+    "start_utc": "2026-11-27T00:12:13Z",
+    "end_utc": "2026-12-04T00:12:13Z",
     "days": 7
   },
   "max_age_days": 14,
   "headline": {
-    "active_fresh_jobs": 303,
-    "new_in_last_7d": 168,
+    "active_fresh_jobs": 302,
+    "new_in_last_7d": 167,
     "new_in_last_24h": 25,
-    "active_companies": 61,
+    "active_companies": 60,
     "raw_jobs_scanned": 11949,
-    "ghost_and_noise_filtered": 11646,
+    "ghost_and_noise_filtered": 11647,
     "visa_likely_jobs": 70,
-    "remote_jobs": 63,
+    "remote_jobs": 62,
     "intern_working_student_jobs": 16,
     "junior_jobs": 2,
     "salary_disclosed_jobs": 44,
     "ai_ml_jobs": 49,
     "ai_data_jobs": 85,
-    "pay_transparency_pct": 14.5,
+    "pay_transparency_pct": 14.6,
     "salary_from_ats_jobs": 2,
     "salary_from_posting_jobs": 42,
     "visa_offered_jobs": 3,
     "visa_not_offered_jobs": 10,
     "relocation_support_jobs": 15,
-    "english_verified_jobs": 227,
+    "english_verified_jobs": 226,
     "hidden_local_lang_filtered": 143
   },
   "top_countries": [
     {
       "country": "United Kingdom",
-      "active_jobs": 70,
-      "new_last_7d": 48,
-      "share_pct": 23.1,
+      "active_jobs": 69,
+      "new_last_7d": 47,
+      "share_pct": 22.8,
       "visa_likely_jobs": 27,
-      "pay_transparency_pct": 11.4,
+      "pay_transparency_pct": 11.6,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom"
     },
     {
       "country": "Germany",
       "active_jobs": 51,
       "new_last_7d": 29,
-      "share_pct": 16.8,
+      "share_pct": 16.9,
       "visa_likely_jobs": 7,
       "pay_transparency_pct": 11.8,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany"
@@ -52,7 +52,7 @@
       "country": "France",
       "active_jobs": 31,
       "new_last_7d": 14,
-      "share_pct": 10.2,
+      "share_pct": 10.3,
       "visa_likely_jobs": 0,
       "pay_transparency_pct": 9.7,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France"
@@ -432,13 +432,13 @@
     },
     {
       "name": "Other Tech",
-      "count": 31,
-      "share_pct": 10.2
+      "count": 30,
+      "share_pct": 9.9
     },
     {
       "name": "Engineering Management",
       "count": 18,
-      "share_pct": 5.9
+      "share_pct": 6.0
     },
     {
       "name": "Backend",
@@ -480,17 +480,17 @@
     {
       "name": "Senior",
       "count": 121,
-      "share_pct": 39.9
+      "share_pct": 40.1
     },
     {
       "name": "Unspecified",
-      "count": 67,
-      "share_pct": 22.1
+      "count": 66,
+      "share_pct": 21.9
     },
     {
       "name": "Staff / Principal / Lead",
       "count": 64,
-      "share_pct": 21.1
+      "share_pct": 21.2
     },
     {
       "name": "Manager / Director",
@@ -517,34 +517,34 @@
     {
       "name": "Hybrid",
       "count": 109,
-      "share_pct": 36.0
+      "share_pct": 36.1
     },
     {
       "name": "Unknown",
       "count": 83,
-      "share_pct": 27.4
+      "share_pct": 27.5
     },
     {
       "name": "Remote",
-      "count": 63,
-      "share_pct": 20.8
+      "count": 62,
+      "share_pct": 20.5
     },
     {
       "name": "On-site",
       "count": 48,
-      "share_pct": 15.8
+      "share_pct": 15.9
     }
   ],
   "ats_breakdown": [
     {
       "name": "greenhouse",
       "count": 108,
-      "share_pct": 35.6
+      "share_pct": 35.8
     },
     {
       "name": "ashby",
-      "count": 99,
-      "share_pct": 32.7
+      "count": 98,
+      "share_pct": 32.5
     },
     {
       "name": "smartrecruiters",
@@ -565,13 +565,13 @@
   "employment_breakdown": [
     {
       "name": "full_time",
-      "count": 188,
-      "share_pct": 62.0
+      "count": 187,
+      "share_pct": 61.9
     },
     {
       "name": "unspecified",
       "count": 108,
-      "share_pct": 35.6
+      "share_pct": 35.8
     },
     {
       "name": "internship",
@@ -593,27 +593,27 @@
     {
       "name": "Python",
       "count": 109,
-      "share_pct": 36.0
+      "share_pct": 36.1
     },
     {
       "name": "AWS",
       "count": 68,
-      "share_pct": 22.4
+      "share_pct": 22.5
     },
     {
       "name": "Kubernetes",
       "count": 66,
-      "share_pct": 21.8
+      "share_pct": 21.9
     },
     {
       "name": "CI/CD",
       "count": 57,
-      "share_pct": 18.8
+      "share_pct": 18.9
     },
     {
       "name": "LLM",
       "count": 47,
-      "share_pct": 15.5
+      "share_pct": 15.6
     },
     {
       "name": "Terraform",
@@ -628,7 +628,7 @@
     {
       "name": "React",
       "count": 41,
-      "share_pct": 13.5
+      "share_pct": 13.6
     },
     {
       "name": "GCP",
@@ -638,32 +638,32 @@
     {
       "name": "Java",
       "count": 38,
-      "share_pct": 12.5
+      "share_pct": 12.6
     },
     {
       "name": "TypeScript",
       "count": 38,
-      "share_pct": 12.5
+      "share_pct": 12.6
     },
     {
       "name": "PostgreSQL",
       "count": 37,
-      "share_pct": 12.2
+      "share_pct": 12.3
     },
     {
       "name": "Security",
       "count": 31,
-      "share_pct": 10.2
+      "share_pct": 10.3
     },
     {
       "name": "Azure",
       "count": 28,
-      "share_pct": 9.2
+      "share_pct": 9.3
     },
     {
       "name": "SQL",
       "count": 28,
-      "share_pct": 9.2
+      "share_pct": 9.3
     },
     {
       "name": "Docker",
@@ -678,7 +678,7 @@
     {
       "name": "Rust",
       "count": 21,
-      "share_pct": 6.9
+      "share_pct": 7.0
     },
     {
       "name": "Kotlin",

@@ -3,18 +3,18 @@
 
 # 🇩🇪 Germany Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Germany. **74 active jobs** · last sync `2026-12-03T23:50:55Z`.
+Fresh, English-friendly tech & AI roles in Germany. **73 active jobs** · last sync `2026-12-04T00:12:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
 | **Black Forest Labs** | Member of Technical Staff - Research Engineer | AI / ML · Staff / Principal / Lead · `PyTorch`, `LLM`, `CUDA` | 🇩🇪 Germany · On-site | 💰 €130K – €240K / year · `Ashby` | 🔥 1h · [Apply ↗](https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c) |
 | **ICEYE** | Senior Cloud Network Engineer | DevOps / Cloud · Senior · `AWS`, `Terraform`, `CI/CD` | 🇫🇮 Finland +1 · Hybrid | `Ashby` | 🔥 3h · [Apply ↗](https://jobs.ashbyhq.com/iceye/65672a82-d0bd-4f86-99d6-5d35432453fd) |
 | **HelloFresh** | Senior Analytics Engineer | Data · Senior · `Databricks`, `CI/CD`, `Python` | 🇵🇱 Poland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 9h · [Apply ↗](https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064) |
-| **Wolt** | Software Engineer III (Backend) - Growth Platform | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 10h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441755) |
-| **Wolt** | Software Engineer III (Backend) - Wolt+ | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 10h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441740) |
-| **Bosch** | Mandatory Internship Data Analysis & Quality Management in Automotive | Data · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
+| **Wolt** | Software Engineer III (Backend) - Growth Platform | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441755) |
+| **Wolt** | Software Engineer III (Backend) - Wolt+ | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 11h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441740) |
+| **Bosch** | Mandatory Internship Data Analysis & Quality Management in Automotive | Data · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 🔥 15h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
 | **SIXT** | Senior Go Developer (m/f/d) | Backend · Senior · `Go` | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 16h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000165024839) |
-| **SIXT** | (Senior) AI Engineer Pricing & Yield Manager (m/f/d) | AI / ML · Manager / Director | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 17h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164956989) |
+| **SIXT** | (Senior) AI Engineer Pricing & Yield Manager (m/f/d) | AI / ML · Manager / Director | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164956989) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Australia \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇮🇪 Ireland +4 · Remote | 💰 €107.1K – €133.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | 💰 €99.9K – €124.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004) |
@@ -49,7 +49,6 @@ Fresh, English-friendly tech & AI roles in Germany. **74 active jobs** · last s
 | **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **HelloFresh** | Staff Product Backend Engineer, Behavioral Data & Experimentation Platform (all genders) | Backend · Staff / Principal / Lead · `Python`, `Go`, `Rust` | 🇩🇪 Germany | 🛂 Visa Likely · `Greenhouse` | 3d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8411635?gh_jid=8411635) |
 | **Proxima Fusion** | Computational Engineer | Other Tech · `Python` | 🇩🇪 Germany · On-site | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/proxima-fusion/c0617781-c139-47a2-b754-f95f9b955eb8) |
-| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
 | **Qonto** | Senior AI Engineer | AI / ML · Senior · `LLM`, `Python`, `AWS` | 🇫🇷 France +3 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
 | **1KOMMA5°** | (Senior) Product Engineer - App Growth (m/f/d) | Software Engineering · Senior · `TypeScript`, `Node.js` | 🇩🇪 Germany · Remote | `Personio` | 6d · [Apply ↗](https://1komma5grad.jobs.personio.de/job/2909784) |
 | **Bosch** | Master Thesis on Robust Agentic HEMS Control using Time-Series Foundation Models via MCP | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164000849) |

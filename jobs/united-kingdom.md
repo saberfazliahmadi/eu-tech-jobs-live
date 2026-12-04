@@ -3,7 +3,7 @@
 
 # 🇬🇧 United Kingdom Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in United Kingdom. **103 active jobs** · last sync `2026-12-03T23:50:55Z`.
+Fresh, English-friendly tech & AI roles in United Kingdom. **102 active jobs** · last sync `2026-12-04T00:12:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
@@ -11,7 +11,7 @@ Fresh, English-friendly tech & AI roles in United Kingdom. **103 active jobs** �
 | **Spotify** | Staff Machine Learning Engineer - Content Intelligence | AI / ML · Staff / Principal / Lead · `PyTorch`, `TensorFlow`, `LLM` | 🇬🇧 United Kingdom +1 · Hybrid | 🛂 Visa Likely · `Lever` | 🔥 8h · [Apply ↗](https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2) |
 | **Deliveroo** | Senior Machine Learning Engineer - Search | AI / ML · Senior · `Python`, `NLP` | 🇬🇧 United Kingdom | `Greenhouse` | 🔥 12h · [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8441622) |
 | **Wayve** | Senior Network Engineer | DevOps / Cloud · Senior · `Python`, `Terraform`, `Azure` | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Offered · `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/wayve/36ebd7ef-764b-4136-926c-035ef6524be1) |
-| **Spotify** | Data Scientist - Audiobooks Analytics | Data · `Python`, `SQL` | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `Lever` | 🔥 12h · [Apply ↗](https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1) |
+| **Spotify** | Data Scientist - Audiobooks Analytics | Data · `Python`, `SQL` | 🇬🇧 United Kingdom · Hybrid | 🛂 Visa Likely · `Lever` | 🔥 13h · [Apply ↗](https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Australia \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇮🇪 Ireland +4 · Remote | 💰 €107.1K – €133.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | 💰 €99.9K – €124.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004) |
@@ -73,7 +73,6 @@ Fresh, English-friendly tech & AI roles in United Kingdom. **103 active jobs** �
 | **GitLab** | Data Scientist, Enterprise Analytics | Data · `SQL`, `Python`, `MLOps` | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8963786002) |
 | **Faculty** | Senior Data Scientist | Data · Senior · `Python`, `NLP`, `Scikit-learn` | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/faculty/718c905c-e996-429c-bc93-d0c9f2cbd9cc) |
 | **Faculty** | Data Scientist | Data · `Python`, `SQL`, `PyTorch` | 🇬🇧 United Kingdom · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/faculty/3b2ac25e-8607-40bc-aae3-8705cd826831) |
-| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
 | **Graphcore** | Staff Research Scientist | AI / ML · Staff / Principal / Lead · `Python`, `PyTorch` | 🇬🇧 United Kingdom | 🚫 No Sponsorship · `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963925002) |
 | **Graphcore** | Staff Research Engineer | AI / ML · Staff / Principal / Lead · `Python`, `PyTorch` | 🇬🇧 United Kingdom | 🚫 No Sponsorship · `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8963908002) |
 | **Tide** | Engineering Manager - Payroll | Engineering Management · Manager / Director · `React`, `Angular`, `Java` | 🇬🇧 United Kingdom | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8217817003) |

@@ -3,7 +3,7 @@
 
 # 🇫🇷 France Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in France. **40 active jobs** · last sync `2026-12-03T23:50:55Z`.
+Fresh, English-friendly tech & AI roles in France. **39 active jobs** · last sync `2026-12-04T00:12:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
@@ -22,7 +22,6 @@ Fresh, English-friendly tech & AI roles in France. **40 active jobs** · last sy
 | **Doctolib** | Director of AI Developer Experience - Platform Engineering (x/f/m) | AI / ML · Manager / Director · `CI/CD`, `Python`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b) |
 | **Doctolib** | Staff Data Engineer (x/f/m) | Data · Staff / Principal / Lead · `dbt`, `Python`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79) |
 | **Doctolib** | AI Engineer Intern (x/f/m) - Paris | AI / ML · Intern / Working Student · `Python`, `Ruby`, `LLM` | 🇫🇷 France · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb) |
-| **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
 | **Scaleway** | Storage - Software Engineer - Block | Software Engineering · `Linux`, `Go` | 🇫🇷 France · Hybrid | `Lever` | 6d · [Apply ↗](https://jobs.lever.co/scaleway/3987b419-9c8e-4633-a688-d8d93749d348) |
 | **Qonto** | Senior AI Engineer | AI / ML · Senior · `LLM`, `Python`, `AWS` | 🇫🇷 France +3 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
 | **UiPath** | Senior Forward Deployed Engineer | Other Tech · Senior · `Python`, `TypeScript`, `LLM` | 🇫🇷 France · On-site | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/uipath/5e7cf364-8056-491c-ba08-e3d6411712ab) |
