@@ -35,6 +35,7 @@ from job_tracker.filters.ghost_jobs import (
     make_fingerprint,
     normalize_title,
 )
+from job_tracker.filters.insights import extract_insights
 from job_tracker.filters.language import LanguageVerdict, check_english_friendly
 from job_tracker.filters.location import display_location, normalize_location
 from job_tracker.filters.roles import classify_role, explain_role_rejection
@@ -69,6 +70,9 @@ class PipelineResult:
     funnel: dict[str, int]
     rejections: list[Rejection] = field(default_factory=list)
     merged_duplicates: int = 0
+    # English-titled European postings rejected only because the *description* required a
+    # local language or was not written in English (Layer C of the English gate).
+    hidden_local_lang_filtered: int = 0
 
 
 def _iso(moment: datetime) -> str:
@@ -94,6 +98,7 @@ def process_jobs(
     funnel = dict.fromkeys(FUNNEL_STAGES, 0)
     rejections: list[Rejection] = []
     kept: list[NormalizedJob] = []
+    hidden_local_lang = 0
 
     for result in results:
         company = by_slug[result.health.company_slug]
@@ -162,6 +167,8 @@ def process_jobs(
             language = language_ok()
             if not language.ok:
                 reject("english", language.reason or "not English-friendly")
+                if check_english_friendly(raw.title).ok:
+                    hidden_local_lang += 1
                 continue
             funnel["english"] += 1
 
@@ -171,6 +178,10 @@ def process_jobs(
             funnel["tech"] += 1
 
             country, additional, workplace = location
+            insights = extract_insights(raw.title, raw.description_plain)
+            ats_salary = clean_salary(raw.salary_hint)
+            salary = ats_salary or insights.salary_range
+            salary_source = "ats" if ats_salary else ("posting" if salary else None)
             kept.append(
                 NormalizedJob(
                     uid=uid,
@@ -189,11 +200,19 @@ def process_jobs(
                     ),
                     workplace_type=workplace,
                     visa_sponsorship=company.visa_sponsorship,
-                    salary_range=clean_salary(raw.salary_hint),
+                    salary_range=salary,
                     url=raw.url,
                     published_at=effective,
                     date_precision=raw.date_precision,
                     ats_provider=raw.ats_provider,
+                    salary_source=salary_source,
+                    visa_evidence=insights.visa_evidence,
+                    relocation_support=insights.relocation_support,
+                    language_check=(
+                        "description_verified" if insights.has_description else "title_only"
+                    ),
+                    tech_tags=insights.tech_tags,
+                    employment_type=raw.employment_type,
                 )
             )
 
@@ -209,7 +228,7 @@ def process_jobs(
         for r in results
     ]
     health.sort(key=lambda h: h.company_slug)
-    return PipelineResult(deduped, health, funnel, rejections, merged)
+    return PipelineResult(deduped, health, funnel, rejections, merged, hidden_local_lang)
 
 
 # --- Output --------------------------------------------------------------------------------
@@ -235,6 +254,7 @@ def build_health_payload(result: PipelineResult, now: datetime) -> dict[str, Any
             "companies_error": len(result.health) - ok,
             "raw_jobs": result.funnel["raw"],
             "kept_jobs": len(result.jobs),
+            "hidden_local_lang_filtered": result.hidden_local_lang_filtered,
             "funnel": result.funnel,
         },
         "companies": [h.model_dump(mode="json") for h in result.health],

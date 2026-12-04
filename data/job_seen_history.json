@@ -408,6 +408,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
     },
+    "black-forest-labs::member of technical staff research engineer::Germany": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
     "black-forest-labs::member of technical staff safety research::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
@@ -2171,6 +2175,34 @@
     "elastic::senior engineering manager agents and context platform::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
+    },
+    "elastic::senior engineering manager platform infrastructure::Greece": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic::senior engineering manager platform infrastructure::Ireland": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic::senior engineering manager platform infrastructure::Poland": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic::senior engineering manager platform infrastructure::Portugal": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic::senior engineering manager platform infrastructure::Spain": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic::senior engineering manager platform infrastructure::Switzerland": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic::senior engineering manager platform infrastructure::United Kingdom": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
     },
     "elastic::senior go kubernetes engineer core infra elasticsearch::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -8666,6 +8698,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
     },
+    "black-forest-labs:362e79d1-1b62-4a28-ba4d-46484cbfcf3c": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
     "black-forest-labs:7f3983ee-a0a5-4729-a392-e8def4e64cb7": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
@@ -10853,6 +10889,38 @@
     "elastic:8438487": {
       "first_seen_at": "2026-12-03T07:41:08Z",
       "last_seen_at": "2026-12-03T07:41:08Z"
+    },
+    "elastic:8441086": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic:8444006": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic:8444035": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic:8444036": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic:8444037": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic:8444041": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic:8444042": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
+    },
+    "elastic:8444043": {
+      "first_seen_at": "2026-12-03T23:34:21Z",
+      "last_seen_at": "2026-12-03T23:34:21Z"
     },
     "elevenlabs:0547cf3a-856f-4db2-8307-73db634c4096": {
       "first_seen_at": "2026-11-30T10:54:58Z",

@@ -41,9 +41,26 @@ VISA_DISCLAIMER = (
 )
 
 
+def visa_label(job: Any) -> str | None:
+    """Single visa rule shared by README, stats, feeds (mirrored in docs/app.js).
+
+    * ``"no"``      — the posting itself says there is no sponsorship (always wins),
+    * ``"offered"`` — the posting itself offers visa sponsorship,
+    * ``"likely"``  — employer-level indicator (unverified), never on intern roles,
+    * ``None``      — no signal.
+    """
+    evidence = job.get("visa_evidence", "unknown")
+    if evidence == "not_offered":
+        return "no"
+    if evidence == "offered":
+        return "offered"
+    if job["visa_sponsorship"] in VISA_POSITIVE and job["seniority"] != INTERN_LEVEL:
+        return "likely"
+    return None
+
+
 def has_visa_signal(job: Any) -> bool:
-    """Show the employer-level visa indicator, never on intern / working-student roles."""
-    return job["visa_sponsorship"] in VISA_POSITIVE and job["seniority"] != INTERN_LEVEL
+    return visa_label(job) in {"offered", "likely"}
 
 
 AI_DATA_ROLES = {"AI / ML", "Data"}

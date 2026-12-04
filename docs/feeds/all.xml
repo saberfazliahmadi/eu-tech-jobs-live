@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml</id>
+  <title>EU Tech &amp; AI Jobs — All fresh EU tech &amp; AI jobs</title>
+  <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
+  <updated>2026-12-03T23:50:55Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml" />
+  <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/" />
+  <author>
+    <name>EU Tech &amp; AI Jobs — Live</name>
+    <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
+  </author>
+  <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c</id>
+    <title>Member of Technical Staff - Research Engineer — Black Forest Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c" />
+    <published>2026-12-03T22:29:32.995000Z</published>
+    <updated>2026-12-03T22:29:32.995000Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Germany · On-site · Salary: €130K – €240K / year · Stack: PyTorch, LLM, CUDA · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="PyTorch" />
+    <category term="LLM" />
+    <category term="CUDA" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035</id>
+    <title>Senior Engineering Manager - Platform Infrastructure — Elastic (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035" />
+    <published>2026-12-03T21:23:18Z</published>
+    <updated>2026-12-03T21:23:18Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Greece (+6) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/iceye/65672a82-d0bd-4f86-99d6-5d35432453fd</id>
+    <title>Senior Cloud Network Engineer — ICEYE (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/65672a82-d0bd-4f86-99d6-5d35432453fd" />
+    <published>2026-12-03T20:16:41.757000Z</published>
+    <updated>2026-12-03T20:16:41.757000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Finland (+1) · Hybrid · Stack: AWS, Terraform, CI/CD, Python, Go, Linux · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="AWS" />
+    <category term="Terraform" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="Go" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8970747002</id>
+    <title>Senior Solutions Architect - SWE — GitLab (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8970747002" />
+    <published>2026-12-03T19:08:58Z</published>
+    <updated>2026-12-03T19:08:58Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Sweden · Remote · Stack: Security, CI/CD, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8970755002</id>
+    <title>Senior Solutions Architect - PL — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8970755002" />
+    <published>2026-12-03T19:07:45Z</published>
+    <updated>2026-12-03T19:07:45Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Poland · Remote · Stack: Security, CI/CD, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8970731002</id>
+    <title>Senior Solutions Architect - NL — GitLab (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8970731002" />
+    <published>2026-12-03T19:05:54Z</published>
+    <updated>2026-12-03T19:05:54Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Netherlands · Remote · Stack: Security, CI/CD, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165091479</id>
+    <title>Data Engineer gyakornok — Bosch (Hungary)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165091479" />
+    <published>2026-12-03T16:52:30.329000Z</published>
+    <updated>2026-12-03T16:52:30.329000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88</id>
+    <title>C&amp;B Data Analyst Intern F/M — Alice &amp; Bob (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88" />
+    <published>2026-12-03T16:17:24.091000Z</published>
+    <updated>2026-12-03T16:17:24.091000Z</updated>
+    <summary type="text">Data · Intern / Working Student · France · Hybrid · Apply directly via lever</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2</id>
+    <title>Staff Machine Learning Engineer - Content Intelligence — Spotify (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2" />
+    <published>2026-12-03T15:45:52.982000Z</published>
+    <updated>2026-12-03T15:45:52.982000Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom (+1) · Hybrid · Visa likely (employer-level, unverified) · Stack: PyTorch, TensorFlow, LLM · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="PyTorch" />
+    <category term="TensorFlow" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064</id>
+    <title>Senior Analytics Engineer — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064" />
+    <published>2026-12-03T14:37:55Z</published>
+    <updated>2026-12-03T14:37:55Z</updated>
+    <summary type="text">Data · Senior · Poland (+1) · Visa likely (employer-level, unverified) · Stack: Databricks, CI/CD, Python, SQL, LLM, Spark, dbt, Airflow · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Databricks" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="LLM" />
+    <category term="Spark" />
+    <category term="dbt" />
+    <category term="Airflow" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/wolt/jobs/8441755</id>
+    <title>Software Engineer III (Backend) - Growth Platform — Wolt (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8441755" />
+    <published>2026-12-03T12:53:41Z</published>
+    <updated>2026-12-03T12:53:41Z</updated>
+    <summary type="text">Backend · Senior · Finland (+1) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/wolt/jobs/8441740</id>
+    <title>Software Engineer III (Backend) - Wolt+ — Wolt (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8441740" />
+    <published>2026-12-03T12:53:39Z</published>
+    <updated>2026-12-03T12:53:39Z</updated>
+    <summary type="text">Backend · Senior · Finland (+1) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb</id>
+    <title>Engineering Manager – Data Transformation (x/f/m) — Doctolib (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb" />
+    <published>2026-12-03T12:25:59.589000Z</published>
+    <updated>2026-12-03T12:25:59.589000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · France · Hybrid · Stack: Python, dbt, Airflow, TypeScript, Java, Kotlin, Ruby, Swift · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+    <category term="Python" />
+    <category term="dbt" />
+    <category term="Airflow" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Ruby" />
+    <category term="Swift" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165020945</id>
+    <title>Senior Software Engineer - Fraud Handling — Wise (Hungary)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165020945" />
+    <published>2026-12-03T12:10:13.684000Z</published>
+    <updated>2026-12-03T12:10:13.684000Z</updated>
+    <summary type="text">Software Engineering · Senior · Hungary · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8441622</id>
+    <title>Senior Machine Learning Engineer - Search — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8441622" />
+    <published>2026-12-03T11:48:59Z</published>
+    <updated>2026-12-03T11:48:59Z</updated>
+    <summary type="text">AI / ML · Senior · United Kingdom · Stack: Python, NLP · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="NLP" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2</id>
+    <title>Security Engineer - HW — ICEYE (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2" />
+    <published>2026-12-03T11:47:12.532000Z</published>
+    <updated>2026-12-03T11:47:12.532000Z</updated>
+    <summary type="text">Security · Finland · Hybrid · Stack: Security, Linux, Embedded · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="Linux" />
+    <category term="Embedded" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/wayve/36ebd7ef-764b-4136-926c-035ef6524be1</id>
+    <title>Senior Network Engineer — Wayve (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/36ebd7ef-764b-4136-926c-035ef6524be1" />
+    <published>2026-12-03T11:13:39.413000Z</published>
+    <updated>2026-12-03T11:13:39.413000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · United Kingdom · Hybrid · Visa offered (stated in posting) · Stack: Python, Terraform, Azure, Linux · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Python" />
+    <category term="Terraform" />
+    <category term="Azure" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1</id>
+    <title>Data Scientist - Audiobooks Analytics — Spotify (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1" />
+    <published>2026-12-03T10:52:35.688000Z</published>
+    <updated>2026-12-03T10:52:35.688000Z</updated>
+    <summary type="text">Data · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Stack: Python, SQL · Apply directly via lever</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5049597101</id>
+    <title>Engineering Manager - VPN — Proton (Switzerland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5049597101" />
+    <published>2026-12-03T10:49:03Z</published>
+    <updated>2026-12-03T10:49:03Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Switzerland (+1) · Salary: €72K – €111K / year · Stack: Linux, Python, Rust, C++, iOS, Android · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+    <category term="Linux" />
+    <category term="Python" />
+    <category term="Rust" />
+    <category term="C++" />
+    <category term="iOS" />
+    <category term="Android" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003</id>
+    <title>Demo Engineer — Celonis (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003" />
+    <published>2026-12-03T10:08:18Z</published>
+    <updated>2026-12-03T10:08:18Z</updated>
+    <summary type="text">Software Engineering · Spain · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164981395</id>
+    <title>Mandatory Internship Data Analysis &amp; Quality Management in Automotive — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164981395" />
+    <published>2026-12-03T09:09:49.653000Z</published>
+    <updated>2026-12-03T09:09:49.653000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000165024839</id>
+    <title>Senior Go Developer (m/f/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000165024839" />
+    <published>2026-12-03T07:41:08Z</published>
+    <updated>2026-12-03T07:41:08Z</updated>
+    <summary type="text">Backend · Senior · Germany · Hybrid · Stack: Go · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+    <category term="Go" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000164956989</id>
+    <title>(Senior) AI Engineer Pricing &amp; Yield Manager (m/f/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000164956989" />
+    <published>2026-12-03T06:02:40.889000Z</published>
+    <updated>2026-12-03T06:02:40.889000Z</updated>
+    <summary type="text">AI / ML · Manager / Director · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc</id>
+    <title>Engineering Manager - Data API — Supabase (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc" />
+    <published>2026-12-03T01:22:44.899000Z</published>
+    <updated>2026-12-03T01:22:44.899000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Remote (Global) · Remote · Stack: PostgreSQL, SQL · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+    <category term="PostgreSQL" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba</id>
+    <title>Engineering Manager - Warehouse — Supabase (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba" />
+    <published>2026-12-03T01:17:55.983000Z</published>
+    <updated>2026-12-03T01:17:55.983000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Remote (Global) · Remote · Stack: Rust, PostgreSQL · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+    <category term="Rust" />
+    <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004" />
+    <published>2026-12-02T22:04:23Z</published>
+    <updated>2026-12-02T22:04:23Z</updated>
+    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004" />
+    <published>2026-12-02T22:01:12Z</published>
+    <updated>2026-12-02T22:01:12Z</updated>
+    <summary type="text">AI / ML · Senior · Ireland (+4) · Remote · Salary: €107.1K – €133.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004" />
+    <published>2026-12-02T22:00:15Z</published>
+    <updated>2026-12-02T22:00:15Z</updated>
+    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Salary: €99.9K – €124.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004" />
+    <published>2026-12-02T21:59:07Z</published>
+    <updated>2026-12-02T21:59:07Z</updated>
+    <summary type="text">AI / ML · Senior · Spain (+4) · Remote · Salary: €85.5K – €106.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004" />
+    <published>2026-12-02T21:57:35Z</published>
+    <updated>2026-12-02T21:57:35Z</updated>
+    <summary type="text">AI / ML · Senior · United Kingdom (+4) · Remote · Salary: £94.5K – £118.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004" />
+    <published>2026-12-02T21:54:27Z</published>
+    <updated>2026-12-02T21:54:27Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £107.1K – £133.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004" />
+    <published>2026-12-02T21:52:26Z</published>
+    <updated>2026-12-02T21:52:26Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €96.8K – €121.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004" />
+    <published>2026-12-02T21:51:01Z</published>
+    <updated>2026-12-02T21:51:01Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €121.1K – €151.4K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004" />
+    <published>2026-12-02T21:50:11Z</published>
+    <updated>2026-12-02T21:50:11Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €113K – €141.3K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | Sweden | Remote — Grafana Labs (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004" />
+    <published>2026-12-02T21:48:46Z</published>
+    <updated>2026-12-02T21:48:46Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 922.5K – 1,153.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/nexthink/744000164888749</id>
+    <title>Data Analytics Lead (Product Intelligence) — Nexthink (Switzerland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000164888749" />
+    <published>2026-12-02T20:24:11.344000Z</published>
+    <updated>2026-12-02T20:24:11.344000Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · Switzerland · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8943104002</id>
+    <title>Solutions Architect — GitLab (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8943104002" />
+    <published>2026-12-02T19:47:51Z</published>
+    <updated>2026-12-02T19:47:51Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Remote (Global) · Remote · Stack: CI/CD, Security · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="CI/CD" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5056937101</id>
+    <title>Engineering Manager — Proton (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5056937101" />
+    <published>2026-12-02T18:21:48Z</published>
+    <updated>2026-12-02T18:21:48Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Spain (+2) · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8438487&amp;gh_jid=8438487</id>
+    <title>Principal Software Engineer (Java) - Security - Elasticsearch — Elastic (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8438487&amp;gh_jid=8438487" />
+    <published>2026-12-02T18:00:31Z</published>
+    <updated>2026-12-02T18:00:31Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain (+2) · Salary: €80.4K – €127.2K / year · Visa likely (employer-level, unverified) · Stack: Java, Security · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Java" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c</id>
+    <title>Software Engineering Internship (CI, AI Security &amp; Engineering Factory) — Pennylane (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c" />
+    <published>2026-12-02T17:55:15.926000Z</published>
+    <updated>2026-12-02T17:55:15.926000Z</updated>
+    <summary type="text">Software Engineering · Intern / Working Student · France · Hybrid · Stack: Ruby, Rust, TypeScript, React, PostgreSQL, AWS · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="Ruby" />
+    <category term="Rust" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="PostgreSQL" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/uipath/29d24bec-b56d-4768-9d04-623cd1523551</id>
+    <title>Senior Director of Engineering, SRE — UiPath (Romania)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/29d24bec-b56d-4768-9d04-623cd1523551" />
+    <published>2026-12-02T17:45:19.300000Z</published>
+    <updated>2026-12-02T17:45:19.300000Z</updated>
+    <summary type="text">DevOps / Cloud · Manager / Director · Romania · On-site · Stack: Go, Java, C++, C#, AWS, GCP, Azure · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Go" />
+    <category term="Java" />
+    <category term="C++" />
+    <category term="C#" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8428870?gh_jid=8428870</id>
+    <title>Senior Frontend Product Engineer, Good Chop (all genders) — HelloFresh (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8428870?gh_jid=8428870" />
+    <published>2026-12-02T17:18:26Z</published>
+    <updated>2026-12-02T17:18:26Z</updated>
+    <summary type="text">Frontend · Senior · Germany · Visa likely (employer-level, unverified) · Stack: React, TypeScript, Next.js · Apply directly via greenhouse</summary>
+    <category term="Frontend" />
+    <category term="React" />
+    <category term="TypeScript" />
+    <category term="Next.js" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000164846989</id>
+    <title>Android Engineer I, Local Shops - Quick Commerce — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164846989" />
+    <published>2026-12-02T17:00:03.127000Z</published>
+    <updated>2026-12-02T17:00:03.127000Z</updated>
+    <summary type="text">Mobile · Junior / New Grad · Spain · On-site · Visa likely (employer-level, unverified) · Stack: Android · Apply directly via smartrecruiters</summary>
+    <category term="Mobile" />
+    <category term="Android" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8438073&amp;gh_jid=8438073</id>
+    <title>Software Engineering Manager - Search Relevance - Elasticsearch — Elastic (Switzerland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8438073&amp;gh_jid=8438073" />
+    <published>2026-12-02T16:39:31Z</published>
+    <updated>2026-12-02T16:39:31Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Switzerland (+8) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+    <category term="Java" />
+  </entry>
+  <entry>
+    <id>https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4</id>
+    <title>Software &amp; Data Engineer Internship — TomTom (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4" />
+    <published>2026-12-02T16:06:47.640000Z</published>
+    <updated>2026-12-02T16:06:47.640000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Netherlands · Hybrid · Stack: SQL, Python, Java, Scala, Spark, AWS, GCP, Azure · Apply directly via lever</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="Python" />
+    <category term="Java" />
+    <category term="Scala" />
+    <category term="Spark" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000164827399</id>
+    <title>Senior Full Stack Engineer — Fleet Management (m/f/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000164827399" />
+    <published>2026-12-02T15:50:57.823000Z</published>
+    <updated>2026-12-02T15:50:57.823000Z</updated>
+    <summary type="text">Full-Stack · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Full-Stack" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2</id>
+    <title>Developer Experience Engineer - Paris — H Company (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2" />
+    <published>2026-12-02T14:37:47.409000Z</published>
+    <updated>2026-12-02T14:37:47.409000Z</updated>
+    <summary type="text">DevOps / Cloud · France (+1) · Hybrid · Stack: CI/CD · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357</id>
+    <title>Developer Experience Engineer - London — H Company (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357" />
+    <published>2026-12-02T14:37:45.561000Z</published>
+    <updated>2026-12-02T14:37:45.561000Z</updated>
+    <summary type="text">DevOps / Cloud · United Kingdom (+1) · Hybrid · Stack: CI/CD · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e</id>
+    <title>Security Engineer - London — H Company (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e" />
+    <published>2026-12-02T14:37:03.035000Z</published>
+    <updated>2026-12-02T14:37:03.035000Z</updated>
+    <summary type="text">Security · United Kingdom (+1) · Hybrid · Stack: Security · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a</id>
+    <title>Security Engineer - Paris — H Company (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a" />
+    <published>2026-12-02T14:37:00.947000Z</published>
+    <updated>2026-12-02T14:37:00.947000Z</updated>
+    <summary type="text">Security · France (+1) · Hybrid · Stack: Security · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+</feed>

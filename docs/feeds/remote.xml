@@ -1,0 +1,715 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
+  <title>EU Tech &amp; AI Jobs — Remote jobs</title>
+  <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
+  <updated>2026-12-03T23:50:55Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
+  <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
+  <author>
+    <name>EU Tech &amp; AI Jobs — Live</name>
+    <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
+  </author>
+  <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8970747002</id>
+    <title>Senior Solutions Architect - SWE — GitLab (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8970747002" />
+    <published>2026-12-03T19:08:58Z</published>
+    <updated>2026-12-03T19:08:58Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Sweden · Remote · Stack: Security, CI/CD, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8970755002</id>
+    <title>Senior Solutions Architect - PL — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8970755002" />
+    <published>2026-12-03T19:07:45Z</published>
+    <updated>2026-12-03T19:07:45Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Poland · Remote · Stack: Security, CI/CD, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8970731002</id>
+    <title>Senior Solutions Architect - NL — GitLab (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8970731002" />
+    <published>2026-12-03T19:05:54Z</published>
+    <updated>2026-12-03T19:05:54Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Netherlands · Remote · Stack: Security, CI/CD, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc</id>
+    <title>Engineering Manager - Data API — Supabase (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc" />
+    <published>2026-12-03T01:22:44.899000Z</published>
+    <updated>2026-12-03T01:22:44.899000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Remote (Global) · Remote · Stack: PostgreSQL, SQL · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+    <category term="PostgreSQL" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba</id>
+    <title>Engineering Manager - Warehouse — Supabase (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba" />
+    <published>2026-12-03T01:17:55.983000Z</published>
+    <updated>2026-12-03T01:17:55.983000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Remote (Global) · Remote · Stack: Rust, PostgreSQL · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+    <category term="Rust" />
+    <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004" />
+    <published>2026-12-02T22:04:23Z</published>
+    <updated>2026-12-02T22:04:23Z</updated>
+    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004" />
+    <published>2026-12-02T22:01:12Z</published>
+    <updated>2026-12-02T22:01:12Z</updated>
+    <summary type="text">AI / ML · Senior · Ireland (+4) · Remote · Salary: €107.1K – €133.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004" />
+    <published>2026-12-02T22:00:15Z</published>
+    <updated>2026-12-02T22:00:15Z</updated>
+    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Salary: €99.9K – €124.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004" />
+    <published>2026-12-02T21:59:07Z</published>
+    <updated>2026-12-02T21:59:07Z</updated>
+    <summary type="text">AI / ML · Senior · Spain (+4) · Remote · Salary: €85.5K – €106.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004" />
+    <published>2026-12-02T21:57:35Z</published>
+    <updated>2026-12-02T21:57:35Z</updated>
+    <summary type="text">AI / ML · Senior · United Kingdom (+4) · Remote · Salary: £94.5K – £118.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004" />
+    <published>2026-12-02T21:54:27Z</published>
+    <updated>2026-12-02T21:54:27Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £107.1K – £133.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004" />
+    <published>2026-12-02T21:52:26Z</published>
+    <updated>2026-12-02T21:52:26Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €96.8K – €121.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004" />
+    <published>2026-12-02T21:51:01Z</published>
+    <updated>2026-12-02T21:51:01Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €121.1K – €151.4K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004" />
+    <published>2026-12-02T21:50:11Z</published>
+    <updated>2026-12-02T21:50:11Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €113K – €141.3K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004</id>
+    <title>Staff AI Engineer - Grafana AI/ML | Sweden | Remote — Grafana Labs (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004" />
+    <published>2026-12-02T21:48:46Z</published>
+    <updated>2026-12-02T21:48:46Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 922.5K – 1,153.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8943104002</id>
+    <title>Solutions Architect — GitLab (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8943104002" />
+    <published>2026-12-02T19:47:51Z</published>
+    <updated>2026-12-02T19:47:51Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Remote (Global) · Remote · Stack: CI/CD, Security · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="CI/CD" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8961873002</id>
+    <title>Professional Services Technical Architect, EMEA — GitLab (France)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8961873002" />
+    <published>2026-12-02T10:45:56Z</published>
+    <updated>2026-12-02T10:45:56Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · France (+1) · Remote · Stack: Security · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004</id>
+    <title>Senior Software Engineer - Databases SRE | Sweden | Remote — Grafana Labs (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004" />
+    <published>2026-12-02T10:07:58Z</published>
+    <updated>2026-12-02T10:07:58Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Sweden (+3) · Remote · Salary: SEK 814.2K – 977.1K / year · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004</id>
+    <title>Senior Software Engineer - Databases SRE | Gemany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004" />
+    <published>2026-12-02T10:06:38Z</published>
+    <updated>2026-12-02T10:06:38Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Germany (+3) · Remote · Salary: €99.9K – €119.9K / year · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277262004</id>
+    <title>Senior Software Engineer - Databases SRE | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6277262004" />
+    <published>2026-12-02T10:05:21Z</published>
+    <updated>2026-12-02T10:05:21Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Spain (+3) · Remote · Salary: €85.5K – €102.6K / year · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004</id>
+    <title>Senior Software Engineer - Databases SRE | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004" />
+    <published>2026-12-02T10:02:52Z</published>
+    <updated>2026-12-02T10:02:52Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Ireland (+4) · Remote · Salary: €107.1K – €128.5K / year · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6230937004</id>
+    <title>Senior Software Engineer - Databases SRE | UK | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6230937004" />
+    <published>2026-12-02T10:01:45Z</published>
+    <updated>2026-12-02T10:01:45Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · United Kingdom (+3) · Remote · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d</id>
+    <title>Software Engineer - Pipelines — Supabase (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d" />
+    <published>2026-12-01T21:47:41.357000Z</published>
+    <updated>2026-12-01T21:47:41.357000Z</updated>
+    <summary type="text">Software Engineering · Remote (Global) · Remote · Stack: Rust, PostgreSQL, Snowflake, ClickHouse, Kubernetes · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="Rust" />
+    <category term="PostgreSQL" />
+    <category term="Snowflake" />
+    <category term="ClickHouse" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040</id>
+    <title>Security Engineering Manager - Enterprise Security — Spotify (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040" />
+    <published>2026-12-01T20:22:46.555000Z</published>
+    <updated>2026-12-01T20:22:46.555000Z</updated>
+    <summary type="text">Security · Manager / Director · Sweden (+1) · Remote · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via lever</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0</id>
+    <title>Security Engineer - Incident Management — Spotify (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0" />
+    <published>2026-12-01T20:13:22.419000Z</published>
+    <updated>2026-12-01T20:13:22.419000Z</updated>
+    <summary type="text">Security · United Kingdom (+1) · Remote · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via lever</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://1komma5grad.jobs.personio.de/job/2916697</id>
+    <title>Staff Engineer - Agentic Workflow Engine (m/f/d) — 1KOMMA5° (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://1komma5grad.jobs.personio.de/job/2916697" />
+    <published>2026-12-01T16:50:19Z</published>
+    <updated>2026-12-01T16:50:19Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Germany · Remote · Stack: Ruby, TypeScript, React, Next.js, Vue, PostgreSQL, Kubernetes, Terraform · Apply directly via personio</summary>
+    <category term="Software Engineering" />
+    <category term="Ruby" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Next.js" />
+    <category term="Vue" />
+    <category term="PostgreSQL" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2</id>
+    <title>Security Software Engineer (x/f/m) - Tech Foundations — Alan (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2" />
+    <published>2026-12-01T14:58:51.677000Z</published>
+    <updated>2026-12-01T14:58:51.677000Z</updated>
+    <summary type="text">Software Engineering · France (+2) · Remote · Stack: Python, TypeScript, React, Terraform, LLM, PostgreSQL, Redis, Kubernetes · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Terraform" />
+    <category term="LLM" />
+    <category term="PostgreSQL" />
+    <category term="Redis" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8962191002</id>
+    <title>Backend Engineer (Go), Primitives: Workflow Engine — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8962191002" />
+    <published>2026-12-01T09:32:27Z</published>
+    <updated>2026-12-01T09:32:27Z</updated>
+    <summary type="text">Backend · United Kingdom · Remote · Stack: Go, Ruby, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Ruby" />
+    <category term="PostgreSQL" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035</id>
+    <title>Senior Product Engineer - iOS/Swift — Qonto (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035" />
+    <published>2026-12-01T09:16:37.977000Z</published>
+    <updated>2026-12-01T09:16:37.977000Z</updated>
+    <summary type="text">Mobile · Senior · Spain (+2) · Remote · Stack: Swift, iOS, LLM, CI/CD · Apply directly via ashby</summary>
+    <category term="Mobile" />
+    <category term="Swift" />
+    <category term="iOS" />
+    <category term="LLM" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165000670</id>
+    <title>Data Engineer — Bosch (Romania)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165000670" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Data · Senior · Romania · Remote · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/084f0626-8e97-4c49-9908-a8c45dcd2dcf</id>
+    <title>Staff Platform Security Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/084f0626-8e97-4c49-9908-a8c45dcd2dcf" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Spain · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="CI/CD" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42</id>
+    <title>Staff Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain · Remote · Stack: PHP, React · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="PHP" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd</id>
+    <title>Staff Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Remote · Stack: PHP, React · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="PHP" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb</id>
+    <title>Staff Platform Security Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Poland · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="CI/CD" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8935315002</id>
+    <title>Backend Engineer, Trusted Agentic Development — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8935315002" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Backend · Poland · Remote · Salary: PLN 248K – 372K / year · Stack: Go, Rust, Ruby, Python, Kubernetes, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Rust" />
+    <category term="Ruby" />
+    <category term="Python" />
+    <category term="Kubernetes" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d</id>
+    <title>GTM Engineer — n8n (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d" />
+    <published>2026-11-30T09:41:37.604000Z</published>
+    <updated>2026-11-30T09:41:37.604000Z</updated>
+    <summary type="text">Other Tech · Germany (+18) · Remote · Stack: Python, TypeScript, JavaScript, SQL · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="JavaScript" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8963786002</id>
+    <title>Data Scientist, Enterprise Analytics — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8963786002" />
+    <published>2026-11-27T23:05:12Z</published>
+    <updated>2026-11-27T23:05:12Z</updated>
+    <summary type="text">Data · United Kingdom · Remote · Stack: SQL, Python, MLOps, Scikit-learn, Snowflake, CI/CD, Security · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="Python" />
+    <category term="MLOps" />
+    <category term="Scikit-learn" />
+    <category term="Snowflake" />
+    <category term="CI/CD" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1</id>
+    <title>Developer Advocate — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1" />
+    <published>2026-11-27T17:15:29.668000Z</published>
+    <updated>2026-11-27T17:15:29.668000Z</updated>
+    <summary type="text">Other Tech · United Kingdom (+6) · Remote · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://1komma5grad.jobs.personio.de/job/2909784</id>
+    <title>(Senior) Product Engineer - App Growth (m/f/d) — 1KOMMA5° (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://1komma5grad.jobs.personio.de/job/2909784" />
+    <published>2026-11-27T11:55:15Z</published>
+    <updated>2026-11-27T11:55:15Z</updated>
+    <summary type="text">Software Engineering · Senior · Germany · Remote · Stack: TypeScript, Node.js · Apply directly via personio</summary>
+    <category term="Software Engineering" />
+    <category term="TypeScript" />
+    <category term="Node.js" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725</id>
+    <title>Senior Solutions Engineer (Remote Europe) — n8n (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725" />
+    <published>2026-11-26T16:16:41.328000Z</published>
+    <updated>2026-11-26T16:16:41.328000Z</updated>
+    <summary type="text">Other Tech · Senior · Germany (+25) · Remote · Stack: LLM, RAG, CI/CD, Python, JavaScript, Docker, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="LLM" />
+    <category term="RAG" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="JavaScript" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28</id>
+    <title>Fullstack Software Engineer (x/f/m) - Mo Companion — Alan (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28" />
+    <published>2026-11-26T16:14:15.037000Z</published>
+    <updated>2026-11-26T16:14:15.037000Z</updated>
+    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, RAG, React, PostgreSQL · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="RAG" />
+    <category term="React" />
+    <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0</id>
+    <title>Fullstack Software Engineer (x/f/m) - Mo Medical — Alan (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0" />
+    <published>2026-11-26T16:11:58.303000Z</published>
+    <updated>2026-11-26T16:11:58.303000Z</updated>
+    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, RAG, React, PostgreSQL · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="RAG" />
+    <category term="React" />
+    <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9</id>
+    <title>Platform Engineer - Database — Supabase (Remote (Europe))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9" />
+    <published>2026-11-26T11:36:59.919000Z</published>
+    <updated>2026-11-26T11:36:59.919000Z</updated>
+    <summary type="text">DevOps / Cloud · Remote (Europe) · Remote · Stack: PostgreSQL, AWS, Terraform · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="PostgreSQL" />
+    <category term="AWS" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5</id>
+    <title>Engineering Productivity Engineer — Supabase (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5" />
+    <published>2026-11-25T22:06:23.726000Z</published>
+    <updated>2026-11-25T22:06:23.726000Z</updated>
+    <summary type="text">Software Engineering · Remote (Global) · Remote · Stack: Python, TypeScript, Go, Rust, PostgreSQL, Docker, CI/CD · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Go" />
+    <category term="Rust" />
+    <category term="PostgreSQL" />
+    <category term="Docker" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8416977</id>
+    <title>Software Engineer - Global Memberships Platform — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8416977" />
+    <published>2026-11-25T14:24:08Z</published>
+    <updated>2026-11-25T14:24:08Z</updated>
+    <summary type="text">Software Engineering · United Kingdom · Remote · Stack: Ruby, Python, Go, Rust, Scala, PostgreSQL, Redis · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Ruby" />
+    <category term="Python" />
+    <category term="Go" />
+    <category term="Rust" />
+    <category term="Scala" />
+    <category term="PostgreSQL" />
+    <category term="Redis" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/qonto/a1ba63e9-e5f7-46f5-950f-df129b012418</id>
+    <title>Software Engineering Manager - Accounting Product — Qonto (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/a1ba63e9-e5f7-46f5-950f-df129b012418" />
+    <published>2026-11-25T12:23:34.813000Z</published>
+    <updated>2026-11-25T12:23:34.813000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · France (+1) · Remote · Stack: Go, Kotlin, Ruby, Swift, React, PostgreSQL, Kafka, Kubernetes · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+    <category term="Go" />
+    <category term="Kotlin" />
+    <category term="Ruby" />
+    <category term="Swift" />
+    <category term="React" />
+    <category term="PostgreSQL" />
+    <category term="Kafka" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/monzo/jobs/8392560</id>
+    <title>Staff Backend Engineer — Monzo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/monzo/jobs/8392560" />
+    <published>2026-11-25T10:51:35Z</published>
+    <updated>2026-11-25T10:51:35Z</updated>
+    <summary type="text">Backend · Staff / Principal / Lead · United Kingdom · Remote · Salary: £130K – £170K / year · Visa offered (stated in posting) · Stack: Go, Java, Scala, React, Kafka, Docker, Kubernetes, AWS · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Java" />
+    <category term="Scala" />
+    <category term="React" />
+    <category term="Kafka" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/monzo/jobs/8392368</id>
+    <title>Senior Backend Engineer — Monzo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/monzo/jobs/8392368" />
+    <published>2026-11-25T10:51:09Z</published>
+    <updated>2026-11-25T10:51:09Z</updated>
+    <summary type="text">Backend · Senior · United Kingdom · Remote · Salary: £105K – £135K / year · Visa offered (stated in posting) · Stack: Go, Java, Scala, React, Kafka, Docker, Kubernetes, AWS · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Java" />
+    <category term="Scala" />
+    <category term="React" />
+    <category term="Kafka" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5</id>
+    <title>Product Security Engineer — Supabase (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5" />
+    <published>2026-11-25T10:22:02.493000Z</published>
+    <updated>2026-11-25T10:22:02.493000Z</updated>
+    <summary type="text">Security · Remote (Global) · Remote · Stack: Security, PostgreSQL, Kubernetes · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="PostgreSQL" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/qonto/1c527138-c252-417d-92cb-a9793857ca10</id>
+    <title>Go Backend Engineer - Internal Systems — Qonto (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/1c527138-c252-417d-92cb-a9793857ca10" />
+    <published>2026-11-25T09:55:19.287000Z</published>
+    <updated>2026-11-25T09:55:19.287000Z</updated>
+    <summary type="text">Backend · United Kingdom · Remote · Stack: Go, Python, Ruby, PostgreSQL, Kafka, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="Ruby" />
+    <category term="PostgreSQL" />
+    <category term="Kafka" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+</feed>

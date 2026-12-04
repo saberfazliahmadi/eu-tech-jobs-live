@@ -615,6 +615,8 @@ def test_privacy_page_content_and_link():
         "eutj-saved",
         "eutj-applied",
         "eutj-theme",
+        "eutj-skills",
+        "never uploaded, never transmitted over the network and never stored",
         "No cookies",
         "TDDDG",
         "Art. 17",
@@ -648,7 +650,7 @@ def test_dashboard_disclaimer_and_filtered_kpi():
 
 def test_social_card_wording():
     svg = (ROOT / "docs" / "assets" / "og-card.svg").read_text(encoding="utf-8")
-    assert "Anti-Ghost-Job Filter" in svg and "Zero ghost jobs" not in svg
+    assert "Job X-Ray" in svg and "Local Skill Match" in svg and "Zero ghost jobs" not in svg
 
 
 def test_user_agent_points_to_repository():
@@ -694,3 +696,16 @@ def test_audit_summary_warns_on_domain_mismatch(tmp_path):
 def test_audit_summary_no_warning_when_domain_matches(tmp_path):
     result = process_issue(issue_body(), tmp_path, fetcher=fake_fetcher())
     assert "Reviewer check" not in result.summary
+
+
+def test_sync_workflow_stages_all_generated_docs():
+    # Feeds and taxonomy are regenerated daily; leaving them unstaged would make the
+    # bot's `git pull --rebase origin main` fail on a dirty working tree.
+    sync = load_yaml(GITHUB / "workflows" / "sync-jobs.yml")
+    script = "\n".join(step.get("run", "") for step in sync["jobs"]["sync"]["steps"])
+    add_lines = [line.split() for line in script.splitlines() if line.strip().startswith("git add")]
+    assert add_lines, "sync workflow must stage generated files"
+    staged = {arg.rstrip("/") for line in add_lines for arg in line[2:] if not arg.startswith("-")}
+    assert {"README.md", "data", "jobs"} <= staged
+    assert "docs" in staged or {"docs/data", "docs/feeds", "docs/index.html"} <= staged
+    assert script.index("git add") < script.index("git pull --rebase origin main")

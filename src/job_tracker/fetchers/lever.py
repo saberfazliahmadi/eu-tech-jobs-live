@@ -18,6 +18,7 @@ from job_tracker.fetchers.base import (
     epoch_ms_to_utc,
     html_to_text,
     join_text,
+    normalize_employment_type,
     unique_strings,
 )
 from job_tracker.models import CompanyConfig, RawATSJob
@@ -114,6 +115,7 @@ class LeverFetcher(BaseATSFetcher):
                 published_at=published,
                 date_precision="published" if published else "unknown",
                 description_plain=_description(item),
+                employment_type=normalize_employment_type(categories.get("commitment")),
             )
 
         jobs, skipped = self._parse_items(payload, build)

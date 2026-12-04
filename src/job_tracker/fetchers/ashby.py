@@ -16,6 +16,7 @@ from job_tracker.fetchers.base import (
     clean_str,
     decode_json,
     html_to_text,
+    normalize_employment_type,
     parse_iso_datetime,
     unique_strings,
 )
@@ -100,6 +101,7 @@ class AshbyFetcher(BaseATSFetcher):
                 published_at=published,
                 date_precision="published" if published else "unknown",
                 description_plain=_description(item),
+                employment_type=normalize_employment_type(item.get("employmentType")),
             )
 
         jobs, skipped = self._parse_items(items, build)

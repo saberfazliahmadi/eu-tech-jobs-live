@@ -150,7 +150,7 @@ def test_weekly_stats_math(payloads):
         "end_utc": "2026-11-30T06:00:00Z",
         "days": 7,
     }
-    assert h == {
+    expected_core = {
         "active_fresh_jobs": 5,
         "new_in_last_7d": 3,
         "new_in_last_24h": 1,
@@ -165,6 +165,9 @@ def test_weekly_stats_math(payloads):
         "ai_ml_jobs": 1,
         "ai_data_jobs": 2,
     }
+    assert {k: h[k] for k in expected_core} == expected_core
+    assert h["pay_transparency_pct"] == 40.0
+    assert h["hidden_local_lang_filtered"] == 0  # health fixture has no Phase 6 counter
     countries = stats["top_countries"]
     assert [c["country"] for c in countries] == ["France", "Germany", "Remote (Europe)"]
     germany = countries[1]
@@ -174,6 +177,7 @@ def test_weekly_stats_math(payloads):
         "new_last_7d": 2,
         "share_pct": 40.0,
         "visa_likely_jobs": 1,
+        "pay_transparency_pct": 50.0,
         "dashboard_url": "https://acme.github.io/eu-tech-jobs-live/?country=Germany",
     }
     assert sum(c["share_pct"] for c in countries) == pytest.approx(100.0)
@@ -528,3 +532,182 @@ def test_digest_visa_wording_is_hedged(payloads):
     assert "Employer-level indicator (unverified)" in digest
     assert "track record" not in digest
     assert "no ghost jobs" not in digest.lower()
+
+
+# --- Phase 6: Posting X-Ray stats, feeds, taxonomy ------------------------------------------
+
+
+def xray_payloads(payloads):
+    jobs_payload, health_payload = payloads
+    jobs = [dict(j) for j in jobs_payload["jobs"]]
+    jobs[0].update(salary_source="ats", visa_evidence="offered", relocation_support=True,
+                   language_check="description_verified", tech_tags=["Go", "PostgreSQL"],
+                   employment_type="full_time")  # fmt: skip
+    jobs[1].update(
+        salary_range="£105K – £135K / year",
+        salary_source="posting",
+        visa_evidence="not_offered",
+        visa_sponsorship="likely",
+        language_check="description_verified",
+        tech_tags=["Python", "PyTorch"],
+    )
+    jobs[2].update(salary_source="ats", employment_type="part_time", tech_tags=["Python", "SQL"])
+    health = {**health_payload, "summary": {"raw_jobs": 1000, "hidden_local_lang_filtered": 42}}
+    return {**jobs_payload, "jobs": jobs}, health
+
+
+def test_xray_stats_are_aggregate(payloads):
+    jobs_payload, health = xray_payloads(payloads)
+    stats = build_weekly_stats(jobs_payload, health, LINKS)
+    h = stats["headline"]
+    assert h["salary_from_ats_jobs"] == 2 and h["salary_from_posting_jobs"] == 1
+    assert h["pay_transparency_pct"] == 60.0
+    assert h["visa_offered_jobs"] == 1 and h["visa_not_offered_jobs"] == 1
+    assert h["visa_likely_jobs"] == 1  # the "not_offered" posting never counts as visa
+    assert h["relocation_support_jobs"] == 1 and h["english_verified_jobs"] == 2
+    assert h["hidden_local_lang_filtered"] == 42
+    assert stats["top_tech_tags"][0] == {"name": "Python", "count": 2, "share_pct": 40.0}
+    assert {e["name"] for e in stats["employment_breakdown"]} >= {"full_time", "part_time"}
+    germany = next(c for c in stats["top_countries"] if c["country"] == "Germany")
+    assert germany["pay_transparency_pct"] == 100.0
+    # strictly aggregate: no per-company pay-transparency ranking
+    assert all("pay" not in key for c in stats["top_hiring_companies"] for key in c)
+    digest = render_linkedin_digest(stats, LINKS)
+    assert "60.0% of these roles show pay" in digest and "42 English-titled ads" in digest
+    assert "1 postings explicitly mention visa sponsorship" in digest
+
+
+def test_readme_rows_show_xray_signals(payloads, tmp_path):
+    jobs_payload, health = xray_payloads(payloads)
+    stats = build_weekly_stats(jobs_payload, health, LINKS)
+    write_markdown(tmp_path, TEMPLATES, jobs_payload, stats, LINKS, ["all.xml", "visa.xml"])
+    readme = (tmp_path / "README.md").read_text(encoding="utf-8")
+    rows = _table_rows(readme, "| Company | Role |")
+    assert all(len(_cells(r)) == 6 for r in rows)
+    first = next(r for r in rows if "acme:1" in r or "Senior Backend Engineer" in r)
+    assert "🛂 Visa Offered" in first and "`Go`" in first
+    ml = next(r for r in rows if "ML Engineer" in r)
+    assert "🚫 No Sponsorship" in ml and "Visa Likely" not in ml
+    intern = next(r for r in rows if "Data Analyst Intern" in r)
+    assert "Part-time" in intern
+    assert "## 🔬 Posting X-Ray" in readme and "## 📡 RSS / Atom Feeds" in readme
+    assert "(https://acme.github.io/eu-tech-jobs-live/feeds/visa.xml)" in readme
+    assert "42 English-titled ads" in readme
+
+
+def test_atom_feeds_valid_deterministic_and_pruned(payloads, tmp_path):
+    from defusedxml import ElementTree as SafeET
+
+    from job_tracker.generators.feeds_gen import ATOM_NS, write_feeds
+
+    jobs_payload, _ = xray_payloads(payloads)
+    feeds_dir = tmp_path / "docs" / "feeds"
+    feeds_dir.mkdir(parents=True)
+    (feeds_dir / "iceland.xml").write_text("stale", encoding="utf-8")
+    names = write_feeds(tmp_path, jobs_payload, LINKS)
+    assert names == sorted(
+        ["all.xml", "ai-ml.xml", "internships.xml", "visa.xml", "remote.xml", "germany.xml",
+         "france.xml", "spain.xml"]
+    )  # fmt: skip
+    assert not (feeds_dir / "iceland.xml").exists()
+    first = {n: (feeds_dir / n).read_bytes() for n in names}
+    write_feeds(tmp_path, jobs_payload, LINKS)
+    assert first == {n: (feeds_dir / n).read_bytes() for n in names}
+
+    ns = {"a": ATOM_NS}
+    for name, raw in first.items():
+        assert b"\r" not in raw and raw.startswith(b'<?xml version="1.0" encoding="utf-8"?>')
+        root = SafeET.fromstring(raw)
+        assert root.tag == f"{{{ATOM_NS}}}feed"
+        for field in ("id", "title", "updated", "author"):
+            assert root.find(f"a:{field}", ns) is not None, (name, field)
+        assert root.find("a:link[@rel='self']", ns).get("href").endswith(f"feeds/{name}")
+        for entry in root.findall("a:entry", ns):
+            for field in ("id", "title", "link", "updated", "summary"):
+                assert entry.find(f"a:{field}", ns) is not None, (name, field)
+    visa = SafeET.fromstring(first["visa.xml"])
+    titles = [e.find("a:title", ns).text for e in visa.findall("a:entry", ns)]
+    assert any("Senior Backend Engineer" in t for t in titles)
+    assert not any("ML Engineer" in t for t in titles)  # explicit "no sponsorship" excluded
+    everything = SafeET.fromstring(first["all.xml"])
+    summary = everything.find("a:entry/a:summary", ns).text
+    assert "Apply directly via" in summary
+
+
+def test_feed_escapes_markup(payloads, tmp_path):
+    from job_tracker.generators.feeds_gen import FeedSpec, build_feed
+
+    jobs_payload, _ = payloads
+    evil = dict(jobs_payload["jobs"][0], title='<script>alert("x")</script> & Co')
+    xml = build_feed(
+        FeedSpec("all", "All", {}, lambda j: True), {**jobs_payload, "jobs": [evil]}, LINKS
+    )
+    assert "<script>" not in xml and "&lt;script&gt;" in xml and "&amp; Co" in xml
+
+
+def test_taxonomy_json_in_sync_with_python():
+    from job_tracker.filters.insights import taxonomy_payload
+
+    committed = json.loads((DOCS / "data" / "taxonomy.json").read_text(encoding="utf-8"))
+    assert committed == taxonomy_payload()
+
+
+def test_browser_matcher_parity_with_python(tmp_path):
+    node = shutil.which("node")
+    if node is None:
+        pytest.skip("node not installed")
+    import subprocess
+
+    from job_tracker.filters.insights import match_tags, taxonomy_payload
+
+    samples = [
+        "Senior Go Engineer. We use Go, Python and Kubernetes; our go-to-market team will go fast.",
+        "JavaScript, TypeScript and React. You react quickly. Java 21 with Spring Boot.",
+        "iOS: Swift, SwiftUI. SWIFT payments. Apache Spark on Databricks. Spark joy.",
+        "Social security, security deposit. AppSec and penetration testing. C++, C#, CI/CD.",
+        "LLMs, RAG, LangChain, PyTorch, CUDA, K8s, AWS, GCP, Azure, ROS2 robotics, firmware.",
+        "My CV: 5 years Python/FastAPI, PostgreSQL, Redis, Kafka, dbt, Airflow, Snowflake.",
+    ]
+    tax = tmp_path / "taxonomy.json"
+    tax.write_text(json.dumps(taxonomy_payload()), encoding="utf-8")
+    script = tmp_path / "parity.js"
+    script.write_text(
+        "const s = require(process.argv[2]); const fs = require('fs');\n"
+        "const c = s.compile(JSON.parse(fs.readFileSync(process.argv[3], 'utf8')));\n"
+        "const texts = JSON.parse(fs.readFileSync(process.argv[4], 'utf8'));\n"
+        "process.stdout.write(JSON.stringify(texts.map(t => s.matchTags(t, c))));\n",
+        encoding="utf-8",
+    )
+    texts = tmp_path / "texts.json"
+    texts.write_text(json.dumps(samples), encoding="utf-8")
+    out = subprocess.run(
+        [node, str(script), str(DOCS / "skills.js"), str(tax), str(texts)],
+        capture_output=True, text=True, check=True, encoding="utf-8",
+    )  # fmt: skip
+    assert json.loads(out.stdout) == [match_tags(t) for t in samples]
+
+
+def test_dashboard_matcher_privacy_and_taxonomy():
+    from job_tracker.filters.insights import CANONICAL_TAGS
+
+    js = (DOCS / "app.js").read_text(encoding="utf-8")
+    popular = re.search(r"const POPULAR_SKILLS = \[(.*?)\];", js, re.S).group(1)
+    assert set(re.findall(r'"([^"]+)"', popular)) <= set(CANONICAL_TAGS)
+    # raw CV text is never persisted: the only localStorage writes are the 4 documented keys
+    writes = re.findall(r"localStorage\.setItem\(([^,]+),", js)
+    assert sorted(w.strip() for w in writes) == ["STORE.theme", "key"]
+    assert 'skills: "eutj-skills"' in js and "storeSet(STORE.skills, skills)" in js
+    assert 'area.value = ""' in js  # textarea cleared right after extraction
+    assert "fetch(" in js and js.count("fetch(") == 1  # one helper, same-origin paths only
+    assert "./data/taxonomy.json" in js
+    for forbidden in (
+        "innerHTML",
+        "XMLHttpRequest",
+        "sendBeacon",
+        "WebSocket",
+        "http://",
+        "https://",
+    ):
+        assert forbidden not in js, forbidden
+    skills_js = (DOCS / "skills.js").read_text(encoding="utf-8")
+    assert "localStorage" not in skills_js and "fetch(" not in skills_js

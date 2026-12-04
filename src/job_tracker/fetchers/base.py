@@ -191,6 +191,32 @@ def join_text(*parts: str | None) -> str | None:
     return "\n".join(kept) or None
 
 
+def normalize_employment_type(*values: Any) -> str | None:
+    """Map raw ATS employment / schedule values onto the EmploymentType literal.
+
+    Working-student contracts are part-time employment; fixed-term "temporary" roles and
+    freelance work map to ``contract``. Unknown values return None.
+    """
+    for value in values:
+        text = clean_str(value)
+        if not text:
+            continue
+        key = re.sub(r"[^a-z]", "", text.casefold())
+        if any(t in key for t in ("intern", "praktik", "trainee", "apprentice")):
+            return "internship"
+        if "workingstudent" in key or "werkstudent" in key:
+            return "part_time"
+        if "fulltime" in key or "fullorpart" in key:  # Personio "full-or-part-time"
+            return "full_time"
+        if "parttime" in key:
+            return "part_time"
+        if any(t in key for t in ("contract", "freelance", "temporary", "temp", "fixedterm")):
+            return "contract"
+        if any(t in key for t in ("fulltime", "permanent", "regular")):
+            return "full_time"
+    return None
+
+
 def decode_json(response: httpx.Response) -> Any:
     try:
         return response.json()

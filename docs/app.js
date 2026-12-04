@@ -3,16 +3,26 @@
  * Security: every string from third-party ATS payloads is rendered through DOM APIs
  * (textContent / Text nodes). Markup is never built from data. Apply links are only
  * used when they parse as http(s) URLs.
+ *
+ * Privacy: the skills / CV matcher runs entirely in this page. Pasted CV text is scanned
+ * in memory and discarded; only the canonical skill tags the user keeps are stored in
+ * localStorage ("eutj-skills"). Nothing is ever sent over the network.
  */
 "use strict";
 
 (function () {
   const PAGE_SIZE = 100;
-  const STORE = { saved: "eutj-saved", applied: "eutj-applied", theme: "eutj-theme" };
+  const STORE = {
+    saved: "eutj-saved",
+    applied: "eutj-applied",
+    theme: "eutj-theme",
+    skills: "eutj-skills",
+  };
   const FRESH_HOURS = { "24h": 24, "3d": 72, "7d": 168, "14d": 336 };
   const VISA_POSITIVE = new Set(["likely", "confirmed"]);
+  const INTERN = "Intern / Working Student";
   const SENIORITY_ORDER = [
-    "Intern / Working Student",
+    INTERN,
     "Junior / New Grad",
     "Mid-Level",
     "Senior",
@@ -21,6 +31,12 @@
     "Unspecified",
   ];
   const WORKPLACE_ORDER = ["Remote", "Hybrid", "On-site", "Unknown"];
+  const EMPLOYMENT_LABELS = {
+    full_time: "Full-time",
+    part_time: "Part-time",
+    contract: "Contract",
+    internship: "Internship",
+  };
   const ATS_LABELS = {
     greenhouse: "Greenhouse",
     lever: "Lever",
@@ -36,25 +52,39 @@
     Romania: "🇷🇴", Croatia: "🇭🇷", Slovakia: "🇸🇰", Slovenia: "🇸🇮", Greece: "🇬🇷", Bulgaria: "🇧🇬",
     "Remote (Europe)": "🇪🇺", "Remote (Global)": "🌍",
   };
+  // One-click skill picker (all must be canonical taxonomy tags — checked by a unit test).
+  const POPULAR_SKILLS = [
+    "Python", "PyTorch", "LLM", "TypeScript", "React", "Go", "Rust", "Java", "Kotlin", "C++",
+    "Kubernetes", "AWS", "Docker", "SQL", "FastAPI", "Node.js", "Terraform", "Spark",
+  ];
+  const VISA_TOOLTIPS = {
+    offered: "The job posting itself mentions visa sponsorship — confirm details on the official posting",
+    likely: "Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting",
+    no: "The job posting indicates no visa sponsorship or requires existing work authorization",
+  };
   // Preset chips map onto ordinary filters, so they deep-link and combine naturally.
   const PRESETS = {
     new24: ["fresh", "24h"],
     visa: ["visa", true],
-    intern: ["seniority", "Intern / Working Student"],
+    intern: ["seniority", INTERN],
     ai: ["role", "AI / ML"],
     remote: ["remote", true],
     salary: ["salary", true],
   };
-  const TEXT_KEYS = ["q", "country", "role", "seniority", "workplace", "fresh", "sort"];
+  const TEXT_KEYS = ["q", "country", "role", "seniority", "workplace", "emp", "tag", "fresh", "sort"];
   const BOOL_KEYS = ["visa", "remote", "salary", "saved", "hideApplied"];
+  const SORTS = ["newest", "match", "company", "salary"];
 
   let jobs = [];
   let stats = null;
   let syncTime = null;
   let state = defaultState();
   let limit = PAGE_SIZE;
+  let compiledTaxonomy = [];
+  let canonicalTags = [];
   const saved = loadSet(STORE.saved);
   const applied = loadSet(STORE.applied);
+  const skills = loadSet(STORE.skills);
 
   // --- helpers ---------------------------------------------------------------------------
 
@@ -110,8 +140,8 @@
 
   function defaultState() {
     return {
-      q: "", country: "", role: "", seniority: "", workplace: "", fresh: "", sort: "newest",
-      visa: false, remote: false, salary: false, saved: false, hideApplied: false,
+      q: "", country: "", role: "", seniority: "", workplace: "", emp: "", tag: "", fresh: "",
+      sort: "newest", visa: false, remote: false, salary: false, saved: false, hideApplied: false,
     };
   }
 
@@ -133,9 +163,19 @@
     return d.toISOString().replace("T", " ").slice(0, 16) + " UTC";
   }
 
-  // Employer-level, unverified indicator; never shown on intern / working-student roles.
+  /** Same rule as visa_label() in Python: posting evidence first, employer flag second. */
+  function visaKind(job) {
+    if (job.visa_evidence === "not_offered") return "no";
+    if (job.visa_evidence === "offered") return "offered";
+    if (VISA_POSITIVE.has(job.visa_sponsorship) && job.seniority !== "Intern / Working Student") {
+      return "likely";
+    }
+    return null;
+  }
+
   function isVisa(job) {
-    return VISA_POSITIVE.has(job.visa_sponsorship) && job.seniority !== "Intern / Working Student";
+    const kind = visaKind(job);
+    return kind === "offered" || kind === "likely";
   }
 
   function isRemote(job) {
@@ -150,6 +190,10 @@
     return [job.country].concat(job.additional_countries || []);
   }
 
+  function tagsOf(job) {
+    return job.tech_tags || [];
+  }
+
   let toastTimer = null;
   function toast(message) {
     const box = $("toast");
@@ -158,7 +202,25 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(function () {
       box.hidden = true;
-    }, 1800);
+    }, 2200);
+  }
+
+  // --- matching --------------------------------------------------------------------------
+
+  /** Transparent overlap score; jobs without description tags fall back to their title. */
+  function matchInfo(job) {
+    if (!skills.size) return null;
+    let tags = tagsOf(job);
+    let titleOnly = false;
+    if (!tags.length && compiledTaxonomy.length && window.EUTJSkills) {
+      tags = window.EUTJSkills.matchTags(job.title, compiledTaxonomy);
+      titleOnly = true;
+    }
+    if (!tags.length) return null;
+    const matched = tags.filter(function (t) { return skills.has(t); });
+    const missing = tags.filter(function (t) { return !skills.has(t); }).slice(0, 3);
+    const pct = Math.round((100 * matched.length) / Math.max(tags.length, 3));
+    return { pct: pct, matched: matched, total: tags.length, missing: missing, titleOnly: titleOnly };
   }
 
   // --- URL state ---------------------------------------------------------------------------
@@ -168,7 +230,7 @@
     const next = defaultState();
     for (const key of TEXT_KEYS) if (params.has(key)) next[key] = params.get(key) || "";
     for (const key of BOOL_KEYS) next[key] = params.get(key) === "1";
-    if (!["newest", "company", "salary"].includes(next.sort)) next.sort = "newest";
+    if (!SORTS.includes(next.sort)) next.sort = "newest";
     if (next.fresh && !FRESH_HOURS[next.fresh]) next.fresh = "";
     return next;
   }
@@ -189,6 +251,8 @@
     if (state.role && job.role_category !== state.role) return false;
     if (state.seniority && job.seniority !== state.seniority) return false;
     if (state.workplace && job.workplace_type !== state.workplace) return false;
+    if (state.emp && job.employment_type !== state.emp) return false;
+    if (state.tag && !tagsOf(job).includes(state.tag)) return false;
     if (state.fresh && syncTime - ts(job.published_at) > FRESH_HOURS[state.fresh] * 3600 * 1000) {
       return false;
     }
@@ -208,6 +272,14 @@
     const byNewest = function (a, b) {
       return ts(b.published_at) - ts(a.published_at) || a.uid.localeCompare(b.uid);
     };
+    if (state.sort === "match" && skills.size) {
+      const info = new Map(list.map(function (j) { return [j.uid, matchInfo(j)]; }));
+      return list.sort(function (a, b) {
+        const x = info.get(a.uid) || { pct: -1, matched: [] };
+        const y = info.get(b.uid) || { pct: -1, matched: [] };
+        return y.pct - x.pct || y.matched.length - x.matched.length || byNewest(a, b);
+      });
+    }
     if (state.sort === "company") {
       return list.sort(function (a, b) {
         return a.company_name.localeCompare(b.company_name) || byNewest(a, b);
@@ -227,19 +299,52 @@
 
   // --- rendering -----------------------------------------------------------------------------
 
+  function tagChip(tag, highlighted) {
+    return el("button", {
+      type: "button",
+      class: "tag-chip" + (highlighted ? " is-match" : "") + (state.tag === tag ? " is-active" : ""),
+      "data-action": "tag",
+      "data-tag": tag,
+      title: state.tag === tag ? "Remove tech filter" : "Filter by " + tag,
+      text: tag,
+    });
+  }
+
+  function renderMatchPill(info) {
+    if (!info) return null;
+    const tone = info.pct >= 70 ? "high" : info.pct >= 40 ? "mid" : "low";
+    const label = info.pct + "% Match · " + info.matched.length + "/" + info.total + (info.titleOnly ? " · Title match" : "");
+    return el("div", { class: "match-row" }, [
+      el("span", {
+        class: "match-pill match-" + tone,
+        title: "Your skills cover " + info.matched.length + " of this job's " + info.total + " detected tags (scored over at least 3)",
+        text: label,
+      }),
+      info.missing.length ? el("span", { class: "missing", text: "Missing: " + info.missing.join(", ") }) : null,
+    ]);
+  }
+
   function renderJob(job, now) {
     const isSaved = saved.has(job.uid);
     const isApplied = applied.has(job.uid);
     const extra = job.additional_countries || [];
+    const info = matchInfo(job);
+    const matchedSet = new Set(info ? info.matched : []);
 
     const meta = el("div", { class: "job-meta" }, [
       el("span", { class: "pill", text: job.role_category }),
       job.seniority !== "Unspecified" ? el("span", { class: "pill", text: job.seniority }) : null,
+      job.employment_type === "part_time" || job.employment_type === "contract"
+        ? el("span", { class: "pill pill-emp", text: EMPLOYMENT_LABELS[job.employment_type] })
+        : null,
     ]);
+    const tags = tagsOf(job).slice(0, 6);
     const main = el("div", null, [
       el("p", { class: "job-title", text: job.title }),
       el("div", { class: "job-company", text: job.company_name }),
       meta,
+      tags.length ? el("div", { class: "tag-row" }, tags.map(function (t) { return tagChip(t, matchedSet.has(t)); })) : null,
+      renderMatchPill(info),
     ]);
 
     const where = el("div", { class: "job-loc" }, [
@@ -252,16 +357,30 @@
       }),
     ]);
 
+    const visa = visaKind(job);
     const signals = el("div", { class: "signals" }, [
       isNew24(job) ? el("span", { class: "pill pill-new", text: "NEW 24h" }) : null,
-      isVisa(job)
+      visa
         ? el("span", {
-            class: "pill pill-visa",
-            title: "Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting",
-            text: "🛂 Visa Likely",
+            class: "pill " + (visa === "no" ? "pill-novisa" : "pill-visa"),
+            title: VISA_TOOLTIPS[visa],
+            text: visa === "offered" ? "🛂 Visa Offered" : visa === "likely" ? "🛂 Visa Likely" : "🚫 No Sponsorship",
           })
         : null,
-      job.salary_range ? el("span", { class: "pill pill-salary", text: "💰 " + job.salary_range }) : null,
+      job.salary_range
+        ? el("span", {
+            class: "pill pill-salary",
+            title: job.salary_source === "posting" ? "Salary extracted from job posting" : "Salary from ATS",
+            text: "💰 " + job.salary_range,
+          })
+        : null,
+      job.language_check === "description_verified"
+        ? el("span", {
+            class: "pill pill-lang",
+            title: "Full job description checked: no mandatory local-language requirement found",
+            text: "🗣️ English Verified",
+          })
+        : null,
       el("span", {
         class: "pill pill-ats",
         title: "Fetched directly from the employer's " + (ATS_LABELS[job.ats_provider] || job.ats_provider) + " board",
@@ -336,19 +455,25 @@
 
     $("kpi-matching").textContent = list.length.toLocaleString("en");
     $("kpi-new").textContent = list.filter(isNew24).length.toLocaleString("en");
-    $("kpi-companies").textContent = new Set(list.map(function (j) { return j.company_slug; })).size.toLocaleString("en");
+    const withPay = list.filter(function (j) { return j.salary_range; }).length;
+    $("kpi-pay").textContent = list.length ? Math.round((100 * withPay) / list.length) + "%" : "–";
 
     syncControls();
+    renderSkills();
     writeUrl();
+  }
+
+  function ensureOption(select, value) {
+    if (value && !Array.from(select.options).some(function (o) { return o.value === value; })) {
+      select.append(el("option", { value: value, text: value + " (0)" }));
+    }
   }
 
   function syncControls() {
     $("q").value = state.q;
-    for (const key of ["country", "role", "seniority", "workplace", "fresh", "sort"]) {
+    for (const key of ["country", "role", "seniority", "workplace", "emp", "tag", "fresh", "sort"]) {
       const select = $("f-" + key);
-      if (state[key] && !Array.from(select.options).some(function (o) { return o.value === state[key]; })) {
-        select.append(el("option", { value: state[key], text: state[key] + " (0)" }));
-      }
+      ensureOption(select, state[key]);
       select.value = state[key] || (key === "sort" ? "newest" : "");
     }
     $("f-saved").checked = state.saved;
@@ -361,32 +486,44 @@
     }
   }
 
-  function fillSelect(id, values, counts) {
+  function fillSelect(id, values, counts, labels) {
     const select = $(id);
     for (const value of values) {
-      select.append(el("option", { value: value, text: value + " (" + (counts.get(value) || 0) + ")" }));
+      const label = labels ? labels[value] || value : value;
+      select.append(el("option", { value: value, text: label + " (" + (counts.get(value) || 0) + ")" }));
     }
   }
 
   function countBy(fn) {
     const counts = new Map();
     for (const job of jobs) {
-      for (const key of [].concat(fn(job))) counts.set(key, (counts.get(key) || 0) + 1);
+      for (const key of [].concat(fn(job))) {
+        if (key === null || key === undefined) continue;
+        counts.set(key, (counts.get(key) || 0) + 1);
+      }
     }
     return counts;
   }
 
+  function byCount(counts) {
+    return Array.from(counts.keys()).sort(function (a, b) {
+      return counts.get(b) - counts.get(a) || String(a).localeCompare(String(b));
+    });
+  }
+
   function populateFilters() {
     const countries = countBy(countriesOf);
-    fillSelect("f-country", Array.from(countries.keys()).sort(function (a, b) {
-      return countries.get(b) - countries.get(a) || a.localeCompare(b);
-    }), countries);
+    fillSelect("f-country", byCount(countries), countries);
     const roles = countBy(function (j) { return j.role_category; });
     fillSelect("f-role", Array.from(roles.keys()).sort(), roles);
     const levels = countBy(function (j) { return j.seniority; });
     fillSelect("f-seniority", SENIORITY_ORDER.filter(function (s) { return levels.has(s); }), levels);
     const places = countBy(function (j) { return j.workplace_type; });
     fillSelect("f-workplace", WORKPLACE_ORDER.filter(function (w) { return places.has(w); }), places);
+    const types = countBy(function (j) { return j.employment_type || null; });
+    fillSelect("f-emp", Object.keys(EMPLOYMENT_LABELS).filter(function (t) { return types.has(t); }), types, EMPLOYMENT_LABELS);
+    const tags = countBy(tagsOf);
+    fillSelect("f-tag", byCount(tags), tags);
   }
 
   function renderHeader() {
@@ -401,14 +538,96 @@
       else $(id).hidden = true;
     }
     if (stats && stats.headline) {
-      const filteredOut = Number(stats.headline.ghost_and_noise_filtered) || 0;
+      const h = stats.headline;
+      const filteredOut = Number(h.ghost_and_noise_filtered) || 0;
       const compact = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 });
       $("kpi-filtered").textContent = compact.format(filteredOut);
       $("kpi-filtered-box").title =
-        filteredOut.toLocaleString("en") + " of " +
-        (Number(stats.headline.raw_jobs_scanned) || 0).toLocaleString("en") +
-        " scanned postings filtered out: older (>14d), non-European, non-English, or off-target";
+        filteredOut.toLocaleString("en") + " of " + (Number(h.raw_jobs_scanned) || 0).toLocaleString("en") +
+        " scanned postings filtered out: older (>14d), non-European, non-English, or off-target" +
+        (h.hidden_local_lang_filtered
+          ? " — incl. " + Number(h.hidden_local_lang_filtered).toLocaleString("en") +
+            " English-titled ads whose description quietly required a local language"
+          : "");
     }
+  }
+
+  // --- skills panel --------------------------------------------------------------------------
+
+  function persistSkills() {
+    storeSet(STORE.skills, skills);
+  }
+
+  function setSkills(next, message) {
+    const before = skills.size;
+    for (const tag of next) if (canonicalTags.includes(tag)) skills.add(tag);
+    persistSkills();
+    if (before === 0 && skills.size > 0) state.sort = "match";
+    if (message) toast(message);
+    limit = PAGE_SIZE;
+    render();
+  }
+
+  function removeSkill(tag) {
+    skills.delete(tag);
+    persistSkills();
+    if (!skills.size && state.sort === "match") state.sort = "newest";
+    render();
+  }
+
+  function renderSkills() {
+    const popular = $("popular-skills");
+    popular.replaceChildren.apply(
+      popular,
+      POPULAR_SKILLS.filter(function (t) { return canonicalTags.includes(t); }).map(function (t) {
+        return el("button", {
+          type: "button",
+          class: "skill-pill" + (skills.has(t) ? " is-on" : ""),
+          "aria-pressed": String(skills.has(t)),
+          "data-skill": t,
+          text: (skills.has(t) ? "✓ " : "+ ") + t,
+        });
+      })
+    );
+    const mine = $("my-skills");
+    const list = Array.from(skills).sort(function (a, b) {
+      return canonicalTags.indexOf(a) - canonicalTags.indexOf(b);
+    });
+    mine.replaceChildren.apply(
+      mine,
+      list.length
+        ? list.map(function (t) {
+            return el("button", { type: "button", class: "skill-pill is-on", "data-remove": t, title: "Remove " + t, text: t + " ✕" });
+          })
+        : [el("span", { class: "muted", text: "none yet — pick or paste to start ranking" })]
+    );
+    const sortSelect = $("f-sort");
+    const matchOption = Array.from(sortSelect.options).find(function (o) { return o.value === "match"; });
+    if (matchOption) matchOption.disabled = skills.size === 0;
+    $("btn-match").classList.toggle("is-on", skills.size > 0);
+  }
+
+  function extractFromCv() {
+    const area = $("cv-text");
+    const text = area.value;
+    area.value = ""; // the raw CV text is discarded immediately and never stored
+    if (!text.trim()) {
+      toast("Paste some text first");
+      return;
+    }
+    const found = window.EUTJSkills ? window.EUTJSkills.matchTags(text, compiledTaxonomy) : [];
+    if (!found.length) {
+      toast("No known tech skills found — try the skill picker");
+      return;
+    }
+    setSkills(found, "Found " + found.length + " skills — your text was discarded, only tags are kept");
+  }
+
+  function toggleMatchPanel() {
+    const panel = $("match-panel");
+    panel.hidden = !panel.hidden;
+    $("btn-match").setAttribute("aria-expanded", String(!panel.hidden));
+    if (!panel.hidden) panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 
   // --- actions -------------------------------------------------------------------------------
@@ -420,7 +639,9 @@
   }
 
   function clearFilters() {
+    const sort = skills.size ? "match" : "newest";
     state = defaultState();
+    state.sort = sort;
     limit = PAGE_SIZE;
     render();
   }
@@ -434,13 +655,14 @@
   function exportCsv() {
     const header = [
       "title", "company", "country", "additional_countries", "location", "role_category", "seniority",
-      "workplace_type", "salary_range", "visa_sponsorship", "published_at", "ats_provider", "url",
+      "employment_type", "workplace_type", "salary_range", "salary_source", "visa", "tech_tags",
+      "published_at", "ats_provider", "url",
     ];
     const rows = filtered().map(function (j) {
       return [
         j.title, j.company_name, j.country, (j.additional_countries || []).join("; "), j.location_raw,
-        j.role_category, j.seniority, j.workplace_type, j.salary_range || "", j.visa_sponsorship,
-        j.published_at, j.ats_provider, j.url,
+        j.role_category, j.seniority, j.employment_type || "", j.workplace_type, j.salary_range || "",
+        j.salary_source || "", visaKind(j) || "", tagsOf(j).join("; "), j.published_at, j.ats_provider, j.url,
       ];
     });
     const csv = [header].concat(rows).map(function (r) { return r.map(csvField).join(","); }).join("\r\n") + "\r\n";
@@ -506,7 +728,7 @@
       const value = event.target.value;
       searchTimer = setTimeout(function () { update({ q: value.trim() }); }, 120);
     });
-    for (const key of ["country", "role", "seniority", "workplace", "fresh", "sort"]) {
+    for (const key of ["country", "role", "seniority", "workplace", "emp", "tag", "fresh", "sort"]) {
       $("f-" + key).addEventListener("change", function (event) {
         const patch = {};
         patch[key] = event.target.value;
@@ -525,7 +747,52 @@
     }
     $("job-list").addEventListener("click", function (event) {
       const button = event.target.closest("button[data-action]");
-      if (button) toggleTracking(button.dataset.action, button.dataset.uid);
+      if (!button) return;
+      if (button.dataset.action === "tag") {
+        update({ tag: state.tag === button.dataset.tag ? "" : button.dataset.tag });
+      } else {
+        toggleTracking(button.dataset.action, button.dataset.uid);
+      }
+    });
+    $("btn-match").addEventListener("click", toggleMatchPanel);
+    $("popular-skills").addEventListener("click", function (event) {
+      const pill = event.target.closest("button[data-skill]");
+      if (!pill) return;
+      const tag = pill.dataset.skill;
+      if (skills.has(tag)) removeSkill(tag);
+      else setSkills([tag]);
+    });
+    $("my-skills").addEventListener("click", function (event) {
+      const pill = event.target.closest("button[data-remove]");
+      if (pill) removeSkill(pill.dataset.remove);
+    });
+    const addTyped = function () {
+      const input = $("skill-search");
+      const value = input.value.trim().toLowerCase();
+      const tag = canonicalTags.find(function (t) { return t.toLowerCase() === value; });
+      input.value = "";
+      if (tag) setSkills([tag]);
+      else if (value) toast("Unknown skill — pick one from the list");
+    };
+    $("btn-skill-add").addEventListener("click", addTyped);
+    $("skill-search").addEventListener("keydown", function (event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        addTyped();
+      }
+    });
+    $("btn-extract").addEventListener("click", extractFromCv);
+    $("btn-skills-clear").addEventListener("click", function () {
+      skills.clear();
+      try {
+        localStorage.removeItem(STORE.skills);
+      } catch (err) {
+        /* ignore */
+      }
+      $("cv-text").value = "";
+      if (state.sort === "match") state.sort = "newest";
+      toast("Skill profile cleared from this browser");
+      render();
     });
     $("btn-clear").addEventListener("click", clearFilters);
     $("btn-csv").addEventListener("click", exportCsv);
@@ -562,16 +829,21 @@
   async function init() {
     bindEvents();
     try {
-      const [jobsPayload, statsPayload] = await Promise.all([
+      const [jobsPayload, statsPayload, taxonomy] = await Promise.all([
         fetchJson("./data/jobs.json"),
         fetchJson("./data/weekly_stats.json").catch(function () { return null; }),
+        fetchJson("./data/taxonomy.json").catch(function () { return null; }),
       ]);
       stats = statsPayload;
+      if (taxonomy && window.EUTJSkills) {
+        compiledTaxonomy = window.EUTJSkills.compile(taxonomy);
+        canonicalTags = compiledTaxonomy.map(function (r) { return r.tag; });
+      }
       syncTime = ts(jobsPayload.generated_at) || Date.now();
       jobs = (jobsPayload.jobs || []).filter(function (j) { return j && j.uid && j.title; });
       for (const job of jobs) {
         job._haystack = [job.title, job.company_name, job.location_raw]
-          .concat(countriesOf(job))
+          .concat(countriesOf(job), tagsOf(job))
           .join(" ")
           .toLowerCase();
       }
@@ -584,9 +856,14 @@
       );
       return;
     }
+    // Drop stored skills that are no longer canonical (taxonomy changed).
+    for (const tag of Array.from(skills)) if (!canonicalTags.includes(tag)) skills.delete(tag);
+    const options = $("skill-options");
+    options.replaceChildren.apply(options, canonicalTags.map(function (t) { return el("option", { value: t }); }));
     renderHeader();
     populateFilters();
     state = readUrl();
+    if (skills.size && !new URLSearchParams(window.location.search).has("sort")) state.sort = "match";
     render();
   }
 

@@ -3,7 +3,9 @@
 
 # 🇪🇺 EU Tech & AI Jobs — Live
 
-**Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs and built to filter out ghost jobs.**
+**Fresh, English-friendly tech & AI jobs in Europe — pulled daily from 5 official ATS APIs, X-rayed for pay, visa & hidden language requirements, and built to filter out ghost jobs.**
+
+⚡ **Match My Skills / CV** — paste your CV or pick your stack in the dashboard and get every job ranked by fit, **100% in your browser** (nothing is uploaded).
 
 [![Active Fresh Jobs](https://img.shields.io/badge/{{ "Active Fresh Jobs" | badge }}-{{ headline.active_fresh_jobs | string | badge }}-2ea44f?style=for-the-badge)]({{ links.site_url | url }})
 [![New in 24h](https://img.shields.io/badge/{{ "New in 24h" | badge }}-{{ headline.new_in_last_24h | string | badge }}-ff6b35?style=for-the-badge)]({{ links.dashboard(fresh="24h") | url }})
@@ -46,6 +48,15 @@
 ➡️ Search, filter, save and export in the [Interactive Dashboard]({{ links.site_url | url }}).
 {% endif %}
 
+## 🔬 Posting X-Ray
+
+Every posting with a description is read once during the daily sync — deterministically, without any paid service — and turned into a few checkable facts. Only these facts are stored, never the ad text:
+
+- **💰 Pay** — {{ headline.pay_transparency_pct }}% of current roles show a salary range ({{ headline.salary_from_ats_jobs }} from the ATS, {{ headline.salary_from_posting_jobs }} read from the job ad itself).
+- **🛂 Visa evidence** — {{ headline.visa_offered_jobs }} postings explicitly mention visa sponsorship; {{ headline.visa_not_offered_jobs }} explicitly say there is none (those never get a visa badge).
+- **🗣️ Hidden language requirements** — {{ headline.hidden_local_lang_filtered }} English-titled ads were filtered out because the description quietly required a local language; {{ headline.english_verified_jobs }} listed roles are *English Verified* from their full description.
+- **🧰 Tech stack** — up to 8 canonical tags per job (Python, PyTorch, LLM, Kubernetes…), the same tags the local skills matcher uses.
+
 ## 🛡️ Why Anti-Ghost-Job Filtering?
 
 - **Direct from 5 ATS APIs** — Greenhouse, Lever, Ashby, SmartRecruiters and Personio public boards. No scraped aggregators, no reposts; every *Apply* link goes to the employer's own posting.
@@ -54,6 +65,14 @@
 - **Conservative visa policy** — 🛂 *Visa Likely* is an employer-level indicator (unverified), shown only for large international employers publicly reported to support relocation and never on internship / working-student roles. Relocation and visa support vary by role; always confirm on the official posting.
 
 No automated filter is perfect: a listed role may already be filled. Every *Apply* link goes to the official posting, which is always the source of truth.
+
+## 📡 RSS / Atom Feeds
+
+Get new matching jobs in any feed reader (or pipe them into Slack / email with a feed integration) — no sign-up, no tracking:
+
+{% for feed in feeds %}
+- [`{{ feed }}`]({{ (links.site_url ~ "feeds/" ~ feed) | url }})
+{% endfor %}
 
 ## ⚖️ Disclaimer, Privacy & Opt-Out
 

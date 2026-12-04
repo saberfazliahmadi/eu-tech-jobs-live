@@ -9,7 +9,9 @@ from collections.abc import Mapping
 from pathlib import Path
 from typing import Any
 
+from job_tracker.filters.insights import taxonomy_payload
 from job_tracker.generators.common import SiteLinks
+from job_tracker.generators.feeds_gen import write_feeds
 from job_tracker.generators.readme_gen import write_markdown
 from job_tracker.generators.stats_gen import build_weekly_stats, render_linkedin_digest
 from job_tracker.io_utils import read_json, write_json, write_text
@@ -17,6 +19,7 @@ from job_tracker.io_utils import read_json, write_json, write_text
 WEEKLY_STATS_FILE = "weekly_stats.json"
 LINKEDIN_DIGEST_FILE = "linkedin_weekly_digest.md"
 DOCS_DATA_FILES = ("jobs.json", WEEKLY_STATS_FILE)
+TAXONOMY_FILE = "taxonomy.json"
 
 
 OG_IMAGE_PATH = "assets/og-card.png"
@@ -76,20 +79,23 @@ def generate_all(
     write_json(data_dir / WEEKLY_STATS_FILE, stats)
     write_text(data_dir / LINKEDIN_DIGEST_FILE, render_linkedin_digest(stats, links))
 
+    feeds = write_feeds(root, jobs_payload, links)
     markdown = write_markdown(
-        root, templates_dir or default_templates_dir(), jobs_payload, stats, links
+        root, templates_dir or default_templates_dir(), jobs_payload, stats, links, feeds
     )
 
     docs_data = root / "docs" / "data"
     docs_data.mkdir(parents=True, exist_ok=True)
     for name in DOCS_DATA_FILES:
         shutil.copyfile(data_dir / name, docs_data / name)
+    # Shared tech-tag taxonomy: the browser matcher (docs/skills.js) uses the same patterns.
+    write_json(docs_data / TAXONOMY_FILE, taxonomy_payload())
     gitkeep = root / "docs" / ".gitkeep"
     if gitkeep.exists():
         gitkeep.unlink()
     update_social_meta(root / "docs" / "index.html", links.site_url)
 
-    return {"stats": stats, **markdown}
+    return {"stats": stats, "feeds": feeds, **markdown}
 
 
 __all__ = ["generate_all", "default_templates_dir", "update_social_meta", "SiteLinks"]

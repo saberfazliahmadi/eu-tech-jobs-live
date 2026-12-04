@@ -216,14 +216,29 @@ def dedupe_jobs(jobs: list[NormalizedJob]) -> tuple[list[NormalizedJob], int]:
             countries += [other.country, *other.additional_countries]
         countries = list(dict.fromkeys(countries))
         workplace = max((j.workplace_type for j in ordered), key=lambda w: _WORKPLACE_RANK[w])
-        salary = next((j.salary_range for j in ordered if j.salary_range), None)
+        salary_job = next((j for j in ordered if j.salary_range), None)
+        evidence = {j.visa_evidence for j in ordered}
+        visa = next((v for v in ("not_offered", "offered") if v in evidence), "unknown")
+        relocation = {j.relocation_support for j in ordered}
+        relocation_support = (
+            False if False in relocation else (True if True in relocation else None)
+        )
+        verified = any(j.language_check == "description_verified" for j in ordered)
         result.append(
             NormalizedJob.model_validate(
                 {
                     **canonical.model_dump(),
                     "additional_countries": countries[1:],
                     "workplace_type": workplace,
-                    "salary_range": salary,
+                    "salary_range": salary_job.salary_range if salary_job else None,
+                    "salary_source": salary_job.salary_source if salary_job else None,
+                    "visa_evidence": visa,  # explicit "no sponsorship" anywhere wins
+                    "relocation_support": relocation_support,
+                    "language_check": "description_verified" if verified else "title_only",
+                    "tech_tags": canonical.tech_tags
+                    or next((j.tech_tags for j in ordered if j.tech_tags), []),
+                    "employment_type": canonical.employment_type
+                    or next((j.employment_type for j in ordered if j.employment_type), None),
                     "location_raw": _merge_locations([j.location_raw for j in ordered]),
                 }
             )

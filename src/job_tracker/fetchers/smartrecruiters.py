@@ -15,6 +15,7 @@ from job_tracker.fetchers.base import (
     PayloadError,
     clean_str,
     decode_json,
+    normalize_employment_type,
     parse_iso_datetime,
 )
 from job_tracker.models import CompanyConfig, RawATSJob
@@ -47,6 +48,12 @@ def _workplace_hint(location: dict[str, Any]) -> str | None:
     if location.get("remote") is False and location.get("hybrid") is False:
         return "onsite"
     return None
+
+
+def _employment(value: Any) -> str | None:
+    if not isinstance(value, dict):
+        return None
+    return normalize_employment_type(value.get("id"), value.get("label"))
 
 
 def _label(value: Any) -> str | None:
@@ -105,6 +112,7 @@ class SmartRecruitersFetcher(BaseATSFetcher):
             team=_label(item.get("function")),
             workplace_hint=_workplace_hint(location),
             seniority_hint=_label(item.get("experienceLevel")),
+            employment_type=_employment(item.get("typeOfEmployment")),
             url=url,
             published_at=published,
             date_precision="published" if published else "unknown",

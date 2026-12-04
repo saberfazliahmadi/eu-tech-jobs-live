@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
+  <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
+  <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
+  <updated>2026-12-03T23:50:55Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
+  <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
+  <author>
+    <name>EU Tech &amp; AI Jobs — Live</name>
+    <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
+  </author>
+  <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035</id>
+    <title>Senior Engineering Manager - Platform Infrastructure — Elastic (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035" />
+    <published>2026-12-03T21:23:18Z</published>
+    <updated>2026-12-03T21:23:18Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Greece (+6) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8970755002</id>
+    <title>Senior Solutions Architect - PL — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8970755002" />
+    <published>2026-12-03T19:07:45Z</published>
+    <updated>2026-12-03T19:07:45Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Poland · Remote · Stack: Security, CI/CD, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064</id>
+    <title>Senior Analytics Engineer — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064" />
+    <published>2026-12-03T14:37:55Z</published>
+    <updated>2026-12-03T14:37:55Z</updated>
+    <summary type="text">Data · Senior · Poland (+1) · Visa likely (employer-level, unverified) · Stack: Databricks, CI/CD, Python, SQL, LLM, Spark, dbt, Airflow · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Databricks" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="LLM" />
+    <category term="Spark" />
+    <category term="dbt" />
+    <category term="Airflow" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8438487&amp;gh_jid=8438487</id>
+    <title>Principal Software Engineer (Java) - Security - Elasticsearch — Elastic (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8438487&amp;gh_jid=8438487" />
+    <published>2026-12-02T18:00:31Z</published>
+    <updated>2026-12-02T18:00:31Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain (+2) · Salary: €80.4K – €127.2K / year · Visa likely (employer-level, unverified) · Stack: Java, Security · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Java" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8438073&amp;gh_jid=8438073</id>
+    <title>Software Engineering Manager - Search Relevance - Elasticsearch — Elastic (Switzerland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8438073&amp;gh_jid=8438073" />
+    <published>2026-12-02T16:39:31Z</published>
+    <updated>2026-12-02T16:39:31Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Switzerland (+8) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+    <category term="Java" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8417385?gh_jid=8417385</id>
+    <title>Senior Analytics Engineer, Growth Alliance — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8417385?gh_jid=8417385" />
+    <published>2026-12-02T14:25:53Z</published>
+    <updated>2026-12-02T14:25:53Z</updated>
+    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Python, SQL, LLM, dbt, Databricks · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="LLM" />
+    <category term="dbt" />
+    <category term="Databricks" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164787179</id>
+    <title>Cybersecurity Manager (f/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164787179" />
+    <published>2026-12-02T12:44:21.147000Z</published>
+    <updated>2026-12-02T12:44:21.147000Z</updated>
+    <summary type="text">Security · Manager / Director · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164786929</id>
+    <title>AI Cybersecurity Manager (f/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164786929" />
+    <published>2026-12-02T12:43:10.515000Z</published>
+    <updated>2026-12-02T12:43:10.515000Z</updated>
+    <summary type="text">Security · Manager / Director · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://flix.careers/job/8968291002?gh_jid=8968291002</id>
+    <title>ERP Integration Engineer — Flix (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/8968291002?gh_jid=8968291002" />
+    <published>2026-12-02T12:11:51Z</published>
+    <updated>2026-12-02T12:11:51Z</updated>
+    <summary type="text">Other Tech · Germany (+1) · Stack: AWS, Terraform, Python, Kubernetes, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="AWS" />
+    <category term="Terraform" />
+    <category term="Python" />
+    <category term="Kubernetes" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://flix.careers/job/8968265002?gh_jid=8968265002</id>
+    <title>Senior Data Scientist – Marketing Measurement &amp; Causal Inference (m/f/d) — Flix (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/8968265002?gh_jid=8968265002" />
+    <published>2026-12-02T11:49:20Z</published>
+    <updated>2026-12-02T11:49:20Z</updated>
+    <summary type="text">AI / ML · Senior · Poland (+1) · Stack: Python, SQL, Snowflake · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="Snowflake" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/graphcore/jobs/8959826002</id>
+    <title>Cloud Software Engineering Intern — Graphcore (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8959826002" />
+    <published>2026-12-02T09:20:25Z</published>
+    <updated>2026-12-02T09:20:25Z</updated>
+    <summary type="text">Software Engineering · Intern / Working Student · Poland · No visa sponsorship (stated in posting) · Stack: Kubernetes, Go, CI/CD, Python, C++, Docker, Linux · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Kubernetes" />
+    <category term="Go" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="C++" />
+    <category term="Docker" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd</id>
+    <title>Staff Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Remote · Stack: PHP, React · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="PHP" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb</id>
+    <title>Staff Platform Security Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Poland · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="CI/CD" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8935315002</id>
+    <title>Backend Engineer, Trusted Agentic Development — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8935315002" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Backend · Poland · Remote · Salary: PLN 248K – 372K / year · Stack: Go, Rust, Ruby, Python, Kubernetes, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Rust" />
+    <category term="Ruby" />
+    <category term="Python" />
+    <category term="Kubernetes" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6</id>
+    <title>System Engineer — ICEYE (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">DevOps / Cloud · Finland (+1) · Hybrid · Stack: Kubernetes, Embedded · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+    <category term="Embedded" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d</id>
+    <title>GTM Engineer — n8n (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d" />
+    <published>2026-11-30T09:41:37.604000Z</published>
+    <updated>2026-11-30T09:41:37.604000Z</updated>
+    <summary type="text">Other Tech · Germany (+18) · Remote · Stack: Python, TypeScript, JavaScript, SQL · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="JavaScript" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://flix.careers/job/8964923002?gh_jid=8964923002</id>
+    <title>Senior DevOps / Cloud Infrastructure Engineer — Flix (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/8964923002?gh_jid=8964923002" />
+    <published>2026-11-30T08:47:49Z</published>
+    <updated>2026-11-30T08:47:49Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Poland · Salary: PLN 136 – 172 / hour · Stack: Terraform, AWS, Linux · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1</id>
+    <title>Developer Advocate — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1" />
+    <published>2026-11-27T17:15:29.668000Z</published>
+    <updated>2026-11-27T17:15:29.668000Z</updated>
+    <summary type="text">Other Tech · United Kingdom (+6) · Remote · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725</id>
+    <title>Senior Solutions Engineer (Remote Europe) — n8n (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725" />
+    <published>2026-11-26T16:16:41.328000Z</published>
+    <updated>2026-11-26T16:16:41.328000Z</updated>
+    <summary type="text">Other Tech · Senior · Germany (+25) · Remote · Stack: LLM, RAG, CI/CD, Python, JavaScript, Docker, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="LLM" />
+    <category term="RAG" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="JavaScript" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501</id>
+    <title>Senior Data Platform Engineer, Intelligent Platforms — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501" />
+    <published>2026-11-25T13:14:30Z</published>
+    <updated>2026-11-25T13:14:30Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Kafka, Terraform, Python, Java, Scala, PostgreSQL, Kubernetes, AWS · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kafka" />
+    <category term="Terraform" />
+    <category term="Python" />
+    <category term="Java" />
+    <category term="Scala" />
+    <category term="PostgreSQL" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590</id>
+    <title>Senior Machine Learning Engineer, Growth Alliance (all genders) — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590" />
+    <published>2026-11-24T19:42:48Z</published>
+    <updated>2026-11-24T19:42:48Z</updated>
+    <summary type="text">AI / ML · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Databricks, Python, SQL, Kafka, Spark, Terraform, CI/CD, LLM · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Databricks" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="Kafka" />
+    <category term="Spark" />
+    <category term="Terraform" />
+    <category term="CI/CD" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8402212?gh_jid=8402212</id>
+    <title>Senior Product Analyst, Growth — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8402212?gh_jid=8402212" />
+    <published>2026-11-24T17:07:07Z</published>
+    <updated>2026-11-24T17:07:07Z</updated>
+    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Databricks, Python, SQL · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Databricks" />
+    <category term="Python" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650</id>
+    <title>Staff Image Processing Engineer — ICEYE (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650" />
+    <published>2026-11-24T14:28:01.459000Z</published>
+    <updated>2026-11-24T14:28:01.459000Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Hybrid · Stack: Python, Computer Vision, Embedded · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="Python" />
+    <category term="Computer Vision" />
+    <category term="Embedded" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8402204?gh_jid=8402204</id>
+    <title>Senior Frontend Product Engineer (all genders) — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8402204?gh_jid=8402204" />
+    <published>2026-11-24T14:19:54Z</published>
+    <updated>2026-11-24T14:19:54Z</updated>
+    <summary type="text">Frontend · Senior · Poland · Visa likely (employer-level, unverified) · Stack: React, TypeScript, Next.js, iOS, Android, LLM, GraphQL, Kotlin · Apply directly via greenhouse</summary>
+    <category term="Frontend" />
+    <category term="React" />
+    <category term="TypeScript" />
+    <category term="Next.js" />
+    <category term="iOS" />
+    <category term="Android" />
+    <category term="LLM" />
+    <category term="GraphQL" />
+    <category term="Kotlin" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/iceye/002c9b1e-5d3d-4713-9ea3-7f380f3df3d6</id>
+    <title>Staff Software Engineer (Tasking and Planning) — ICEYE (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/002c9b1e-5d3d-4713-9ea3-7f380f3df3d6" />
+    <published>2026-11-24T14:16:49.785000Z</published>
+    <updated>2026-11-24T14:16:49.785000Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Hybrid · Stack: TypeScript, React, Next.js, PostgreSQL · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Next.js" />
+    <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8937275002</id>
+    <title>Senior Threat Research Engineer, Security Factory: Threat Research — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8937275002" />
+    <published>2026-11-24T11:10:33Z</published>
+    <updated>2026-11-24T11:10:33Z</updated>
+    <summary type="text">AI / ML · Senior · Poland (+1) · Remote · Stack: LLM, CI/CD, Security, LangChain, GCP, Python, Go, Terraform · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="CI/CD" />
+    <category term="Security" />
+    <category term="LangChain" />
+    <category term="GCP" />
+    <category term="Python" />
+    <category term="Go" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8411240&amp;gh_jid=8411240</id>
+    <title>Senior Software Engineer - Platform Billing Core — Elastic (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8411240&amp;gh_jid=8411240" />
+    <published>2026-11-23T13:52:06Z</published>
+    <updated>2026-11-23T13:52:06Z</updated>
+    <summary type="text">Software Engineering · Senior · Ireland (+5) · Salary: €87.3K – €138.1K / year · Visa likely (employer-level, unverified) · Stack: AWS, Python, PostgreSQL, GCP, Azure, Spark · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="AWS" />
+    <category term="Python" />
+    <category term="PostgreSQL" />
+    <category term="GCP" />
+    <category term="Azure" />
+    <category term="Spark" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/a28b584d-1337-4af1-97f1-c0721c7c94ac</id>
+    <title>Senior Platform Engineer, Core Platform Team (100% Remote within Poland) — Docplanner (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/a28b584d-1337-4af1-97f1-c0721c7c94ac" />
+    <published>2026-11-23T10:41:55.917000Z</published>
+    <updated>2026-11-23T10:41:55.917000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Poland · Remote · Stack: Kubernetes, Go, Terraform, AWS, CI/CD · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+    <category term="Go" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8407567&amp;gh_jid=8407567</id>
+    <title>Principal Software Engineer - Search Infra - Elasticsearch — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8407567&amp;gh_jid=8407567" />
+    <published>2026-11-20T23:40:45Z</published>
+    <updated>2026-11-20T23:40:45Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+9) · Salary: €80.4K – €127.2K / year · Visa likely (employer-level, unverified) · Stack: Java, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Java" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8407526&amp;gh_jid=8407526</id>
+    <title>Principal Software Engineer - Vector Search - Elasticsearch — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8407526&amp;gh_jid=8407526" />
+    <published>2026-11-20T23:19:52Z</published>
+    <updated>2026-11-20T23:19:52Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+10) · Remote · Salary: €80.4K – €127.2K / year · Visa likely (employer-level, unverified) · Stack: Java, PostgreSQL, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Java" />
+    <category term="PostgreSQL" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8406174&amp;gh_jid=8406174</id>
+    <title>Senior Software Engineer - Vector Search - Elasticsearch — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8406174&amp;gh_jid=8406174" />
+    <published>2026-11-20T17:17:11Z</published>
+    <updated>2026-11-20T17:17:11Z</updated>
+    <summary type="text">Software Engineering · Senior · United Kingdom (+9) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java, PostgreSQL, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Java" />
+    <category term="PostgreSQL" />
+    <category term="CI/CD" />
+  </entry>
+</feed>

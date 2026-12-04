@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EU Tech &amp; AI Jobs — Live Dashboard</title>
   <meta name="author" content="Saber Fazliahmadi">
-  <meta name="description" content="Fresh, English-friendly tech &amp; AI jobs in Europe, pulled daily from 5 official ATS APIs and built to filter out ghost jobs.">
+  <meta name="description" content="Fresh, English-friendly tech &amp; AI jobs in Europe, pulled daily from 5 official ATS APIs, X-rayed for pay, visa and hidden language requirements, and built to filter out ghost jobs.">
   <meta property="og:title" content="🇪🇺 EU Tech &amp; AI Jobs — Live">
-  <meta property="og:description" content="Fresh, English-friendly tech &amp; AI jobs in Europe from Greenhouse, Lever, Ashby, SmartRecruiters and Personio. Filter by country, role, visa and salary.">
+  <meta property="og:description" content="Fresh, English-friendly tech &amp; AI jobs in Europe from Greenhouse, Lever, Ashby, SmartRecruiters and Personio. Posting X-Ray for pay, visa and hidden local-language requirements — plus a 100% local skills / CV matcher.">
   <meta property="og:type" content="website">
   <!-- Absolute URLs below are rewritten from the site URL by `python -m job_tracker.main`. -->
   <meta property="og:url" content="https://saberfazliahmadi.github.io/eu-tech-jobs-live/">
@@ -19,6 +19,11 @@
   <meta name="twitter:image" content="https://saberfazliahmadi.github.io/eu-tech-jobs-live/assets/og-card.png">
   <meta name="theme-color" content="#0b0d12">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="EU Tech &amp; AI Jobs — All" href="feeds/all.xml">
+  <link rel="alternate" type="application/atom+xml" title="EU Tech &amp; AI Jobs — AI, ML &amp; Data" href="feeds/ai-ml.xml">
+  <link rel="alternate" type="application/atom+xml" title="EU Tech &amp; AI Jobs — Visa" href="feeds/visa.xml">
+  <link rel="alternate" type="application/atom+xml" title="EU Tech &amp; AI Jobs — Internships &amp; Junior" href="feeds/internships.xml">
+  <link rel="alternate" type="application/atom+xml" title="EU Tech &amp; AI Jobs — Remote" href="feeds/remote.xml">
   <link rel="stylesheet" href="styles.css">
   <script>
     // Apply the saved theme before first paint (no flash). Dark is the default.
@@ -27,6 +32,7 @@
       if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   </script>
+  <script src="skills.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -54,17 +60,17 @@
     <section class="kpis" aria-label="Key numbers">
       <div class="kpi"><span class="kpi-value" id="kpi-matching">–</span><span class="kpi-label">Matching jobs</span></div>
       <div class="kpi"><span class="kpi-value" id="kpi-new">–</span><span class="kpi-label">New in 24h</span></div>
-      <div class="kpi"><span class="kpi-value" id="kpi-companies">–</span><span class="kpi-label">Active companies</span></div>
+      <div class="kpi" id="kpi-pay-box" title="Share of matching jobs that show a salary range (from the ATS or read from the job ad)"><span class="kpi-value" id="kpi-pay">–</span><span class="kpi-label">Show pay</span></div>
       <div class="kpi" id="kpi-filtered-box" title="Older (&gt;14d), non-European, non-English, or off-target postings filtered out"><span class="kpi-value" id="kpi-filtered">–</span><span class="kpi-label">Filtered out</span></div>
     </section>
 
     <section class="presets" aria-label="Quick filters">
       <button type="button" class="chip" data-preset="new24">🔥 New in 24h</button>
-      <button type="button" class="chip" data-preset="visa">🛂 Visa Likely</button>
+      <button type="button" class="chip" data-preset="visa">🛂 Visa Offered / Likely</button>
       <button type="button" class="chip" data-preset="intern">🎓 Intern / Working Student</button>
       <button type="button" class="chip" data-preset="ai">🤖 AI / ML</button>
       <button type="button" class="chip" data-preset="remote">🌍 Remote</button>
-      <button type="button" class="chip" data-preset="salary">💰 Salary Disclosed</button>
+      <button type="button" class="chip" data-preset="salary">💰 Salary Shown</button>
     </section>
 
     <section class="toolbar" aria-label="Filters">
@@ -75,6 +81,8 @@
       <label class="field"><span>Role</span><select id="f-role"><option value="">All roles</option></select></label>
       <label class="field"><span>Seniority</span><select id="f-seniority"><option value="">All levels</option></select></label>
       <label class="field"><span>Workplace</span><select id="f-workplace"><option value="">Any workplace</option></select></label>
+      <label class="field"><span>Employment</span><select id="f-emp"><option value="">Any type</option></select></label>
+      <label class="field"><span>Tech stack</span><select id="f-tag"><option value="">Any stack</option></select></label>
       <label class="field"><span>Freshness</span>
         <select id="f-fresh">
           <option value="">Any (≤ 14d)</option>
@@ -87,17 +95,49 @@
       <label class="field"><span>Sort</span>
         <select id="f-sort">
           <option value="newest">Newest</option>
+          <option value="match">Best match</option>
           <option value="company">Company A–Z</option>
           <option value="salary">Salary first</option>
         </select>
       </label>
       <div class="toolbar-row">
+        <button type="button" class="btn btn-match" id="btn-match" aria-expanded="false" aria-controls="match-panel">⚡ Match My Skills / CV <span class="local-badge">100% Local · Private</span></button>
         <label class="toggle"><input type="checkbox" id="f-saved"> 🔖 Saved only</label>
         <label class="toggle"><input type="checkbox" id="f-hide-applied"> ✅ Hide applied</label>
         <span class="spacer"></span>
         <button type="button" class="btn" id="btn-copy">🔗 Copy Filtered Link</button>
         <button type="button" class="btn" id="btn-csv">⬇️ Export CSV</button>
         <button type="button" class="btn btn-ghost" id="btn-clear">Clear Filters</button>
+      </div>
+    </section>
+
+    <section class="match-panel" id="match-panel" aria-label="Match my skills" hidden>
+      <div class="match-head">
+        <div>
+          <h2>⚡ Match My Skills / CV</h2>
+          <p class="muted">Runs 100% in your browser. Your CV text is scanned in memory and discarded — it is never uploaded or saved. Only the skill tags you keep are stored on this device.</p>
+        </div>
+        <button type="button" class="btn btn-ghost" id="btn-skills-clear">Clear Profile</button>
+      </div>
+      <div class="match-grid">
+        <div>
+          <h3>1 · Pick your skills</h3>
+          <div class="skill-pills" id="popular-skills" role="group" aria-label="Popular skills"></div>
+          <div class="skill-add">
+            <input id="skill-search" list="skill-options" placeholder="Add any skill (e.g. FastAPI)…" autocomplete="off" aria-label="Add a skill">
+            <datalist id="skill-options"></datalist>
+            <button type="button" class="btn" id="btn-skill-add">Add</button>
+          </div>
+        </div>
+        <div>
+          <h3>2 · Or paste your CV / bio</h3>
+          <textarea id="cv-text" rows="5" placeholder="Paste your CV or skills here — scanned instantly in your browser RAM. Never uploaded. Never saved raw." aria-label="CV or skills text"></textarea>
+          <button type="button" class="btn btn-primary" id="btn-extract">Extract Skills &amp; Rank Jobs</button>
+        </div>
+      </div>
+      <div class="my-skills">
+        <span class="muted">Your skills:</span>
+        <div class="skill-pills" id="my-skills" aria-live="polite"></div>
       </div>
     </section>
 
@@ -113,10 +153,10 @@
 
   <footer class="wrap footer">
     <p>Jobs come directly from employers' public Greenhouse, Lever, Ashby, SmartRecruiters and Personio boards.
-      Older, evergreen, non-European, non-English and duplicate postings are filtered out. “Visa Likely” is an employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting.</p>
+      Older, evergreen, non-European, non-English and duplicate postings are filtered out. “Visa Offered” / “No Sponsorship” are read from the posting itself; “Visa Likely” is an employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting.</p>
     <p class="disclaimer"><strong>Independent open-source project</strong> — not affiliated with, endorsed by, or acting for any listed employer, any ATS provider or the European Union; not a recruitment agency.
       Listings are provided “as is” without warranty of accuracy, availability, visa sponsorship or hiring outcome — always verify on the employer’s official posting.</p>
-    <p class="muted">Saved / applied marks are stored only in this browser. No cookies, no tracking.</p>
+    <p class="muted">Saved / applied marks and your skill tags are stored only in this browser. No cookies, no tracking. 📡 <a href="feeds/all.xml">RSS / Atom feeds</a></p>
     <p class="byline">
       <span>Built &amp; maintained by <a href="https://github.com/saberfazliahmadi" target="_blank" rel="noopener noreferrer">Saber Fazliahmadi</a></span>
       <span aria-hidden="true">·</span>

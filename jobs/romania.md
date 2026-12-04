@@ -3,21 +3,21 @@
 
 # 🇷🇴 Romania Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Romania. **13 active jobs** · last sync `2026-12-03T20:51:28Z`.
+Fresh, English-friendly tech & AI roles in Romania. **13 active jobs** · last sync `2026-12-03T23:50:55Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **UiPath** | Senior Director of Engineering, SRE | DevOps / Cloud · Manager / Director | 🇷🇴 Romania · On-site | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/uipath/29d24bec-b56d-4768-9d04-623cd1523551) |
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
+| **UiPath** | Senior Director of Engineering, SRE | DevOps / Cloud · Manager / Director · `Go`, `Java`, `C++` | 🇷🇴 Romania · On-site | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/uipath/29d24bec-b56d-4768-9d04-623cd1523551) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
 | **Bosch** | Data Engineer | Data · Senior | 🇷🇴 Romania · Remote | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165000670) |
-| **UiPath** | Senior Software Engineer | Software Engineering · Senior | 🇷🇴 Romania · On-site | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/uipath/93d8b307-83ef-47c0-8c82-18daa22fdbbf) |
-| **Ubisoft** | Full Stack Developer (WordPress - PHP - Angular) | Full-Stack · Senior | 🇷🇴 Romania · On-site | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000164241178) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **UiPath** | Senior Software Engineer | Software Engineering · Senior · `C#`, `Python`, `Rust` | 🇷🇴 Romania · On-site | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/uipath/93d8b307-83ef-47c0-8c82-18daa22fdbbf) |
+| **Ubisoft** | Full Stack Developer (WordPress - PHP - Angular) | Full-Stack · Senior · `PHP`, `Angular` | 🇷🇴 Romania · On-site | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000164241178) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **Bosch** | Full Stack Developer Senior- Backend Focus | Full-Stack · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163411024) |
-| **UiPath** | Senior Software Engineer- UI Automation | Software Engineering · Senior | 🇷🇴 Romania · On-site | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/uipath/92db530d-7c96-4ef0-8d22-cb59b01179bf) |
-| **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
-| **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
-| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
+| **UiPath** | Senior Software Engineer- UI Automation | Software Engineering · Senior · `C#`, `Computer Vision`, `Python` | 🇷🇴 Romania · On-site | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/uipath/92db530d-7c96-4ef0-8d22-cb59b01179bf) |
+| **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `CI/CD` | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
+| **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `PostgreSQL`, `CI/CD` | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
+| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
 | **Ubisoft** | Data Developer | Data · Senior | 🇷🇴 Romania · On-site | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000162743259) |
 | **Bosch** | Electronics Hardware Design Engineer | Embedded / Robotics · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000162715589) |
 

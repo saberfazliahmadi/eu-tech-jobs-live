@@ -3,27 +3,28 @@
 
 # 🇵🇹 Portugal Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Portugal. **18 active jobs** · last sync `2026-12-03T20:51:28Z`.
+Fresh, English-friendly tech & AI roles in Portugal. **19 active jobs** · last sync `2026-12-03T23:50:55Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
-| **Flix** | Senior Data Scientist – Marketing Measurement & Causal Inference (m/f/d) | AI / ML · Senior | 🇵🇱 Poland +1 | `Greenhouse` | 1d · [Apply ↗](https://flix.careers/job/8968265002?gh_jid=8968265002) |
-| **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | 🛂 Visa Likely · `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211) |
-| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | AI / ML · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
+| **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +6 | 🛂 Visa Likely · 💰 €88.4K – €109.5K / year · `Greenhouse` | 🔥 2h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
+| **Flix** | Senior Data Scientist – Marketing Measurement & Causal Inference (m/f/d) | AI / ML · Senior · `Python`, `SQL`, `Snowflake` | 🇵🇱 Poland +1 | `Greenhouse` | 1d · [Apply ↗](https://flix.careers/job/8968265002?gh_jid=8968265002) |
+| **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level · `Python`, `Terraform`, `GCP` | 🇵🇹 Portugal · Hybrid | 🛂 Visa Likely · `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211) |
+| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | AI / ML · Intern / Working Student · `Computer Vision` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
 | **Bosch** | Senior AI Solution Developer - CRM (f/m/div.) | AI / ML · Senior | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165052577) |
 | **Bosch** | Senior AI Solution Developer - ERP (f/m/div.) | AI / ML · Senior | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165053179) |
-| **SIXT** | Software Engineer – Full Stack GO/React (m/f/d) | Full-Stack · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164767289) |
-| **n8n** | GTM Engineer | Other Tech | 🇩🇪 Germany +18 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **Bosch** | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Embedded / Robotics · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) |
-| **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior | 🇬🇷 Greece +4 | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **SIXT** | Software Engineer – Full Stack GO/React (m/f/d) | Full-Stack · Mid-Level · `React` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000164767289) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Bosch** | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Embedded / Robotics · Intern / Working Student · `Embedded` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) |
+| **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior · `Kubernetes`, `Go`, `AWS` | 🇬🇷 Greece +4 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **Bosch** | R&D Engineer – Radar vehicle integration (f/m/div.) | Other Tech · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163475220) |
 | **Bosch** | Academic Internship in Computer Science (f/m/div.) | Software Engineering · Intern / Working Student | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163410519) |
-| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior | 🇮🇪 Ireland +5 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
-| **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
-| **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
-| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
-| **Elastic** | Senior Software Engineer (TypeScript, Node) - SSC | Software Engineering · Senior | 🇵🇹 Portugal +3 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8405579&gh_jid=8405579) |
+| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior · `AWS`, `Python`, `PostgreSQL` | 🇮🇪 Ireland +5 | 🛂 Visa Likely · 💰 €87.3K – €138.1K / year · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
+| **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `CI/CD` | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
+| **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `PostgreSQL`, `CI/CD` | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
+| **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
+| **Elastic** | Senior Software Engineer (TypeScript, Node) - SSC | Software Engineering · Senior · `TypeScript`, `JavaScript`, `React` | 🇵🇹 Portugal +3 | 🛂 Visa Likely · 💰 €55.8K – €88.3K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8405579&gh_jid=8405579) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Portugal)

@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
+  <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
+  <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
+  <updated>2026-12-03T23:50:55Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
+  <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
+  <author>
+    <name>EU Tech &amp; AI Jobs — Live</name>
+    <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
+  </author>
+  <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8970731002</id>
+    <title>Senior Solutions Architect - NL — GitLab (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8970731002" />
+    <published>2026-12-03T19:05:54Z</published>
+    <updated>2026-12-03T19:05:54Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Netherlands · Remote · Stack: Security, CI/CD, Kubernetes · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4</id>
+    <title>Software &amp; Data Engineer Internship — TomTom (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4" />
+    <published>2026-12-02T16:06:47.640000Z</published>
+    <updated>2026-12-02T16:06:47.640000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Netherlands · Hybrid · Stack: SQL, Python, Java, Scala, Spark, AWS, GCP, Azure · Apply directly via lever</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="Python" />
+    <category term="Java" />
+    <category term="Scala" />
+    <category term="Spark" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/KPN/744000165035474</id>
+    <title>Red Hat OpenShift / Kubernetes Specialist — KPN (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000165035474" />
+    <published>2026-12-02T00:17:12Z</published>
+    <updated>2026-12-02T00:17:12Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Netherlands (+1) · Hybrid · Stack: Kubernetes · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d</id>
+    <title>GTM Engineer — n8n (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d" />
+    <published>2026-11-30T09:41:37.604000Z</published>
+    <updated>2026-11-30T09:41:37.604000Z</updated>
+    <summary type="text">Other Tech · Germany (+18) · Remote · Stack: Python, TypeScript, JavaScript, SQL · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="JavaScript" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/bitvavo/ed5c5bb2-5118-447f-8193-93957cda9b2d</id>
+    <title>Senior Backend Engineer - Custody — Bitvavo (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/bitvavo/ed5c5bb2-5118-447f-8193-93957cda9b2d" />
+    <published>2026-11-30T08:14:57.100000Z</published>
+    <updated>2026-11-30T08:14:57.100000Z</updated>
+    <summary type="text">Backend · Senior · Netherlands · Stack: Kotlin, Kafka, Kubernetes · Apply directly via ashby</summary>
+    <category term="Backend" />
+    <category term="Kotlin" />
+    <category term="Kafka" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/KPN/744000164000379</id>
+    <title>DevOps Engineer - Connectivity — KPN (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000164000379" />
+    <published>2026-11-27T09:58:44.972000Z</published>
+    <updated>2026-11-27T09:58:44.972000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725</id>
+    <title>Senior Solutions Engineer (Remote Europe) — n8n (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725" />
+    <published>2026-11-26T16:16:41.328000Z</published>
+    <updated>2026-11-26T16:16:41.328000Z</updated>
+    <summary type="text">Other Tech · Senior · Germany (+25) · Remote · Stack: LLM, RAG, CI/CD, Python, JavaScript, Docker, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="LLM" />
+    <category term="RAG" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="JavaScript" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/adyen/jobs/8355381</id>
+    <title>Salesforce Developer — Adyen (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/adyen/jobs/8355381" />
+    <published>2026-11-25T13:42:05Z</published>
+    <updated>2026-11-25T13:42:05Z</updated>
+    <summary type="text">Software Engineering · Netherlands · Visa likely (employer-level, unverified) · Stack: CI/CD · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/KPN/744000163472445</id>
+    <title>Cloud Engineer/DevOps Engineer — KPN (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000163472445" />
+    <published>2026-11-24T14:52:24.684000Z</published>
+    <updated>2026-11-24T14:52:24.684000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/KPN/744000163476709</id>
+    <title>DevOps Engineer High Secure Platform — KPN (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000163476709" />
+    <published>2026-11-24T14:49:15.402000Z</published>
+    <updated>2026-11-24T14:49:15.402000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Netherlands · On-site · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
+    <id>https://jobs.eu.lever.co/tomtom/f68df92f-6cbb-4ffb-9a3f-1ce22156c389</id>
+    <title>Senior AI Full Stack Engineer — TomTom (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/f68df92f-6cbb-4ffb-9a3f-1ce22156c389" />
+    <published>2026-11-24T09:46:21.978000Z</published>
+    <updated>2026-11-24T09:46:21.978000Z</updated>
+    <summary type="text">AI / ML · Senior · Netherlands · Hybrid · Visa likely (employer-level, unverified) · Stack: RAG, TypeScript, React, Angular, Kubernetes, Terraform, AWS, GCP · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="RAG" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Angular" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/adyen/jobs/8288601</id>
+    <title>Staff Machine Learning Platform Engineer — Adyen (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/adyen/jobs/8288601" />
+    <published>2026-11-23T15:47:30Z</published>
+    <updated>2026-11-23T15:47:30Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Netherlands · Visa likely (employer-level, unverified) · Stack: MLOps, Kubernetes, Python, Java, CI/CD · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="MLOps" />
+    <category term="Kubernetes" />
+    <category term="Python" />
+    <category term="Java" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://stripe.com/jobs/search?gh_jid=8405596</id>
+    <title>Integration Engineer (Client-Facing) — Stripe (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8405596" />
+    <published>2026-11-20T16:02:37Z</published>
+    <updated>2026-11-20T16:02:37Z</updated>
+    <summary type="text">Other Tech · Netherlands · Visa likely (employer-level, unverified) · Stack: Go, Java, C++, SQL, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Go" />
+    <category term="Java" />
+    <category term="C++" />
+    <category term="SQL" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/KPN/744000162736849</id>
+    <title>Improvement &amp; Data Scientist Field Service Management — KPN (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000162736849" />
+    <published>2026-11-20T13:38:55.271000Z</published>
+    <updated>2026-11-20T13:38:55.271000Z</updated>
+    <summary type="text">Data · Senior · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/KPN/744000162735789</id>
+    <title>Medior Platform Engineer OpenShift — KPN (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000162735789" />
+    <published>2026-11-20T13:35:07.212000Z</published>
+    <updated>2026-11-20T13:35:07.212000Z</updated>
+    <summary type="text">DevOps / Cloud · Mid-Level · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/KPN/744000162710104</id>
+    <title>Senior Openshift Platform Engineer — KPN (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000162710104" />
+    <published>2026-11-20T11:13:47.260000Z</published>
+    <updated>2026-11-20T11:13:47.260000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+</feed>

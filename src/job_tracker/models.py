@@ -11,6 +11,10 @@ PersonioTLD = Literal["de", "com"]
 VisaStatus = Literal["confirmed", "likely", "remote_only", "unknown"]
 WorkplaceType = Literal["Remote", "Hybrid", "On-site", "Unknown"]
 DatePrecision = Literal["published", "updated", "unknown"]
+EmploymentType = Literal["full_time", "part_time", "contract", "internship"]
+SalarySource = Literal["ats", "posting"]
+VisaEvidence = Literal["offered", "not_offered", "unknown"]
+LanguageCheck = Literal["description_verified", "title_only"]
 
 RoleCategory = Literal[
     "AI / ML",
@@ -141,6 +145,14 @@ class NormalizedJob(_StrictModel):
     published_at: datetime
     date_precision: DatePrecision = "published"
     ats_provider: ATSProvider
+    # Posting X-Ray (derived facts only; never description text). Defaults keep older
+    # jobs.json files valid.
+    salary_source: SalarySource | None = None
+    visa_evidence: VisaEvidence = "unknown"
+    relocation_support: bool | None = None
+    language_check: LanguageCheck = "title_only"
+    tech_tags: list[str] = Field(default_factory=list, max_length=8)
+    employment_type: EmploymentType | None = None
 
     @field_validator("published_at")
     @classmethod
@@ -183,6 +195,7 @@ class RawATSJob(_StrictModel):
     url: HttpUrl
     published_at: datetime | None = None
     date_precision: DatePrecision = "unknown"
+    employment_type: EmploymentType | None = None
     # In-memory only (used by the language gate). Never persisted: NormalizedJob has no
     # such field, and debug dumps exclude it.
     description_plain: str | None = Field(default=None, repr=False)

@@ -15,6 +15,7 @@ from job_tracker.generators.common import (
     has_visa_signal,
     iso,
     parse_ts,
+    visa_label,
 )
 
 WINDOW_DAYS = 7
@@ -90,6 +91,9 @@ def build_weekly_stats(
             "new_last_7d": sum(1 for j in items if published(j) >= start_7d),
             "share_pct": _share(len(items), total),
             "visa_likely_jobs": sum(1 for j in items if has_visa_signal(j)),
+            "pay_transparency_pct": _share(
+                sum(1 for j in items if j.get("salary_range")), len(items)
+            ),
             "dashboard_url": links.dashboard(country=country),
         }
         for country, items in sorted(by_country.items(), key=lambda kv: (-len(kv[1]), kv[0]))
@@ -118,6 +122,8 @@ def build_weekly_stats(
         )
 
     salary_jobs = [j for j in jobs if j.get("salary_range")]
+    summary = health_payload.get("summary", {})
+    tag_counts = Counter(t for j in jobs for t in j.get("tech_tags", []))
     student_jobs = [j for j in jobs if j["seniority"] in STUDENT_LEVELS]
 
     return {
@@ -140,6 +146,17 @@ def build_weekly_stats(
             "salary_disclosed_jobs": len(salary_jobs),
             "ai_ml_jobs": sum(1 for j in jobs if j["role_category"] == "AI / ML"),
             "ai_data_jobs": sum(1 for j in jobs if j["role_category"] in AI_DATA_ROLES),
+            # Posting X-Ray (aggregate only — never per-employer rankings)
+            "pay_transparency_pct": _share(len(salary_jobs), total),
+            "salary_from_ats_jobs": sum(1 for j in jobs if j.get("salary_source") == "ats"),
+            "salary_from_posting_jobs": sum(1 for j in jobs if j.get("salary_source") == "posting"),
+            "visa_offered_jobs": sum(1 for j in jobs if visa_label(j) == "offered"),
+            "visa_not_offered_jobs": sum(1 for j in jobs if visa_label(j) == "no"),
+            "relocation_support_jobs": sum(1 for j in jobs if j.get("relocation_support") is True),
+            "english_verified_jobs": sum(
+                1 for j in jobs if j.get("language_check") == "description_verified"
+            ),
+            "hidden_local_lang_filtered": int(summary.get("hidden_local_lang_filtered", 0)),
         },
         "top_countries": top_countries,
         "top_hiring_companies": top_companies,
@@ -147,6 +164,13 @@ def build_weekly_stats(
         "seniority_breakdown": _breakdown([j["seniority"] for j in jobs], total),
         "workplace_breakdown": _breakdown([j["workplace_type"] for j in jobs], total),
         "ats_breakdown": _breakdown([j["ats_provider"] for j in jobs], total),
+        "employment_breakdown": _breakdown(
+            [j.get("employment_type") or "unspecified" for j in jobs], total
+        ),
+        "top_tech_tags": [
+            {"name": t, "count": n, "share_pct": _share(n, total)}
+            for t, n in sorted(tag_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:20]
+        ],
         "salary_highlights": [_brief(j) for j in _freshest(salary_jobs)[:HIGHLIGHT_LIMIT]],
         "student_and_junior_spotlight": [
             _brief(j) for j in _freshest(student_jobs)[:HIGHLIGHT_LIMIT]
@@ -204,6 +228,11 @@ What's left: {_fmt(h["active_fresh_jobs"])} fresh, English-friendly tech roles a
 Top 5 hiring companies right now:
 {companies_lines or "—"}
 
+Posting X-Ray: {h["pay_transparency_pct"]}% of these roles show pay \
+({h["salary_from_posting_jobs"]} ranges read straight from the job ad itself), and \
+{_fmt(h["hidden_local_lang_filtered"])} English-titled ads were filtered out because the \
+description quietly required a local language.
+
 Every role links directly to the employer's own application page, and stale, evergreen or \
 reposted listings are filtered out.
 
@@ -217,7 +246,9 @@ reposted listings are filtered out.
 🤖 AI/ML hiring in Europe this week: {_fmt(ai_roles)} open AI/ML roles \
 ({_fmt(h["ai_data_jobs"])} including data roles).
 
-🛂 {_fmt(h["visa_likely_jobs"])} roles carry our "Visa Likely" flag. {VISA_DISCLAIMER}.
+🛂 {_fmt(h["visa_offered_jobs"])} postings explicitly mention visa sponsorship, and \
+{_fmt(h["visa_likely_jobs"])} roles in total carry a visa flag (incl. our employer-level \
+"Visa Likely" indicator: {VISA_DISCLAIMER}).
 
 Where the jobs are: {_country_list(stats)}.
 

@@ -18,12 +18,16 @@ from job_tracker.fetchers.base import (
     clean_str,
     html_to_text,
     join_text,
+    normalize_employment_type,
     parse_iso_datetime,
     unique_strings,
 )
 from job_tracker.models import CompanyConfig, RawATSJob
 
-_SIMPLE_FIELDS = ("id", "name", "office", "department", "recruitingCategory", "seniority")
+_SIMPLE_FIELDS = (
+    "id", "name", "office", "department", "recruitingCategory", "seniority", "employmentType",
+    "schedule",
+)  # fmt: skip
 
 
 def personio_base_url(company: CompanyConfig) -> str:
@@ -40,6 +44,15 @@ def _position_to_dict(position: Any) -> dict[str, Any]:
         office.text for office in position.findall("additionalOffices/office")
     ]
     return data
+
+
+def _employment(employment_type: str | None, schedule: str | None) -> str | None:
+    """Personio: employmentType (permanent/intern/trainee/freelance/temporary/working_student)
+    wins over schedule (full-time/part-time) except for permanent roles."""
+    special = normalize_employment_type(employment_type)
+    if special and special != "full_time":
+        return special
+    return normalize_employment_type(schedule) or special
 
 
 class PersonioFetcher(BaseATSFetcher):
@@ -88,6 +101,7 @@ class PersonioFetcher(BaseATSFetcher):
                 published_at=published,
                 date_precision="published" if published else "unknown",
                 description_plain=item["description"],
+                employment_type=_employment(item["employmentType"], item["schedule"]),
             )
 
         jobs, skipped = self._parse_items(items, build)

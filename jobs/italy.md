@@ -3,20 +3,20 @@
 
 # 🇮🇹 Italy Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Italy. **11 active jobs** · last sync `2026-12-03T20:51:28Z`.
+Fresh, English-friendly tech & AI roles in Italy. **11 active jobs** · last sync `2026-12-03T23:50:55Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
 | **Bosch** | Senior Application Engineer | Other Tech · Senior | 🇮🇹 Italy · On-site | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164752325) |
-| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead | 🇮🇹 Italy · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
-| **Qonto** | Senior Product Engineer - iOS/Swift | Mobile · Senior | 🇪🇸 Spain +2 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035) |
+| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead · `Python`, `dbt`, `CI/CD` | 🇮🇹 Italy · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
+| **Qonto** | Senior Product Engineer - iOS/Swift | Mobile · Senior · `Swift`, `iOS`, `LLM` | 🇪🇸 Spain +2 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035) |
 | **ElevenLabs** | Developer Advocate | Other Tech | 🇬🇧 United Kingdom +6 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1) |
-| **Qonto** | Senior AI Engineer | AI / ML · Senior | 🇫🇷 France +3 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
-| **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead | 🇫🇷 France +3 · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Qonto** | Senior AI Engineer | AI / ML · Senior · `LLM`, `Python`, `AWS` | 🇫🇷 France +3 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
+| **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead · `Python` | 🇫🇷 France +3 · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **Legora** | Solutions Engineer - Milan | Other Tech | 🇮🇹 Italy · On-site | 💰 €72K – €105K · `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/legora/5a51ffc6-f780-4c55-b130-5fc9ad51c31f) |
-| **Qonto** | Senior Marketing Data Analyst | Data · Senior | 🇫🇷 France +3 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/qonto/5acea438-a2f1-44cf-80ad-9cf0ce8caef9) |
-| **Satispay** | Analytics Engineer | Data | 🇮🇹 Italy · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/satispay/31e09fdd-2cd3-4156-a99d-c09a1733c50a) |
-| **Satispay** | Chief Technology Officer (CTO) | Engineering Management · Manager / Director | 🇮🇹 Italy · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/satispay/c055743f-1113-4fad-950a-f02b1bd556af) |
+| **Qonto** | Senior Marketing Data Analyst | Data · Senior · `Snowflake`, `SQL` | 🇫🇷 France +3 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/qonto/5acea438-a2f1-44cf-80ad-9cf0ce8caef9) |
+| **Satispay** | Analytics Engineer | Data · `Python`, `SQL`, `LLM` | 🇮🇹 Italy · Hybrid | 💰 €48K – €54K / year · `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/satispay/31e09fdd-2cd3-4156-a99d-c09a1733c50a) |
+| **Satispay** | Chief Technology Officer (CTO) | Engineering Management · Manager / Director · `Kubernetes`, `AWS` | 🇮🇹 Italy · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/satispay/c055743f-1113-4fad-950a-f02b1bd556af) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy)

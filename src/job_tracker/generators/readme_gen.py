@@ -18,13 +18,13 @@ from job_tracker.generators.common import (
     age_label,
     ats_label,
     flag,
-    has_visa_signal,
     is_new_24h,
     md_cell,
     md_url,
     parse_ts,
     shields_escape,
     slugify,
+    visa_label,
 )
 from job_tracker.io_utils import write_text
 
@@ -55,6 +55,12 @@ def job_row(job: Mapping[str, Any], reference: datetime) -> dict[str, str]:
     # Titles stay exactly as the employer posted them, incl. (m/w/d) suffixes (§ 11 AGG).
     title = job["title"]
     level = "" if job["seniority"] == "Unspecified" else f" · {md_cell(job['seniority'])}"
+    employment = {"part_time": "Part-time", "contract": "Contract"}.get(job.get("employment_type"))
+    if employment:
+        level += f" · {employment}"
+    tags = job.get("tech_tags") or []
+    if tags:
+        level += " · " + ", ".join(f"`{md_cell(t)}`" for t in tags[:3])
     extra = len(job["additional_countries"])
     location = f"{flag(job['country'])} {md_cell(job['country'])}"
     if extra:
@@ -62,8 +68,10 @@ def job_row(job: Mapping[str, Any], reference: datetime) -> dict[str, str]:
     if job["workplace_type"] != "Unknown":
         location += f" · {md_cell(job['workplace_type'])}"
     signals = []
-    if has_visa_signal(job):
-        signals.append("🛂 Visa Likely")
+    visa = visa_label(job)
+    if visa:
+        signals.append({"offered": "🛂 Visa Offered", "likely": "🛂 Visa Likely",
+                        "no": "🚫 No Sponsorship"}[visa])  # fmt: skip
     if job.get("salary_range"):
         signals.append(f"💰 {md_cell(job['salary_range'])}")
     signals.append(f"`{ats_label(job['ats_provider'])}`")
@@ -144,6 +152,7 @@ def render_readme(
     links: SiteLinks,
     *,
     has_demo_gif: bool,
+    feeds: list[str] | None = None,
 ) -> str:
     reference = parse_ts(jobs_payload["generated_at"])
     jobs = jobs_payload["jobs"]
@@ -182,6 +191,7 @@ def render_readme(
         },
         ats_count=len(stats["ats_breakdown"]),
         maintainer_email=MAINTAINER_EMAIL,
+        feeds=feeds or [],
         boards=jobs_payload.get("companies_synced", headline["active_companies"]),
     )
 
@@ -192,12 +202,13 @@ def write_markdown(
     jobs_payload: Mapping[str, Any],
     stats: Mapping[str, Any],
     links: SiteLinks,
+    feeds: list[str] | None = None,
 ) -> dict[str, Any]:
     """Write README.md and jobs/*.md under ``root``; prune stale pages. Returns a summary."""
     env = make_env(templates_dir)
     reference = parse_ts(jobs_payload["generated_at"])
     readme = render_readme(
-        env, jobs_payload, stats, links, has_demo_gif=(root / DEMO_GIF).is_file()
+        env, jobs_payload, stats, links, has_demo_gif=(root / DEMO_GIF).is_file(), feeds=feeds
     )
     size = len(readme.encode("utf-8"))
     if size > MAX_README_BYTES:

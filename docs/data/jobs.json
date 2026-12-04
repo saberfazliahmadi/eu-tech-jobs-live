@@ -1,9 +1,74 @@
 {
-  "generated_at": "2026-12-03T20:51:28Z",
+  "generated_at": "2026-12-03T23:50:55Z",
   "max_age_days": 14,
-  "total_jobs": 304,
+  "total_jobs": 303,
   "companies_synced": 100,
   "jobs": [
+    {
+      "uid": "black-forest-labs:362e79d1-1b62-4a28-ba4d-46484cbfcf3c",
+      "company_slug": "black-forest-labs",
+      "company_name": "Black Forest Labs",
+      "title": "Member of Technical Staff - Research Engineer",
+      "role_category": "AI / ML",
+      "seniority": "Staff / Principal / Lead",
+      "country": "Germany",
+      "additional_countries": [],
+      "location_raw": "Freiburg (Germany)",
+      "workplace_type": "On-site",
+      "visa_sponsorship": "unknown",
+      "salary_range": "€130K – €240K / year",
+      "url": "https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c",
+      "published_at": "2026-12-03T22:29:32.995000Z",
+      "date_precision": "published",
+      "ats_provider": "ashby",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "PyTorch",
+        "LLM",
+        "CUDA"
+      ],
+      "employment_type": "full_time"
+    },
+    {
+      "uid": "elastic:8444035",
+      "company_slug": "elastic",
+      "company_name": "Elastic",
+      "title": "Senior Engineering Manager - Platform Infrastructure",
+      "role_category": "Engineering Management",
+      "seniority": "Manager / Director",
+      "country": "Greece",
+      "additional_countries": [
+        "Spain",
+        "United Kingdom",
+        "Ireland",
+        "Switzerland",
+        "Poland",
+        "Portugal"
+      ],
+      "location_raw": "Greece; United Kingdom; Ireland; Spain; Switzerland; Poland (+1 more)",
+      "workplace_type": "Unknown",
+      "visa_sponsorship": "likely",
+      "salary_range": "€88.4K – €109.5K / year",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035",
+      "published_at": "2026-12-03T21:23:18Z",
+      "date_precision": "published",
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
+    },
     {
       "uid": "iceye:65672a82-d0bd-4f86-99d6-5d35432453fd",
       "company_slug": "iceye",
@@ -22,7 +87,20 @@
       "url": "https://jobs.ashbyhq.com/iceye/65672a82-d0bd-4f86-99d6-5d35432453fd",
       "published_at": "2026-12-03T20:16:41.757000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "Terraform",
+        "CI/CD",
+        "Python",
+        "Go",
+        "Linux"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "gitlab:8970747002",
@@ -40,7 +118,17 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970747002",
       "published_at": "2026-12-03T19:08:58Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "CI/CD",
+        "Kubernetes"
+      ],
+      "employment_type": null
     },
     {
       "uid": "gitlab:8970755002",
@@ -58,7 +146,17 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970755002",
       "published_at": "2026-12-03T19:07:45Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "CI/CD",
+        "Kubernetes"
+      ],
+      "employment_type": null
     },
     {
       "uid": "gitlab:8970731002",
@@ -76,7 +174,17 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970731002",
       "published_at": "2026-12-03T19:05:54Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "CI/CD",
+        "Kubernetes"
+      ],
+      "employment_type": null
     },
     {
       "uid": "bosch:744000165091479",
@@ -94,7 +202,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165091479",
       "published_at": "2026-12-03T16:52:30.329000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "internship"
     },
     {
       "uid": "alice-bob:65e91543-1a98-4702-8a0d-9ea22ab9cd88",
@@ -112,7 +226,13 @@
       "url": "https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88",
       "published_at": "2026-12-03T16:17:24.091000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": "internship"
     },
     {
       "uid": "spotify:ae1009f2-ac77-47ea-90c0-e2f88b2019b2",
@@ -132,7 +252,17 @@
       "url": "https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2",
       "published_at": "2026-12-03T15:45:52.982000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "PyTorch",
+        "TensorFlow",
+        "LLM"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "hellofresh:8442064",
@@ -152,7 +282,22 @@
       "url": "https://careers.hellofresh.com/global/en/job/8442064?gh_jid=8442064",
       "published_at": "2026-12-03T14:37:55Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Databricks",
+        "CI/CD",
+        "Python",
+        "SQL",
+        "LLM",
+        "Spark",
+        "dbt",
+        "Airflow"
+      ],
+      "employment_type": null
     },
     {
       "uid": "wolt:8441755",
@@ -172,7 +317,13 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8441755",
       "published_at": "2026-12-03T12:53:41Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
     },
     {
       "uid": "wolt:8441740",
@@ -192,7 +343,13 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8441740",
       "published_at": "2026-12-03T12:53:39Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
     },
     {
       "uid": "doctolib:1843d845-2ad5-4dec-b455-3eebf105eccb",
@@ -210,7 +367,22 @@
       "url": "https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb",
       "published_at": "2026-12-03T12:25:59.589000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "dbt",
+        "Airflow",
+        "TypeScript",
+        "Java",
+        "Kotlin",
+        "Ruby",
+        "Swift"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000165020945",
@@ -228,7 +400,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000165020945",
       "published_at": "2026-12-03T12:10:13.684000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "deliveroo:8441622",
@@ -246,7 +424,16 @@
       "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8441622",
       "published_at": "2026-12-03T11:48:59Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "NLP"
+      ],
+      "employment_type": null
     },
     {
       "uid": "iceye:4ad31f8f-f544-4883-99bb-ddbb35c12ab2",
@@ -264,7 +451,17 @@
       "url": "https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2",
       "published_at": "2026-12-03T11:47:12.532000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "Linux",
+        "Embedded"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "wayve:36ebd7ef-764b-4136-926c-035ef6524be1",
@@ -282,7 +479,18 @@
       "url": "https://jobs.ashbyhq.com/wayve/36ebd7ef-764b-4136-926c-035ef6524be1",
       "published_at": "2026-12-03T11:13:39.413000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "offered",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Terraform",
+        "Azure",
+        "Linux"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "spotify:ac433bd4-3e8a-4718-924a-3473204933d1",
@@ -300,7 +508,16 @@
       "url": "https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1",
       "published_at": "2026-12-03T10:52:35.688000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "SQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "proton:5049597101",
@@ -316,11 +533,24 @@
       "location_raw": "Geneva; Barcelona;",
       "workplace_type": "Unknown",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€72K – €111K / year",
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5049597101",
       "published_at": "2026-12-03T10:49:03Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Linux",
+        "Python",
+        "Rust",
+        "C++",
+        "iOS",
+        "Android"
+      ],
+      "employment_type": null
     },
     {
       "uid": "celonis:8104007003",
@@ -338,7 +568,13 @@
       "url": "https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003",
       "published_at": "2026-12-03T10:08:18Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
     },
     {
       "uid": "bosch:744000164981395",
@@ -356,7 +592,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164981395",
       "published_at": "2026-12-03T09:09:49.653000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "sixt:744000165024839",
@@ -374,7 +616,15 @@
       "url": "https://jobs.smartrecruiters.com/Sixt/744000165024839",
       "published_at": "2026-12-03T07:41:08Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Go"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "sixt:744000164956989",
@@ -392,7 +642,13 @@
       "url": "https://jobs.smartrecruiters.com/Sixt/744000164956989",
       "published_at": "2026-12-03T06:02:40.889000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "supabase:e734d69e-0fc4-4081-8c93-8de0f36f53bc",
@@ -410,7 +666,16 @@
       "url": "https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc",
       "published_at": "2026-12-03T01:22:44.899000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "PostgreSQL",
+        "SQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "supabase:172bd71c-ef91-4e6c-844d-4fcd726886ba",
@@ -428,7 +693,16 @@
       "url": "https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba",
       "published_at": "2026-12-03T01:17:55.983000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Rust",
+        "PostgreSQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "grafana-labs:6278574004",
@@ -451,7 +725,21 @@
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004",
       "published_at": "2026-12-02T22:04:23Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6278569004",
@@ -470,11 +758,25 @@
       "location_raw": "Republic of Ireland (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€107.1K – €133.9K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004",
       "published_at": "2026-12-02T22:01:12Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6278568004",
@@ -493,11 +795,25 @@
       "location_raw": "Germany (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€99.9K – €124.9K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004",
       "published_at": "2026-12-02T22:00:15Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6278562004",
@@ -516,11 +832,25 @@
       "location_raw": "Spain (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€85.5K – €106.8K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004",
       "published_at": "2026-12-02T21:59:07Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6278559004",
@@ -539,11 +869,25 @@
       "location_raw": "United Kingdom (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "£94.5K – £118.1K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004",
       "published_at": "2026-12-02T21:57:35Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6278552004",
@@ -562,11 +906,25 @@
       "location_raw": "United Kingdom (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "£107.1K – £133.8K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004",
       "published_at": "2026-12-02T21:54:27Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6278549004",
@@ -585,11 +943,25 @@
       "location_raw": "Spain (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€96.8K – €121.1K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004",
       "published_at": "2026-12-02T21:52:26Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6278548004",
@@ -608,11 +980,25 @@
       "location_raw": "Republic of Ireland (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€121.1K – €151.4K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004",
       "published_at": "2026-12-02T21:51:01Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6278546004",
@@ -631,11 +1017,25 @@
       "location_raw": "Germany (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€113K – €141.3K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004",
       "published_at": "2026-12-02T21:50:11Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6278542004",
@@ -654,11 +1054,25 @@
       "location_raw": "Sweden (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "SEK 922.5K – 1,153.1K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004",
       "published_at": "2026-12-02T21:48:46Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "nexthink:744000164888749",
@@ -676,7 +1090,13 @@
       "url": "https://jobs.smartrecruiters.com/nexthink/744000164888749",
       "published_at": "2026-12-02T20:24:11.344000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "gitlab:8943104002",
@@ -694,7 +1114,16 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943104002",
       "published_at": "2026-12-02T19:47:51Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "CI/CD",
+        "Security"
+      ],
+      "employment_type": null
     },
     {
       "uid": "proton:5056937101",
@@ -715,7 +1144,13 @@
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5056937101",
       "published_at": "2026-12-02T18:21:48Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
     },
     {
       "uid": "elastic:8438487",
@@ -732,11 +1167,20 @@
       "location_raw": "Spain; Ireland; Poland",
       "workplace_type": "Unknown",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "€80.4K – €127.2K / year",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487",
       "published_at": "2026-12-02T18:00:31Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Java",
+        "Security"
+      ],
+      "employment_type": null
     },
     {
       "uid": "pennylane:89761a58-17dc-46a1-a5ce-ecc1e6aec93c",
@@ -754,7 +1198,20 @@
       "url": "https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c",
       "published_at": "2026-12-02T17:55:15.926000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Ruby",
+        "Rust",
+        "TypeScript",
+        "React",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "uipath:29d24bec-b56d-4768-9d04-623cd1523551",
@@ -772,7 +1229,21 @@
       "url": "https://jobs.ashbyhq.com/uipath/29d24bec-b56d-4768-9d04-623cd1523551",
       "published_at": "2026-12-02T17:45:19.300000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Java",
+        "C++",
+        "C#",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "hellofresh:8428870",
@@ -790,7 +1261,17 @@
       "url": "https://careers.hellofresh.com/global/en/job/8428870?gh_jid=8428870",
       "published_at": "2026-12-02T17:18:26Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "React",
+        "TypeScript",
+        "Next.js"
+      ],
+      "employment_type": null
     },
     {
       "uid": "delivery-hero:744000164846989",
@@ -808,7 +1289,15 @@
       "url": "https://jobs.smartrecruiters.com/deliveryhero/744000164846989",
       "published_at": "2026-12-02T17:00:03.127000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Android"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "elastic:8438073",
@@ -831,11 +1320,19 @@
       "location_raw": "Switzerland; Spain; Romania; Portugal; Poland; Norway (+3 more)",
       "workplace_type": "Unknown",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "€67K – €106K / year",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073",
       "published_at": "2026-12-02T16:39:31Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Java"
+      ],
+      "employment_type": null
     },
     {
       "uid": "tomtom:e4470491-b963-4004-b01e-0da7dea6aee4",
@@ -853,7 +1350,22 @@
       "url": "https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4",
       "published_at": "2026-12-02T16:06:47.640000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "SQL",
+        "Python",
+        "Java",
+        "Scala",
+        "Spark",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": "internship"
     },
     {
       "uid": "sixt:744000164827399",
@@ -871,7 +1383,13 @@
       "url": "https://jobs.smartrecruiters.com/Sixt/744000164827399",
       "published_at": "2026-12-02T15:50:57.823000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "h-company:5e91a8b7-6db8-4682-8986-9a71f2b264a2",
@@ -891,7 +1409,15 @@
       "url": "https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2",
       "published_at": "2026-12-02T14:37:47.409000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "h-company:9a64febe-eabe-4bc6-bf67-f34f328b3357",
@@ -911,7 +1437,15 @@
       "url": "https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357",
       "published_at": "2026-12-02T14:37:45.561000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "h-company:a02f2ceb-c5fe-484c-911c-2d6518bab23e",
@@ -931,7 +1465,15 @@
       "url": "https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e",
       "published_at": "2026-12-02T14:37:03.035000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "h-company:aaff18e4-cb8c-44d8-b4ab-7f765865b55a",
@@ -951,7 +1493,15 @@
       "url": "https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a",
       "published_at": "2026-12-02T14:37:00.947000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "hellofresh:8417385",
@@ -969,7 +1519,19 @@
       "url": "https://careers.hellofresh.com/global/en/job/8417385?gh_jid=8417385",
       "published_at": "2026-12-02T14:25:53Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "SQL",
+        "LLM",
+        "dbt",
+        "Databricks"
+      ],
+      "employment_type": null
     },
     {
       "uid": "deliveroo:8437737",
@@ -987,7 +1549,21 @@
       "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8437737",
       "published_at": "2026-12-02T12:59:34Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Ruby",
+        "Python",
+        "Go",
+        "Rust",
+        "Scala",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "employment_type": null
     },
     {
       "uid": "bosch:744000164787179",
@@ -1005,7 +1581,15 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164787179",
       "published_at": "2026-12-02T12:44:21.147000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Security"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000164786929",
@@ -1023,7 +1607,15 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164786929",
       "published_at": "2026-12-02T12:43:10.515000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Security"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "flix:8968291002",
@@ -1043,7 +1635,19 @@
       "url": "https://flix.careers/job/8968291002?gh_jid=8968291002",
       "published_at": "2026-12-02T12:11:51Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "flix:8968265002",
@@ -1063,7 +1667,17 @@
       "url": "https://flix.careers/job/8968265002?gh_jid=8968265002",
       "published_at": "2026-12-02T11:49:20Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "SQL",
+        "Snowflake"
+      ],
+      "employment_type": null
     },
     {
       "uid": "graphcore:8968201002",
@@ -1081,7 +1695,18 @@
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8968201002",
       "published_at": "2026-12-02T10:53:33Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "C++",
+        "PyTorch",
+        "MLOps"
+      ],
+      "employment_type": null
     },
     {
       "uid": "gitlab:8961873002",
@@ -1101,7 +1726,15 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8961873002",
       "published_at": "2026-12-02T10:45:56Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6277264004",
@@ -1119,11 +1752,24 @@
       "location_raw": "Sweden (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "SEK 814.2K – 977.1K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004",
       "published_at": "2026-12-02T10:07:58Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "GCP",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6277263004",
@@ -1141,11 +1787,24 @@
       "location_raw": "Germany (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€99.9K – €119.9K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004",
       "published_at": "2026-12-02T10:06:38Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "GCP",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6277262004",
@@ -1163,11 +1822,24 @@
       "location_raw": "Spain (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€85.5K – €102.6K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6277262004",
       "published_at": "2026-12-02T10:05:21Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "GCP",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6277261004",
@@ -1186,11 +1858,24 @@
       "location_raw": "Republic of Ireland (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€107.1K – €128.5K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004",
       "published_at": "2026-12-02T10:02:52Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "GCP",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6230937004",
@@ -1212,7 +1897,20 @@
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6230937004",
       "published_at": "2026-12-02T10:01:45Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "GCP",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "bosch:744000164752325",
@@ -1230,7 +1928,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164752325",
       "published_at": "2026-12-02T09:29:07.719000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "graphcore:8959826002",
@@ -1248,7 +1952,21 @@
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8959826002",
       "published_at": "2026-12-02T09:20:25Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "Go",
+        "CI/CD",
+        "Python",
+        "C++",
+        "Docker",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "bosch:744000164747079",
@@ -1266,7 +1984,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164747079",
       "published_at": "2026-12-02T09:01:38.872000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "helsing:5035676101",
@@ -1284,7 +2008,16 @@
       "url": "https://helsing.ai/jobs/5035676101?gh_jid=5035676101",
       "published_at": "2026-12-02T08:06:16Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "CI/CD",
+        "Embedded"
+      ],
+      "employment_type": null
     },
     {
       "uid": "kpn:744000165035474",
@@ -1304,7 +2037,15 @@
       "url": "https://jobs.smartrecruiters.com/KPN/744000165035474",
       "published_at": "2026-12-02T00:17:12Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Kubernetes"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "supabase:d0d03493-8266-4cbc-ae78-cef4195e171d",
@@ -1322,7 +2063,19 @@
       "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
       "published_at": "2026-12-01T21:47:41.357000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Rust",
+        "PostgreSQL",
+        "Snowflake",
+        "ClickHouse",
+        "Kubernetes"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:8b6f4e77-b8ce-4205-8e29-81268a1ed749",
@@ -1340,7 +2093,22 @@
       "url": "https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749",
       "published_at": "2026-12-01T21:34:56.151000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "AWS",
+        "CI/CD",
+        "SQL",
+        "LLM",
+        "FastAPI",
+        "dbt",
+        "Snowflake"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "spotify:57ef7cdf-f2de-4d23-94cb-d2693b690040",
@@ -1360,7 +2128,15 @@
       "url": "https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040",
       "published_at": "2026-12-01T20:22:46.555000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "spotify:7a7d9689-6e59-4d5b-890d-38a6b95a3ee0",
@@ -1380,7 +2156,15 @@
       "url": "https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0",
       "published_at": "2026-12-01T20:13:22.419000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "trustpilot:8434200",
@@ -1400,7 +2184,17 @@
       "url": "https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200",
       "published_at": "2026-12-01T17:15:21Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "SQL",
+        "Python",
+        "dbt"
+      ],
+      "employment_type": null
     },
     {
       "uid": "iceye:f57cfdfe-3f46-4488-af0e-8465b65efaaf",
@@ -1418,7 +2212,16 @@
       "url": "https://jobs.ashbyhq.com/iceye/f57cfdfe-3f46-4488-af0e-8465b65efaaf",
       "published_at": "2026-12-01T17:06:38.109000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Linux"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "trustpilot:8433965",
@@ -1438,7 +2241,22 @@
       "url": "https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965",
       "published_at": "2026-12-01T17:06:30Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "AWS",
+        "GCP",
+        "JavaScript",
+        "LLM",
+        "Next.js"
+      ],
+      "employment_type": null
     },
     {
       "uid": "trustpilot:8433892",
@@ -1458,7 +2276,22 @@
       "url": "https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892",
       "published_at": "2026-12-01T17:01:10Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "AWS",
+        "GCP",
+        "JavaScript",
+        "LLM",
+        "Next.js"
+      ],
+      "employment_type": null
     },
     {
       "uid": "1komma5:2916697",
@@ -1476,7 +2309,22 @@
       "url": "https://1komma5grad.jobs.personio.de/job/2916697",
       "published_at": "2026-12-01T16:50:19Z",
       "date_precision": "published",
-      "ats_provider": "personio"
+      "ats_provider": "personio",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Ruby",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Vue",
+        "PostgreSQL",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000164590420",
@@ -1494,7 +2342,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164590420",
       "published_at": "2026-12-01T15:59:43.331000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "celonis:8218021003",
@@ -1512,7 +2366,16 @@
       "url": "https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003",
       "published_at": "2026-12-01T15:27:44Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "SQL"
+      ],
+      "employment_type": null
     },
     {
       "uid": "wolt:8420675",
@@ -1530,7 +2393,17 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8420675",
       "published_at": "2026-12-01T15:07:08Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Kotlin",
+        "PostgreSQL"
+      ],
+      "employment_type": null
     },
     {
       "uid": "bosch:744000164577929",
@@ -1548,7 +2421,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164577929",
       "published_at": "2026-12-01T15:01:25.873000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:7b657d59-da4e-492a-a8ef-2a0364f9345a",
@@ -1566,7 +2445,22 @@
       "url": "https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a",
       "published_at": "2026-12-01T14:59:49.157000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "AWS",
+        "CI/CD",
+        "SQL",
+        "LLM",
+        "FastAPI",
+        "dbt",
+        "Snowflake"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "alan:3d583840-d762-45a7-ac7e-07b590c6cbd2",
@@ -1587,7 +2481,22 @@
       "url": "https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2",
       "published_at": "2026-12-01T14:58:51.677000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "React",
+        "Terraform",
+        "LLM",
+        "PostgreSQL",
+        "Redis",
+        "Kubernetes"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "satispay:05b528de-a8d5-4a51-9015-fe7d728d3051",
@@ -1605,7 +2514,22 @@
       "url": "https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051",
       "published_at": "2026-12-01T14:32:48.211000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "dbt",
+        "CI/CD",
+        "Java",
+        "Scala",
+        "SQL",
+        "LLM",
+        "Spark"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "sumup:8966820002",
@@ -1627,7 +2551,22 @@
       "url": "https://sumup.com/careers/positions/8966820002?gh_jid=8966820002",
       "published_at": "2026-12-01T13:54:05Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Kubernetes",
+        "AWS",
+        "Java",
+        "Kotlin",
+        "Kafka",
+        "SQL",
+        "PostgreSQL"
+      ],
+      "employment_type": null
     },
     {
       "uid": "sixt:744000164540739",
@@ -1645,7 +2584,13 @@
       "url": "https://jobs.smartrecruiters.com/Sixt/744000164540739",
       "published_at": "2026-12-01T12:05:44.661000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "legora:62ee78da-c4ce-490c-a97c-43a019730df6",
@@ -1663,7 +2608,16 @@
       "url": "https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6",
       "published_at": "2026-12-01T11:41:21.225000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "SQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "gitlab:8962191002",
@@ -1681,7 +2635,20 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
       "published_at": "2026-12-01T09:32:27Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Ruby",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes",
+        "Security"
+      ],
+      "employment_type": null
     },
     {
       "uid": "qonto:b8f83116-0137-495e-a80e-6946a550e035",
@@ -1702,7 +2669,18 @@
       "url": "https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035",
       "published_at": "2026-12-01T09:16:37.977000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Swift",
+        "iOS",
+        "LLM",
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "delivery-hero:744000164496314",
@@ -1720,7 +2698,15 @@
       "url": "https://jobs.smartrecruiters.com/deliveryhero/744000164496314",
       "published_at": "2026-12-01T08:18:20.245000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Security"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "tide:8220697003",
@@ -1738,7 +2724,16 @@
       "url": "https://job-boards.greenhouse.io/tide/jobs/8220697003",
       "published_at": "2026-12-01T07:28:31Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "tide:8220696003",
@@ -1756,7 +2751,16 @@
       "url": "https://job-boards.greenhouse.io/tide/jobs/8220696003",
       "published_at": "2026-12-01T07:27:43Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "delivery-hero:744000164336915",
@@ -1774,7 +2778,13 @@
       "url": "https://jobs.smartrecruiters.com/deliveryhero/744000164336915",
       "published_at": "2026-11-30T15:35:11.104000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "contract"
     },
     {
       "uid": "iceye:7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0",
@@ -1792,7 +2802,18 @@
       "url": "https://jobs.ashbyhq.com/iceye/7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0",
       "published_at": "2026-11-30T15:26:03.870000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "tomtom:b210eab0-bb70-4a4c-a4a3-1d3f32367bf9",
@@ -1810,7 +2831,22 @@
       "url": "https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9",
       "published_at": "2026-11-30T15:09:11.509000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": "ats",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Spark",
+        "Python",
+        "Scala",
+        "SQL",
+        "LLM",
+        "Databricks",
+        "Kubernetes",
+        "AWS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "mollie:507decd5-c6df-44b3-b744-82905b63e211",
@@ -1828,7 +2864,22 @@
       "url": "https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211",
       "published_at": "2026-11-30T15:01:14.324000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Terraform",
+        "GCP",
+        "CI/CD",
+        "MLOps",
+        "Kubernetes",
+        "Scikit-learn",
+        "Docker"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000164318689",
@@ -1846,7 +2897,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000164318689",
       "published_at": "2026-11-30T14:32:39.513000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "graphcore:8965091002",
@@ -1864,7 +2921,16 @@
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8965091002",
       "published_at": "2026-11-30T14:13:05Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "graphcore:8965088002",
@@ -1882,7 +2948,16 @@
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8965088002",
       "published_at": "2026-11-30T14:11:56Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "graphcore:8965086002",
@@ -1900,7 +2975,15 @@
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8965086002",
       "published_at": "2026-11-30T14:10:30Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python"
+      ],
+      "employment_type": null
     },
     {
       "uid": "graphcore:8965084002",
@@ -1918,7 +3001,13 @@
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8965084002",
       "published_at": "2026-11-30T14:09:04Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
     },
     {
       "uid": "wise:744000164309044",
@@ -1936,7 +3025,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000164309044",
       "published_at": "2026-11-30T14:00:51.067000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000164305545",
@@ -1954,7 +3049,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164305545",
       "published_at": "2026-11-30T13:51:38.178000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000164291879",
@@ -1972,7 +3073,15 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164291879",
       "published_at": "2026-11-30T12:41:29.017000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Computer Vision"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000164285125",
@@ -1990,7 +3099,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000164285125",
       "published_at": "2026-11-30T12:14:40.435000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:22fcbe11-0e26-420e-a8c6-9b35b2e867b0",
@@ -2008,7 +3123,20 @@
       "url": "https://jobs.ashbyhq.com/faculty/22fcbe11-0e26-420e-a8c6-9b35b2e867b0",
       "published_at": "2026-11-30T11:20:43.218000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "alan:4fc680ff-7972-4540-92b2-5886cb531003",
@@ -2026,7 +3154,22 @@
       "url": "https://jobs.ashbyhq.com/alan/4fc680ff-7972-4540-92b2-5886cb531003",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Airflow",
+        "SQL",
+        "dbt",
+        "Snowflake",
+        "Terraform",
+        "AWS",
+        "GCP"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000165000670",
@@ -2044,7 +3187,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165000670",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000165052577",
@@ -2062,7 +3211,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165052577",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000165053179",
@@ -2080,7 +3235,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165053179",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "docplanner:50abe173-4ad4-4662-9d74-c7b68d9e17bd",
@@ -2098,7 +3259,16 @@
       "url": "https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "PHP",
+        "React"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "docplanner:4b870241-58e4-448b-888b-6ad193f66d42",
@@ -2116,7 +3286,16 @@
       "url": "https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "PHP",
+        "React"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "docplanner:cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb",
@@ -2134,7 +3313,19 @@
       "url": "https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "Kubernetes",
+        "AWS",
+        "CI/CD",
+        "Terraform"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "docplanner:084f0626-8e97-4c49-9908-a8c45dcd2dcf",
@@ -2152,7 +3343,19 @@
       "url": "https://jobs.ashbyhq.com/docplanner/084f0626-8e97-4c49-9908-a8c45dcd2dcf",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "Kubernetes",
+        "AWS",
+        "CI/CD",
+        "Terraform"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "doctolib:f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b",
@@ -2170,7 +3373,22 @@
       "url": "https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "CI/CD",
+        "Python",
+        "TypeScript",
+        "Java",
+        "Kotlin",
+        "Ruby",
+        "Swift",
+        "React"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:67645c5e-abe8-434f-8013-f13e82259e81",
@@ -2188,7 +3406,22 @@
       "url": "https://jobs.ashbyhq.com/faculty/67645c5e-abe8-434f-8013-f13e82259e81",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "React",
+        "Vue",
+        "FastAPI",
+        "Django",
+        "Docker",
+        "AWS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:a3cebc63-07df-426b-8156-4526481f488c",
@@ -2206,7 +3439,17 @@
       "url": "https://jobs.ashbyhq.com/faculty/a3cebc63-07df-426b-8156-4526481f488c",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "PyTorch",
+        "NLP"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:cb7eff3f-9ecd-4647-8e2b-62a32f24936f",
@@ -2224,7 +3467,20 @@
       "url": "https://jobs.ashbyhq.com/faculty/cb7eff3f-9ecd-4647-8e2b-62a32f24936f",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "React",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "gitlab:8935315002",
@@ -2238,11 +3494,24 @@
       "location_raw": "Remote, Poland",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "PLN 248K – 372K / year",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "Ruby",
+        "Python",
+        "Kubernetes",
+        "Security"
+      ],
+      "employment_type": null
     },
     {
       "uid": "iceye:824f4858-2692-4b97-82bf-cbe2805dfbd6",
@@ -2260,7 +3529,17 @@
       "url": "https://jobs.ashbyhq.com/iceye/824f4858-2692-4b97-82bf-cbe2805dfbd6",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Linux",
+        "Embedded"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "iceye:d9af7181-4e5c-4ab4-9bca-db371c5c19d6",
@@ -2280,7 +3559,16 @@
       "url": "https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "Embedded"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "nexthink:744000164321746",
@@ -2298,7 +3586,13 @@
       "url": "https://jobs.smartrecruiters.com/nexthink/744000164321746",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "sixt:744000164806349",
@@ -2316,7 +3610,13 @@
       "url": "https://jobs.smartrecruiters.com/Sixt/744000164806349",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "sixt:744000164830434",
@@ -2334,7 +3634,13 @@
       "url": "https://jobs.smartrecruiters.com/Sixt/744000164830434",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "sixt:744000164767289",
@@ -2352,7 +3658,15 @@
       "url": "https://jobs.smartrecruiters.com/Sixt/744000164767289",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "React"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "tide:8220799003",
@@ -2372,7 +3686,18 @@
       "url": "https://job-boards.greenhouse.io/tide/jobs/8220799003",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Terraform",
+        "GCP",
+        "Security"
+      ],
+      "employment_type": null
     },
     {
       "uid": "ubisoft:744000164617409",
@@ -2390,7 +3715,13 @@
       "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000164617409",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "uipath:93d8b307-83ef-47c0-8c82-18daa22fdbbf",
@@ -2408,7 +3739,22 @@
       "url": "https://jobs.ashbyhq.com/uipath/93d8b307-83ef-47c0-8c82-18daa22fdbbf",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "C#",
+        "Python",
+        "Rust",
+        "Java",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "GCP"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000165084720",
@@ -2426,7 +3772,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000165084720",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000165084337",
@@ -2444,7 +3796,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000165084337",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000165083772",
@@ -2462,7 +3820,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000165083772",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000165039819",
@@ -2480,7 +3844,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000165039819",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000164357159",
@@ -2498,7 +3868,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000164357159",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000164552399",
@@ -2516,7 +3892,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000164552399",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000165083849",
@@ -2534,7 +3916,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000165083849",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000164514859",
@@ -2552,7 +3940,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000164514859",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000165084109",
@@ -2570,7 +3964,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000165084109",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000165084100",
@@ -2588,7 +3988,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000165084100",
       "published_at": "2026-11-30T10:54:58Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "delivery-hero:744000164261846",
@@ -2606,7 +4012,13 @@
       "url": "https://jobs.smartrecruiters.com/deliveryhero/744000164261846",
       "published_at": "2026-11-30T10:05:13.206000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "n8n:af707f90-2721-4b72-bf19-23520e3a8f2d",
@@ -2643,7 +4055,18 @@
       "url": "https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d",
       "published_at": "2026-11-30T09:41:37.604000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "SQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "hellofresh:8411635",
@@ -2661,7 +4084,22 @@
       "url": "https://careers.hellofresh.com/global/en/job/8411635?gh_jid=8411635",
       "published_at": "2026-11-30T09:14:43Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Rust",
+        "Java",
+        "Kotlin",
+        "PHP",
+        "Ruby",
+        "Scala"
+      ],
+      "employment_type": null
     },
     {
       "uid": "flix:8964923002",
@@ -2675,11 +4113,21 @@
       "location_raw": "Warsaw",
       "workplace_type": "Unknown",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "PLN 136 – 172 / hour",
       "url": "https://flix.careers/job/8964923002?gh_jid=8964923002",
       "published_at": "2026-11-30T08:47:49Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Terraform",
+        "AWS",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "bitvavo:ed5c5bb2-5118-447f-8193-93957cda9b2d",
@@ -2697,7 +4145,17 @@
       "url": "https://jobs.ashbyhq.com/bitvavo/ed5c5bb2-5118-447f-8193-93957cda9b2d",
       "published_at": "2026-11-30T08:14:57.100000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kotlin",
+        "Kafka",
+        "Kubernetes"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "ubisoft:744000164241178",
@@ -2715,7 +4173,16 @@
       "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000164241178",
       "published_at": "2026-11-30T08:14:22.262000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "PHP",
+        "Angular"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000164239489",
@@ -2733,7 +4200,15 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164239489",
       "published_at": "2026-11-30T08:03:16.955000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Embedded"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:74516bac-468a-44ad-84f6-4d4d8a0ca93f",
@@ -2751,7 +4226,22 @@
       "url": "https://jobs.ashbyhq.com/faculty/74516bac-468a-44ad-84f6-4d4d8a0ca93f",
       "published_at": "2026-11-30T07:22:11.191000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "GCP"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:7a6e49b5-3f14-4d23-9abe-ec285ce7ee2e",
@@ -2769,7 +4259,22 @@
       "url": "https://jobs.ashbyhq.com/faculty/7a6e49b5-3f14-4d23-9abe-ec285ce7ee2e",
       "published_at": "2026-11-30T07:22:07.852000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "GCP"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000164186399",
@@ -2787,7 +4292,15 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000164186399",
       "published_at": "2026-11-29T19:19:26.233000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "iOS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "elastic:8423011",
@@ -2806,11 +4319,23 @@
       "location_raw": "Greece; Portugal; Spain; Ireland; United Kingdom",
       "workplace_type": "Unknown",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "€61.1K – €96.6K / year",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011",
       "published_at": "2026-11-28T19:29:25Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "Go",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "doctolib:6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79",
@@ -2828,7 +4353,22 @@
       "url": "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79",
       "published_at": "2026-11-28T16:08:37.079000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "dbt",
+        "Python",
+        "TypeScript",
+        "Java",
+        "Kotlin",
+        "Ruby",
+        "Swift",
+        "SQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "gitlab:8963786002",
@@ -2846,7 +4386,21 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
       "published_at": "2026-11-27T23:05:12Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "SQL",
+        "Python",
+        "MLOps",
+        "Scikit-learn",
+        "Snowflake",
+        "CI/CD",
+        "Security"
+      ],
+      "employment_type": null
     },
     {
       "uid": "doctolib:4588a32b-f865-48ec-a2b3-2c89d735c7cb",
@@ -2864,7 +4418,22 @@
       "url": "https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb",
       "published_at": "2026-11-27T18:35:38.789000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Ruby",
+        "LLM",
+        "TypeScript",
+        "Java",
+        "Kotlin",
+        "Swift",
+        "NLP"
+      ],
+      "employment_type": "internship"
     },
     {
       "uid": "faculty:718c905c-e996-429c-bc93-d0c9f2cbd9cc",
@@ -2882,7 +4451,17 @@
       "url": "https://jobs.ashbyhq.com/faculty/718c905c-e996-429c-bc93-d0c9f2cbd9cc",
       "published_at": "2026-11-27T18:34:29.231000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "NLP",
+        "Scikit-learn"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:3b2ac25e-8607-40bc-aae3-8705cd826831",
@@ -2900,7 +4479,20 @@
       "url": "https://jobs.ashbyhq.com/faculty/3b2ac25e-8607-40bc-aae3-8705cd826831",
       "published_at": "2026-11-27T18:32:58.613000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "SQL",
+        "PyTorch",
+        "TensorFlow",
+        "NLP",
+        "Scikit-learn"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "proxima-fusion:c0617781-c139-47a2-b754-f95f9b955eb8",
@@ -2918,7 +4510,15 @@
       "url": "https://jobs.ashbyhq.com/proxima-fusion/c0617781-c139-47a2-b754-f95f9b955eb8",
       "published_at": "2026-11-27T17:39:27.680000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "elevenlabs:969bbf7d-037c-4965-812e-442105ce58c1",
@@ -2943,7 +4543,13 @@
       "url": "https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1",
       "published_at": "2026-11-27T17:15:29.668000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "scaleway:3987b419-9c8e-4633-a688-d8d93749d348",
@@ -2961,7 +4567,16 @@
       "url": "https://jobs.lever.co/scaleway/3987b419-9c8e-4633-a688-d8d93749d348",
       "published_at": "2026-11-27T16:37:38.940000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Linux",
+        "Go"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "too-good-to-go:93ffb3c8-da52-4916-b7a7-3092c43888b0",
@@ -2979,7 +4594,21 @@
       "url": "https://jobs.ashbyhq.com/toogoodtogo/93ffb3c8-da52-4916-b7a7-3092c43888b0",
       "published_at": "2026-11-27T15:57:29.438000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "dbt",
+        "Airflow",
+        "Terraform",
+        "AWS",
+        "Go",
+        "Spark"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "qonto:91ac24cd-5445-4882-ae22-9d65446196a0",
@@ -3001,7 +4630,17 @@
       "url": "https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0",
       "published_at": "2026-11-27T14:38:55.951000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Python",
+        "AWS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "iceye:6f4bda4b-388e-40e5-b2ef-0e8a98eb18e3",
@@ -3019,7 +4658,19 @@
       "url": "https://jobs.ashbyhq.com/iceye/6f4bda4b-388e-40e5-b2ef-0e8a98eb18e3",
       "published_at": "2026-11-27T13:52:04.808000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "CI/CD",
+        "Python",
+        "C++",
+        "Linux",
+        "Embedded"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "graphcore:8963925002",
@@ -3037,7 +4688,16 @@
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8963925002",
       "published_at": "2026-11-27T13:22:23Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "PyTorch"
+      ],
+      "employment_type": null
     },
     {
       "uid": "graphcore:8963908002",
@@ -3055,7 +4715,16 @@
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8963908002",
       "published_at": "2026-11-27T13:22:20Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "PyTorch"
+      ],
+      "employment_type": null
     },
     {
       "uid": "truecaller:8417004",
@@ -3073,7 +4742,16 @@
       "url": "https://job-boards.greenhouse.io/truecaller/jobs/8417004",
       "published_at": "2026-11-27T13:15:04Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "SQL"
+      ],
+      "employment_type": null
     },
     {
       "uid": "1komma5:2909784",
@@ -3091,7 +4769,16 @@
       "url": "https://1komma5grad.jobs.personio.de/job/2909784",
       "published_at": "2026-11-27T11:55:15Z",
       "date_precision": "published",
-      "ats_provider": "personio"
+      "ats_provider": "personio",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000164000849",
@@ -3109,7 +4796,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164000849",
       "published_at": "2026-11-27T10:02:17.245000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "kpn:744000164000379",
@@ -3127,7 +4820,13 @@
       "url": "https://jobs.smartrecruiters.com/KPN/744000164000379",
       "published_at": "2026-11-27T09:58:44.972000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "uipath:5e7cf364-8056-491c-ba08-e3d6411712ab",
@@ -3145,7 +4844,17 @@
       "url": "https://jobs.ashbyhq.com/uipath/5e7cf364-8056-491c-ba08-e3d6411712ab",
       "published_at": "2026-11-27T08:58:50.223000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "LLM"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "tide:8217817003",
@@ -3163,7 +4872,22 @@
       "url": "https://job-boards.greenhouse.io/tide/jobs/8217817003",
       "published_at": "2026-11-27T08:52:58Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "React",
+        "Angular",
+        "Java",
+        "CI/CD",
+        "Python",
+        "Go",
+        "Spring",
+        "PostgreSQL"
+      ],
+      "employment_type": null
     },
     {
       "uid": "proton:5049662101",
@@ -3181,11 +4905,23 @@
       "location_raw": "Paris, France; Barcelona, Spain; London, United Kingdom; Geneva, Switzerland",
       "workplace_type": "Unknown",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€54K – €106K / year",
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5049662101",
       "published_at": "2026-11-26T19:36:05Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Swift",
+        "iOS",
+        "Android",
+        "Rust",
+        "Kotlin"
+      ],
+      "employment_type": null
     },
     {
       "uid": "proton:5049658101",
@@ -3203,11 +4939,26 @@
       "location_raw": "Paris, France; Barcelona, Spain; London, United Kingdom; Geneva, Switzerland",
       "workplace_type": "Unknown",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€54K – €106K / year",
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5049658101",
       "published_at": "2026-11-26T19:35:05Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "Rust",
+        "Java",
+        "PHP",
+        "React"
+      ],
+      "employment_type": null
     },
     {
       "uid": "qonto:b822acb0-0283-408b-9d45-6ea6e4a2d666",
@@ -3229,7 +4980,15 @@
       "url": "https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666",
       "published_at": "2026-11-26T16:54:15.940000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "celonis:8208057003",
@@ -3247,7 +5006,17 @@
       "url": "https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003",
       "published_at": "2026-11-26T16:46:30Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "SQL",
+        "LLM"
+      ],
+      "employment_type": null
     },
     {
       "uid": "n8n:92208273-951b-4388-935b-037624fe1725",
@@ -3291,7 +5060,22 @@
       "url": "https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725",
       "published_at": "2026-11-26T16:16:41.328000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "RAG",
+        "CI/CD",
+        "Python",
+        "JavaScript",
+        "Docker",
+        "Kubernetes",
+        "AWS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "alan:eecbe61b-ca24-4251-a0dc-f52ee7969e28",
@@ -3312,7 +5096,19 @@
       "url": "https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28",
       "published_at": "2026-11-26T16:14:15.037000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "LLM",
+        "RAG",
+        "React",
+        "PostgreSQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "alan:365d6221-3e0f-4243-a1fe-7dd1c284f1c0",
@@ -3333,7 +5129,19 @@
       "url": "https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0",
       "published_at": "2026-11-26T16:11:58.303000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "LLM",
+        "RAG",
+        "React",
+        "PostgreSQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "lovable:d443709f-b666-4031-bbc2-12c08f6ff3d7",
@@ -3351,7 +5159,21 @@
       "url": "https://jobs.ashbyhq.com/lovable/d443709f-b666-4031-bbc2-12c08f6ff3d7",
       "published_at": "2026-11-26T15:56:57.214000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "LLM",
+        "React",
+        "Terraform",
+        "AWS",
+        "GCP"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "ubisoft:744000163886979",
@@ -3369,7 +5191,13 @@
       "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000163886979",
       "published_at": "2026-11-26T14:47:57.950000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "stripe:8417067",
@@ -3387,7 +5215,19 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8417067",
       "published_at": "2026-11-26T13:56:37Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Python",
+        "JavaScript",
+        "Java",
+        "Ruby"
+      ],
+      "employment_type": null
     },
     {
       "uid": "sumup:8842348002",
@@ -3408,7 +5248,18 @@
       "url": "https://sumup.com/careers/positions/8842348002?gh_jid=8842348002",
       "published_at": "2026-11-26T13:40:07Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Kubernetes",
+        "Terraform",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "doctolib:07c51ee8-97fe-4aaf-bdcc-dd65188d599d",
@@ -3426,7 +5277,22 @@
       "url": "https://jobs.ashbyhq.com/doctolib/07c51ee8-97fe-4aaf-bdcc-dd65188d599d",
       "published_at": "2026-11-26T13:24:09.507000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "LLM",
+        "TypeScript",
+        "Java",
+        "Kotlin",
+        "Ruby",
+        "Swift",
+        "LangChain"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:6c0abf94-8d61-459b-b094-49307a595c60",
@@ -3444,7 +5310,16 @@
       "url": "https://jobs.ashbyhq.com/faculty/6c0abf94-8d61-459b-b094-49307a595c60",
       "published_at": "2026-11-26T12:58:45.051000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "Python"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:fd99c104-65b4-4fca-b68e-0ab9170da31f",
@@ -3462,7 +5337,19 @@
       "url": "https://jobs.ashbyhq.com/faculty/fd99c104-65b4-4fca-b68e-0ab9170da31f",
       "published_at": "2026-11-26T12:58:36.635000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "PyTorch",
+        "LLM",
+        "Spark",
+        "Security"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "faculty:6ad13f20-8a65-454f-b7c7-4d5260f306bf",
@@ -3480,7 +5367,17 @@
       "url": "https://jobs.ashbyhq.com/faculty/6ad13f20-8a65-454f-b7c7-4d5260f306bf",
       "published_at": "2026-11-26T11:44:51.635000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "Security",
+        "Python"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "supabase:e1880633-5d58-4f38-833e-1bdef24d0bf9",
@@ -3498,7 +5395,17 @@
       "url": "https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9",
       "published_at": "2026-11-26T11:36:59.919000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "PostgreSQL",
+        "AWS",
+        "Terraform"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "proxima-fusion:e16b42f9-22a3-4a49-88c6-3161414cec7a",
@@ -3516,7 +5423,13 @@
       "url": "https://jobs.ashbyhq.com/proxima-fusion/e16b42f9-22a3-4a49-88c6-3161414cec7a",
       "published_at": "2026-11-26T11:28:31.474000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "iceye:a6d0bba0-2219-4f01-8c79-f4d945de5af7",
@@ -3534,7 +5447,15 @@
       "url": "https://jobs.ashbyhq.com/iceye/a6d0bba0-2219-4f01-8c79-f4d945de5af7",
       "published_at": "2026-11-26T09:23:28.478000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Embedded"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "legora:5a51ffc6-f780-4c55-b130-5fc9ad51c31f",
@@ -3552,7 +5473,13 @@
       "url": "https://jobs.ashbyhq.com/legora/5a51ffc6-f780-4c55-b130-5fc9ad51c31f",
       "published_at": "2026-11-26T09:13:58.038000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": "ats",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000163826559",
@@ -3570,7 +5497,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163826559",
       "published_at": "2026-11-26T08:42:42.989000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000163815799",
@@ -3588,7 +5521,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000163815799",
       "published_at": "2026-11-26T07:20:08.229000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "black-forest-labs:7f3983ee-a0a5-4729-a392-e8def4e64cb7",
@@ -3606,7 +5545,15 @@
       "url": "https://jobs.ashbyhq.com/black-forest-labs/7f3983ee-a0a5-4729-a392-e8def4e64cb7",
       "published_at": "2026-11-26T01:50:20.057000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "supabase:da282b12-4c4a-4eb1-b983-58543ed58ec5",
@@ -3624,7 +5571,21 @@
       "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5",
       "published_at": "2026-11-25T22:06:23.726000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Go",
+        "Rust",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "too-good-to-go:3b959b96-c968-4d41-8d0b-b8e97ce32a5d",
@@ -3642,7 +5603,22 @@
       "url": "https://jobs.ashbyhq.com/toogoodtogo/3b959b96-c968-4d41-8d0b-b8e97ce32a5d",
       "published_at": "2026-11-25T19:44:29.185000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "CI/CD",
+        "Python",
+        "Go",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Linux"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "too-good-to-go:d1c06433-4194-4edd-8c8e-e57cbdbda7a4",
@@ -3660,7 +5636,19 @@
       "url": "https://jobs.ashbyhq.com/toogoodtogo/d1c06433-4194-4edd-8c8e-e57cbdbda7a4",
       "published_at": "2026-11-25T19:44:19.239000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "CI/CD",
+        "Python",
+        "Go",
+        "Terraform"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "isar-aerospace:5048699101",
@@ -3678,7 +5666,22 @@
       "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101",
       "published_at": "2026-11-25T16:40:42Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "React",
+        "PostgreSQL",
+        "TypeScript",
+        "Linux",
+        "CI/CD",
+        "Security",
+        "FastAPI"
+      ],
+      "employment_type": null
     },
     {
       "uid": "lovable:e826f9a8-e380-4c6b-a869-4b92e42d3f5a",
@@ -3696,7 +5699,18 @@
       "url": "https://jobs.ashbyhq.com/lovable/e826f9a8-e380-4c6b-a869-4b92e42d3f5a",
       "published_at": "2026-11-25T16:38:54.003000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "Python",
+        "Go",
+        "Linux"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "stripe:8336697",
@@ -3714,7 +5728,13 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8336697",
       "published_at": "2026-11-25T15:44:22Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
     },
     {
       "uid": "deliveroo:8416977",
@@ -3732,7 +5752,21 @@
       "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8416977",
       "published_at": "2026-11-25T14:24:08Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Ruby",
+        "Python",
+        "Go",
+        "Rust",
+        "Scala",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "employment_type": null
     },
     {
       "uid": "stripe:8396176",
@@ -3750,7 +5784,13 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8396176",
       "published_at": "2026-11-25T14:07:24Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
     },
     {
       "uid": "magazino:2905493",
@@ -3768,7 +5808,22 @@
       "url": "https://magazino.jobs.personio.de/job/2905493",
       "published_at": "2026-11-25T13:46:17Z",
       "date_precision": "published",
-      "ats_provider": "personio"
+      "ats_provider": "personio",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "CI/CD",
+        "Python",
+        "Linux",
+        "Go",
+        "Rust",
+        "Kubernetes",
+        "AWS",
+        "GCP"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "adyen:8355381",
@@ -3786,7 +5841,15 @@
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8355381",
       "published_at": "2026-11-25T13:42:05Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "hellofresh:8366501",
@@ -3804,7 +5867,22 @@
       "url": "https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501",
       "published_at": "2026-11-25T13:14:30Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kafka",
+        "Terraform",
+        "Python",
+        "Java",
+        "Scala",
+        "PostgreSQL",
+        "Kubernetes",
+        "AWS"
+      ],
+      "employment_type": null
     },
     {
       "uid": "ubisoft:744000163678909",
@@ -3822,7 +5900,13 @@
       "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000163678909",
       "published_at": "2026-11-25T12:52:28.707000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "qonto:a1ba63e9-e5f7-46f5-950f-df129b012418",
@@ -3842,7 +5926,22 @@
       "url": "https://jobs.ashbyhq.com/qonto/a1ba63e9-e5f7-46f5-950f-df129b012418",
       "published_at": "2026-11-25T12:23:34.813000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Kotlin",
+        "Ruby",
+        "Swift",
+        "React",
+        "PostgreSQL",
+        "Kafka",
+        "Kubernetes"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "oura:4516618009",
@@ -3860,7 +5959,20 @@
       "url": "https://job-boards.greenhouse.io/oura/jobs/4516618009",
       "published_at": "2026-11-25T12:07:14Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Databricks",
+        "MLOps",
+        "LLM",
+        "Spark",
+        "AWS",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "monzo:8392754",
@@ -3878,7 +5990,22 @@
       "url": "https://job-boards.greenhouse.io/monzo/jobs/8392754",
       "published_at": "2026-11-25T12:05:03Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Java",
+        "Scala",
+        "React",
+        "Kafka",
+        "Docker",
+        "Kubernetes",
+        "AWS"
+      ],
+      "employment_type": null
     },
     {
       "uid": "monzo:8392560",
@@ -3892,11 +6019,26 @@
       "location_raw": "London",
       "workplace_type": "Remote",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "£130K – £170K / year",
       "url": "https://job-boards.greenhouse.io/monzo/jobs/8392560",
       "published_at": "2026-11-25T10:51:35Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "offered",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Java",
+        "Scala",
+        "React",
+        "Kafka",
+        "Docker",
+        "Kubernetes",
+        "AWS"
+      ],
+      "employment_type": null
     },
     {
       "uid": "monzo:8392368",
@@ -3910,11 +6052,26 @@
       "location_raw": "Cardiff, London or Remote (UK)",
       "workplace_type": "Remote",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "£105K – £135K / year",
       "url": "https://job-boards.greenhouse.io/monzo/jobs/8392368",
       "published_at": "2026-11-25T10:51:09Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "offered",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Java",
+        "Scala",
+        "React",
+        "Kafka",
+        "Docker",
+        "Kubernetes",
+        "AWS"
+      ],
+      "employment_type": null
     },
     {
       "uid": "supabase:62ad3b86-3a18-435a-ab29-dc62b77154e5",
@@ -3932,7 +6089,17 @@
       "url": "https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5",
       "published_at": "2026-11-25T10:22:02.493000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "PostgreSQL",
+        "Kubernetes"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000163649609",
@@ -3950,7 +6117,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163649609",
       "published_at": "2026-11-25T10:17:43.394000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "kpler:b00e4198-1c2d-4862-8b97-f0d14a125237",
@@ -3970,7 +6143,21 @@
       "url": "https://jobs.lever.co/kpler/b00e4198-1c2d-4862-8b97-f0d14a125237",
       "published_at": "2026-11-25T10:06:59.284000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "qonto:1c527138-c252-417d-92cb-a9793857ca10",
@@ -3988,7 +6175,21 @@
       "url": "https://jobs.ashbyhq.com/qonto/1c527138-c252-417d-92cb-a9793857ca10",
       "published_at": "2026-11-25T09:55:19.287000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Python",
+        "Ruby",
+        "PostgreSQL",
+        "Kafka",
+        "Kubernetes",
+        "AWS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "zopa:0c5025d8-983f-4200-9050-57d4d29b7592",
@@ -4006,7 +6207,20 @@
       "url": "https://jobs.lever.co/zopa/0c5025d8-983f-4200-9050-57d4d29b7592",
       "published_at": "2026-11-25T09:28:55.504000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Android",
+        "Kotlin",
+        "Swift",
+        "CI/CD",
+        "React",
+        "iOS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "hellofresh:8382590",
@@ -4024,7 +6238,22 @@
       "url": "https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590",
       "published_at": "2026-11-24T19:42:48Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Databricks",
+        "Python",
+        "SQL",
+        "Kafka",
+        "Spark",
+        "Terraform",
+        "CI/CD",
+        "LLM"
+      ],
+      "employment_type": null
     },
     {
       "uid": "hellofresh:8402212",
@@ -4042,7 +6271,17 @@
       "url": "https://careers.hellofresh.com/global/en/job/8402212?gh_jid=8402212",
       "published_at": "2026-11-24T17:07:07Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Databricks",
+        "Python",
+        "SQL"
+      ],
+      "employment_type": null
     },
     {
       "uid": "legora:cbc278ab-57d5-4009-a928-ca92f896517f",
@@ -4060,7 +6299,20 @@
       "url": "https://jobs.ashbyhq.com/legora/cbc278ab-57d5-4009-a928-ca92f896517f",
       "published_at": "2026-11-24T15:51:53.175000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Kubernetes",
+        "AWS",
+        "Azure"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000163483948",
@@ -4078,7 +6330,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163483948",
       "published_at": "2026-11-24T15:15:20.428000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "kpn:744000163472445",
@@ -4096,7 +6354,13 @@
       "url": "https://jobs.smartrecruiters.com/KPN/744000163472445",
       "published_at": "2026-11-24T14:52:24.684000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "kpn:744000163476709",
@@ -4114,7 +6378,13 @@
       "url": "https://jobs.smartrecruiters.com/KPN/744000163476709",
       "published_at": "2026-11-24T14:49:15.402000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000163475220",
@@ -4132,7 +6402,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163475220",
       "published_at": "2026-11-24T14:42:34.542000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "iceye:5613d6f6-24be-4ebf-9b0e-a2284fd21650",
@@ -4150,7 +6426,17 @@
       "url": "https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650",
       "published_at": "2026-11-24T14:28:01.459000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Computer Vision",
+        "Embedded"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "proton:5047491101",
@@ -4168,11 +6454,23 @@
       "location_raw": "Barcelona, Spain; Paris, France; London, United Kingdom; Geneva, Switzerland",
       "workplace_type": "Unknown",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€37K – €68K / year",
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5047491101",
       "published_at": "2026-11-24T14:24:25Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Swift",
+        "iOS",
+        "Android",
+        "Rust",
+        "Kotlin"
+      ],
+      "employment_type": null
     },
     {
       "uid": "hellofresh:8402204",
@@ -4190,7 +6488,22 @@
       "url": "https://careers.hellofresh.com/global/en/job/8402204?gh_jid=8402204",
       "published_at": "2026-11-24T14:19:54Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "iOS",
+        "Android",
+        "LLM",
+        "GraphQL",
+        "Kotlin"
+      ],
+      "employment_type": null
     },
     {
       "uid": "proton:5047344101",
@@ -4206,11 +6519,17 @@
       "location_raw": "Barcelona; Geneva;",
       "workplace_type": "Unknown",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€49K – €80K / year",
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5047344101",
       "published_at": "2026-11-24T14:18:14Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
     },
     {
       "uid": "iceye:002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -4228,7 +6547,18 @@
       "url": "https://jobs.ashbyhq.com/iceye/002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
       "published_at": "2026-11-24T14:16:49.785000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "proton:5047353101",
@@ -4245,11 +6575,19 @@
       "location_raw": "Barcelona; Geneva; London;",
       "workplace_type": "Unknown",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€49K – €104K / year",
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5047353101",
       "published_at": "2026-11-24T14:15:28Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "proton:5047514101",
@@ -4270,7 +6608,16 @@
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5047514101",
       "published_at": "2026-11-24T14:03:04Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Linux",
+        "Python"
+      ],
+      "employment_type": null
     },
     {
       "uid": "upvest:bc9437fe-dd30-4ed1-be0c-eed956360476",
@@ -4290,7 +6637,20 @@
       "url": "https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476",
       "published_at": "2026-11-24T14:01:03.363000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "Go",
+        "React",
+        "Java",
+        "Kotlin",
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "magazino:2903341",
@@ -4308,7 +6668,15 @@
       "url": "https://magazino.jobs.personio.de/job/2903341",
       "published_at": "2026-11-24T13:56:53Z",
       "date_precision": "published",
-      "ats_provider": "personio"
+      "ats_provider": "personio",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Databricks"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "doctolib:b74850a3-cf80-4583-b00a-69bd9344978e",
@@ -4326,7 +6694,22 @@
       "url": "https://jobs.ashbyhq.com/doctolib/b74850a3-cf80-4583-b00a-69bd9344978e",
       "published_at": "2026-11-24T13:44:51.846000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kotlin",
+        "React",
+        "TypeScript",
+        "Python",
+        "Java",
+        "Ruby",
+        "Swift",
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "alan:2e09e54e-fc8a-4f61-9b19-36804d5413c6",
@@ -4344,7 +6727,18 @@
       "url": "https://jobs.ashbyhq.com/alan/2e09e54e-fc8a-4f61-9b19-36804d5413c6",
       "published_at": "2026-11-24T13:25:59.603000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "React",
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "deliveroo:8413856",
@@ -4362,7 +6756,22 @@
       "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8413856",
       "published_at": "2026-11-24T13:16:32Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Ruby",
+        "React",
+        "Python",
+        "Rust",
+        "Scala",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "employment_type": null
     },
     {
       "uid": "bosch:744000163456519",
@@ -4380,7 +6789,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163456519",
       "published_at": "2026-11-24T13:16:06.148000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "alan:ee153e20-668b-4388-a4d1-370ddac39542",
@@ -4401,7 +6816,18 @@
       "url": "https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542",
       "published_at": "2026-11-24T12:53:55.977000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "LLM",
+        "React",
+        "PostgreSQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "alan:1b8c1b77-5259-4dfc-bb01-b7c970664bd6",
@@ -4422,7 +6848,18 @@
       "url": "https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6",
       "published_at": "2026-11-24T12:52:58.872000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "not_offered",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "LLM",
+        "React",
+        "PostgreSQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "spotify:99bb307d-40e7-4559-ab85-a7fbe6c9093f",
@@ -4442,7 +6879,18 @@
       "url": "https://jobs.lever.co/spotify/99bb307d-40e7-4559-ab85-a7fbe6c9093f",
       "published_at": "2026-11-24T11:48:41.687000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "C++",
+        "Android",
+        "Python",
+        "TypeScript"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "gitlab:8937275002",
@@ -4462,7 +6910,22 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
       "published_at": "2026-11-24T11:10:33Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "LLM",
+        "CI/CD",
+        "Security",
+        "LangChain",
+        "GCP",
+        "Python",
+        "Go",
+        "Terraform"
+      ],
+      "employment_type": null
     },
     {
       "uid": "celonis:7978346003",
@@ -4480,7 +6943,20 @@
       "url": "https://job-boards.greenhouse.io/celonis/jobs/7978346003?gh_jid=7978346003",
       "published_at": "2026-11-24T11:03:58Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "LLM",
+        "FastAPI",
+        "PostgreSQL",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "sumup:8959714002",
@@ -4500,7 +6976,19 @@
       "url": "https://sumup.com/careers/positions/8959714002?gh_jid=8959714002",
       "published_at": "2026-11-24T10:29:54Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "Go",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "snyk:4f713b3d-469f-47fe-97f3-6ad6a93a84f8",
@@ -4518,7 +7006,17 @@
       "url": "https://jobs.ashbyhq.com/Snyk/4f713b3d-469f-47fe-97f3-6ad6a93a84f8",
       "published_at": "2026-11-24T10:17:53.299000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Go"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "ottonova:2902591",
@@ -4536,7 +7034,13 @@
       "url": "https://ottonova.jobs.personio.de/job/2902591",
       "published_at": "2026-11-24T10:03:55Z",
       "date_precision": "published",
-      "ats_provider": "personio"
+      "ats_provider": "personio",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "qonto:5acea438-a2f1-44cf-80ad-9cf0ce8caef9",
@@ -4558,7 +7062,16 @@
       "url": "https://jobs.ashbyhq.com/qonto/5acea438-a2f1-44cf-80ad-9cf0ce8caef9",
       "published_at": "2026-11-24T09:47:02.420000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Snowflake",
+        "SQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "tomtom:f68df92f-6cbb-4ffb-9a3f-1ce22156c389",
@@ -4576,7 +7089,22 @@
       "url": "https://jobs.eu.lever.co/tomtom/f68df92f-6cbb-4ffb-9a3f-1ce22156c389",
       "published_at": "2026-11-24T09:46:21.978000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "RAG",
+        "TypeScript",
+        "React",
+        "Angular",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000163411024",
@@ -4594,7 +7122,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163411024",
       "published_at": "2026-11-24T09:23:15.535000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000163410519",
@@ -4612,7 +7146,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163410519",
       "published_at": "2026-11-24T09:07:48.932000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "internship"
     },
     {
       "uid": "satispay:31e09fdd-2cd3-4156-a99d-c09a1733c50a",
@@ -4626,11 +7166,23 @@
       "location_raw": "Milan, Italy",
       "workplace_type": "Hybrid",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€48K – €54K / year",
       "url": "https://jobs.ashbyhq.com/satispay/31e09fdd-2cd3-4156-a99d-c09a1733c50a",
       "published_at": "2026-11-24T08:59:10.821000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "SQL",
+        "LLM",
+        "dbt",
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "alan:db5dd7b8-0468-4dfc-87ac-03337bf1a674",
@@ -4651,7 +7203,20 @@
       "url": "https://jobs.ashbyhq.com/alan/db5dd7b8-0468-4dfc-87ac-03337bf1a674",
       "published_at": "2026-11-24T08:55:21.354000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "JavaScript",
+        "React",
+        "Java",
+        "C#",
+        "PostgreSQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "tide:8215099003",
@@ -4671,7 +7236,19 @@
       "url": "https://job-boards.greenhouse.io/tide/jobs/8215099003",
       "published_at": "2026-11-24T07:20:01Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "GCP",
+        "Python",
+        "Terraform",
+        "AWS",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "tide:8215098003",
@@ -4691,7 +7268,19 @@
       "url": "https://job-boards.greenhouse.io/tide/jobs/8215098003",
       "published_at": "2026-11-24T07:19:20Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "GCP",
+        "Python",
+        "Terraform",
+        "AWS",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "iceye:f38baf0b-6f74-47c0-a3dd-5ae19a7798f4",
@@ -4709,7 +7298,17 @@
       "url": "https://jobs.ashbyhq.com/iceye/f38baf0b-6f74-47c0-a3dd-5ae19a7798f4",
       "published_at": "2026-11-24T07:15:37.111000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "Terraform",
+        "AWS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "wandelbots:2901641",
@@ -4727,7 +7326,20 @@
       "url": "https://wandelbots.jobs.personio.de/job/2901641",
       "published_at": "2026-11-23T18:18:26Z",
       "date_precision": "published",
-      "ats_provider": "personio"
+      "ats_provider": "personio",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Kafka",
+        "Kubernetes",
+        "ROS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000163287397",
@@ -4745,7 +7357,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000163287397",
       "published_at": "2026-11-23T17:35:49.743000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wolt:8262171",
@@ -4763,7 +7381,17 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171",
       "published_at": "2026-11-23T16:15:28Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "iOS",
+        "Android",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "adyen:8405650",
@@ -4781,7 +7409,13 @@
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8405650",
       "published_at": "2026-11-23T16:02:22Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
     },
     {
       "uid": "adyen:8288601",
@@ -4799,7 +7433,19 @@
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8288601",
       "published_at": "2026-11-23T15:47:30Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "MLOps",
+        "Kubernetes",
+        "Python",
+        "Java",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "proton:5044448101",
@@ -4817,11 +7463,26 @@
       "location_raw": "Paris, France; Barcelona, Spain; London, United Kingdom; Geneva, Switzerland",
       "workplace_type": "Unknown",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€38K – €69K / year",
       "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5044448101",
       "published_at": "2026-11-23T15:31:31Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "Rust",
+        "Java",
+        "PHP",
+        "React"
+      ],
+      "employment_type": null
     },
     {
       "uid": "iceye:0b21baf2-aca9-49d5-8a8e-d49803845f14",
@@ -4839,7 +7500,16 @@
       "url": "https://jobs.ashbyhq.com/iceye/0b21baf2-aca9-49d5-8a8e-d49803845f14",
       "published_at": "2026-11-23T14:17:53.826000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "Linux"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "magazino:2901090",
@@ -4857,7 +7527,19 @@
       "url": "https://magazino.jobs.personio.de/job/2901090",
       "published_at": "2026-11-23T14:10:49Z",
       "date_precision": "published",
-      "ats_provider": "personio"
+      "ats_provider": "personio",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Embedded",
+        "Python",
+        "Rust",
+        "C++",
+        "ROS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "magazino:2901071",
@@ -4875,7 +7557,19 @@
       "url": "https://magazino.jobs.personio.de/job/2901071",
       "published_at": "2026-11-23T14:01:46Z",
       "date_precision": "published",
-      "ats_provider": "personio"
+      "ats_provider": "personio",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Embedded",
+        "Python",
+        "Rust",
+        "C++",
+        "ROS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "elastic:8411240",
@@ -4895,11 +7589,24 @@
       "location_raw": "Ireland; Poland; Portugal; Spain; Greece; United Kingdom",
       "workplace_type": "Unknown",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "€87.3K – €138.1K / year",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240",
       "published_at": "2026-11-23T13:52:06Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "AWS",
+        "Python",
+        "PostgreSQL",
+        "GCP",
+        "Azure",
+        "Spark"
+      ],
+      "employment_type": null
     },
     {
       "uid": "doctolib:f2439e50-8f41-427e-b080-6ae99123433b",
@@ -4917,7 +7624,22 @@
       "url": "https://jobs.ashbyhq.com/doctolib/f2439e50-8f41-427e-b080-6ae99123433b",
       "published_at": "2026-11-23T13:47:09.197000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Java",
+        "Kotlin",
+        "Ruby",
+        "Swift",
+        "LLM",
+        "React"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "sumup:8958363002",
@@ -4937,7 +7659,17 @@
       "url": "https://sumup.com/careers/positions/8958363002?gh_jid=8958363002",
       "published_at": "2026-11-23T13:40:33Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Embedded",
+        "Android",
+        "Linux"
+      ],
+      "employment_type": null
     },
     {
       "uid": "uipath:92db530d-7c96-4ef0-8d22-cb59b01179bf",
@@ -4955,7 +7687,22 @@
       "url": "https://jobs.ashbyhq.com/uipath/92db530d-7c96-4ef0-8d22-cb59b01179bf",
       "published_at": "2026-11-23T13:13:12.763000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "C#",
+        "Computer Vision",
+        "Python",
+        "TypeScript",
+        "Java",
+        "C++",
+        "LLM",
+        "SQL"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000163211064",
@@ -4973,7 +7720,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163211064",
       "published_at": "2026-11-23T12:34:46.203000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000163210699",
@@ -4991,7 +7744,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163210699",
       "published_at": "2026-11-23T12:26:49.401000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "part_time"
     },
     {
       "uid": "cognite:4997889101",
@@ -5011,7 +7770,22 @@
       "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4997889101",
       "published_at": "2026-11-23T11:54:44Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "AWS",
+        "GCP",
+        "Azure",
+        "CI/CD",
+        "Java",
+        "SQL",
+        "Databricks"
+      ],
+      "employment_type": null
     },
     {
       "uid": "docplanner:a28b584d-1337-4af1-97f1-c0721c7c94ac",
@@ -5029,7 +7803,19 @@
       "url": "https://jobs.ashbyhq.com/docplanner/a28b584d-1337-4af1-97f1-c0721c7c94ac",
       "published_at": "2026-11-23T10:41:55.917000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "Go",
+        "Terraform",
+        "AWS",
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "docplanner:f9a83ac9-65f7-47ce-8c5f-d81bc21b6380",
@@ -5047,7 +7833,19 @@
       "url": "https://jobs.ashbyhq.com/docplanner/f9a83ac9-65f7-47ce-8c5f-d81bc21b6380",
       "published_at": "2026-11-23T10:39:32.369000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "Go",
+        "Terraform",
+        "AWS",
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "lovable:6cda61dd-7c40-453e-9f75-7fd199c06f02",
@@ -5065,7 +7863,22 @@
       "url": "https://jobs.ashbyhq.com/lovable/6cda61dd-7c40-453e-9f75-7fd199c06f02",
       "published_at": "2026-11-23T10:10:10.241000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "AWS",
+        "GCP",
+        "Terraform",
+        "Go",
+        "Azure",
+        "Python",
+        "TypeScript"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000163180410",
@@ -5083,7 +7896,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000163180410",
       "published_at": "2026-11-23T10:01:04.197000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000163163139",
@@ -5101,7 +7920,15 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163163139",
       "published_at": "2026-11-23T08:54:01.484000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Java"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "black-forest-labs:d7f7ddc7-525b-4222-883b-8131739bb210",
@@ -5115,11 +7942,24 @@
       "location_raw": "Freiburg (Germany)",
       "workplace_type": "On-site",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€140K – €190K / year",
       "url": "https://jobs.ashbyhq.com/black-forest-labs/d7f7ddc7-525b-4222-883b-8131739bb210",
       "published_at": "2026-11-23T05:24:42.198000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "LLM",
+        "Go",
+        "Rust",
+        "React"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "stripe:8407180",
@@ -5137,7 +7977,16 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8407180",
       "published_at": "2026-11-22T20:55:37Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Java",
+        "Ruby"
+      ],
+      "employment_type": null
     },
     {
       "uid": "wolt:8262212",
@@ -5157,7 +8006,22 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262212",
       "published_at": "2026-11-22T19:34:52Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Kafka",
+        "Snowflake",
+        "Kotlin",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Kubernetes"
+      ],
+      "employment_type": null
     },
     {
       "uid": "legora:bb0aaeaa-d380-4e88-be7a-12f738af574d",
@@ -5175,7 +8039,13 @@
       "url": "https://jobs.ashbyhq.com/legora/bb0aaeaa-d380-4e88-be7a-12f738af574d",
       "published_at": "2026-11-22T08:35:17.471000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "elastic:8407567",
@@ -5199,11 +8069,20 @@
       "location_raw": "United Kingdom; Switzerland; Spain; Romania; Portugal; Poland (+4 more)",
       "workplace_type": "Unknown",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "€80.4K – €127.2K / year",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567",
       "published_at": "2026-11-20T23:40:45Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Java",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "elastic:8407526",
@@ -5228,11 +8107,21 @@
       "location_raw": "United Kingdom; Switzerland; Spain; Romania; Portugal; Poland (+5 more)",
       "workplace_type": "Remote",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "€80.4K – €127.2K / year",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526",
       "published_at": "2026-11-20T23:19:52Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "elastic:8407510",
@@ -5250,7 +8139,17 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8407510&gh_jid=8407510",
       "published_at": "2026-11-20T23:17:45Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "elastic:8406174",
@@ -5274,11 +8173,21 @@
       "location_raw": "United Kingdom; Switzerland; Spain; Romania; Portugal; Poland (+4 more)",
       "workplace_type": "Unknown",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "€67K – €106K / year",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174",
       "published_at": "2026-11-20T17:17:11Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "satispay:c055743f-1113-4fad-950a-f02b1bd556af",
@@ -5296,7 +8205,16 @@
       "url": "https://jobs.ashbyhq.com/satispay/c055743f-1113-4fad-950a-f02b1bd556af",
       "published_at": "2026-11-20T16:05:00.450000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "AWS"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "stripe:8405596",
@@ -5314,7 +8232,19 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8405596",
       "published_at": "2026-11-20T16:02:37Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Java",
+        "C++",
+        "SQL",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "bosch:744000162762479",
@@ -5332,7 +8262,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162762479",
       "published_at": "2026-11-20T15:29:43.164000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "wise:744000162755434",
@@ -5350,7 +8286,15 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000162755434",
       "published_at": "2026-11-20T15:01:42.651000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Java"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "ubisoft:744000162754379",
@@ -5368,7 +8312,13 @@
       "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000162754379",
       "published_at": "2026-11-20T14:58:34.899000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "ubisoft:744000162754259",
@@ -5386,7 +8336,13 @@
       "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000162754259",
       "published_at": "2026-11-20T14:57:55.207000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "ubisoft:744000162752990",
@@ -5404,7 +8360,15 @@
       "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000162752990",
       "published_at": "2026-11-20T14:55:37.179000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [
+        "Linux"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "doctolib:91210409-2aaa-4eec-9f14-c32b18fbc10c",
@@ -5422,7 +8386,22 @@
       "url": "https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c",
       "published_at": "2026-11-20T14:25:18.709000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Ruby",
+        "TypeScript",
+        "Kotlin",
+        "LLM",
+        "RAG",
+        "React",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "ubisoft:744000162743259",
@@ -5440,7 +8419,13 @@
       "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000162743259",
       "published_at": "2026-11-20T14:10:01.617000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "grafana-labs:6267141004",
@@ -5457,11 +8442,22 @@
       "location_raw": "United Kingdom (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "£107.1K – £128.5K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267141004",
       "published_at": "2026-11-20T13:53:18Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6267147004",
@@ -5478,11 +8474,22 @@
       "location_raw": "Spain (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€96.8K – €116.2K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267147004",
       "published_at": "2026-11-20T13:53:16Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "grafana-labs:6267148004",
@@ -5499,11 +8506,22 @@
       "location_raw": "Republic of Ireland (Remote)",
       "workplace_type": "Remote",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€121.1K – €145.4K / year",
       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267148004",
       "published_at": "2026-11-20T13:53:14Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Kubernetes",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "employment_type": null
     },
     {
       "uid": "kpn:744000162736849",
@@ -5521,7 +8539,13 @@
       "url": "https://jobs.smartrecruiters.com/KPN/744000162736849",
       "published_at": "2026-11-20T13:38:55.271000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "kpn:744000162735789",
@@ -5539,7 +8563,13 @@
       "url": "https://jobs.smartrecruiters.com/KPN/744000162735789",
       "published_at": "2026-11-20T13:35:07.212000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "iceye:e358575f-01c4-40ce-aac5-68f7255fce67",
@@ -5557,7 +8587,17 @@
       "url": "https://jobs.ashbyhq.com/iceye/e358575f-01c4-40ce-aac5-68f7255fce67",
       "published_at": "2026-11-20T13:16:52.999000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Security",
+        "LLM",
+        "CI/CD"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "iceye:9649c999-70dc-4620-9487-e664767fa88d",
@@ -5575,7 +8615,17 @@
       "url": "https://jobs.ashbyhq.com/iceye/9649c999-70dc-4620-9487-e664767fa88d",
       "published_at": "2026-11-20T12:41:30.576000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Embedded",
+        "Python",
+        "Linux"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "iceye:ef9b96f4-b5b2-403c-9bb7-b07a339a5c82",
@@ -5593,7 +8643,15 @@
       "url": "https://jobs.ashbyhq.com/iceye/ef9b96f4-b5b2-403c-9bb7-b07a339a5c82",
       "published_at": "2026-11-20T12:29:45.877000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Python"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "zopa:2b2281d3-bd5b-474a-a932-33414180e2c2",
@@ -5611,7 +8669,18 @@
       "url": "https://jobs.lever.co/zopa/2b2281d3-bd5b-474a-a932-33414180e2c2",
       "published_at": "2026-11-20T12:08:27.576000Z",
       "date_precision": "published",
-      "ats_provider": "lever"
+      "ats_provider": "lever",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "iOS",
+        "Swift",
+        "CI/CD",
+        "Android"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "bosch:744000162715589",
@@ -5629,7 +8698,13 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589",
       "published_at": "2026-11-20T11:45:07.874000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "elastic:8405579",
@@ -5647,11 +8722,23 @@
       "location_raw": "Portugal; Greece; Spain",
       "workplace_type": "Unknown",
       "visa_sponsorship": "likely",
-      "salary_range": null,
+      "salary_range": "€55.8K – €88.3K / year",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8405579&gh_jid=8405579",
       "published_at": "2026-11-20T11:41:59Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Next.js",
+        "Node.js"
+      ],
+      "employment_type": null
     },
     {
       "uid": "kpn:744000162710104",
@@ -5669,7 +8756,13 @@
       "url": "https://jobs.smartrecruiters.com/KPN/744000162710104",
       "published_at": "2026-11-20T11:13:47.260000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     },
     {
       "uid": "black-forest-labs:e9c83e28-38ed-42f1-b9bd-609733e15f66",
@@ -5683,11 +8776,20 @@
       "location_raw": "Freiburg (Germany)",
       "workplace_type": "On-site",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€160K – €220K / year",
       "url": "https://jobs.ashbyhq.com/black-forest-labs/e9c83e28-38ed-42f1-b9bd-609733e15f66",
       "published_at": "2026-11-20T09:54:48.628000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "PyTorch",
+        "LLM"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "iceye:de2950d6-f413-4e74-a1dd-4ef3c62b74ab",
@@ -5701,11 +8803,26 @@
       "location_raw": "Espoo",
       "workplace_type": "Hybrid",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€6K – €8.5K / month",
       "url": "https://jobs.ashbyhq.com/iceye/de2950d6-f413-4e74-a1dd-4ef3c62b74ab",
       "published_at": "2026-11-20T09:45:17.604000Z",
       "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "ashby",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Go",
+        "Python",
+        "TypeScript",
+        "Rust",
+        "Java",
+        "Kotlin",
+        "React",
+        "Kafka"
+      ],
+      "employment_type": "full_time"
     },
     {
       "uid": "tide:8210388003",
@@ -5721,11 +8838,22 @@
       "location_raw": "Lithuania; Bulgaria",
       "workplace_type": "Unknown",
       "visa_sponsorship": "unknown",
-      "salary_range": null,
+      "salary_range": "€7.5K – €11K / month",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8210388003",
       "published_at": "2026-11-20T07:55:54Z",
       "date_precision": "published",
-      "ats_provider": "greenhouse"
+      "ats_provider": "greenhouse",
+      "salary_source": "posting",
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "AWS",
+        "CI/CD"
+      ],
+      "employment_type": null
     },
     {
       "uid": "wise:744000162669886",
@@ -5743,61 +8871,13 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000162669886",
       "published_at": "2026-11-20T07:53:55.669000Z",
       "date_precision": "published",
-      "ats_provider": "smartrecruiters"
-    },
-    {
-      "uid": "wise:744000162609551",
-      "company_slug": "wise",
-      "company_name": "Wise",
-      "title": "Senior Staff Software Engineer",
-      "role_category": "Software Engineering",
-      "seniority": "Staff / Principal / Lead",
-      "country": "United Kingdom",
-      "additional_countries": [],
-      "location_raw": "London, United Kingdom",
-      "workplace_type": "On-site",
-      "visa_sponsorship": "likely",
-      "salary_range": null,
-      "url": "https://jobs.smartrecruiters.com/Wise/744000162609551",
-      "published_at": "2026-11-19T21:51:28.562000Z",
-      "date_precision": "published",
-      "ats_provider": "smartrecruiters"
-    },
-    {
-      "uid": "wise:744000162609829",
-      "company_slug": "wise",
-      "company_name": "Wise",
-      "title": "Staff Software Engineer  - Consumer Onboarding",
-      "role_category": "Software Engineering",
-      "seniority": "Staff / Principal / Lead",
-      "country": "United Kingdom",
-      "additional_countries": [],
-      "location_raw": "London, United Kingdom",
-      "workplace_type": "Hybrid",
-      "visa_sponsorship": "likely",
-      "salary_range": null,
-      "url": "https://jobs.smartrecruiters.com/Wise/744000162609829",
-      "published_at": "2026-11-19T21:49:38.372000Z",
-      "date_precision": "published",
-      "ats_provider": "smartrecruiters"
-    },
-    {
-      "uid": "supabase:f035bda1-b5d3-4c5b-8736-b9c335fe1c3b",
-      "company_slug": "supabase",
-      "company_name": "Supabase",
-      "title": "Multigres Deployment Engineer",
-      "role_category": "Other Tech",
-      "seniority": "Unspecified",
-      "country": "Remote (Global)",
-      "additional_countries": [],
-      "location_raw": "Remote, Global",
-      "workplace_type": "Remote",
-      "visa_sponsorship": "unknown",
-      "salary_range": null,
-      "url": "https://jobs.ashbyhq.com/supabase/f035bda1-b5d3-4c5b-8736-b9c335fe1c3b",
-      "published_at": "2026-11-19T21:07:22.705000Z",
-      "date_precision": "published",
-      "ats_provider": "ashby"
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
     }
   ]
 }

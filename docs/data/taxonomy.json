@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "max_tags_per_job": 8,
+  "tags": [
+    {
+      "tag": "Python",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])python(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "TypeScript",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])typescript(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "JavaScript",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:javascript|ecmascript)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Go",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])golang(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        },
+        {
+          "source": "(?<=[,/(] )Go(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        },
+        {
+          "source": "(?<=[,/(])Go(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        },
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])Go(?= ?[,/)]| and | or | \\(| developer| engineer| backend| services| microservices| programming| code| 1\\.[0-9]| Engineer| Developer| Backend| Services| Programming| Microservices)",
+          "flags": ""
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Rust",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])rust(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Java",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])java(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Kotlin",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])kotlin(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "C++",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#])c\\+\\+(?![A-Za-z0-9_+#])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "C#",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#])(?:c#|csharp|c-sharp)(?![A-Za-z0-9_#])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "PHP",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])php(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Ruby",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])ruby(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        },
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])Rails(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Swift",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:SwiftUI|Swift)(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:ios|xcode|swiftui|apple|mobile|macos)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ]
+    },
+    {
+      "tag": "Scala",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])scala(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "SQL",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:sql|t-sql)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "PyTorch",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])pytorch(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "TensorFlow",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:tensorflow|keras)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "LLM",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:llms?|large language models?)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "RAG",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])RAG(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        },
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])retrieval[- ]augmented(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "NLP",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])NLP(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        },
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])natural language processing(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Computer Vision",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])computer vision(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "MLOps",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:mlops|ml ops)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "LangChain",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:langchain|langgraph)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Scikit-learn",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:scikit-learn|scikit learn|sklearn)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "CUDA",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])CUDA(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "React",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:React|ReactJS|React\\.js)(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Next.js",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])next\\.?js(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Vue",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:Vue|Vue\\.js|VueJS|Nuxt)(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Angular",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:Angular|AngularJS)(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Node.js",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:node\\.js|nodejs)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "FastAPI",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])fastapi(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Django",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])django(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Spring",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])Spring(?: Boot)?(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:java|kotlin)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ]
+    },
+    {
+      "tag": "Laravel",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])laravel(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "GraphQL",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])graphql(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "PostgreSQL",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:postgresql|postgres)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Redis",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])redis(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Kafka",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])kafka(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Spark",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:Spark|PySpark|Apache Spark)(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:data|sql|databricks|hadoop|etl|pipelines?|scala|python)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ]
+    },
+    {
+      "tag": "dbt",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])dbt(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Airflow",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])airflow(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Snowflake",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])snowflake(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Databricks",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])databricks(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "ClickHouse",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])clickhouse(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Docker",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])docker(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Kubernetes",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:kubernetes|k8s)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Terraform",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])terraform(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "AWS",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])AWS(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        },
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])amazon web services(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "GCP",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])GCP(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        },
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])google cloud(?: platform)?(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Azure",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])Azure(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Linux",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])linux(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "CI/CD",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])ci ?/ ?cd(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        },
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])continuous (?:integration|delivery)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "ROS",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])ROS2?(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:robot|robots|robotics|autonomous)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ]
+    },
+    {
+      "tag": "Embedded",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])embedded (?:systems?|software|c|c\\+\\+|linux|development|engineering)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        },
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:firmware|rtos|microcontrollers?)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "iOS",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])iOS(?![A-Za-z0-9_+#-])",
+          "flags": ""
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Android",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])android(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    },
+    {
+      "tag": "Security",
+      "patterns": [
+        {
+          "source": "(?<![A-Za-z0-9_+#.-])(?:application security|appsec|cyber ?security|information security|infosec|devsecops|cloud security|network security|product security|security engineer(?:ing)?|penetration test(?:ing)?|threat modell?ing)(?![A-Za-z0-9_+#-])",
+          "flags": "i"
+        }
+      ],
+      "requires": []
+    }
+  ]
+}
