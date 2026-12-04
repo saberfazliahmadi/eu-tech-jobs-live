@@ -3,13 +3,13 @@
 
 # 🇳🇴 Norway Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Norway. **6 active jobs** · last sync `2026-12-04T11:46:50Z`.
+Fresh, English-friendly tech & AI roles in Norway. **6 active jobs** · last sync `2026-12-04T14:58:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
 | **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Cognite** | Senior Solution Architect | Other Tech · Staff / Principal / Lead · `Python`, `AWS`, `GCP` | 🇩🇪 Germany +1 | `Greenhouse` | 10d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4997889101) |
+| **Cognite** | Senior Solution Architect | Other Tech · Staff / Principal / Lead · `Python`, `AWS`, `GCP` | 🇩🇪 Germany +1 | `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4997889101) |
 | **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `CI/CD` | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
 | **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `PostgreSQL`, `CI/CD` | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
 | **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |

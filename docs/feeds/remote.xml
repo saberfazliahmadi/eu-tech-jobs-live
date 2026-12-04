@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T11:46:50Z</updated>
+  <updated>2026-12-04T14:58:36Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -11,6 +11,43 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c</id>
+    <title>Senior AI Engineer 🇪🇺 — Pennylane (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c" />
+    <published>2026-12-04T14:45:55.684000Z</published>
+    <updated>2026-12-04T14:45:55.684000Z</updated>
+    <summary type="text">AI / ML · Senior · France (+4) · Remote · Stack: LLM, Python, Ruby, RAG, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Python" />
+    <category term="Ruby" />
+    <category term="RAG" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/uipath/bb60f840-1745-4f5e-a48c-41d67993b1f4</id>
+    <title>Senior Solution Engineer — UiPath (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/bb60f840-1745-4f5e-a48c-41d67993b1f4" />
+    <published>2026-12-04T14:43:47.810000Z</published>
+    <updated>2026-12-04T14:43:47.810000Z</updated>
+    <summary type="text">Other Tech · Senior · Poland · Remote · Stack: LLM, Security · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="LLM" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8968272002</id>
+    <title>Senior Solutions Architect — GitLab (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8968272002" />
+    <published>2026-12-04T11:48:06Z</published>
+    <updated>2026-12-04T11:48:06Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Germany · Remote · Stack: Security, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8970747002</id>
     <title>Senior Solutions Architect - SWE — GitLab (Sweden)</title>
@@ -414,7 +451,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035" />
     <published>2026-12-01T09:16:37.977000Z</published>
     <updated>2026-12-01T09:16:37.977000Z</updated>
-    <summary type="text">Mobile · Senior · Spain (+2) · Remote · Stack: Swift, iOS, LLM, CI/CD · Apply directly via ashby</summary>
+    <summary type="text">Mobile · Senior · Spain (+1) · Remote · Stack: Swift, iOS, LLM, CI/CD · Apply directly via ashby</summary>
     <category term="Mobile" />
     <category term="Swift" />
     <category term="iOS" />
@@ -669,47 +706,5 @@
     <category term="Security" />
     <category term="PostgreSQL" />
     <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/qonto/1c527138-c252-417d-92cb-a9793857ca10</id>
-    <title>Go Backend Engineer - Internal Systems — Qonto (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/1c527138-c252-417d-92cb-a9793857ca10" />
-    <published>2026-11-25T09:55:19.287000Z</published>
-    <updated>2026-11-25T09:55:19.287000Z</updated>
-    <summary type="text">Backend · United Kingdom · Remote · Stack: Go, Python, Ruby, PostgreSQL, Kafka, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="Backend" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="Ruby" />
-    <category term="PostgreSQL" />
-    <category term="Kafka" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542</id>
-    <title>Fullstack Software Engineer  (x/f/m) - Growth — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542" />
-    <published>2026-11-24T12:53:55.977000Z</published>
-    <updated>2026-11-24T12:53:55.977000Z</updated>
-    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6</id>
-    <title>Product Engineer  (x/f/m) - Growth — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6" />
-    <published>2026-11-24T12:52:58.872000Z</published>
-    <updated>2026-11-24T12:52:58.872000Z</updated>
-    <summary type="text">Software Engineering · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="React" />
-    <category term="PostgreSQL" />
   </entry>
 </feed>

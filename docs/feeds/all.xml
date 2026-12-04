@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml</id>
   <title>EU Tech &amp; AI Jobs — All fresh EU tech &amp; AI jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T11:46:50Z</updated>
+  <updated>2026-12-04T14:58:36Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/" />
   <author>
@@ -11,6 +11,75 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c</id>
+    <title>Senior AI Engineer 🇪🇺 — Pennylane (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c" />
+    <published>2026-12-04T14:45:55.684000Z</published>
+    <updated>2026-12-04T14:45:55.684000Z</updated>
+    <summary type="text">AI / ML · Senior · France (+4) · Remote · Stack: LLM, Python, Ruby, RAG, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Python" />
+    <category term="Ruby" />
+    <category term="RAG" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/uipath/bb60f840-1745-4f5e-a48c-41d67993b1f4</id>
+    <title>Senior Solution Engineer — UiPath (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/bb60f840-1745-4f5e-a48c-41d67993b1f4" />
+    <published>2026-12-04T14:43:47.810000Z</published>
+    <updated>2026-12-04T14:43:47.810000Z</updated>
+    <summary type="text">Other Tech · Senior · Poland · Remote · Stack: LLM, Security · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="LLM" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165255380</id>
+    <title>Development Engineer for MEMS Technology (f/m/div.) — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165255380" />
+    <published>2026-12-04T14:39:13.374000Z</published>
+    <updated>2026-12-04T14:39:13.374000Z</updated>
+    <summary type="text">Software Engineering · Mid-Level · Germany · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448</id>
+    <title>Senior Full Stack Engineer - Observability — Elastic (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448" />
+    <published>2026-12-04T13:42:51Z</published>
+    <updated>2026-12-04T13:42:51Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Greece (+1) · Salary: €61.1K – €96.6K / year · Visa likely (employer-level, unverified) · Stack: TypeScript, Go, Node.js · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="TypeScript" />
+    <category term="Go" />
+    <category term="Node.js" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8446044</id>
+    <title>Application Security Engineer — Intercom (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8446044" />
+    <published>2026-12-04T13:37:17Z</published>
+    <updated>2026-12-04T13:37:17Z</updated>
+    <summary type="text">Security · Ireland · Visa likely (employer-level, unverified) · Stack: Security, LLM · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8968272002</id>
+    <title>Senior Solutions Architect — GitLab (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8968272002" />
+    <published>2026-12-04T11:48:06Z</published>
+    <updated>2026-12-04T11:48:06Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Germany · Remote · Stack: Security, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000165220269</id>
     <title>Senior Security Engineer — Delivery Hero (Greece)</title>
@@ -551,77 +620,6 @@
     <category term="Docker" />
     <category term="Kubernetes" />
     <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/nexthink/744000164888749</id>
-    <title>Data Analytics Lead (Product Intelligence) — Nexthink (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000164888749" />
-    <published>2026-12-02T20:24:11.344000Z</published>
-    <updated>2026-12-02T20:24:11.344000Z</updated>
-    <summary type="text">Data · Staff / Principal / Lead · Switzerland · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8943104002</id>
-    <title>Solutions Architect — GitLab (Remote (Global))</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8943104002" />
-    <published>2026-12-02T19:47:51Z</published>
-    <updated>2026-12-02T19:47:51Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · Remote (Global) · Remote · Stack: CI/CD, Security · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-    <category term="CI/CD" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5056937101</id>
-    <title>Engineering Manager — Proton (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5056937101" />
-    <published>2026-12-02T18:21:48Z</published>
-    <updated>2026-12-02T18:21:48Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Spain (+2) · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8438487&amp;gh_jid=8438487</id>
-    <title>Principal Software Engineer (Java) - Security - Elasticsearch — Elastic (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8438487&amp;gh_jid=8438487" />
-    <published>2026-12-02T18:00:31Z</published>
-    <updated>2026-12-02T18:00:31Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain (+2) · Salary: €80.4K – €127.2K / year · Visa likely (employer-level, unverified) · Stack: Java, Security · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c</id>
-    <title>Software Engineering Internship (CI, AI Security &amp; Engineering Factory) — Pennylane (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c" />
-    <published>2026-12-02T17:55:15.926000Z</published>
-    <updated>2026-12-02T17:55:15.926000Z</updated>
-    <summary type="text">Software Engineering · Intern / Working Student · France · Hybrid · Stack: Ruby, Rust, TypeScript, React, PostgreSQL, AWS · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Ruby" />
-    <category term="Rust" />
-    <category term="TypeScript" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/uipath/29d24bec-b56d-4768-9d04-623cd1523551</id>
-    <title>Senior Director of Engineering, SRE — UiPath (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/29d24bec-b56d-4768-9d04-623cd1523551" />
-    <published>2026-12-02T17:45:19.300000Z</published>
-    <updated>2026-12-02T17:45:19.300000Z</updated>
-    <summary type="text">DevOps / Cloud · Manager / Director · Romania · On-site · Stack: Go, Java, C++, C#, AWS, GCP, Azure · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Go" />
-    <category term="Java" />
-    <category term="C++" />
-    <category term="C#" />
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />

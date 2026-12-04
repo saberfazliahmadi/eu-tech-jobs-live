@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T11:46:50Z</updated>
+  <updated>2026-12-04T14:58:36Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -11,6 +11,17 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/uipath/bb60f840-1745-4f5e-a48c-41d67993b1f4</id>
+    <title>Senior Solution Engineer — UiPath (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/bb60f840-1745-4f5e-a48c-41d67993b1f4" />
+    <published>2026-12-04T14:43:47.810000Z</published>
+    <updated>2026-12-04T14:43:47.810000Z</updated>
+    <summary type="text">Other Tech · Senior · Poland · Remote · Stack: LLM, Security · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="LLM" />
+    <category term="Security" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000165195953</id>
     <title>Junior Software Developer (React) (f/m) — Bosch (Poland)</title>

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T11:46:50Z</updated>
+  <updated>2026-12-04T14:58:36Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -11,6 +11,21 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c</id>
+    <title>Senior AI Engineer 🇪🇺 — Pennylane (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c" />
+    <published>2026-12-04T14:45:55.684000Z</published>
+    <updated>2026-12-04T14:45:55.684000Z</updated>
+    <summary type="text">AI / ML · Senior · France (+4) · Remote · Stack: LLM, Python, Ruby, RAG, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Python" />
+    <category term="Ruby" />
+    <category term="RAG" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
   <entry>
     <id>https://jobs.lever.co/alice-bob/c2b4e234-494d-417a-9610-1ca74db5491d</id>
     <title>Senior RF &amp; Electronics Engineer — Alice &amp; Bob (France)</title>
@@ -144,7 +159,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035" />
     <published>2026-12-01T09:16:37.977000Z</published>
     <updated>2026-12-01T09:16:37.977000Z</updated>
-    <summary type="text">Mobile · Senior · Spain (+2) · Remote · Stack: Swift, iOS, LLM, CI/CD · Apply directly via ashby</summary>
+    <summary type="text">Mobile · Senior · Spain (+1) · Remote · Stack: Swift, iOS, LLM, CI/CD · Apply directly via ashby</summary>
     <category term="Mobile" />
     <category term="Swift" />
     <category term="iOS" />
@@ -229,18 +244,6 @@
     <category term="Software Engineering" />
     <category term="Linux" />
     <category term="Go" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0</id>
-    <title>Senior AI Engineer — Qonto (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0" />
-    <published>2026-11-27T14:38:55.951000Z</published>
-    <updated>2026-11-27T14:38:55.951000Z</updated>
-    <summary type="text">AI / ML · Senior · France (+3) · Hybrid · Stack: LLM, Python, AWS · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Python" />
-    <category term="AWS" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/uipath/5e7cf364-8056-491c-ba08-e3d6411712ab</id>
@@ -496,33 +499,5 @@
     <category term="Swift" />
     <category term="LLM" />
     <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Ubisoft2/744000162754379</id>
-    <title>Senior Software Engineer – AI Agent Platform (W/M/X) — Ubisoft (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Ubisoft2/744000162754379" />
-    <published>2026-11-20T14:58:34.899000Z</published>
-    <updated>2026-11-20T14:58:34.899000Z</updated>
-    <summary type="text">AI / ML · Senior · France · On-site · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Ubisoft2/744000162754259</id>
-    <title>Site Reliability Engineer – AI Applications (M/W/X) — Ubisoft (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Ubisoft2/744000162754259" />
-    <published>2026-11-20T14:57:55.207000Z</published>
-    <updated>2026-11-20T14:57:55.207000Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · France · On-site · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Ubisoft2/744000162752990</id>
-    <title>DevOps Linux - Game Services (W/M/X) — Ubisoft (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Ubisoft2/744000162752990" />
-    <published>2026-11-20T14:55:37.179000Z</published>
-    <updated>2026-11-20T14:55:37.179000Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · France · On-site · Stack: Linux · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Linux" />
   </entry>
 </feed>

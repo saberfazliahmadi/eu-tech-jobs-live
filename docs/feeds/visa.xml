@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T11:46:50Z</updated>
+  <updated>2026-12-04T14:58:36Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -11,6 +11,29 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448</id>
+    <title>Senior Full Stack Engineer - Observability — Elastic (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448" />
+    <published>2026-12-04T13:42:51Z</published>
+    <updated>2026-12-04T13:42:51Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Greece (+1) · Salary: €61.1K – €96.6K / year · Visa likely (employer-level, unverified) · Stack: TypeScript, Go, Node.js · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="TypeScript" />
+    <category term="Go" />
+    <category term="Node.js" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8446044</id>
+    <title>Application Security Engineer — Intercom (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8446044" />
+    <published>2026-12-04T13:37:17Z</published>
+    <updated>2026-12-04T13:37:17Z</updated>
+    <summary type="text">Security · Ireland · Visa likely (employer-level, unverified) · Stack: Security, LLM · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000165220269</id>
     <title>Senior Security Engineer — Delivery Hero (Greece)</title>
@@ -413,6 +436,15 @@
     <category term="Engineering Management" />
   </entry>
   <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165246379</id>
+    <title>Senior Software Engineer II - Risk Control &amp; Governance — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165246379" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000164261846</id>
     <title>Senior Data Scientist - (Global Search, Consumer) — Delivery Hero (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164261846" />
@@ -512,56 +544,5 @@
     <summary type="text">Software Engineering · Netherlands · Visa likely (employer-level, unverified) · Stack: CI/CD · Apply directly via greenhouse</summary>
     <category term="Software Engineering" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501</id>
-    <title>Senior Data Platform Engineer, Intelligent Platforms — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501" />
-    <published>2026-11-25T13:14:30Z</published>
-    <updated>2026-11-25T13:14:30Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Kafka, Terraform, Python, Java, Scala, PostgreSQL, Kubernetes, AWS · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kafka" />
-    <category term="Terraform" />
-    <category term="Python" />
-    <category term="Java" />
-    <category term="Scala" />
-    <category term="PostgreSQL" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/monzo/jobs/8392754</id>
-    <title>Senior Software Engineer — Monzo (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/monzo/jobs/8392754" />
-    <published>2026-11-25T12:05:03Z</published>
-    <updated>2026-11-25T12:05:03Z</updated>
-    <summary type="text">Software Engineering · Senior · Spain · Visa likely (employer-level, unverified) · Stack: Go, Java, Scala, React, Kafka, Docker, Kubernetes, AWS · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Go" />
-    <category term="Java" />
-    <category term="Scala" />
-    <category term="React" />
-    <category term="Kafka" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/monzo/jobs/8392560</id>
-    <title>Staff Backend Engineer — Monzo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/monzo/jobs/8392560" />
-    <published>2026-11-25T10:51:35Z</published>
-    <updated>2026-11-25T10:51:35Z</updated>
-    <summary type="text">Backend · Staff / Principal / Lead · United Kingdom · Remote · Salary: £130K – £170K / year · Visa offered (stated in posting) · Stack: Go, Java, Scala, React, Kafka, Docker, Kubernetes, AWS · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Go" />
-    <category term="Java" />
-    <category term="Scala" />
-    <category term="React" />
-    <category term="Kafka" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
   </entry>
 </feed>

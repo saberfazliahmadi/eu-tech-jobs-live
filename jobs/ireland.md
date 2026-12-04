@@ -3,11 +3,12 @@
 
 # 🇮🇪 Ireland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Ireland. **27 active jobs** · last sync `2026-12-04T11:46:50Z`.
+Fresh, English-friendly tech & AI roles in Ireland. **25 active jobs** · last sync `2026-12-04T14:58:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +6 | 🛂 Visa Likely · 💰 €88.4K – €109.5K / year · `Greenhouse` | 🔥 14h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035) |
+| **Intercom** | Application Security Engineer | Security · `Security`, `LLM` | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 🔥 1h · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8446044) |
+| **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +6 | 🛂 Visa Likely · 💰 €88.4K – €109.5K / year · `Greenhouse` | 🔥 17h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Australia \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Ireland \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇮🇪 Ireland +4 · Remote | 💰 €107.1K – €133.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004) |
 | **Grafana Labs** | Senior AI Engineer - Grafana AI/ML \| Germany \| Remote | AI / ML · Senior · `LLM`, `Docker`, `Kubernetes` | 🇩🇪 Germany +4 · Remote | 💰 €99.9K – €124.9K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004) |
@@ -24,15 +25,12 @@ Fresh, English-friendly tech & AI roles in Ireland. **27 active jobs** · last s
 | **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 | **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior · `Kubernetes`, `Go`, `AWS` | 🇬🇷 Greece +4 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Stripe** | Solutions Architect, Startups & SMB | Other Tech · Staff / Principal / Lead · `Go`, `Python`, `JavaScript` | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8417067) |
-| **Stripe** | Solutions Architect, Platforms | Other Tech · Staff / Principal / Lead | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8396176) |
-| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior · `AWS`, `Python`, `PostgreSQL` | 🇮🇪 Ireland +5 | 🛂 Visa Likely · 💰 €87.3K – €138.1K / year · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
+| **Stripe** | Solutions Architect, Startups & SMB | Other Tech · Staff / Principal / Lead · `Go`, `Python`, `JavaScript` | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8417067) |
+| **Stripe** | Solutions Architect, Platforms | Other Tech · Staff / Principal / Lead | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8396176) |
+| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior · `AWS`, `Python`, `PostgreSQL` | 🇮🇪 Ireland +5 | 🛂 Visa Likely · 💰 €87.3K – €138.1K / year · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
 | **Stripe** | Engineering Manager - Developer Tooling | Engineering Management · Manager / Director · `Java`, `Ruby` | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8407180) |
 | **Elastic** | Principal Software Engineer - Search Infra - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `CI/CD` | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407567&gh_jid=8407567) |
 | **Elastic** | Principal Software Engineer - Vector Search - Elasticsearch | Software Engineering · Staff / Principal / Lead · `Java`, `PostgreSQL`, `CI/CD` | 🇬🇧 United Kingdom +10 · Remote | 🛂 Visa Likely · 💰 €80.4K – €127.2K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526) |
 | **Elastic** | Senior Software Engineer - Vector Search - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇬🇧 United Kingdom +9 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) |
-| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| UK \| Remote | Engineering Management · Manager / Director · `Kubernetes`, `AWS`, `GCP` | 🇬🇧 United Kingdom +2 · Remote | 💰 £107.1K – £128.5K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267141004) |
-| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Spain \| Remote | Engineering Management · Manager / Director · `Kubernetes`, `AWS`, `GCP` | 🇪🇸 Spain +2 · Remote | 💰 €96.8K – €116.2K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267147004) |
-| **Grafana Labs** | Engineering Manager - Grafana Infrastructure \| Ireland \| Remote | Engineering Management · Manager / Director · `Kubernetes`, `AWS`, `GCP` | 🇮🇪 Ireland +2 · Remote | 💰 €121.1K – €145.4K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6267148004) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Ireland)

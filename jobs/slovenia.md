@@ -3,7 +3,7 @@
 
 # 🇸🇮 Slovenia Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Slovenia. **2 active jobs** · last sync `2026-12-04T11:46:50Z`.
+Fresh, English-friendly tech & AI roles in Slovenia. **2 active jobs** · last sync `2026-12-04T14:58:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|

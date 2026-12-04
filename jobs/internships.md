@@ -3,15 +3,15 @@
 
 # 🎓 Internships, Working Student & Junior Tech Jobs in Europe
 
-Fresh intern, working-student and junior / new-grad tech roles. **21 active jobs** · last sync `2026-12-04T11:46:50Z`.
+Fresh intern, working-student and junior / new-grad tech roles. **21 active jobs** · last sync `2026-12-04T14:58:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Junior Software Developer (React) (f/m) | Frontend · Junior / New Grad · `React` | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 🔥 1h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165195953) |
-| **TomTom** | Data Sourcing Intern | Data · Intern / Working Student | 🇳🇱 Netherlands · Hybrid | `Lever` | 🔥 2h · [Apply ↗](https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01) |
-| **Bosch** | Working Student - Data Integration Analyst | Data · Intern / Working Student | 🇷🇴 Romania · On-site | `SmartRecruiters` | 🔥 2h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165189311) |
-| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 🔥 18h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
-| **Alice & Bob** | C&B Data Analyst Intern F/M | Data · Intern / Working Student | 🇫🇷 France · Hybrid | `Lever` | 🔥 19h · [Apply ↗](https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88) |
+| **Bosch** | Junior Software Developer (React) (f/m) | Frontend · Junior / New Grad · `React` | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 🔥 5h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165195953) |
+| **TomTom** | Data Sourcing Intern | Data · Intern / Working Student | 🇳🇱 Netherlands · Hybrid | `Lever` | 🔥 5h · [Apply ↗](https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01) |
+| **Bosch** | Working Student - Data Integration Analyst | Data · Intern / Working Student | 🇷🇴 Romania · On-site | `SmartRecruiters` | 🔥 5h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165189311) |
+| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 🔥 22h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
+| **Alice & Bob** | C&B Data Analyst Intern F/M | Data · Intern / Working Student | 🇫🇷 France · Hybrid | `Lever` | 🔥 22h · [Apply ↗](https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88) |
 | **Bosch** | Mandatory Internship Data Analysis & Quality Management in Automotive | Data · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
 | **Pennylane** | Software Engineering Internship (CI, AI Security & Engineering Factory) | Software Engineering · Intern / Working Student · `Ruby`, `Rust`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) |
 | **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce | Mobile · Junior / New Grad · `Android` | 🇪🇸 Spain · On-site | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164846989) |
@@ -19,14 +19,14 @@ Fresh intern, working-student and junior / new-grad tech roles. **21 active jobs
 | **Graphcore** | Cloud Software Engineering Intern | Software Engineering · Intern / Working Student · `Kubernetes`, `Go`, `CI/CD` | 🇵🇱 Poland | 🚫 No Sponsorship · `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |
 | **Bosch** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) |
 | **Wolt** | Software Engineer I (Backend) - Benefits | Backend · Junior / New Grad · `Go`, `Kotlin`, `PostgreSQL` | 🇫🇮 Finland | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8420675) |
-| **Bosch** | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) |
-| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | AI / ML · Intern / Working Student · `Computer Vision` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
+| **Bosch** | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) |
+| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | AI / ML · Intern / Working Student · `Computer Vision` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
 | **Bosch** | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Embedded / Robotics · Intern / Working Student · `Embedded` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) |
 | **Doctolib** | AI Engineer Intern (x/f/m) - Paris | AI / ML · Intern / Working Student · `Python`, `Ruby`, `LLM` | 🇫🇷 France · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb) |
 | **Bosch** | Master Thesis on Robust Agentic HEMS Control using Time-Series Foundation Models via MCP | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164000849) |
 | **Celonis** | Intern Demo Experience & Applied AI | AI / ML · Intern / Working Student · `Python`, `SQL`, `LLM` | 🇪🇸 Spain | `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
-| **Bosch** | Internship in AI-Driven Innovation Management | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163456519) |
+| **Bosch** | Internship in AI-Driven Innovation Management | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163456519) |
 | **Bosch** | Academic Internship in Computer Science (f/m/div.) | Software Engineering · Intern / Working Student | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163410519) |
-| **Bosch** | Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.) | AI / ML · Intern / Working Student · Part-time | 🇩🇪 Germany · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163210699) |
+| **Bosch** | Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.) | AI / ML · Intern / Working Student · Part-time | 🇩🇪 Germany · On-site | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163210699) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student)

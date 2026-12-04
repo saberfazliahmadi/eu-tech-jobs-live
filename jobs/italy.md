@@ -3,14 +3,13 @@
 
 # 🇮🇹 Italy Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Italy. **10 active jobs** · last sync `2026-12-04T11:46:50Z`.
+Fresh, English-friendly tech & AI roles in Italy. **9 active jobs** · last sync `2026-12-04T14:58:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
+| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 🔥 <1h · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
 | **Bosch** | Senior Application Engineer | Other Tech · Senior | 🇮🇹 Italy · On-site | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164752325) |
-| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead · `Python`, `dbt`, `CI/CD` | 🇮🇹 Italy · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
-| **Qonto** | Senior Product Engineer - iOS/Swift | Mobile · Senior · `Swift`, `iOS`, `LLM` | 🇪🇸 Spain +2 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035) |
-| **Qonto** | Senior AI Engineer | AI / ML · Senior · `LLM`, `Python`, `AWS` | 🇫🇷 France +3 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
+| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead · `Python`, `dbt`, `CI/CD` | 🇮🇹 Italy · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
 | **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead · `Python` | 🇫🇷 France +3 · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **Legora** | Solutions Engineer - Milan | Other Tech | 🇮🇹 Italy · On-site | 💰 €72K – €105K · `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/legora/5a51ffc6-f780-4c55-b130-5fc9ad51c31f) |

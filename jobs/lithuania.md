@@ -3,11 +3,11 @@
 
 # 🇱🇹 Lithuania Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Lithuania. **5 active jobs** · last sync `2026-12-04T11:46:50Z`.
+Fresh, English-friendly tech & AI roles in Lithuania. **5 active jobs** · last sync `2026-12-04T14:58:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior · `Go`, `Kubernetes`, `AWS` | 🇩🇪 Germany +3 | `Greenhouse` | 2d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
+| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior · `Go`, `Kubernetes`, `AWS` | 🇩🇪 Germany +3 | `Greenhouse` | 3d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
 | **Tide** | IT Platforms Engineer | Other Tech · `Python`, `Terraform`, `GCP` | 🇧🇬 Bulgaria +1 | `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220799003) |
 | **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 | **Tide** | Staff IT Platform Architect | DevOps / Cloud · Staff / Principal / Lead · `GCP`, `Python`, `Terraform` | 🇱🇹 Lithuania +1 | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8215099003) |
