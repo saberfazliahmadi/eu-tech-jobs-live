@@ -16,6 +16,8 @@
 
 ⭐ **Star this repo** to bookmark it — the list refreshes every day.
 
+<img src="docs/assets/demo-preview.gif" alt="EU Tech &amp; AI Jobs — Live pipeline and Posting X-Ray overview" width="760" />
+
 </div>
 
 ---

@@ -37,3 +37,6 @@ desktop.ini
 .idea/
 *.swp
 *.swo
+
+# Social-media exports (rendered locally by scripts/render_infographic.py)
+exports/
