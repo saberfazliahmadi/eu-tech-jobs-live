@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T14:58:36Z</updated>
+  <updated>2026-12-05T15:44:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -38,7 +38,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035" />
     <published>2026-12-03T21:23:18Z</published>
     <updated>2026-12-03T21:23:18Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Greece (+6) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <summary type="text">Engineering Management · Manager / Director · Greece (+5) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
     <category term="Kubernetes" />
     <category term="Terraform" />
@@ -369,41 +369,6 @@
     <category term="Go" />
     <category term="Terraform" />
     <category term="AWS" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8407567&amp;gh_jid=8407567</id>
-    <title>Principal Software Engineer - Search Infra - Elasticsearch — Elastic (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8407567&amp;gh_jid=8407567" />
-    <published>2026-11-20T23:40:45Z</published>
-    <updated>2026-11-20T23:40:45Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+9) · Salary: €80.4K – €127.2K / year · Visa likely (employer-level, unverified) · Stack: Java, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8407526&amp;gh_jid=8407526</id>
-    <title>Principal Software Engineer - Vector Search - Elasticsearch — Elastic (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8407526&amp;gh_jid=8407526" />
-    <published>2026-11-20T23:19:52Z</published>
-    <updated>2026-11-20T23:19:52Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+10) · Remote · Salary: €80.4K – €127.2K / year · Visa likely (employer-level, unverified) · Stack: Java, PostgreSQL, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="PostgreSQL" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8406174&amp;gh_jid=8406174</id>
-    <title>Senior Software Engineer - Vector Search - Elasticsearch — Elastic (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8406174&amp;gh_jid=8406174" />
-    <published>2026-11-20T17:17:11Z</published>
-    <updated>2026-11-20T17:17:11Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom (+9) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java, PostgreSQL, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="PostgreSQL" />
     <category term="CI/CD" />
   </entry>
 </feed>

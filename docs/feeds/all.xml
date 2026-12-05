@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml</id>
   <title>EU Tech &amp; AI Jobs — All fresh EU tech &amp; AI jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T14:58:36Z</updated>
+  <updated>2026-12-05T15:44:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/" />
   <author>
@@ -11,6 +11,39 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8446881</id>
+    <title>Staff Machine Learning Engineer — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8446881" />
+    <published>2026-12-04T17:36:58Z</published>
+    <updated>2026-12-04T17:36:58Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom · Salary: £111.2K – £139K / year · Stack: Python, LLM, NLP · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="NLP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8446872</id>
+    <title>Staff Software Engineer, Backend - Product Engineering (DD-UK) — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8446872" />
+    <published>2026-12-04T17:21:30Z</published>
+    <updated>2026-12-04T17:21:30Z</updated>
+    <summary type="text">Backend · Staff / Principal / Lead · United Kingdom · Salary: £111.2K – £139K / year · Stack: SQL, PostgreSQL, Redis · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="SQL" />
+    <category term="PostgreSQL" />
+    <category term="Redis" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/nexthink/744000165261974</id>
+    <title>Senior Backend Engineer / Tech Lead — Nexthink (Switzerland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000165261974" />
+    <published>2026-12-04T15:07:51.146000Z</published>
+    <updated>2026-12-04T15:07:51.146000Z</updated>
+    <summary type="text">Backend · Staff / Principal / Lead · Switzerland · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c</id>
     <title>Senior AI Engineer 🇪🇺 — Pennylane (France)</title>
@@ -210,7 +243,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035" />
     <published>2026-12-03T21:23:18Z</published>
     <updated>2026-12-03T21:23:18Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Greece (+6) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <summary type="text">Engineering Management · Manager / Director · Greece (+5) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
     <category term="Kubernetes" />
     <category term="Terraform" />
@@ -406,6 +439,23 @@
     <category term="Android" />
   </entry>
   <entry>
+    <id>https://jobs.lever.co/spotify/10a095c0-ddab-4bf0-a785-95f490a016d8</id>
+    <title>Senior Security Engineer - Platform — Spotify (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/10a095c0-ddab-4bf0-a785-95f490a016d8" />
+    <published>2026-12-03T10:26:45.071000Z</published>
+    <updated>2026-12-03T10:26:45.071000Z</updated>
+    <summary type="text">Security · Senior · United Kingdom (+1) · Hybrid · Visa likely (employer-level, unverified) · Stack: Security, TypeScript, Java, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via lever</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
     <id>https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003</id>
     <title>Demo Engineer — Celonis (Spain)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003" />
@@ -463,86 +513,6 @@
     <category term="Engineering Management" />
     <category term="Rust" />
     <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004" />
-    <published>2026-12-02T22:04:23Z</published>
-    <updated>2026-12-02T22:04:23Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004" />
-    <published>2026-12-02T22:01:12Z</published>
-    <updated>2026-12-02T22:01:12Z</updated>
-    <summary type="text">AI / ML · Senior · Ireland (+4) · Remote · Salary: €107.1K – €133.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004" />
-    <published>2026-12-02T22:00:15Z</published>
-    <updated>2026-12-02T22:00:15Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Salary: €99.9K – €124.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004" />
-    <published>2026-12-02T21:59:07Z</published>
-    <updated>2026-12-02T21:59:07Z</updated>
-    <summary type="text">AI / ML · Senior · Spain (+4) · Remote · Salary: €85.5K – €106.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004" />
-    <published>2026-12-02T21:57:35Z</published>
-    <updated>2026-12-02T21:57:35Z</updated>
-    <summary type="text">AI / ML · Senior · United Kingdom (+4) · Remote · Salary: £94.5K – £118.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004</id>
@@ -623,5 +593,14 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/nexthink/744000164888749</id>
+    <title>Data Analytics Lead (Product Intelligence) — Nexthink (Switzerland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000164888749" />
+    <published>2026-12-02T20:24:11.344000Z</published>
+    <updated>2026-12-02T20:24:11.344000Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · Switzerland · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
   </entry>
 </feed>

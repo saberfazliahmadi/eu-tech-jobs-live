@@ -3,23 +3,21 @@
 
 # 🇳🇱 Netherlands Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Netherlands. **14 active jobs** · last sync `2026-12-04T14:58:36Z`.
+Fresh, English-friendly tech & AI roles in Netherlands. **12 active jobs** · last sync `2026-12-05T15:44:12Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **TomTom** | Data Sourcing Intern | Data · Intern / Working Student | 🇳🇱 Netherlands · Hybrid | `Lever` | 🔥 5h · [Apply ↗](https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01) |
-| **GitLab** | Senior Solutions Architect - NL | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD`, `Kubernetes` | 🇳🇱 Netherlands · Remote | `Greenhouse` | 🔥 19h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8970731002) |
-| **TomTom** | Software & Data Engineer Internship | Data · Intern / Working Student · `SQL`, `Python`, `Java` | 🇳🇱 Netherlands · Hybrid | `Lever` | 1d · [Apply ↗](https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4) |
-| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior · `Kubernetes` | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000165035474) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **Bitvavo** | Senior Backend Engineer - Custody | Backend · Senior · `Kotlin`, `Kafka`, `Kubernetes` | 🇳🇱 Netherlands | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/ed5c5bb2-5118-447f-8193-93957cda9b2d) |
-| **KPN** | DevOps Engineer - Connectivity | DevOps / Cloud · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164000379) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Adyen** | Salesforce Developer | Software Engineering · `CI/CD` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8355381) |
-| **KPN** | Cloud Engineer/DevOps Engineer | DevOps / Cloud · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163472445) |
-| **KPN** | DevOps Engineer High Secure Platform | DevOps / Cloud · Senior | 🇳🇱 Netherlands · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163476709) |
-| **TomTom** | Senior AI Full Stack Engineer | AI / ML · Senior · `RAG`, `TypeScript`, `React` | 🇳🇱 Netherlands · Hybrid | 🛂 Visa Likely · `Lever` | 10d · [Apply ↗](https://jobs.eu.lever.co/tomtom/f68df92f-6cbb-4ffb-9a3f-1ce22156c389) |
-| **Adyen** | Staff Machine Learning Platform Engineer | AI / ML · Staff / Principal / Lead · `MLOps`, `Kubernetes`, `Python` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8288601) |
-| **Stripe** | Integration Engineer (Client-Facing) | Other Tech · `Go`, `Java`, `C++` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8405596) |
+| **TomTom** | Data Sourcing Intern | Data · Intern / Working Student | 🇳🇱 Netherlands · Hybrid | `Lever` | 1d · [Apply ↗](https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01) |
+| **GitLab** | Senior Solutions Architect - NL | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD`, `Kubernetes` | 🇳🇱 Netherlands · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8970731002) |
+| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior · `Kubernetes` | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000165035474) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Bitvavo** | Senior Backend Engineer - Custody | Backend · Senior · `Kotlin`, `Kafka`, `Kubernetes` | 🇳🇱 Netherlands | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/ed5c5bb2-5118-447f-8193-93957cda9b2d) |
+| **KPN** | DevOps Engineer - Connectivity | DevOps / Cloud · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000164000379) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Adyen** | Salesforce Developer | Software Engineering · `CI/CD` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8355381) |
+| **KPN** | Cloud Engineer/DevOps Engineer | DevOps / Cloud · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163472445) |
+| **KPN** | DevOps Engineer High Secure Platform | DevOps / Cloud · Senior | 🇳🇱 Netherlands · On-site | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000163476709) |
+| **TomTom** | Senior AI Full Stack Engineer | AI / ML · Senior · `RAG`, `TypeScript`, `React` | 🇳🇱 Netherlands · Hybrid | 🛂 Visa Likely · `Lever` | 11d · [Apply ↗](https://jobs.eu.lever.co/tomtom/f68df92f-6cbb-4ffb-9a3f-1ce22156c389) |
+| **Adyen** | Staff Machine Learning Platform Engineer | AI / ML · Staff / Principal / Lead · `MLOps`, `Kubernetes`, `Python` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8288601) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands)

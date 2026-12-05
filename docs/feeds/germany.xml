@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T14:58:36Z</updated>
+  <updated>2026-12-05T15:44:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -120,86 +120,6 @@
     <category term="AI / ML" />
   </entry>
   <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004" />
-    <published>2026-12-02T22:04:23Z</published>
-    <updated>2026-12-02T22:04:23Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004" />
-    <published>2026-12-02T22:01:12Z</published>
-    <updated>2026-12-02T22:01:12Z</updated>
-    <summary type="text">AI / ML · Senior · Ireland (+4) · Remote · Salary: €107.1K – €133.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004" />
-    <published>2026-12-02T22:00:15Z</published>
-    <updated>2026-12-02T22:00:15Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Salary: €99.9K – €124.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004" />
-    <published>2026-12-02T21:59:07Z</published>
-    <updated>2026-12-02T21:59:07Z</updated>
-    <summary type="text">AI / ML · Senior · Spain (+4) · Remote · Salary: €85.5K – €106.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004" />
-    <published>2026-12-02T21:57:35Z</published>
-    <updated>2026-12-02T21:57:35Z</updated>
-    <summary type="text">AI / ML · Senior · United Kingdom (+4) · Remote · Salary: £94.5K – £118.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004</id>
     <title>Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004" />
@@ -303,6 +223,20 @@
     <category term="CI/CD" />
   </entry>
   <entry>
+    <id>https://sumup.com/careers/positions/8938524002?gh_jid=8938524002</id>
+    <title>Analytics Engineer - Global Fraud Prevention — SumUp (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://sumup.com/careers/positions/8938524002?gh_jid=8938524002" />
+    <published>2026-12-02T10:44:26Z</published>
+    <updated>2026-12-02T10:44:26Z</updated>
+    <summary type="text">Data · Germany · Remote · Stack: dbt, Python, Airflow, Snowflake, AWS · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="dbt" />
+    <category term="Python" />
+    <category term="Airflow" />
+    <category term="Snowflake" />
+    <category term="AWS" />
+  </entry>
+  <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004</id>
     <title>Senior Software Engineer - Databases SRE | Sweden | Remote — Grafana Labs (Sweden)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004" />
@@ -387,6 +321,15 @@
     <category term="DevOps / Cloud" />
     <category term="CI/CD" />
     <category term="Embedded" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5035043101</id>
+    <title>AIT Engineer — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5035043101" />
+    <published>2026-12-02T06:52:34Z</published>
+    <updated>2026-12-02T06:52:34Z</updated>
+    <summary type="text">Software Engineering · Germany · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
   </entry>
   <entry>
     <id>https://1komma5grad.jobs.personio.de/job/2916697</id>
@@ -643,5 +586,46 @@
     <category term="CI/CD" />
     <category term="Security" />
     <category term="FastAPI" />
+  </entry>
+  <entry>
+    <id>https://magazino.jobs.personio.de/job/2905493</id>
+    <title>Senior Software Engineer (f/m/d) DevOps &amp; Infrastructure — Magazino (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://magazino.jobs.personio.de/job/2905493" />
+    <published>2026-11-25T13:46:17Z</published>
+    <updated>2026-11-25T13:46:17Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Germany · Stack: CI/CD, Python, Linux, Go, Rust, Kubernetes, AWS, GCP · Apply directly via personio</summary>
+    <category term="DevOps / Cloud" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="Linux" />
+    <category term="Go" />
+    <category term="Rust" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000163483948</id>
+    <title>Senior Developer (w/m/div.) – Feldbus einer Gefahrenmeldeanlage — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000163483948" />
+    <published>2026-11-24T15:15:20.428000Z</published>
+    <updated>2026-11-24T15:15:20.428000Z</updated>
+    <summary type="text">Software Engineering · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476</id>
+    <title>Senior Fullstack Engineer (f/m/d) — Upvest (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476" />
+    <published>2026-11-24T14:01:03.363000Z</published>
+    <updated>2026-11-24T14:01:03.363000Z</updated>
+    <summary type="text">Full-Stack · Senior · Germany (+1) · Hybrid · Stack: TypeScript, Go, React, Java, Kotlin, CI/CD · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="TypeScript" />
+    <category term="Go" />
+    <category term="React" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="CI/CD" />
   </entry>
 </feed>

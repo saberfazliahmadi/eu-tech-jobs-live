@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T14:58:36Z</updated>
+  <updated>2026-12-05T15:44:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -86,7 +86,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035" />
     <published>2026-12-03T21:23:18Z</published>
     <updated>2026-12-03T21:23:18Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Greece (+6) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <summary type="text">Engineering Management · Manager / Director · Greece (+5) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
     <category term="Kubernetes" />
     <category term="Terraform" />
@@ -156,6 +156,23 @@
     <category term="Data" />
     <category term="Python" />
     <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/spotify/10a095c0-ddab-4bf0-a785-95f490a016d8</id>
+    <title>Senior Security Engineer - Platform — Spotify (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/10a095c0-ddab-4bf0-a785-95f490a016d8" />
+    <published>2026-12-03T10:26:45.071000Z</published>
+    <updated>2026-12-03T10:26:45.071000Z</updated>
+    <summary type="text">Security · Senior · United Kingdom (+1) · Hybrid · Visa likely (employer-level, unverified) · Stack: Security, TypeScript, Java, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via lever</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003</id>
@@ -445,6 +462,28 @@
     <category term="Software Engineering" />
   </entry>
   <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165302566</id>
+    <title>Senior Data Analyst - CRM Analytics — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165302566" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Data · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8429139&amp;gh_jid=8429139</id>
+    <title>Senior Software Engineer - Node - Search Inference - Platform — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8429139&amp;gh_jid=8429139" />
+    <published>2026-11-30T10:37:22Z</published>
+    <updated>2026-11-30T10:37:22Z</updated>
+    <summary type="text">AI / ML · Senior · United Kingdom (+2) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: TypeScript, NLP, Node.js, GCP · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="TypeScript" />
+    <category term="NLP" />
+    <category term="Node.js" />
+    <category term="GCP" />
+  </entry>
+  <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000164261846</id>
     <title>Senior Data Scientist - (Global Search, Consumer) — Delivery Hero (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164261846" />
@@ -516,33 +555,5 @@
     <updated>2026-11-26T07:20:08.229000Z</updated>
     <summary type="text">Other Tech · Senior · Estonia · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://stripe.com/jobs/search?gh_jid=8336697</id>
-    <title>Solutions Architect, Enterprise, UK — Stripe (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8336697" />
-    <published>2026-11-25T15:44:22Z</published>
-    <updated>2026-11-25T15:44:22Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://stripe.com/jobs/search?gh_jid=8396176</id>
-    <title>Solutions Architect, Platforms — Stripe (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8396176" />
-    <published>2026-11-25T14:07:24Z</published>
-    <updated>2026-11-25T14:07:24Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · Ireland · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/adyen/jobs/8355381</id>
-    <title>Salesforce Developer — Adyen (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/adyen/jobs/8355381" />
-    <published>2026-11-25T13:42:05Z</published>
-    <updated>2026-11-25T13:42:05Z</updated>
-    <summary type="text">Software Engineering · Netherlands · Visa likely (employer-level, unverified) · Stack: CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="CI/CD" />
   </entry>
 </feed>

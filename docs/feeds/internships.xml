@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml</id>
   <title>EU Tech &amp; AI Jobs — Internships, working student &amp; junior jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-04T14:58:36Z</updated>
+  <updated>2026-12-05T15:44:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student" />
   <author>
@@ -92,23 +92,6 @@
     <category term="Android" />
   </entry>
   <entry>
-    <id>https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4</id>
-    <title>Software &amp; Data Engineer Internship — TomTom (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4" />
-    <published>2026-12-02T16:06:47.640000Z</published>
-    <updated>2026-12-02T16:06:47.640000Z</updated>
-    <summary type="text">Data · Intern / Working Student · Netherlands · Hybrid · Stack: SQL, Python, Java, Scala, Spark, AWS, GCP, Azure · Apply directly via lever</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="Python" />
-    <category term="Java" />
-    <category term="Scala" />
-    <category term="Spark" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/graphcore/jobs/8959826002</id>
     <title>Cloud Software Engineering Intern — Graphcore (Poland)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8959826002" />
@@ -144,6 +127,40 @@
     <category term="Go" />
     <category term="Kotlin" />
     <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1</id>
+    <title>2027 Summer Internship, Research Scientist - PhD, Personalization (Stockholm) — Spotify (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1" />
+    <published>2026-11-30T21:01:53.940000Z</published>
+    <updated>2026-11-30T21:01:53.940000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · Sweden · Hybrid · Stack: LLM, NLP · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="NLP" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304</id>
+    <title>2027 Summer Internship, Research Scientist - PhD, Personalization (London) — Spotify (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304" />
+    <published>2026-11-30T21:00:33.800000Z</published>
+    <updated>2026-11-30T21:00:33.800000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · United Kingdom · Hybrid · Stack: LLM, NLP · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="NLP" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f</id>
+    <title>2027 Summer Internship, Research Scientist - PhD, Content Platform (London) — Spotify (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f" />
+    <published>2026-11-30T20:58:48.947000Z</published>
+    <updated>2026-11-30T20:58:48.947000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · United Kingdom · Hybrid · Stack: NLP, LLM, Computer Vision · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="NLP" />
+    <category term="LLM" />
+    <category term="Computer Vision" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000164305545</id>
