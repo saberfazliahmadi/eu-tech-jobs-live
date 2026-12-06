@@ -3,16 +3,16 @@
 
 # 🇧🇬 Bulgaria Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Bulgaria. **7 active jobs** · last sync `2026-12-05T15:44:12Z`.
+Fresh, English-friendly tech & AI roles in Bulgaria. **7 active jobs** · last sync `2026-12-06T15:45:45Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior · `Go`, `Kubernetes`, `AWS` | 🇩🇪 Germany +3 | `Greenhouse` | 4d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
-| **Tide** | IT Platforms Engineer | Other Tech · `Python`, `Terraform`, `GCP` | 🇧🇬 Bulgaria +1 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220799003) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **SumUp** | Senior Software Engineer – Observability | DevOps / Cloud · Senior · `Go`, `Kubernetes`, `Terraform` | 🇩🇪 Germany +2 | `Greenhouse` | 9d · [Apply ↗](https://sumup.com/careers/positions/8842348002?gh_jid=8842348002) |
-| **Tide** | Staff IT Platform Architect | DevOps / Cloud · Staff / Principal / Lead · `GCP`, `Python`, `Terraform` | 🇱🇹 Lithuania +1 | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8215099003) |
-| **Tide** | Staff Workplace Engineer | Other Tech · Staff / Principal / Lead · `GCP`, `Python`, `Terraform` | 🇱🇹 Lithuania +1 | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8215098003) |
+| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior · `Go`, `Kubernetes`, `AWS` | 🇩🇪 Germany +3 | `Greenhouse` | 5d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
+| **Tide** | IT Platforms Engineer | Other Tech · `Python`, `Terraform`, `GCP` | 🇧🇬 Bulgaria +1 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220799003) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **SumUp** | Senior Software Engineer – Observability | DevOps / Cloud · Senior · `Go`, `Kubernetes`, `Terraform` | 🇩🇪 Germany +2 | `Greenhouse` | 10d · [Apply ↗](https://sumup.com/careers/positions/8842348002?gh_jid=8842348002) |
+| **Tide** | Staff IT Platform Architect | DevOps / Cloud · Staff / Principal / Lead · `GCP`, `Python`, `Terraform` | 🇱🇹 Lithuania +1 | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8215099003) |
+| **Tide** | Staff Workplace Engineer | Other Tech · Staff / Principal / Lead · `GCP`, `Python`, `Terraform` | 🇱🇹 Lithuania +1 | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8215098003) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Bulgaria)

@@ -3,22 +3,22 @@
 
 # 🇬🇷 Greece Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Greece. **13 active jobs** · last sync `2026-12-05T15:44:12Z`.
+Fresh, English-friendly tech & AI roles in Greece. **13 active jobs** · last sync `2026-12-06T15:45:45Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Senior Full Stack Engineer - Observability | DevOps / Cloud · Senior · `TypeScript`, `Go`, `Node.js` | 🇬🇷 Greece +1 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448) |
-| **Delivery Hero** | Senior Security Engineer | Security · Senior · `Security` | 🇬🇷 Greece · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000165220269) |
-| **Elastic** | Full Stack Engineer II - Observability | DevOps / Cloud · Mid-Level · `TypeScript`, `React`, `Node.js` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) |
-| **Elastic** | Software Engineer II (Go) - Observability - Integrations | DevOps / Cloud · Mid-Level · `Go`, `CI/CD`, `TypeScript` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116) |
-| **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +5 | 🛂 Visa Likely · 💰 €88.4K – €109.5K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035) |
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
-| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior · `Kubernetes` | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000165035474) |
-| **ICEYE** | AIT Engineer - Electronics | Software Engineering · `Python`, `Linux`, `Embedded` | 🇬🇷 Greece · On-site | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/iceye/824f4858-2692-4b97-82bf-cbe2805dfbd6) |
-| **Elastic** | Senior Software Engineer - Node - Search Inference - Platform | AI / ML · Senior · `TypeScript`, `NLP`, `Node.js` | 🇬🇧 United Kingdom +2 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior · `Kubernetes`, `Go`, `AWS` | 🇬🇷 Greece +4 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior · `AWS`, `Python`, `PostgreSQL` | 🇮🇪 Ireland +5 | 🛂 Visa Likely · 💰 €87.3K – €138.1K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
+| **Elastic** | Senior Full Stack Engineer - Observability | DevOps / Cloud · Senior · `TypeScript`, `Go`, `Node.js` | 🇬🇷 Greece +1 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448) |
+| **Delivery Hero** | Senior Security Engineer | Security · Senior · `Security` | 🇬🇷 Greece · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000165220269) |
+| **Elastic** | Full Stack Engineer II - Observability | DevOps / Cloud · Mid-Level · `TypeScript`, `React`, `Node.js` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) |
+| **Elastic** | Software Engineer II (Go) - Observability - Integrations | DevOps / Cloud · Mid-Level · `Go`, `CI/CD`, `TypeScript` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116) |
+| **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +5 | 🛂 Visa Likely · 💰 €88.4K – €109.5K / year · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 3d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
+| **KPN** | Red Hat OpenShift / Kubernetes Specialist | DevOps / Cloud · Senior · `Kubernetes` | 🇳🇱 Netherlands +1 · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000165035474) |
+| **ICEYE** | AIT Engineer - Electronics | Software Engineering · `Python`, `Linux`, `Embedded` | 🇬🇷 Greece · On-site | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/iceye/824f4858-2692-4b97-82bf-cbe2805dfbd6) |
+| **Elastic** | Senior Software Engineer - Node - Search Inference - Platform | AI / ML · Senior · `TypeScript`, `NLP`, `Node.js` | 🇬🇧 United Kingdom +2 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Elastic** | Senior Software Engineer - Serverless - Platform Control Plane | Software Engineering · Senior · `Kubernetes`, `Go`, `AWS` | 🇬🇷 Greece +4 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Elastic** | Senior Software Engineer - Platform Billing Core | Software Engineering · Senior · `AWS`, `Python`, `PostgreSQL` | 🇮🇪 Ireland +5 | 🛂 Visa Likely · 💰 €87.3K – €138.1K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Greece)

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-05T15:44:12Z</updated>
+  <updated>2026-12-06T15:45:45Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -11,6 +11,15 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165390489</id>
+    <title>Sr Platform Engineer I - Cloud Foundation — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165390489" />
+    <published>2026-12-05T16:31:53.358000Z</published>
+    <updated>2026-12-05T16:31:53.358000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448</id>
     <title>Senior Full Stack Engineer - Observability — Elastic (Greece)</title>
@@ -363,6 +372,19 @@
     <category term="Android" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/wayve/34758430-ea52-4ebd-a850-0ea518a41385</id>
+    <title>Engineering Manager, Runtime Platform, Robot Software — Wayve (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/34758430-ea52-4ebd-a850-0ea518a41385" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Embedded / Robotics · Manager / Director · United Kingdom · Hybrid · Visa offered (stated in posting) · Stack: Embedded, C++, Linux, CI/CD · Apply directly via ashby</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Embedded" />
+    <category term="C++" />
+    <category term="Linux" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
     <id>https://jobs.smartrecruiters.com/Wise/744000164357159</id>
     <title>Senior Backend Engineer II - Send Experience — Wise (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000164357159" />
@@ -532,28 +554,5 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://stripe.com/jobs/search?gh_jid=8417067</id>
-    <title>Solutions Architect, Startups &amp; SMB — Stripe (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8417067" />
-    <published>2026-11-26T13:56:37Z</published>
-    <updated>2026-11-26T13:56:37Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · Ireland · Visa likely (employer-level, unverified) · Stack: Go, Python, JavaScript, Java, Ruby · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="JavaScript" />
-    <category term="Java" />
-    <category term="Ruby" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000163815799</id>
-    <title>ERP Engineer - MC Business central — Wise (Estonia)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000163815799" />
-    <published>2026-11-26T07:20:08.229000Z</published>
-    <updated>2026-11-26T07:20:08.229000Z</updated>
-    <summary type="text">Other Tech · Senior · Estonia · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Other Tech" />
   </entry>
 </feed>

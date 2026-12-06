@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-05T15:44:12Z</updated>
+  <updated>2026-12-06T15:45:45Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -11,6 +11,15 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165390489</id>
+    <title>Sr Platform Engineer I - Cloud Foundation — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165390489" />
+    <published>2026-12-05T16:31:53.358000Z</published>
+    <updated>2026-12-05T16:31:53.358000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/deliveroo/jobs/8446881</id>
     <title>Staff Machine Learning Engineer — Deliveroo (United Kingdom)</title>
@@ -648,20 +657,5 @@
     <category term="Python" />
     <category term="PyTorch" />
     <category term="NLP" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/faculty/cb7eff3f-9ecd-4647-8e2b-62a32f24936f</id>
-    <title>Senior Software Engineer — Faculty (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/cb7eff3f-9ecd-4647-8e2b-62a32f24936f" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Stack: Python, TypeScript, React, PostgreSQL, Docker, Kubernetes · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
   </entry>
 </feed>

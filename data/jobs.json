@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-05T15:44:12Z",
+  "generated_at": "2026-12-06T15:45:45Z",
   "max_age_days": 14,
   "total_jobs": 292,
   "companies_synced": 100,
   "jobs": [
+    {
+      "uid": "wise:744000165390489",
+      "company_slug": "wise",
+      "company_name": "Wise",
+      "title": "Sr Platform Engineer I - Cloud Foundation",
+      "role_category": "DevOps / Cloud",
+      "seniority": "Senior",
+      "country": "United Kingdom",
+      "additional_countries": [],
+      "location_raw": "London, England, United Kingdom",
+      "workplace_type": "Hybrid",
+      "visa_sponsorship": "likely",
+      "salary_range": null,
+      "url": "https://jobs.smartrecruiters.com/Wise/744000165390489",
+      "published_at": "2026-12-05T16:31:53.358000Z",
+      "date_precision": "published",
+      "ats_provider": "smartrecruiters",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "title_only",
+      "tech_tags": [],
+      "employment_type": "full_time"
+    },
     {
       "uid": "deliveroo:8446881",
       "company_slug": "deliveroo",
@@ -1413,30 +1437,6 @@
         "Azure"
       ],
       "employment_type": null
-    },
-    {
-      "uid": "nexthink:744000164888749",
-      "company_slug": "nexthink",
-      "company_name": "Nexthink",
-      "title": "Data Analytics Lead (Product Intelligence)",
-      "role_category": "Data",
-      "seniority": "Staff / Principal / Lead",
-      "country": "Switzerland",
-      "additional_countries": [],
-      "location_raw": "Lausanne, VD, Switzerland",
-      "workplace_type": "Hybrid",
-      "visa_sponsorship": "unknown",
-      "salary_range": null,
-      "url": "https://jobs.smartrecruiters.com/nexthink/744000164888749",
-      "published_at": "2026-12-02T20:24:11.344000Z",
-      "date_precision": "published",
-      "ats_provider": "smartrecruiters",
-      "salary_source": null,
-      "visa_evidence": "unknown",
-      "relocation_support": null,
-      "language_check": "title_only",
-      "tech_tags": [],
-      "employment_type": "full_time"
     },
     {
       "uid": "gitlab:8943104002",
@@ -4227,6 +4227,35 @@
         "Kubernetes",
         "AWS",
         "GCP"
+      ],
+      "employment_type": "full_time"
+    },
+    {
+      "uid": "wayve:34758430-ea52-4ebd-a850-0ea518a41385",
+      "company_slug": "wayve",
+      "company_name": "Wayve",
+      "title": "Engineering Manager, Runtime Platform, Robot Software",
+      "role_category": "Embedded / Robotics",
+      "seniority": "Manager / Director",
+      "country": "United Kingdom",
+      "additional_countries": [],
+      "location_raw": "London, United Kingdom",
+      "workplace_type": "Hybrid",
+      "visa_sponsorship": "unknown",
+      "salary_range": null,
+      "url": "https://jobs.ashbyhq.com/wayve/34758430-ea52-4ebd-a850-0ea518a41385",
+      "published_at": "2026-11-30T10:54:58Z",
+      "date_precision": "published",
+      "ats_provider": "ashby",
+      "salary_source": null,
+      "visa_evidence": "offered",
+      "relocation_support": true,
+      "language_check": "description_verified",
+      "tech_tags": [
+        "Embedded",
+        "C++",
+        "Linux",
+        "CI/CD"
       ],
       "employment_type": "full_time"
     },
@@ -8447,30 +8476,6 @@
         "Kubernetes"
       ],
       "employment_type": null
-    },
-    {
-      "uid": "legora:bb0aaeaa-d380-4e88-be7a-12f738af574d",
-      "company_slug": "legora",
-      "company_name": "Legora",
-      "title": "Staff Design Engineer",
-      "role_category": "Frontend",
-      "seniority": "Staff / Principal / Lead",
-      "country": "Sweden",
-      "additional_countries": [],
-      "location_raw": "Stockholm HQ",
-      "workplace_type": "On-site",
-      "visa_sponsorship": "unknown",
-      "salary_range": null,
-      "url": "https://jobs.ashbyhq.com/legora/bb0aaeaa-d380-4e88-be7a-12f738af574d",
-      "published_at": "2026-11-22T08:35:17.471000Z",
-      "date_precision": "published",
-      "ats_provider": "ashby",
-      "salary_source": null,
-      "visa_evidence": "unknown",
-      "relocation_support": null,
-      "language_check": "description_verified",
-      "tech_tags": [],
-      "employment_type": "full_time"
     }
   ]
 }

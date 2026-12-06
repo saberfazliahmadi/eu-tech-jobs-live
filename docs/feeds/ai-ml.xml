@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-05T15:44:12Z</updated>
+  <updated>2026-12-06T15:45:45Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -217,15 +217,6 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/nexthink/744000164888749</id>
-    <title>Data Analytics Lead (Product Intelligence) — Nexthink (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000164888749" />
-    <published>2026-12-02T20:24:11.344000Z</published>
-    <updated>2026-12-02T20:24:11.344000Z</updated>
-    <summary type="text">Data · Staff / Principal / Lead · Switzerland · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
   </entry>
   <entry>
     <id>https://careers.hellofresh.com/global/en/job/8417381?gh_jid=8417381</id>
@@ -609,5 +600,14 @@
     <category term="NLP" />
     <category term="Node.js" />
     <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000164261846</id>
+    <title>Senior Data Scientist - (Global Search, Consumer) — Delivery Hero (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164261846" />
+    <published>2026-11-30T10:05:13.206000Z</published>
+    <updated>2026-11-30T10:05:13.206000Z</updated>
+    <summary type="text">Data · Senior · Germany · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
   </entry>
 </feed>

@@ -1,25 +1,25 @@
-# LinkedIn Weekly Digest — 05 Dec 2026
+# LinkedIn Weekly Digest — 06 Dec 2026
 
-Auto-drafted from `data/weekly_stats.json` (window 2026-11-28T15:44:12Z → 2026-12-05T15:44:12Z). Review before posting.
+Auto-drafted from `data/weekly_stats.json` (window 2026-11-29T15:45:45Z → 2026-12-06T15:45:45Z). Review before posting.
 
 ## Post 1 — Weekly Market Pulse
 
-🇪🇺 EU Tech & AI job market — week of 05 Dec 2026
+🇪🇺 EU Tech & AI job market — week of 06 Dec 2026
 
-This week we scanned 11,945 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
+This week we scanned 11,936 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
 
-11,653 of them (97.6%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
+11,644 of them (97.6%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
 
-What's left: 292 fresh, English-friendly tech roles across 61 companies — 172 of them new in the last 7 days.
+What's left: 292 fresh, English-friendly tech roles across 61 companies — 171 of them new in the last 7 days.
 
 Top 5 hiring companies right now:
 1. Bosch — 27 open roles
-2. Wise — 21 open roles
+2. Wise — 22 open roles
 3. ICEYE — 14 open roles
 4. Faculty — 13 open roles
 5. GitLab — 11 open roles
 
-Posting X-Ray: 12.3% of these roles show pay (34 ranges read straight from the job ad itself), and 138 English-titled ads were filtered out because the description quietly required a local language.
+Posting X-Ray: 12.3% of these roles show pay (34 ranges read straight from the job ad itself), and 136 English-titled ads were filtered out because the description quietly required a local language.
 
 Every role links directly to the employer's own application page, and stale, evergreen or reposted listings are filtered out.
 
@@ -29,11 +29,11 @@ Every role links directly to the employer's own application page, and stale, eve
 
 ## Post 2 — AI/ML & Visa Sponsorship Spotlight
 
-🤖 AI/ML hiring in Europe this week: 47 open AI/ML roles (83 including data roles).
+🤖 AI/ML hiring in Europe this week: 47 open AI/ML roles (82 including data roles).
 
-🛂 3 postings explicitly mention visa sponsorship, and 71 roles in total carry a visa flag (incl. our employer-level "Visa Likely" indicator: Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting).
+🛂 4 postings explicitly mention visa sponsorship, and 73 roles in total carry a visa flag (incl. our employer-level "Visa Likely" indicator: Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting).
 
-Where the jobs are: United Kingdom (71), Germany (49), France (28).
+Where the jobs are: United Kingdom (73), Germany (49), France (28).
 
 💰 36 postings disclose salary. A few highlights:
 • Staff Machine Learning Engineer @ Deliveroo (United Kingdom): £111.2K – £139K / year
