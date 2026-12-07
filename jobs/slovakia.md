@@ -3,10 +3,10 @@
 
 # 🇸🇰 Slovakia Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Slovakia. **1 active job** · last sync `2026-12-06T15:45:45Z`.
+Fresh, English-friendly tech & AI roles in Slovakia. **1 active job** · last sync `2026-12-07T19:50:26Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Slovakia)

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-06T15:45:45Z</updated>
+  <updated>2026-12-07T19:50:26Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -206,20 +206,6 @@
     <summary type="text">Other Tech · Staff / Principal / Lead · France (+1) · Remote · Stack: Security · Apply directly via greenhouse</summary>
     <category term="Other Tech" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://sumup.com/careers/positions/8938524002?gh_jid=8938524002</id>
-    <title>Analytics Engineer - Global Fraud Prevention — SumUp (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://sumup.com/careers/positions/8938524002?gh_jid=8938524002" />
-    <published>2026-12-02T10:44:26Z</published>
-    <updated>2026-12-02T10:44:26Z</updated>
-    <summary type="text">Data · Germany · Remote · Stack: dbt, Python, Airflow, Snowflake, AWS · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="dbt" />
-    <category term="Python" />
-    <category term="Airflow" />
-    <category term="Snowflake" />
-    <category term="AWS" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004</id>
@@ -696,5 +682,22 @@
     <category term="LLM" />
     <category term="React" />
     <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8937275002</id>
+    <title>Senior Threat Research Engineer, Security Factory: Threat Research — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8937275002" />
+    <published>2026-11-24T11:10:33Z</published>
+    <updated>2026-11-24T11:10:33Z</updated>
+    <summary type="text">AI / ML · Senior · Poland (+1) · Remote · Stack: LLM, CI/CD, Security, LangChain, GCP, Python, Go, Terraform · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="CI/CD" />
+    <category term="Security" />
+    <category term="LangChain" />
+    <category term="GCP" />
+    <category term="Python" />
+    <category term="Go" />
+    <category term="Terraform" />
   </entry>
 </feed>

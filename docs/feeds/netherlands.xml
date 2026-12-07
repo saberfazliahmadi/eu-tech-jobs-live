@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-06T15:45:45Z</updated>
+  <updated>2026-12-07T19:50:26Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
   <author>
@@ -12,13 +12,16 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
-    <id>https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01</id>
-    <title>Data Sourcing Intern — TomTom (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01" />
-    <published>2026-12-04T09:29:55.670000Z</published>
-    <updated>2026-12-04T09:29:55.670000Z</updated>
-    <summary type="text">Data · Intern / Working Student · Netherlands · Hybrid · Apply directly via lever</summary>
-    <category term="Data" />
+    <id>https://careers.hellofresh.com/global/en/job/8437361?gh_jid=8437361</id>
+    <title>Senior Infrastructure Engineer, Intelligent Platforms (all genders) — HelloFresh (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8437361?gh_jid=8437361" />
+    <published>2026-12-07T16:08:05Z</published>
+    <updated>2026-12-07T16:08:05Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Netherlands · Visa likely (employer-level, unverified) · Stack: Security, AWS, Azure · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Security" />
+    <category term="AWS" />
+    <category term="Azure" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8970731002</id>
@@ -137,19 +140,5 @@
     <category term="Terraform" />
     <category term="AWS" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/adyen/jobs/8288601</id>
-    <title>Staff Machine Learning Platform Engineer — Adyen (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/adyen/jobs/8288601" />
-    <published>2026-11-23T15:47:30Z</published>
-    <updated>2026-11-23T15:47:30Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Netherlands · Visa likely (employer-level, unverified) · Stack: MLOps, Kubernetes, Python, Java, CI/CD · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="MLOps" />
-    <category term="Kubernetes" />
-    <category term="Python" />
-    <category term="Java" />
-    <category term="CI/CD" />
   </entry>
 </feed>

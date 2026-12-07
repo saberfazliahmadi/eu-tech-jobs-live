@@ -3,15 +3,18 @@
 
 # 🇪🇪 Estonia Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Estonia. **6 active jobs** · last sync `2026-12-06T15:45:45Z`.
+Fresh, English-friendly tech & AI roles in Estonia. **9 active jobs** · last sync `2026-12-07T19:50:26Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Wise** | Software Engineer - GBP | Software Engineering · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165213091) |
-| **Wise** | Senior Backend Engineer – Contacts | Backend · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164552399) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Wise** | ERP Engineer - MC Business central | Other Tech · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163815799) |
-| **Upvest** | Senior Fullstack Engineer (f/m/d) | Full-Stack · Senior · `TypeScript`, `Go`, `React` | 🇩🇪 Germany +1 · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476) |
+| **Wise** | Software Engineer - GBP | Software Engineering · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165213091) |
+| **Wise** | Senior Backend Engineer – Contacts | Backend · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164552399) |
+| **Wise** | Senior Software Engineer - Cloud Platform | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165758429) |
+| **Wise** | Senior Software Engineer - Fincrime Reporting | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165757420) |
+| **Wise** | Senior Software Engineer - Payment Processing Platform | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165757674) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Wise** | ERP Engineer - MC Business central | Other Tech · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163815799) |
+| **Upvest** | Senior Fullstack Engineer (f/m/d) | Full-Stack · Senior · `TypeScript`, `Go`, `React` | 🇩🇪 Germany +1 · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Estonia)

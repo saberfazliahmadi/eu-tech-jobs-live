@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-06T15:45:45Z</updated>
+  <updated>2026-12-07T19:50:26Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -11,6 +11,30 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/Perk/7e620cd9-0b56-404c-b2e2-d446efbad6fe</id>
+    <title>Senior Android Engineer — Perk (formerly TravelPerk) (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/Perk/7e620cd9-0b56-404c-b2e2-d446efbad6fe" />
+    <published>2026-12-07T15:30:52.298000Z</published>
+    <updated>2026-12-07T15:30:52.298000Z</updated>
+    <summary type="text">Mobile · Senior · Spain (+1) · Hybrid · Stack: Android, Kotlin, CI/CD · Apply directly via ashby</summary>
+    <category term="Mobile" />
+    <category term="Android" />
+    <category term="Kotlin" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957</id>
+    <title>Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch — Elastic (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957" />
+    <published>2026-12-07T13:01:15Z</published>
+    <updated>2026-12-07T13:01:15Z</updated>
+    <summary type="text">Software Engineering · Senior · Spain (+8) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java, PostgreSQL, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Java" />
+    <category term="PostgreSQL" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c</id>
     <title>Senior AI Engineer 🇪🇺 — Pennylane (France)</title>
@@ -390,6 +414,18 @@
     <category term="DevOps / Cloud" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0</id>
+    <title>Senior AI Engineer — Qonto (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">AI / ML · Senior · France (+3) · Hybrid · Stack: LLM, Python, AWS · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Python" />
+    <category term="AWS" />
+  </entry>
+  <entry>
     <id>https://jobs.smartrecruiters.com/Ubisoft2/744000164617409</id>
     <title>Senior Data Analyst — Ubisoft (Spain)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Ubisoft2/744000164617409" />
@@ -591,7 +627,7 @@
     <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5047491101" />
     <published>2026-11-24T14:24:25Z</published>
     <updated>2026-11-24T14:24:25Z</updated>
-    <summary type="text">Mobile · Spain (+3) · Salary: €37K – €68K / year · Stack: Swift, iOS, Android, Rust, Kotlin · Apply directly via greenhouse</summary>
+    <summary type="text">Mobile · Spain (+2) · Salary: €37K – €68K / year · Stack: Swift, iOS, Android, Rust, Kotlin · Apply directly via greenhouse</summary>
     <category term="Mobile" />
     <category term="Swift" />
     <category term="iOS" />
@@ -628,45 +664,5 @@
     <category term="DevOps / Cloud" />
     <category term="Linux" />
     <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542</id>
-    <title>Fullstack Software Engineer  (x/f/m) - Growth — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/ee153e20-668b-4388-a4d1-370ddac39542" />
-    <published>2026-11-24T12:53:55.977000Z</published>
-    <updated>2026-11-24T12:53:55.977000Z</updated>
-    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6</id>
-    <title>Product Engineer  (x/f/m) - Growth — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/1b8c1b77-5259-4dfc-bb01-b7c970664bd6" />
-    <published>2026-11-24T12:52:58.872000Z</published>
-    <updated>2026-11-24T12:52:58.872000Z</updated>
-    <summary type="text">Software Engineering · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://sumup.com/careers/positions/8959714002?gh_jid=8959714002</id>
-    <title>Senior DevOps Engineer — SumUp (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://sumup.com/careers/positions/8959714002?gh_jid=8959714002" />
-    <published>2026-11-24T10:29:54Z</published>
-    <updated>2026-11-24T10:29:54Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Spain (+1) · Stack: Kubernetes, Terraform, AWS, Go, CI/CD · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="Go" />
-    <category term="CI/CD" />
   </entry>
 </feed>

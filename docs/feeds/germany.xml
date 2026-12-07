@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-06T15:45:45Z</updated>
+  <updated>2026-12-07T19:50:26Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -11,6 +11,59 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/GetYourGuide/37b59529-a57f-4261-88f8-9a56db420ac5</id>
+    <title>Data Engineering Manager, Finance — GetYourGuide (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/GetYourGuide/37b59529-a57f-4261-88f8-9a56db420ac5" />
+    <published>2026-12-07T16:22:22.044000Z</published>
+    <updated>2026-12-07T16:22:22.044000Z</updated>
+    <summary type="text">Data · Manager / Director · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Python, SQL, dbt, Airflow, Databricks · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Airflow" />
+    <category term="Databricks" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2</id>
+    <title>AI Engineer intern (x/f/m) - Berlin — Doctolib (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2" />
+    <published>2026-12-07T15:51:13.869000Z</published>
+    <updated>2026-12-07T15:51:13.869000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · Germany · Hybrid · Stack: Python, Ruby, LLM, TypeScript, Java, Kotlin, Swift, NLP · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="Ruby" />
+    <category term="LLM" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Swift" />
+    <category term="NLP" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/parloa/0e64ee34-d845-4d93-a06c-0410536cdf15</id>
+    <title>Staff Applied Scientist — Parloa (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/parloa/0e64ee34-d845-4d93-a06c-0410536cdf15" />
+    <published>2026-12-07T12:17:42.810000Z</published>
+    <updated>2026-12-07T12:17:42.810000Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Germany · Hybrid · Stack: LLM · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8385364?gh_jid=8385364</id>
+    <title>Data Analyst, Finance Data Products (f/m/x) — HelloFresh (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8385364?gh_jid=8385364" />
+    <published>2026-12-07T10:42:40Z</published>
+    <updated>2026-12-07T10:42:40Z</updated>
+    <summary type="text">Data · Germany · Visa likely (employer-level, unverified) · Stack: Databricks, SQL, Snowflake · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Databricks" />
+    <category term="SQL" />
+    <category term="Snowflake" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c</id>
     <title>Senior AI Engineer 🇪🇺 — Pennylane (France)</title>
@@ -99,6 +152,17 @@
     <updated>2026-12-03T09:09:49.653000Z</updated>
     <summary type="text">Data · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
     <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://helsing.ai/jobs/5059749101?gh_jid=5059749101</id>
+    <title>Computational Aerodynamics Engineer — Helsing (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://helsing.ai/jobs/5059749101?gh_jid=5059749101" />
+    <published>2026-12-03T07:41:08Z</published>
+    <updated>2026-12-03T07:41:08Z</updated>
+    <summary type="text">Software Engineering · Germany · Stack: Python, Java · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Python" />
+    <category term="Java" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Sixt/744000165024839</id>
@@ -221,20 +285,6 @@
     <category term="Python" />
     <category term="Kubernetes" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://sumup.com/careers/positions/8938524002?gh_jid=8938524002</id>
-    <title>Analytics Engineer - Global Fraud Prevention — SumUp (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://sumup.com/careers/positions/8938524002?gh_jid=8938524002" />
-    <published>2026-12-02T10:44:26Z</published>
-    <updated>2026-12-02T10:44:26Z</updated>
-    <summary type="text">Data · Germany · Remote · Stack: dbt, Python, Airflow, Snowflake, AWS · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="dbt" />
-    <category term="Python" />
-    <category term="Airflow" />
-    <category term="Snowflake" />
-    <category term="AWS" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004</id>
@@ -423,6 +473,15 @@
     <category term="AI / ML" />
   </entry>
   <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000165694349</id>
+    <title>Senior / Staff Product Analyst - (Logistics, Service) — Delivery Hero (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000165694349" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · Germany · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
     <id>https://careers.hellofresh.com/global/en/job/8066655?gh_jid=8066655</id>
     <title>Senior IT Engineer, MDM Tech — HelloFresh (Germany)</title>
     <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8066655?gh_jid=8066655" />
@@ -432,6 +491,18 @@
     <category term="DevOps / Cloud" />
     <category term="iOS" />
     <category term="Android" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0</id>
+    <title>Senior AI Engineer — Qonto (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">AI / ML · Senior · France (+3) · Hybrid · Stack: LLM, Python, AWS · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Python" />
+    <category term="AWS" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Sixt/744000164806349</id>
@@ -512,15 +583,6 @@
     <category term="Node.js" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164000849</id>
-    <title>Master Thesis on Robust Agentic HEMS Control using Time-Series Foundation Models via MCP — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164000849" />
-    <published>2026-11-27T10:02:17.245000Z</published>
-    <updated>2026-11-27T10:02:17.245000Z</updated>
-    <summary type="text">AI / ML · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
     <id>https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666</id>
     <title>Staff Product Engineer - AI Core - remote friendly — Qonto (France)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666" />
@@ -558,74 +620,6 @@
     <category term="Go" />
     <category term="Kubernetes" />
     <category term="Terraform" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/black-forest-labs/7f3983ee-a0a5-4729-a392-e8def4e64cb7</id>
-    <title>Creative Technologist — Black Forest Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/black-forest-labs/7f3983ee-a0a5-4729-a392-e8def4e64cb7" />
-    <published>2026-11-26T01:50:20.057000Z</published>
-    <updated>2026-11-26T01:50:20.057000Z</updated>
-    <summary type="text">Frontend · Germany · On-site · Stack: Python · Apply directly via ashby</summary>
-    <category term="Frontend" />
-    <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101</id>
-    <title>Full Stack Software Developer - React / Python / PostgreSQL — Isar Aerospace (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101" />
-    <published>2026-11-25T16:40:42Z</published>
-    <updated>2026-11-25T16:40:42Z</updated>
-    <summary type="text">Full-Stack · Germany · Stack: Python, React, PostgreSQL, TypeScript, Linux, CI/CD, Security, FastAPI · Apply directly via greenhouse</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-    <category term="TypeScript" />
-    <category term="Linux" />
-    <category term="CI/CD" />
-    <category term="Security" />
-    <category term="FastAPI" />
-  </entry>
-  <entry>
-    <id>https://magazino.jobs.personio.de/job/2905493</id>
-    <title>Senior Software Engineer (f/m/d) DevOps &amp; Infrastructure — Magazino (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://magazino.jobs.personio.de/job/2905493" />
-    <published>2026-11-25T13:46:17Z</published>
-    <updated>2026-11-25T13:46:17Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Germany · Stack: CI/CD, Python, Linux, Go, Rust, Kubernetes, AWS, GCP · Apply directly via personio</summary>
-    <category term="DevOps / Cloud" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="Linux" />
-    <category term="Go" />
-    <category term="Rust" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000163483948</id>
-    <title>Senior Developer (w/m/div.) – Feldbus einer Gefahrenmeldeanlage — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000163483948" />
-    <published>2026-11-24T15:15:20.428000Z</published>
-    <updated>2026-11-24T15:15:20.428000Z</updated>
-    <summary type="text">Software Engineering · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476</id>
-    <title>Senior Fullstack Engineer (f/m/d) — Upvest (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/upvest/bc9437fe-dd30-4ed1-be0c-eed956360476" />
-    <published>2026-11-24T14:01:03.363000Z</published>
-    <updated>2026-11-24T14:01:03.363000Z</updated>
-    <summary type="text">Full-Stack · Senior · Germany (+1) · Hybrid · Stack: TypeScript, Go, React, Java, Kotlin, CI/CD · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="TypeScript" />
-    <category term="Go" />
-    <category term="React" />
-    <category term="Java" />
-    <category term="Kotlin" />
     <category term="CI/CD" />
   </entry>
 </feed>

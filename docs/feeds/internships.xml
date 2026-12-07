@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml</id>
   <title>EU Tech &amp; AI Jobs — Internships, working student &amp; junior jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-06T15:45:45Z</updated>
+  <updated>2026-12-07T19:50:26Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student" />
   <author>
@@ -12,23 +12,55 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165195953</id>
-    <title>Junior Software Developer (React) (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165195953" />
-    <published>2026-12-04T09:52:31.654000Z</published>
-    <updated>2026-12-04T09:52:31.654000Z</updated>
-    <summary type="text">Frontend · Junior / New Grad · Poland · Hybrid · Stack: React · Apply directly via smartrecruiters</summary>
-    <category term="Frontend" />
-    <category term="React" />
+    <id>https://jobs.ashbyhq.com/doctolib/8eee07c8-dd36-4a3c-99cd-a95d65415dec</id>
+    <title>AI Engineer intern (x/f/m) - Milano — Doctolib (Italy)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/8eee07c8-dd36-4a3c-99cd-a95d65415dec" />
+    <published>2026-12-07T15:51:32.690000Z</published>
+    <updated>2026-12-07T15:51:32.690000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · Italy · Hybrid · Stack: Python, Ruby, LLM, TypeScript, Java, Kotlin, Swift, NLP · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="Ruby" />
+    <category term="LLM" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Swift" />
+    <category term="NLP" />
   </entry>
   <entry>
-    <id>https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01</id>
-    <title>Data Sourcing Intern — TomTom (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01" />
-    <published>2026-12-04T09:29:55.670000Z</published>
-    <updated>2026-12-04T09:29:55.670000Z</updated>
-    <summary type="text">Data · Intern / Working Student · Netherlands · Hybrid · Apply directly via lever</summary>
-    <category term="Data" />
+    <id>https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2</id>
+    <title>AI Engineer intern (x/f/m) - Berlin — Doctolib (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2" />
+    <published>2026-12-07T15:51:13.869000Z</published>
+    <updated>2026-12-07T15:51:13.869000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · Germany · Hybrid · Stack: Python, Ruby, LLM, TypeScript, Java, Kotlin, Swift, NLP · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="Ruby" />
+    <category term="LLM" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Swift" />
+    <category term="NLP" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/doctolib/170c2710-df1d-4630-8451-9433e959f4eb</id>
+    <title>AI Engineer Intern (x/f/m) - Nantes — Doctolib (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/170c2710-df1d-4630-8451-9433e959f4eb" />
+    <published>2026-12-07T15:50:46.574000Z</published>
+    <updated>2026-12-07T15:50:46.574000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · France · Hybrid · Stack: Python, Ruby, LLM, TypeScript, Java, Kotlin, Swift, NLP · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="Ruby" />
+    <category term="LLM" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Swift" />
+    <category term="NLP" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000165189311</id>
@@ -192,32 +224,6 @@
     <category term="Embedded" />
   </entry>
   <entry>
-    <id>https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb</id>
-    <title>AI Engineer Intern (x/f/m) - Paris — Doctolib (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb" />
-    <published>2026-11-27T18:35:38.789000Z</published>
-    <updated>2026-11-27T18:35:38.789000Z</updated>
-    <summary type="text">AI / ML · Intern / Working Student · France · Hybrid · Stack: Python, Ruby, LLM, TypeScript, Java, Kotlin, Swift, NLP · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="Ruby" />
-    <category term="LLM" />
-    <category term="TypeScript" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Swift" />
-    <category term="NLP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164000849</id>
-    <title>Master Thesis on Robust Agentic HEMS Control using Time-Series Foundation Models via MCP — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164000849" />
-    <published>2026-11-27T10:02:17.245000Z</published>
-    <updated>2026-11-27T10:02:17.245000Z</updated>
-    <summary type="text">AI / ML · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003</id>
     <title>Intern Demo Experience &amp; Applied AI — Celonis (Spain)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003" />
@@ -246,14 +252,5 @@
     <updated>2026-11-24T09:07:48.932000Z</updated>
     <summary type="text">Software Engineering · Intern / Working Student · Portugal · On-site · Apply directly via smartrecruiters</summary>
     <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000163210699</id>
-    <title>Werkstudent Agentic AI &amp; Microsoft Copilot Studio (w/m/div.) — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000163210699" />
-    <published>2026-11-23T12:26:49.401000Z</published>
-    <updated>2026-11-23T12:26:49.401000Z</updated>
-    <summary type="text">AI / ML · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
   </entry>
 </feed>
