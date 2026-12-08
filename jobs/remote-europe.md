@@ -3,10 +3,10 @@
 
 # 🇪🇺 Remote (Europe) Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Remote (Europe). **1 active job** · last sync `2026-12-07T19:50:26Z`.
+Fresh, English-friendly tech & AI roles in Remote (Europe). **1 active job** · last sync `2026-12-08T18:40:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Supabase** | Platform Engineer - Database | DevOps / Cloud · `PostgreSQL`, `AWS`, `Terraform` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9) |
+| **Supabase** | Platform Engineer - Database | DevOps / Cloud · `PostgreSQL`, `AWS`, `Terraform` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Europe%29)

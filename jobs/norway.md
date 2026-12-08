@@ -3,12 +3,12 @@
 
 # 🇳🇴 Norway Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Norway. **3 active jobs** · last sync `2026-12-07T19:50:26Z`.
+Fresh, English-friendly tech & AI roles in Norway. **3 active jobs** · last sync `2026-12-08T18:40:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 🔥 6h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Norway)

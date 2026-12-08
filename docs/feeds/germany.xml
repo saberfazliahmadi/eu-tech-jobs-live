@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-07T19:50:26Z</updated>
+  <updated>2026-12-08T18:40:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -11,6 +11,58 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000166033342</id>
+    <title>(Senior) Backend Engineer (m/f/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000166033342" />
+    <published>2026-12-08T17:37:47.475000Z</published>
+    <updated>2026-12-08T17:37:47.475000Z</updated>
+    <summary type="text">Backend · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5060140101</id>
+    <title>(Senior) Systems Engineer, Spectrum Engineering (m/f/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5060140101" />
+    <published>2026-12-08T15:55:06Z</published>
+    <updated>2026-12-08T15:55:06Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Germany · Stack: Python · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Python" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072269101</id>
+    <title>Safety Critical Embedded Software Engineer, Flight Software — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072269101" />
+    <published>2026-12-08T10:56:22Z</published>
+    <updated>2026-12-08T10:56:22Z</updated>
+    <summary type="text">Embedded / Robotics · Germany · Stack: Embedded, Python, Rust, C++, Linux, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Embedded" />
+    <category term="Python" />
+    <category term="Rust" />
+    <category term="C++" />
+    <category term="Linux" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165941613</id>
+    <title>Senior Equipment Engineer Lithography (w/m/div.) — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165941613" />
+    <published>2026-12-08T09:53:58.911000Z</published>
+    <updated>2026-12-08T09:53:58.911000Z</updated>
+    <summary type="text">Software Engineering · Senior · Germany · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165935829</id>
+    <title>Instandhalter Backend (w/m/div.) — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165935829" />
+    <published>2026-12-08T09:20:41.780000Z</published>
+    <updated>2026-12-08T09:20:41.780000Z</updated>
+    <summary type="text">Backend · Mid-Level · Germany · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/GetYourGuide/37b59529-a57f-4261-88f8-9a56db420ac5</id>
     <title>Data Engineering Manager, Finance — GetYourGuide (Germany)</title>
@@ -51,18 +103,6 @@
     <summary type="text">AI / ML · Staff / Principal / Lead · Germany · Hybrid · Stack: LLM · Apply directly via ashby</summary>
     <category term="AI / ML" />
     <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8385364?gh_jid=8385364</id>
-    <title>Data Analyst, Finance Data Products (f/m/x) — HelloFresh (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8385364?gh_jid=8385364" />
-    <published>2026-12-07T10:42:40Z</published>
-    <updated>2026-12-07T10:42:40Z</updated>
-    <summary type="text">Data · Germany · Visa likely (employer-level, unverified) · Stack: Databricks, SQL, Snowflake · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Databricks" />
-    <category term="SQL" />
-    <category term="Snowflake" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c</id>
@@ -570,56 +610,5 @@
     <summary type="text">Other Tech · Germany · On-site · Stack: Python · Apply directly via ashby</summary>
     <category term="Other Tech" />
     <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://1komma5grad.jobs.personio.de/job/2909784</id>
-    <title>(Senior) Product Engineer - App Growth (m/f/d) — 1KOMMA5° (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://1komma5grad.jobs.personio.de/job/2909784" />
-    <published>2026-11-27T11:55:15Z</published>
-    <updated>2026-11-27T11:55:15Z</updated>
-    <summary type="text">Software Engineering · Senior · Germany · Remote · Stack: TypeScript, Node.js · Apply directly via personio</summary>
-    <category term="Software Engineering" />
-    <category term="TypeScript" />
-    <category term="Node.js" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666</id>
-    <title>Staff Product Engineer - AI Core - remote friendly — Qonto (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666" />
-    <published>2026-11-26T16:54:15.940000Z</published>
-    <updated>2026-11-26T16:54:15.940000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · France (+3) · Hybrid · Stack: Python · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725</id>
-    <title>Senior Solutions Engineer (Remote Europe) — n8n (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725" />
-    <published>2026-11-26T16:16:41.328000Z</published>
-    <updated>2026-11-26T16:16:41.328000Z</updated>
-    <summary type="text">Other Tech · Senior · Germany (+25) · Remote · Stack: LLM, RAG, CI/CD, Python, JavaScript, Docker, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="JavaScript" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://sumup.com/careers/positions/8842348002?gh_jid=8842348002</id>
-    <title>Senior Software Engineer – Observability — SumUp (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://sumup.com/careers/positions/8842348002?gh_jid=8842348002" />
-    <published>2026-11-26T13:40:07Z</published>
-    <updated>2026-11-26T13:40:07Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Germany (+2) · Stack: Go, Kubernetes, Terraform, CI/CD · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Go" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="CI/CD" />
   </entry>
 </feed>

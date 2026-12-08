@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-07T19:50:26Z</updated>
+  <updated>2026-12-08T18:40:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -11,6 +11,66 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8205958</id>
+    <title>Senior Network Engineer — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8205958" />
+    <published>2026-12-08T16:40:14Z</published>
+    <updated>2026-12-08T16:40:14Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · United Kingdom · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5</id>
+    <title>Software Engineer, Coding Agents — Lovable (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5" />
+    <published>2026-12-08T16:25:07.144000Z</published>
+    <updated>2026-12-08T16:25:07.144000Z</updated>
+    <summary type="text">Software Engineering · United Kingdom · On-site · Stack: Go, Rust, React, Kubernetes, GCP · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="Rust" />
+    <category term="React" />
+    <category term="Kubernetes" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8205956</id>
+    <title>Network Engineer — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8205956" />
+    <published>2026-12-08T16:20:24Z</published>
+    <updated>2026-12-08T16:20:24Z</updated>
+    <summary type="text">DevOps / Cloud · United Kingdom · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000166013224</id>
+    <title>Data Science Lead – KYC/Onboarding — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166013224" />
+    <published>2026-12-08T15:56:00.058000Z</published>
+    <updated>2026-12-08T15:56:00.058000Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165987350</id>
+    <title>Senior Product Data Analyst - WISE Platform - Send for Partners — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165987350" />
+    <published>2026-12-08T14:00:24.658000Z</published>
+    <updated>2026-12-08T14:00:24.658000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a</id>
+    <title>Senior Data Analyst, New Games — Supercell (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a" />
+    <published>2026-12-07T19:50:26Z</published>
+    <updated>2026-12-07T19:50:26Z</updated>
+    <summary type="text">Data · Senior · Finland (+1) · On-site · Visa likely (employer-level, unverified) · Stack: SQL · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/Perk/7e620cd9-0b56-404c-b2e2-d446efbad6fe</id>
     <title>Senior Android Engineer — Perk (formerly TravelPerk) (Spain)</title>
@@ -55,16 +115,6 @@
     <category term="Java" />
     <category term="PostgreSQL" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a</id>
-    <title>Senior Data Analyst, New Games — Supercell (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a" />
-    <published>2026-12-07T08:58:31.192000Z</published>
-    <updated>2026-12-07T08:58:31.192000Z</updated>
-    <summary type="text">Data · Senior · Finland (+1) · On-site · Visa likely (employer-level, unverified) · Stack: SQL · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Wise/744000165390489</id>
@@ -174,17 +224,6 @@
     <category term="Terraform" />
     <category term="Azure" />
     <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1</id>
-    <title>Data Scientist - Audiobooks Analytics — Spotify (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1" />
-    <published>2026-12-03T10:52:35.688000Z</published>
-    <updated>2026-12-03T10:52:35.688000Z</updated>
-    <summary type="text">Data · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Stack: Python, SQL · Apply directly via lever</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
   </entry>
   <entry>
     <id>https://jobs.lever.co/spotify/10a095c0-ddab-4bf0-a785-95f490a016d8</id>
@@ -443,16 +482,16 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/3e259132-15f7-42fe-857f-ed1c13ebd009" />
     <published>2026-12-02T00:17:12Z</published>
     <updated>2026-12-02T00:17:12Z</updated>
-    <summary type="text">Data · Senior · United Kingdom · Hybrid · Stack: Spark, SQL, Python, Scala, dbt, Airflow, Databricks, AWS · Apply directly via ashby</summary>
+    <summary type="text">Data · Senior · United Kingdom · Hybrid · Stack: Spark, SQL, Python, Scala, LLM, dbt, Airflow, Databricks · Apply directly via ashby</summary>
     <category term="Data" />
     <category term="Spark" />
     <category term="SQL" />
     <category term="Python" />
     <category term="Scala" />
+    <category term="LLM" />
     <category term="dbt" />
     <category term="Airflow" />
     <category term="Databricks" />
-    <category term="AWS" />
   </entry>
   <entry>
     <id>https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040</id>
@@ -514,13 +553,13 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a" />
     <published>2026-12-01T14:59:49.157000Z</published>
     <updated>2026-12-01T14:59:49.157000Z</updated>
-    <summary type="text">Data · United Kingdom · Hybrid · Stack: Python, AWS, CI/CD, SQL, LLM, FastAPI, dbt, Snowflake · Apply directly via ashby</summary>
+    <summary type="text">Data · United Kingdom · Hybrid · Stack: Python, LLM, AWS, CI/CD, SQL, FastAPI, dbt, Snowflake · Apply directly via ashby</summary>
     <category term="Data" />
     <category term="Python" />
+    <category term="LLM" />
     <category term="AWS" />
     <category term="CI/CD" />
     <category term="SQL" />
-    <category term="LLM" />
     <category term="FastAPI" />
     <category term="dbt" />
     <category term="Snowflake" />
@@ -610,46 +649,5 @@
     <updated>2026-11-30T14:32:39.513000Z</updated>
     <summary type="text">Data · Staff / Principal / Lead · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8965091002</id>
-    <title>Principal Silicon Verification Engineer — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8965091002" />
-    <published>2026-11-30T14:13:05Z</published>
-    <updated>2026-11-30T14:13:05Z</updated>
-    <summary type="text">Embedded / Robotics · Staff / Principal / Lead · United Kingdom · Stack: Python, Linux · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
-    <category term="Python" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8965088002</id>
-    <title>Staff Silicon Verification Engineer — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8965088002" />
-    <published>2026-11-30T14:11:56Z</published>
-    <updated>2026-11-30T14:11:56Z</updated>
-    <summary type="text">Embedded / Robotics · Staff / Principal / Lead · United Kingdom · Stack: Python, Linux · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
-    <category term="Python" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8965086002</id>
-    <title>Senior Silicon Verification Engineer — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8965086002" />
-    <published>2026-11-30T14:10:30Z</published>
-    <updated>2026-11-30T14:10:30Z</updated>
-    <summary type="text">Embedded / Robotics · Senior · United Kingdom · Stack: Python · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
-    <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8965084002</id>
-    <title>Silicon Verification Engineer — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8965084002" />
-    <published>2026-11-30T14:09:04Z</published>
-    <updated>2026-11-30T14:09:04Z</updated>
-    <summary type="text">Embedded / Robotics · United Kingdom · No visa sponsorship (stated in posting) · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
   </entry>
 </feed>

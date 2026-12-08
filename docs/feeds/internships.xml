@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml</id>
   <title>EU Tech &amp; AI Jobs — Internships, working student &amp; junior jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-07T19:50:26Z</updated>
+  <updated>2026-12-08T18:40:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student" />
   <author>
@@ -11,6 +11,24 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000165996644</id>
+    <title>Backend Engineer I (They/She/He) — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000165996644" />
+    <published>2026-12-08T14:45:23.524000Z</published>
+    <updated>2026-12-08T14:45:23.524000Z</updated>
+    <summary type="text">Backend · Junior / New Grad · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165990035</id>
+    <title>Working Student Data Management &amp; Reporting — Bosch (Romania)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165990035" />
+    <published>2026-12-08T14:14:48.327000Z</published>
+    <updated>2026-12-08T14:14:48.327000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Romania · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/doctolib/8eee07c8-dd36-4a3c-99cd-a95d65415dec</id>
     <title>AI Engineer intern (x/f/m) - Milano — Doctolib (Italy)</title>
@@ -78,15 +96,6 @@
     <published>2026-12-03T16:52:30.329000Z</published>
     <updated>2026-12-03T16:52:30.329000Z</updated>
     <summary type="text">Data · Intern / Working Student · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88</id>
-    <title>C&amp;B Data Analyst Intern F/M — Alice &amp; Bob (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88" />
-    <published>2026-12-03T16:17:24.091000Z</published>
-    <updated>2026-12-03T16:17:24.091000Z</updated>
-    <summary type="text">Data · Intern / Working Student · France · Hybrid · Apply directly via lever</summary>
     <category term="Data" />
   </entry>
   <entry>
@@ -214,6 +223,31 @@
     <category term="Computer Vision" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f</id>
+    <title>Software Engineering intern - Fullstack (x/f/m) - Nantes — Doctolib (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Full-Stack · Intern / Working Student · France · Hybrid · Stack: Python, TypeScript, Java, Kotlin, Ruby, Swift, React · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Ruby" />
+    <category term="Swift" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/KPN/744000165996445</id>
+    <title>Internship Shape the Future of Mobile Networks — KPN (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000165996445" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Mobile · Intern / Working Student · Netherlands · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Mobile" />
+  </entry>
+  <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000164239489</id>
     <title>Extracurricular Internship: Embedded Firmware Support &amp; GUI Developer (f/m/div.) — Bosch (Portugal)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164239489" />
@@ -234,23 +268,5 @@
     <category term="Python" />
     <category term="SQL" />
     <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000163456519</id>
-    <title>Internship in AI-Driven Innovation Management — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000163456519" />
-    <published>2026-11-24T13:16:06.148000Z</published>
-    <updated>2026-11-24T13:16:06.148000Z</updated>
-    <summary type="text">AI / ML · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000163410519</id>
-    <title>Academic Internship in Computer Science (f/m/div.) — Bosch (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000163410519" />
-    <published>2026-11-24T09:07:48.932000Z</published>
-    <updated>2026-11-24T09:07:48.932000Z</updated>
-    <summary type="text">Software Engineering · Intern / Working Student · Portugal · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
   </entry>
 </feed>

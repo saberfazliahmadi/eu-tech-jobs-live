@@ -3,19 +3,18 @@
 
 # 🇨🇭 Switzerland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Switzerland. **10 active jobs** · last sync `2026-12-07T19:50:26Z`.
+Fresh, English-friendly tech & AI roles in Switzerland. **9 active jobs** · last sync `2026-12-08T18:40:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Nexthink** | Senior Backend Engineer / Tech Lead | Backend · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165261974) |
-| **Proton** | Engineering Manager - VPN | Engineering Management · Manager / Director · `Linux`, `Python`, `Rust` | 🇨🇭 Switzerland +1 | 💰 €72K – €111K / year · `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049597101) |
-| **Proton** | Engineering Manager | Engineering Management · Manager / Director | 🇪🇸 Spain +2 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5056937101) |
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
+| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 🔥 2h · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
+| **Nexthink** | Senior Software Engineer & Tech Lead | Software Engineering · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165926599) |
+| **Nexthink** | Senior Backend Engineer / Tech Lead | Backend · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165261974) |
+| **Proton** | Engineering Manager - VPN | Engineering Management · Manager / Director · `Linux`, `Python`, `Rust` | 🇨🇭 Switzerland +1 | 💰 €72K – €111K / year · `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049597101) |
+| **Proton** | Engineering Manager | Engineering Management · Manager / Director | 🇪🇸 Spain +2 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5056937101) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
 | **Proton** | Senior Mobile Product Engineer | Mobile · Senior · `Swift`, `iOS`, `Android` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) |
 | **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior · `Go`, `Python`, `TypeScript` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
-| **Proxima Fusion** | HTS Testing Engineer | Other Tech | 🇨🇭 Switzerland · On-site | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/proxima-fusion/e16b42f9-22a3-4a49-88c6-3161414cec7a) |
-| **Proton** | Product Engineer (Windows) | Software Engineering | 🇪🇸 Spain +1 | 💰 €49K – €80K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047344101) |
-| **Proton** | Product Engineer (Linux) | Software Engineering · `Linux` | 🇪🇸 Spain +2 | 💰 €49K – €104K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047353101) |
-| **Proton** | Site Reliability Engineer - VPN | DevOps / Cloud · `Linux`, `Python` | 🇪🇸 Spain +2 | `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5047514101) |
+| **Proxima Fusion** | HTS Testing Engineer | Other Tech | 🇨🇭 Switzerland · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/proxima-fusion/e16b42f9-22a3-4a49-88c6-3161414cec7a) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland)

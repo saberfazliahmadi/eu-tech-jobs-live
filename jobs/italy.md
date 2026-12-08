@@ -3,19 +3,18 @@
 
 # 🇮🇹 Italy Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Italy. **10 active jobs** · last sync `2026-12-07T19:50:26Z`.
+Fresh, English-friendly tech & AI roles in Italy. **9 active jobs** · last sync `2026-12-08T18:40:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Doctolib** | AI Engineer intern (x/f/m) - Milano | AI / ML · Intern / Working Student · `Python`, `Ruby`, `LLM` | 🇮🇹 Italy · Hybrid | `Ashby` | 🔥 3h · [Apply ↗](https://jobs.ashbyhq.com/doctolib/8eee07c8-dd36-4a3c-99cd-a95d65415dec) |
-| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
-| **Bosch** | Senior Application Engineer | Other Tech · Senior | 🇮🇹 Italy · On-site | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164752325) |
-| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead · `Python`, `dbt`, `CI/CD` | 🇮🇹 Italy · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
-| **Qonto** | Senior AI Engineer | AI / ML · Senior · `LLM`, `Python`, `AWS` | 🇫🇷 France +3 · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
-| **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead · `Python` | 🇫🇷 France +3 · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Legora** | Solutions Engineer - Milan | Other Tech | 🇮🇹 Italy · On-site | 💰 €72K – €105K · `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/legora/5a51ffc6-f780-4c55-b130-5fc9ad51c31f) |
-| **Qonto** | Senior Marketing Data Analyst | Data · Senior · `Snowflake`, `SQL` | 🇫🇷 France +3 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/qonto/5acea438-a2f1-44cf-80ad-9cf0ce8caef9) |
-| **Satispay** | Analytics Engineer | Data · `Python`, `SQL`, `LLM` | 🇮🇹 Italy · Hybrid | 💰 €48K – €54K / year · `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/satispay/31e09fdd-2cd3-4156-a99d-c09a1733c50a) |
+| **Mollie** | Platform Engineer II - Observability | DevOps / Cloud · Mid-Level · `Go`, `Python`, `Java` | 🇮🇹 Italy +1 · Hybrid | 🛂 Visa Offered · 💰 €54K – €61K • 10 % variable company bonus · `Ashby` | 🔥 4h · [Apply ↗](https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e) |
+| **Doctolib** | AI Engineer intern (x/f/m) - Milano | AI / ML · Intern / Working Student · `Python`, `Ruby`, `LLM` | 🇮🇹 Italy · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/8eee07c8-dd36-4a3c-99cd-a95d65415dec) |
+| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
+| **Bosch** | Senior Application Engineer | Other Tech · Senior | 🇮🇹 Italy · On-site | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164752325) |
+| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead · `Python`, `dbt`, `CI/CD` | 🇮🇹 Italy · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
+| **Qonto** | Senior AI Engineer | AI / ML · Senior · `LLM`, `Python`, `AWS` | 🇫🇷 France +3 · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
+| **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead · `Python` | 🇫🇷 France +3 · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Legora** | Solutions Engineer - Milan | Other Tech | 🇮🇹 Italy · On-site | 💰 €72K – €105K · `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/legora/5a51ffc6-f780-4c55-b130-5fc9ad51c31f) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy)

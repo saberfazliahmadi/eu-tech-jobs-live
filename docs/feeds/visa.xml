@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-07T19:50:26Z</updated>
+  <updated>2026-12-08T18:40:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -11,6 +11,88 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://stripe.com/jobs/search?gh_jid=8419657</id>
+    <title>Software Engineer, Differentiated Onboarding — Stripe (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8419657" />
+    <published>2026-12-08T17:54:24Z</published>
+    <updated>2026-12-08T17:54:24Z</updated>
+    <summary type="text">Software Engineering · Ireland · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000166013224</id>
+    <title>Data Science Lead – KYC/Onboarding — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166013224" />
+    <published>2026-12-08T15:56:00.058000Z</published>
+    <updated>2026-12-08T15:56:00.058000Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166006349</id>
+    <title>Senior Cyber Security GRC Engineer — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166006349" />
+    <published>2026-12-08T15:20:33.997000Z</published>
+    <updated>2026-12-08T15:20:33.997000Z</updated>
+    <summary type="text">Security · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000165996644</id>
+    <title>Backend Engineer I (They/She/He) — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000165996644" />
+    <published>2026-12-08T14:45:23.524000Z</published>
+    <updated>2026-12-08T14:45:23.524000Z</updated>
+    <summary type="text">Backend · Junior / New Grad · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e</id>
+    <title>Platform Engineer II - Observability — Mollie (Italy)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e" />
+    <published>2026-12-08T14:34:48.476000Z</published>
+    <updated>2026-12-08T14:34:48.476000Z</updated>
+    <summary type="text">DevOps / Cloud · Mid-Level · Italy (+1) · Hybrid · Salary: €54K – €61K • 10 % variable company bonus · Visa offered (stated in posting) · Stack: Go, Python, Java, PHP, Docker, Kubernetes, Terraform, Linux · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="Java" />
+    <category term="PHP" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165987350</id>
+    <title>Senior Product Data Analyst - WISE Platform - Send for Partners — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165987350" />
+    <published>2026-12-08T14:00:24.658000Z</published>
+    <updated>2026-12-08T14:00:24.658000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165944240</id>
+    <title>Senior Software Engineer - Fraud Handling — Wise (Estonia)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165944240" />
+    <published>2026-12-08T10:17:43.696000Z</published>
+    <updated>2026-12-08T10:17:43.696000Z</updated>
+    <summary type="text">Software Engineering · Senior · Estonia (+1) · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a</id>
+    <title>Senior Data Analyst, New Games — Supercell (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a" />
+    <published>2026-12-07T19:50:26Z</published>
+    <updated>2026-12-07T19:50:26Z</updated>
+    <summary type="text">Data · Senior · Finland (+1) · On-site · Visa likely (employer-level, unverified) · Stack: SQL · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+  </entry>
   <entry>
     <id>https://jobs.lever.co/spotify/ca16c516-c646-4024-a8fd-f1c897ec13ad</id>
     <title>Data Scientist, Forecasting &amp; Performance — Spotify (Sweden)</title>
@@ -59,15 +141,6 @@
     <category term="Data" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000165756550</id>
-    <title>System Administrator — Delivery Hero (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000165756550" />
-    <published>2026-12-07T13:50:26.628000Z</published>
-    <updated>2026-12-07T13:50:26.628000Z</updated>
-    <summary type="text">DevOps / Cloud · Mid-Level · Greece · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957</id>
     <title>Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch — Elastic (Spain)</title>
     <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957" />
@@ -90,28 +163,6 @@
     <category term="Java" />
     <category term="PostgreSQL" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8385364?gh_jid=8385364</id>
-    <title>Data Analyst, Finance Data Products (f/m/x) — HelloFresh (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8385364?gh_jid=8385364" />
-    <published>2026-12-07T10:42:40Z</published>
-    <updated>2026-12-07T10:42:40Z</updated>
-    <summary type="text">Data · Germany · Visa likely (employer-level, unverified) · Stack: Databricks, SQL, Snowflake · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Databricks" />
-    <category term="SQL" />
-    <category term="Snowflake" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a</id>
-    <title>Senior Data Analyst, New Games — Supercell (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a" />
-    <published>2026-12-07T08:58:31.192000Z</published>
-    <updated>2026-12-07T08:58:31.192000Z</updated>
-    <summary type="text">Data · Senior · Finland (+1) · On-site · Visa likely (employer-level, unverified) · Stack: SQL · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Wise/744000165390489</id>
@@ -206,15 +257,6 @@
     <category term="Azure" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000165756410</id>
-    <title>Senior Software Engineer - Fraud Handling — Wise (Hungary)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165756410" />
-    <published>2026-12-03T20:51:28Z</published>
-    <updated>2026-12-03T20:51:28Z</updated>
-    <summary type="text">Software Engineering · Senior · Hungary · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
     <id>https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2</id>
     <title>Staff Machine Learning Engineer - Content Intelligence — Spotify (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2" />
@@ -256,17 +298,6 @@
     <category term="Terraform" />
     <category term="Azure" />
     <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1</id>
-    <title>Data Scientist - Audiobooks Analytics — Spotify (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1" />
-    <published>2026-12-03T10:52:35.688000Z</published>
-    <updated>2026-12-03T10:52:35.688000Z</updated>
-    <summary type="text">Data · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Stack: Python, SQL · Apply directly via lever</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
   </entry>
   <entry>
     <id>https://jobs.lever.co/spotify/10a095c0-ddab-4bf0-a785-95f490a016d8</id>
@@ -460,23 +491,6 @@
     <category term="Android" />
   </entry>
   <entry>
-    <id>https://jobs.ashbyhq.com/mollie/4ec43d2c-aa63-47e0-92f4-17d07cb60f9d</id>
-    <title>Platform Engineer II - Observability — Mollie (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/4ec43d2c-aa63-47e0-92f4-17d07cb60f9d" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">DevOps / Cloud · Mid-Level · Portugal · Hybrid · Salary: €54K – €61K • 10 % variable company bonus · Visa offered (stated in posting) · Stack: Go, Python, Java, PHP, Docker, Kubernetes, Terraform, Linux · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="Java" />
-    <category term="PHP" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="Linux" />
-  </entry>
-  <entry>
     <id>https://jobs.ashbyhq.com/supercell/b9c005e5-63ae-4a68-94c6-db2ba6e08a9e</id>
     <title>Senior Automation Engineer, Device Farms — Supercell (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/b9c005e5-63ae-4a68-94c6-db2ba6e08a9e" />
@@ -545,24 +559,6 @@
     <id>https://jobs.smartrecruiters.com/Wise/744000165083849</id>
     <title>Senior Software Engineer - Wise for Enterprise — Wise (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165083849" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000165084100</id>
-    <title>Senior Software Engineer II - Wise for Banks — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165084100" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000165084109</id>
-    <title>Senior Software Engineer II - Cash Management — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165084109" />
     <published>2026-11-30T10:54:58Z</published>
     <updated>2026-11-30T10:54:58Z</updated>
     <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>

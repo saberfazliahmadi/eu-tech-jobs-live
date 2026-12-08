@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-07T19:50:26Z</updated>
+  <updated>2026-12-08T18:40:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -29,7 +29,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/bb60f840-1745-4f5e-a48c-41d67993b1f4" />
     <published>2026-12-04T14:43:47.810000Z</published>
     <updated>2026-12-04T14:43:47.810000Z</updated>
-    <summary type="text">Other Tech · Senior · Poland · Remote · Stack: LLM, Security · Apply directly via ashby</summary>
+    <summary type="text">Other Tech · Senior · Poland · Hybrid · Stack: LLM, Security · Apply directly via ashby</summary>
     <category term="Other Tech" />
     <category term="LLM" />
     <category term="Security" />
@@ -258,47 +258,5 @@
     <category term="Terraform" />
     <category term="CI/CD" />
     <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650</id>
-    <title>Staff Image Processing Engineer — ICEYE (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650" />
-    <published>2026-11-24T14:28:01.459000Z</published>
-    <updated>2026-11-24T14:28:01.459000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Hybrid · Stack: Python, Computer Vision, Embedded · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-    <category term="Computer Vision" />
-    <category term="Embedded" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/iceye/002c9b1e-5d3d-4713-9ea3-7f380f3df3d6</id>
-    <title>Staff Software Engineer (Tasking and Planning) — ICEYE (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/002c9b1e-5d3d-4713-9ea3-7f380f3df3d6" />
-    <published>2026-11-24T14:16:49.785000Z</published>
-    <updated>2026-11-24T14:16:49.785000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Hybrid · Stack: TypeScript, React, Next.js, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="TypeScript" />
-    <category term="React" />
-    <category term="Next.js" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8937275002</id>
-    <title>Senior Threat Research Engineer, Security Factory: Threat Research — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8937275002" />
-    <published>2026-11-24T11:10:33Z</published>
-    <updated>2026-11-24T11:10:33Z</updated>
-    <summary type="text">AI / ML · Senior · Poland (+1) · Remote · Stack: LLM, CI/CD, Security, LangChain, GCP, Python, Go, Terraform · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="CI/CD" />
-    <category term="Security" />
-    <category term="LangChain" />
-    <category term="GCP" />
-    <category term="Python" />
-    <category term="Go" />
-    <category term="Terraform" />
   </entry>
 </feed>

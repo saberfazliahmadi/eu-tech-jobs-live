@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-07T19:50:26Z</updated>
+  <updated>2026-12-08T18:40:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -11,6 +11,58 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064</id>
+    <title>Senior GenAI Engineer - AI Backbone Community — Pigment (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064" />
+    <published>2026-12-08T17:40:36.179000Z</published>
+    <updated>2026-12-08T17:40:36.179000Z</updated>
+    <summary type="text">AI / ML · Senior · France · Remote · Stack: LLM, NLP, Python, LangChain, Snowflake, Kubernetes · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="NLP" />
+    <category term="Python" />
+    <category term="LangChain" />
+    <category term="Snowflake" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000166013224</id>
+    <title>Data Science Lead – KYC/Onboarding — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166013224" />
+    <published>2026-12-08T15:56:00.058000Z</published>
+    <updated>2026-12-08T15:56:00.058000Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165990035</id>
+    <title>Working Student Data Management &amp; Reporting — Bosch (Romania)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165990035" />
+    <published>2026-12-08T14:14:48.327000Z</published>
+    <updated>2026-12-08T14:14:48.327000Z</updated>
+    <summary type="text">Data · Intern / Working Student · Romania · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165987350</id>
+    <title>Senior Product Data Analyst - WISE Platform - Send for Partners — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165987350" />
+    <published>2026-12-08T14:00:24.658000Z</published>
+    <updated>2026-12-08T14:00:24.658000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a</id>
+    <title>Senior Data Analyst, New Games — Supercell (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a" />
+    <published>2026-12-07T19:50:26Z</published>
+    <updated>2026-12-07T19:50:26Z</updated>
+    <summary type="text">Data · Senior · Finland (+1) · On-site · Visa likely (employer-level, unverified) · Stack: SQL · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+  </entry>
   <entry>
     <id>https://jobs.lever.co/spotify/ca16c516-c646-4024-a8fd-f1c897ec13ad</id>
     <title>Data Scientist, Forecasting &amp; Performance — Spotify (Sweden)</title>
@@ -118,28 +170,6 @@
     <category term="MLOps" />
   </entry>
   <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8385364?gh_jid=8385364</id>
-    <title>Data Analyst, Finance Data Products (f/m/x) — HelloFresh (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8385364?gh_jid=8385364" />
-    <published>2026-12-07T10:42:40Z</published>
-    <updated>2026-12-07T10:42:40Z</updated>
-    <summary type="text">Data · Germany · Visa likely (employer-level, unverified) · Stack: Databricks, SQL, Snowflake · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Databricks" />
-    <category term="SQL" />
-    <category term="Snowflake" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a</id>
-    <title>Senior Data Analyst, New Games — Supercell (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a" />
-    <published>2026-12-07T08:58:31.192000Z</published>
-    <updated>2026-12-07T08:58:31.192000Z</updated>
-    <summary type="text">Data · Senior · Finland (+1) · On-site · Visa likely (employer-level, unverified) · Stack: SQL · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/deliveroo/jobs/8446881</id>
     <title>Staff Machine Learning Engineer - Search — Deliveroo (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8446881" />
@@ -197,15 +227,6 @@
     <category term="Data" />
   </entry>
   <entry>
-    <id>https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88</id>
-    <title>C&amp;B Data Analyst Intern F/M — Alice &amp; Bob (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88" />
-    <published>2026-12-03T16:17:24.091000Z</published>
-    <updated>2026-12-03T16:17:24.091000Z</updated>
-    <summary type="text">Data · Intern / Working Student · France · Hybrid · Apply directly via lever</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
     <id>https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2</id>
     <title>Staff Machine Learning Engineer - Content Intelligence — Spotify (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/ae1009f2-ac77-47ea-90c0-e2f88b2019b2" />
@@ -227,17 +248,6 @@
     <category term="AI / ML" />
     <category term="Python" />
     <category term="NLP" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1</id>
-    <title>Data Scientist - Audiobooks Analytics — Spotify (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1" />
-    <published>2026-12-03T10:52:35.688000Z</published>
-    <updated>2026-12-03T10:52:35.688000Z</updated>
-    <summary type="text">Data · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Stack: Python, SQL · Apply directly via lever</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000164981395</id>
@@ -368,16 +378,16 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/3e259132-15f7-42fe-857f-ed1c13ebd009" />
     <published>2026-12-02T00:17:12Z</published>
     <updated>2026-12-02T00:17:12Z</updated>
-    <summary type="text">Data · Senior · United Kingdom · Hybrid · Stack: Spark, SQL, Python, Scala, dbt, Airflow, Databricks, AWS · Apply directly via ashby</summary>
+    <summary type="text">Data · Senior · United Kingdom · Hybrid · Stack: Spark, SQL, Python, Scala, LLM, dbt, Airflow, Databricks · Apply directly via ashby</summary>
     <category term="Data" />
     <category term="Spark" />
     <category term="SQL" />
     <category term="Python" />
     <category term="Scala" />
+    <category term="LLM" />
     <category term="dbt" />
     <category term="Airflow" />
     <category term="Databricks" />
-    <category term="AWS" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000164577929</id>
@@ -394,13 +404,13 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a" />
     <published>2026-12-01T14:59:49.157000Z</published>
     <updated>2026-12-01T14:59:49.157000Z</updated>
-    <summary type="text">Data · United Kingdom · Hybrid · Stack: Python, AWS, CI/CD, SQL, LLM, FastAPI, dbt, Snowflake · Apply directly via ashby</summary>
+    <summary type="text">Data · United Kingdom · Hybrid · Stack: Python, LLM, AWS, CI/CD, SQL, FastAPI, dbt, Snowflake · Apply directly via ashby</summary>
     <category term="Data" />
     <category term="Python" />
+    <category term="LLM" />
     <category term="AWS" />
     <category term="CI/CD" />
     <category term="SQL" />
-    <category term="LLM" />
     <category term="FastAPI" />
     <category term="dbt" />
     <category term="Snowflake" />
@@ -614,18 +624,5 @@
     <category term="Ruby" />
     <category term="Swift" />
     <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/faculty/0b52cd82-02b2-46c2-aa1b-9fbe08f2875a</id>
-    <title>Data Scientist — Faculty (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/0b52cd82-02b2-46c2-aa1b-9fbe08f2875a" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · United Kingdom · Hybrid · Stack: Python, PyTorch, TensorFlow, NLP · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="PyTorch" />
-    <category term="TensorFlow" />
-    <category term="NLP" />
   </entry>
 </feed>

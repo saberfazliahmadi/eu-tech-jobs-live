@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-07T19:50:26Z</updated>
+  <updated>2026-12-08T18:40:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -11,6 +11,25 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166006349</id>
+    <title>Senior Cyber Security GRC Engineer — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166006349" />
+    <published>2026-12-08T15:20:33.997000Z</published>
+    <updated>2026-12-08T15:20:33.997000Z</updated>
+    <summary type="text">Security · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000165996644</id>
+    <title>Backend Engineer I (They/She/He) — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000165996644" />
+    <published>2026-12-08T14:45:23.524000Z</published>
+    <updated>2026-12-08T14:45:23.524000Z</updated>
+    <summary type="text">Backend · Junior / New Grad · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/Perk/7e620cd9-0b56-404c-b2e2-d446efbad6fe</id>
     <title>Senior Android Engineer — Perk (formerly TravelPerk) (Spain)</title>
@@ -355,7 +374,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035" />
     <published>2026-12-01T09:16:37.977000Z</published>
     <updated>2026-12-01T09:16:37.977000Z</updated>
-    <summary type="text">Mobile · Senior · Spain (+1) · Remote · Stack: Swift, iOS, LLM, CI/CD · Apply directly via ashby</summary>
+    <summary type="text">Mobile · Senior · Spain · Remote · Stack: Swift, iOS, LLM, CI/CD · Apply directly via ashby</summary>
     <category term="Mobile" />
     <category term="Swift" />
     <category term="iOS" />
@@ -620,49 +639,5 @@
     <category term="Docker" />
     <category term="Kubernetes" />
     <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5047491101</id>
-    <title>Mobile Product Engineer — Proton (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5047491101" />
-    <published>2026-11-24T14:24:25Z</published>
-    <updated>2026-11-24T14:24:25Z</updated>
-    <summary type="text">Mobile · Spain (+2) · Salary: €37K – €68K / year · Stack: Swift, iOS, Android, Rust, Kotlin · Apply directly via greenhouse</summary>
-    <category term="Mobile" />
-    <category term="Swift" />
-    <category term="iOS" />
-    <category term="Android" />
-    <category term="Rust" />
-    <category term="Kotlin" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5047344101</id>
-    <title>Product Engineer (Windows) — Proton (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5047344101" />
-    <published>2026-11-24T14:18:14Z</published>
-    <updated>2026-11-24T14:18:14Z</updated>
-    <summary type="text">Software Engineering · Spain (+1) · Salary: €49K – €80K / year · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5047353101</id>
-    <title>Product Engineer (Linux) — Proton (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5047353101" />
-    <published>2026-11-24T14:15:28Z</published>
-    <updated>2026-11-24T14:15:28Z</updated>
-    <summary type="text">Software Engineering · Spain (+2) · Salary: €49K – €104K / year · Stack: Linux · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5047514101</id>
-    <title>Site Reliability Engineer - VPN — Proton (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5047514101" />
-    <published>2026-11-24T14:03:04Z</published>
-    <updated>2026-11-24T14:03:04Z</updated>
-    <summary type="text">DevOps / Cloud · Spain (+2) · Stack: Linux, Python · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Linux" />
-    <category term="Python" />
   </entry>
 </feed>
