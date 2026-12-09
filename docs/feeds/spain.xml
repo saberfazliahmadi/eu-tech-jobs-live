@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-08T18:40:42Z</updated>
+  <updated>2026-12-09T21:15:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -11,6 +11,114 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5073594101</id>
+    <title>Product Security Lead — Proton (Switzerland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5073594101" />
+    <published>2026-12-09T14:46:36Z</published>
+    <updated>2026-12-09T14:46:36Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Switzerland (+3) · Stack: Security, Linux, iOS, CI/CD, Android · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="Linux" />
+    <category term="iOS" />
+    <category term="CI/CD" />
+    <category term="Android" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004</id>
+    <title>AI Staff Application Security Engineer | Sweden | Remote — Grafana Labs (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004" />
+    <published>2026-12-09T11:38:53Z</published>
+    <updated>2026-12-09T11:38:53Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 1,046.7K – 1,308.3K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004</id>
+    <title>AI Staff Application Security Engineer | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004" />
+    <published>2026-12-09T11:28:29Z</published>
+    <updated>2026-12-09T11:28:29Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €128K – €160K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004</id>
+    <title>AI Staff Application Security Engineer | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004" />
+    <published>2026-12-09T11:23:23Z</published>
+    <updated>2026-12-09T11:23:23Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €110K – €137K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004</id>
+    <title>AI Staff Application Security Engineer | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004" />
+    <published>2026-12-09T11:17:18Z</published>
+    <updated>2026-12-09T11:17:18Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €137K – €172K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004</id>
+    <title>AI Staff Application Security Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004" />
+    <published>2026-12-09T10:31:46Z</published>
+    <updated>2026-12-09T10:31:46Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £121K – £152K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166151449</id>
+    <title>Product Data Scientist I — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166151449" />
+    <published>2026-12-09T08:57:48.455000Z</published>
+    <updated>2026-12-09T08:57:48.455000Z</updated>
+    <summary type="text">Data · Junior / New Grad · Spain · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000166006349</id>
     <title>Senior Cyber Security GRC Engineer — Delivery Hero (Spain)</title>
@@ -20,15 +128,6 @@
     <summary type="text">Security · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
     <category term="Security" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000165996644</id>
-    <title>Backend Engineer I (They/She/He) — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000165996644" />
-    <published>2026-12-08T14:45:23.524000Z</published>
-    <updated>2026-12-08T14:45:23.524000Z</updated>
-    <summary type="text">Backend · Junior / New Grad · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Backend" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/Perk/7e620cd9-0b56-404c-b2e2-d446efbad6fe</id>
@@ -147,6 +246,16 @@
     <category term="Software Engineering" />
   </entry>
   <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8468827&amp;gh_jid=8468827</id>
+    <title>Software Engineering Manager - Search Relevance - Elasticsearch — Elastic (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8468827&amp;gh_jid=8468827" />
+    <published>2026-12-03T07:41:08Z</published>
+    <updated>2026-12-03T07:41:08Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Greece (+8) · Visa likely (employer-level, unverified) · Stack: Java · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+    <category term="Java" />
+  </entry>
+  <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004</id>
     <title>Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004" />
@@ -255,16 +364,6 @@
     <summary type="text">Mobile · Junior / New Grad · Spain · On-site · Visa likely (employer-level, unverified) · Stack: Android · Apply directly via smartrecruiters</summary>
     <category term="Mobile" />
     <category term="Android" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8438073&amp;gh_jid=8438073</id>
-    <title>Software Engineering Manager - Search Relevance - Elasticsearch — Elastic (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8438073&amp;gh_jid=8438073" />
-    <published>2026-12-02T16:39:31Z</published>
-    <updated>2026-12-02T16:39:31Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Switzerland (+8) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-    <category term="Java" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8961873002</id>
@@ -411,6 +510,18 @@
     <category term="AWS" />
     <category term="CI/CD" />
     <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597</id>
+    <title>Senior Data Analyst (Customer Success Operations) — Docplanner (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Data · Senior · Spain · Remote · No visa sponsorship (stated in posting) · Stack: SQL, Python, LLM · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="Python" />
+    <category term="LLM" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42</id>
@@ -576,68 +687,5 @@
     <category term="RAG" />
     <category term="React" />
     <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0</id>
-    <title>Fullstack Software Engineer (x/f/m) - Mo Medical — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0" />
-    <published>2026-11-26T16:11:58.303000Z</published>
-    <updated>2026-11-26T16:11:58.303000Z</updated>
-    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, RAG, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Ubisoft2/744000163886979</id>
-    <title>Data Scientist — Ubisoft (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Ubisoft2/744000163886979" />
-    <published>2026-11-26T14:47:57.950000Z</published>
-    <updated>2026-11-26T14:47:57.950000Z</updated>
-    <summary type="text">Data · Senior · Spain · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://sumup.com/careers/positions/8842348002?gh_jid=8842348002</id>
-    <title>Senior Software Engineer – Observability — SumUp (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://sumup.com/careers/positions/8842348002?gh_jid=8842348002" />
-    <published>2026-11-26T13:40:07Z</published>
-    <updated>2026-11-26T13:40:07Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Germany (+2) · Stack: Go, Kubernetes, Terraform, CI/CD · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Go" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/iceye/a6d0bba0-2219-4f01-8c79-f4d945de5af7</id>
-    <title>Senior Electronics Engineer — ICEYE (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/a6d0bba0-2219-4f01-8c79-f4d945de5af7" />
-    <published>2026-11-26T09:23:28.478000Z</published>
-    <updated>2026-11-26T09:23:28.478000Z</updated>
-    <summary type="text">Embedded / Robotics · Senior · Spain · On-site · Stack: Embedded · Apply directly via ashby</summary>
-    <category term="Embedded / Robotics" />
-    <category term="Embedded" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/monzo/jobs/8392754</id>
-    <title>Senior Software Engineer — Monzo (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/monzo/jobs/8392754" />
-    <published>2026-11-25T12:05:03Z</published>
-    <updated>2026-11-25T12:05:03Z</updated>
-    <summary type="text">Software Engineering · Senior · Spain · Visa likely (employer-level, unverified) · Stack: Go, Java, Scala, React, Kafka, Docker, Kubernetes, AWS · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Go" />
-    <category term="Java" />
-    <category term="Scala" />
-    <category term="React" />
-    <category term="Kafka" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
   </entry>
 </feed>

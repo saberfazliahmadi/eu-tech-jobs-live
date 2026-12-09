@@ -3,18 +3,19 @@
 
 # 🇨🇭 Switzerland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Switzerland. **9 active jobs** · last sync `2026-12-08T18:40:42Z`.
+Fresh, English-friendly tech & AI roles in Switzerland. **10 active jobs** · last sync `2026-12-09T21:15:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 🔥 2h · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
-| **Nexthink** | Senior Software Engineer & Tech Lead | Software Engineering · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165926599) |
-| **Nexthink** | Senior Backend Engineer / Tech Lead | Backend · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165261974) |
-| **Proton** | Engineering Manager - VPN | Engineering Management · Manager / Director · `Linux`, `Python`, `Rust` | 🇨🇭 Switzerland +1 | 💰 €72K – €111K / year · `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049597101) |
-| **Proton** | Engineering Manager | Engineering Management · Manager / Director | 🇪🇸 Spain +2 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5056937101) |
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇨🇭 Switzerland +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073) |
-| **Proton** | Senior Mobile Product Engineer | Mobile · Senior · `Swift`, `iOS`, `Android` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) |
-| **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior · `Go`, `Python`, `TypeScript` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
-| **Proxima Fusion** | HTS Testing Engineer | Other Tech | 🇨🇭 Switzerland · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/proxima-fusion/e16b42f9-22a3-4a49-88c6-3161414cec7a) |
+| **Proton** | Product Security Lead | Security · Staff / Principal / Lead · `Security`, `Linux`, `iOS` | 🇨🇭 Switzerland +3 | `Greenhouse` | 🔥 6h · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5073594101) |
+| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 1d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
+| **Nexthink** | Senior Software Engineer & Tech Lead | Software Engineering · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165926599) |
+| **Nexthink** | Senior Backend Engineer / Tech Lead | Backend · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165261974) |
+| **Proton** | Engineering Manager - VPN | Engineering Management · Manager / Director · `Linux`, `Python`, `Rust` | 🇨🇭 Switzerland +1 | 💰 €72K – €111K / year · `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049597101) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) |
+| **Proton** | Engineering Manager | Engineering Management · Manager / Director | 🇪🇸 Spain +2 | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5056937101) |
+| **Proton** | Senior Mobile Product Engineer | Mobile · Senior · `Swift`, `iOS`, `Android` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) |
+| **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior · `Go`, `Python`, `TypeScript` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
+| **Proxima Fusion** | HTS Testing Engineer | Other Tech | 🇨🇭 Switzerland · On-site | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/proxima-fusion/e16b42f9-22a3-4a49-88c6-3161414cec7a) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland)

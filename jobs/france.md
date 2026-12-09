@@ -3,39 +3,38 @@
 
 # 🇫🇷 France Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in France. **30 active jobs** · last sync `2026-12-08T18:40:42Z`.
+Fresh, English-friendly tech & AI roles in France. **29 active jobs** · last sync `2026-12-09T21:15:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Pigment** | Senior GenAI Engineer - AI Backbone Community | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France · Remote | `Lever` | 🔥 1h · [Apply ↗](https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064) |
-| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 🔥 2h · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
-| **Pigment** | Software Engineer (Compute) | Software Engineering · `C#`, `Snowflake` | 🇫🇷 France · Hybrid | `Lever` | 🔥 6h · [Apply ↗](https://jobs.lever.co/pigment/87fc3651-cbb0-4236-8bc2-b3e86f238261) |
-| **Doctolib** | AI Engineer Intern (x/f/m) - Nantes | AI / ML · Intern / Working Student · `Python`, `Ruby`, `LLM` | 🇫🇷 France · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/170c2710-df1d-4630-8451-9433e959f4eb) |
-| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
-| **Scaleway** | Developer Relations Engineer | Other Tech | 🇫🇷 France · Hybrid | `Lever` | 5d · [Apply ↗](https://jobs.lever.co/scaleway/3fd119ec-7c47-4030-98cb-4152aa3aacc1) |
-| **Doctolib** | Engineering Manager – Data Transformation (x/f/m) | Engineering Management · Manager / Director · `Python`, `dbt`, `Airflow` | 🇫🇷 France · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb) |
-| **Proton** | Engineering Manager | Engineering Management · Manager / Director | 🇪🇸 Spain +2 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5056937101) |
-| **Pennylane** | Software Engineering Internship (CI, AI Security & Engineering Factory) | Software Engineering · Intern / Working Student · `Ruby`, `Rust`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) |
-| **H Company** | Developer Experience Engineer - Paris | DevOps / Cloud · `CI/CD` | 🇫🇷 France +1 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2) |
-| **H Company** | Developer Experience Engineer - London | DevOps / Cloud · `CI/CD` | 🇬🇧 United Kingdom +1 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357) |
-| **H Company** | Security Engineer - London | Security · `Security` | 🇬🇧 United Kingdom +1 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e) |
-| **H Company** | Security Engineer - Paris | Security · `Security` | 🇫🇷 France +1 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a) |
-| **GitLab** | Professional Services Technical Architect, EMEA | Other Tech · Staff / Principal / Lead · `Security` | 🇫🇷 France +1 · Remote | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8961873002) |
-| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering · `Python`, `TypeScript`, `React` | 🇫🇷 France +2 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
-| **Alan** | Data Engineer | Data · `Python`, `Airflow`, `SQL` | 🇫🇷 France · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/alan/4fc680ff-7972-4540-92b2-5886cb531003) |
-| **Doctolib** | Director of AI Developer Experience - Platform Engineering (x/f/m) | AI / ML · Manager / Director · `CI/CD`, `Python`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b) |
-| **Doctolib** | Software Engineering intern - Fullstack (x/f/m) - Nantes | Full-Stack · Intern / Working Student · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f) |
-| **Qonto** | Senior AI Engineer | AI / ML · Senior · `LLM`, `Python`, `AWS` | 🇫🇷 France +3 · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
-| **Doctolib** | Staff Data Engineer (x/f/m) | Data · Staff / Principal / Lead · `dbt`, `Python`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79) |
-| **Scaleway** | Storage - Software Engineer - Block | Software Engineering · `Linux`, `Go` | 🇫🇷 France · Hybrid | `Lever` | 11d · [Apply ↗](https://jobs.lever.co/scaleway/3987b419-9c8e-4633-a688-d8d93749d348) |
-| **UiPath** | Senior Forward Deployed Engineer | Other Tech · Senior · `Python`, `TypeScript`, `LLM` | 🇫🇷 France · On-site | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/uipath/5e7cf364-8056-491c-ba08-e3d6411712ab) |
-| **Proton** | Senior Mobile Product Engineer | Mobile · Senior · `Swift`, `iOS`, `Android` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) |
-| **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior · `Go`, `Python`, `TypeScript` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
-| **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead · `Python` | 🇫🇷 France +3 · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Alan** | Fullstack Software Engineer (x/f/m) - Mo Companion | Full-Stack · `Python`, `LLM`, `RAG` | 🇫🇷 France +2 · Remote | 🚫 No Sponsorship · `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28) |
-| **Alan** | Fullstack Software Engineer (x/f/m) - Mo Medical | Full-Stack · `Python`, `LLM`, `RAG` | 🇫🇷 France +2 · Remote | 🚫 No Sponsorship · `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0) |
-| **Doctolib** | Senior/Staff AI Engineer - Python (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/07c51ee8-97fe-4aaf-bdcc-dd65188d599d) |
-| **Kpler** | Data Engineer | Data · `Python`, `FastAPI`, `PostgreSQL` | 🇬🇧 United Kingdom +1 · Hybrid | `Lever` | 13d · [Apply ↗](https://jobs.lever.co/kpler/b00e4198-1c2d-4862-8b97-f0d14a125237) |
+| **Proton** | Product Security Lead | Security · Staff / Principal / Lead · `Security`, `Linux`, `iOS` | 🇨🇭 Switzerland +3 | `Greenhouse` | 🔥 6h · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5073594101) |
+| **Doctolib** | Principal AI Engineer (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 🔥 12h · [Apply ↗](https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4) |
+| **Pigment** | Senior GenAI Engineer - AI Backbone Community | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France · Remote | `Lever` | 1d · [Apply ↗](https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064) |
+| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 1d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
+| **Pigment** | Software Engineer (Compute) | Software Engineering · `C#`, `Snowflake` | 🇫🇷 France · Hybrid | `Lever` | 1d · [Apply ↗](https://jobs.lever.co/pigment/87fc3651-cbb0-4236-8bc2-b3e86f238261) |
+| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
+| **Scaleway** | Developer Relations Engineer | Other Tech | 🇫🇷 France · Hybrid | `Lever` | 6d · [Apply ↗](https://jobs.lever.co/scaleway/3fd119ec-7c47-4030-98cb-4152aa3aacc1) |
+| **Doctolib** | Engineering Manager – Data Transformation (x/f/m) | Engineering Management · Manager / Director · `Python`, `dbt`, `Airflow` | 🇫🇷 France · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb) |
+| **Proton** | Engineering Manager | Engineering Management · Manager / Director | 🇪🇸 Spain +2 | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5056937101) |
+| **Pennylane** | Software Engineering Internship (CI, AI Security & Engineering Factory) | Software Engineering · Intern / Working Student · `Ruby`, `Rust`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) |
+| **H Company** | Developer Experience Engineer - Paris | DevOps / Cloud · `CI/CD` | 🇫🇷 France +1 · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2) |
+| **H Company** | Developer Experience Engineer - London | DevOps / Cloud · `CI/CD` | 🇬🇧 United Kingdom +1 · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357) |
+| **H Company** | Security Engineer - London | Security · `Security` | 🇬🇧 United Kingdom +1 · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e) |
+| **H Company** | Security Engineer - Paris | Security · `Security` | 🇫🇷 France +1 · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a) |
+| **GitLab** | Professional Services Technical Architect, EMEA | Other Tech · Staff / Principal / Lead · `Security` | 🇫🇷 France +1 · Remote | `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8961873002) |
+| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering · `Python`, `TypeScript`, `React` | 🇫🇷 France +2 · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
+| **Alan** | Data Engineer | Data · `Python`, `Airflow`, `SQL` | 🇫🇷 France · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/alan/4fc680ff-7972-4540-92b2-5886cb531003) |
+| **Doctolib** | Director of AI Developer Experience - Platform Engineering (x/f/m) | AI / ML · Manager / Director · `CI/CD`, `Python`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b) |
+| **Doctolib** | Software Engineering intern - Fullstack (x/f/m) - Nantes | Full-Stack · Intern / Working Student · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f) |
+| **Qonto** | Senior AI Engineer | AI / ML · Senior · `LLM`, `Python`, `AWS` | 🇫🇷 France +3 · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
+| **Scaleway** | Storage - Software Engineer - Block | Software Engineering · `Linux`, `Go` | 🇫🇷 France · Hybrid | `Lever` | 12d · [Apply ↗](https://jobs.lever.co/scaleway/3987b419-9c8e-4633-a688-d8d93749d348) |
+| **UiPath** | Senior Forward Deployed Engineer | Other Tech · Senior · `Python`, `TypeScript`, `LLM` | 🇫🇷 France · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/uipath/5e7cf364-8056-491c-ba08-e3d6411712ab) |
+| **Proton** | Senior Mobile Product Engineer | Mobile · Senior · `Swift`, `iOS`, `Android` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) |
+| **Proton** | Senior Product Engineer (Full-Stack) | Full-Stack · Senior · `Go`, `Python`, `TypeScript` | 🇫🇷 France +3 | 💰 €54K – €106K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049658101) |
+| **Qonto** | Staff Product Engineer - AI Core - remote friendly | Software Engineering · Staff / Principal / Lead · `Python` | 🇫🇷 France +3 · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Alan** | Fullstack Software Engineer (x/f/m) - Mo Companion | Full-Stack · `Python`, `LLM`, `RAG` | 🇫🇷 France +2 · Remote | 🚫 No Sponsorship · `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28) |
+| **Alan** | Fullstack Software Engineer (x/f/m) - Mo Medical | Full-Stack · `Python`, `LLM`, `RAG` | 🇫🇷 France +2 · Remote | 🚫 No Sponsorship · `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0) |
+| **Doctolib** | Senior/Staff AI Engineer - Python (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/07c51ee8-97fe-4aaf-bdcc-dd65188d599d) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France)

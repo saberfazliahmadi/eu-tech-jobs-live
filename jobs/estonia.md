@@ -3,18 +3,18 @@
 
 # 🇪🇪 Estonia Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Estonia. **9 active jobs** · last sync `2026-12-08T18:40:42Z`.
+Fresh, English-friendly tech & AI roles in Estonia. **9 active jobs** · last sync `2026-12-09T21:15:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Wise** | Senior Software Engineer - Fraud Handling | Software Engineering · Senior | 🇪🇪 Estonia +1 · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 8h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165944240) |
-| **Wise** | Software Engineer - GBP | Software Engineering · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165213091) |
-| **Wise** | Senior Backend Engineer – Contacts | Backend · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164552399) |
-| **Wise** | Senior Software Engineer - Cloud Platform | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165758429) |
-| **Wise** | Senior Software Engineer - Fincrime Reporting | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165757420) |
-| **Wise** | Senior Software Engineer - Payment Processing Platform | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165757674) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Wise** | ERP Engineer - MC Business central | Other Tech · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163815799) |
+| **Wise** | Senior Software Engineer - Fraud Handling | Software Engineering · Senior | 🇪🇪 Estonia +1 · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165944240) |
+| **Wise** | Software Engineer - GBP | Software Engineering · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165213091) |
+| **Wise** | Senior Backend Engineer – Contacts | Backend · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000164552399) |
+| **Wise** | Senior Software Engineer - Cloud Platform | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165758429) |
+| **Wise** | Senior Software Engineer - Fincrime Reporting | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165757420) |
+| **Wise** | Senior Software Engineer - Payment Processing Platform | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165757674) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Wise** | ERP Engineer - MC Business central | Other Tech · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000163815799) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Estonia)

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-08T18:40:42Z</updated>
+  <updated>2026-12-09T21:15:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
   <author>
@@ -59,16 +59,6 @@
     <category term="Other Tech" />
     <category term="Security" />
     <category term="CI/CD" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/KPN/744000165035474</id>
-    <title>Red Hat OpenShift / Kubernetes Specialist — KPN (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000165035474" />
-    <published>2026-12-02T00:17:12Z</published>
-    <updated>2026-12-02T00:17:12Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Netherlands (+1) · Hybrid · Stack: Kubernetes · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
     <category term="Kubernetes" />
   </entry>
   <entry>

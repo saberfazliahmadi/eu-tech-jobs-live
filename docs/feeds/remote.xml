@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-08T18:40:42Z</updated>
+  <updated>2026-12-09T21:15:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -11,6 +11,161 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8965472002</id>
+    <title>Staff Backend Engineer, SF Extensibility and Ecosystem — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8965472002" />
+    <published>2026-12-09T17:04:00Z</published>
+    <updated>2026-12-09T17:04:00Z</updated>
+    <summary type="text">Backend · Staff / Principal / Lead · United Kingdom · Remote · Stack: Go, Ruby, Python, GraphQL, SQL, Vue, PostgreSQL, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Ruby" />
+    <category term="Python" />
+    <category term="GraphQL" />
+    <category term="SQL" />
+    <category term="Vue" />
+    <category term="PostgreSQL" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8955472002</id>
+    <title>Senior Backend Engineer — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955472002" />
+    <published>2026-12-09T15:57:21Z</published>
+    <updated>2026-12-09T15:57:21Z</updated>
+    <summary type="text">Backend · Senior · United Kingdom (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004</id>
+    <title>AI Staff Application Security Engineer | Sweden | Remote — Grafana Labs (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004" />
+    <published>2026-12-09T11:38:53Z</published>
+    <updated>2026-12-09T11:38:53Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 1,046.7K – 1,308.3K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004</id>
+    <title>AI Staff Application Security Engineer | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004" />
+    <published>2026-12-09T11:28:29Z</published>
+    <updated>2026-12-09T11:28:29Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €128K – €160K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004</id>
+    <title>AI Staff Application Security Engineer | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004" />
+    <published>2026-12-09T11:23:23Z</published>
+    <updated>2026-12-09T11:23:23Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €110K – €137K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004</id>
+    <title>AI Staff Application Security Engineer | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004" />
+    <published>2026-12-09T11:17:18Z</published>
+    <updated>2026-12-09T11:17:18Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €137K – €172K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004</id>
+    <title>AI Staff Application Security Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004" />
+    <published>2026-12-09T10:31:46Z</published>
+    <updated>2026-12-09T10:31:46Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £121K – £152K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166150779</id>
+    <title>Software Engineer — Delivery Hero (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166150779" />
+    <published>2026-12-09T08:54:37.524000Z</published>
+    <updated>2026-12-09T08:54:37.524000Z</updated>
+    <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8955474002</id>
+    <title>Associate Backend Engineer — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955474002" />
+    <published>2026-12-09T00:03:42Z</published>
+    <updated>2026-12-09T00:03:42Z</updated>
+    <summary type="text">Backend · Junior / New Grad · United Kingdom · Remote · Stack: Go, Ruby, CI/CD, Rust, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Ruby" />
+    <category term="CI/CD" />
+    <category term="Rust" />
+    <category term="PostgreSQL" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8955478002</id>
+    <title>Intermediate Backend Engineer — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955478002" />
+    <published>2026-12-09T00:03:15Z</published>
+    <updated>2026-12-09T00:03:15Z</updated>
+    <summary type="text">Backend · Mid-Level · Poland (+1) · Remote · Salary: PLN 248K – 372K / year · Stack: Go, Ruby, CI/CD, Rust, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Ruby" />
+    <category term="CI/CD" />
+    <category term="Rust" />
+    <category term="PostgreSQL" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Security" />
+  </entry>
   <entry>
     <id>https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064</id>
     <title>Senior GenAI Engineer - AI Backbone Community — Pigment (France)</title>
@@ -312,26 +467,6 @@
     <category term="Kubernetes" />
   </entry>
   <entry>
-    <id>https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040</id>
-    <title>Security Engineering Manager - Enterprise Security — Spotify (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040" />
-    <published>2026-12-01T20:22:46.555000Z</published>
-    <updated>2026-12-01T20:22:46.555000Z</updated>
-    <summary type="text">Security · Manager / Director · Sweden (+1) · Remote · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via lever</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0</id>
-    <title>Security Engineer - Incident Management — Spotify (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0" />
-    <published>2026-12-01T20:13:22.419000Z</published>
-    <updated>2026-12-01T20:13:22.419000Z</updated>
-    <summary type="text">Security · United Kingdom (+1) · Remote · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via lever</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
     <id>https://1komma5grad.jobs.personio.de/job/2916697</id>
     <title>Staff Engineer - Agentic Workflow Engine (m/f/d) — 1KOMMA5° (Germany)</title>
     <link rel="alternate" type="text/html" href="https://1komma5grad.jobs.personio.de/job/2916697" />
@@ -417,6 +552,18 @@
     <category term="Terraform" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597</id>
+    <title>Senior Data Analyst (Customer Success Operations) — Docplanner (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Data · Senior · Spain · Remote · No visa sponsorship (stated in posting) · Stack: SQL, Python, LLM · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="Python" />
+    <category term="LLM" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42</id>
     <title>Staff Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42" />
@@ -450,6 +597,17 @@
     <category term="Kubernetes" />
     <category term="AWS" />
     <category term="CI/CD" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1</id>
+    <title>IT Engineer — ElevenLabs (Remote (Europe))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">DevOps / Cloud · Remote (Europe) · Remote · Stack: Python, Terraform · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Python" />
     <category term="Terraform" />
   </entry>
   <entry>
@@ -552,140 +710,6 @@
     <category term="Python" />
     <category term="JavaScript" />
     <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28</id>
-    <title>Fullstack Software Engineer (x/f/m) - Mo Companion — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28" />
-    <published>2026-11-26T16:14:15.037000Z</published>
-    <updated>2026-11-26T16:14:15.037000Z</updated>
-    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, RAG, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0</id>
-    <title>Fullstack Software Engineer (x/f/m) - Mo Medical — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0" />
-    <published>2026-11-26T16:11:58.303000Z</published>
-    <updated>2026-11-26T16:11:58.303000Z</updated>
-    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, RAG, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9</id>
-    <title>Platform Engineer - Database — Supabase (Remote (Europe))</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9" />
-    <published>2026-11-26T11:36:59.919000Z</published>
-    <updated>2026-11-26T11:36:59.919000Z</updated>
-    <summary type="text">DevOps / Cloud · Remote (Europe) · Remote · Stack: PostgreSQL, AWS, Terraform · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="PostgreSQL" />
-    <category term="AWS" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5</id>
-    <title>Engineering Productivity Engineer — Supabase (Remote (Global))</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5" />
-    <published>2026-11-25T22:06:23.726000Z</published>
-    <updated>2026-11-25T22:06:23.726000Z</updated>
-    <summary type="text">Software Engineering · Remote (Global) · Remote · Stack: Python, TypeScript, Go, Rust, PostgreSQL, Docker, CI/CD · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Go" />
-    <category term="Rust" />
-    <category term="PostgreSQL" />
-    <category term="Docker" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8416977</id>
-    <title>Software Engineer - Global Memberships Platform — Deliveroo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8416977" />
-    <published>2026-11-25T14:24:08Z</published>
-    <updated>2026-11-25T14:24:08Z</updated>
-    <summary type="text">Software Engineering · United Kingdom · Remote · Stack: Ruby, Python, Go, Rust, Scala, PostgreSQL, Redis · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Ruby" />
-    <category term="Python" />
-    <category term="Go" />
-    <category term="Rust" />
-    <category term="Scala" />
-    <category term="PostgreSQL" />
-    <category term="Redis" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/monzo/jobs/8392560</id>
-    <title>Staff Backend Engineer — Monzo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/monzo/jobs/8392560" />
-    <published>2026-11-25T10:51:35Z</published>
-    <updated>2026-11-25T10:51:35Z</updated>
-    <summary type="text">Backend · Staff / Principal / Lead · United Kingdom · Remote · Salary: £130K – £170K / year · Visa offered (stated in posting) · Stack: Go, Java, Scala, React, Kafka, Docker, Kubernetes, AWS · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Go" />
-    <category term="Java" />
-    <category term="Scala" />
-    <category term="React" />
-    <category term="Kafka" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/monzo/jobs/8392368</id>
-    <title>Senior Backend Engineer — Monzo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/monzo/jobs/8392368" />
-    <published>2026-11-25T10:51:09Z</published>
-    <updated>2026-11-25T10:51:09Z</updated>
-    <summary type="text">Backend · Senior · United Kingdom · Remote · Salary: £105K – £135K / year · Visa offered (stated in posting) · Stack: Go, Java, Scala, React, Kafka, Docker, Kubernetes, AWS · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Go" />
-    <category term="Java" />
-    <category term="Scala" />
-    <category term="React" />
-    <category term="Kafka" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5</id>
-    <title>Product Security Engineer — Supabase (Remote (Global))</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5" />
-    <published>2026-11-25T10:22:02.493000Z</published>
-    <updated>2026-11-25T10:22:02.493000Z</updated>
-    <summary type="text">Security · Remote (Global) · Remote · Stack: Security, PostgreSQL, Kubernetes · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="PostgreSQL" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/qonto/1c527138-c252-417d-92cb-a9793857ca10</id>
-    <title>Go Backend Engineer - Internal Systems — Qonto (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/1c527138-c252-417d-92cb-a9793857ca10" />
-    <published>2026-11-25T09:55:19.287000Z</published>
-    <updated>2026-11-25T09:55:19.287000Z</updated>
-    <summary type="text">Backend · United Kingdom · Remote · Stack: Go, Python, Ruby, PostgreSQL, Kafka, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="Backend" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="Ruby" />
-    <category term="PostgreSQL" />
-    <category term="Kafka" />
     <category term="Kubernetes" />
     <category term="AWS" />
   </entry>
