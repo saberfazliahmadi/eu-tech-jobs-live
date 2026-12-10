@@ -3,14 +3,14 @@
 
 # 🇩🇰 Denmark Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Denmark. **5 active jobs** · last sync `2026-12-09T21:15:28Z`.
+Fresh, English-friendly tech & AI roles in Denmark. **5 active jobs** · last sync `2026-12-10T22:58:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 8d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
-| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 8d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **Too Good To Go** | Head of Data Engineering | Data · Manager / Director · `Python`, `dbt`, `Airflow` | 🇩🇰 Denmark · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/93ffb3c8-da52-4916-b7a7-3092c43888b0) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
+| **Pleo** | Backend Engineer - Decision Intelligence | Backend · `Python`, `Kotlin` | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2) |
+| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 9d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
+| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 9d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Too Good To Go** | Head of Data Engineering | Data · Manager / Director · `Python`, `dbt`, `Airflow` | 🇩🇰 Denmark · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/93ffb3c8-da52-4916-b7a7-3092c43888b0) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark)

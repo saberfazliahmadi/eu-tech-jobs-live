@@ -3,16 +3,16 @@
 
 # 🇭🇺 Hungary Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Hungary. **7 active jobs** · last sync `2026-12-09T21:15:28Z`.
+Fresh, English-friendly tech & AI roles in Hungary. **7 active jobs** · last sync `2026-12-10T22:58:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Wise** | Senior Software Engineer - Fraud Handling | Software Engineering · Senior | 🇪🇪 Estonia +1 · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165944240) |
-| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
-| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
-| **Wise** | Senior Software Engineer - Risk Intelligence Platform | Software Engineering · Senior | 🇭🇺 Hungary · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165756644) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
-| **n8n** | Senior Solutions Engineer (Remote Europe) | Other Tech · Senior · `LLM`, `RAG`, `CI/CD` | 🇩🇪 Germany +25 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725) |
-| **Bosch** | Szoftverfejlesztő \| Software Developer | Software Engineering · Manager / Director | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000163826559) |
+| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
+| **Wise** | Senior Software Engineer - Fraud Handling | Software Engineering · Senior | 🇪🇪 Estonia +1 · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165944240) |
+| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 3d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
+| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
+| **Delivery Hero** | Quality Assurance Analyst | QA / Test · Junior / New Grad | 🇭🇺 Hungary · On-site | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000166383539) |
+| **Wise** | Senior Software Engineer - Risk Intelligence Platform | Software Engineering · Senior | 🇭🇺 Hungary · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165756644) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Hungary)

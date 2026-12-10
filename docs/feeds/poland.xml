@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-09T21:15:28Z</updated>
+  <updated>2026-12-10T22:58:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -11,6 +11,19 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8978340002</id>
+    <title>Staff Backend Engineer, Trusted Agentic Development — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8978340002" />
+    <published>2026-12-10T14:58:55Z</published>
+    <updated>2026-12-10T14:58:55Z</updated>
+    <summary type="text">Backend · Staff / Principal / Lead · Poland · Remote · Salary: PLN 328K – 492K / year · Stack: Go, Rust, Ruby, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Rust" />
+    <category term="Ruby" />
+    <category term="Security" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8955472002</id>
     <title>Senior Backend Engineer — GitLab (United Kingdom)</title>
@@ -49,6 +62,22 @@
     <category term="Next.js" />
     <category term="Node.js" />
     <category term="GraphQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104</id>
+    <title>Internal Developer Experience Engineer — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104" />
+    <published>2026-12-09T09:51:59.425000Z</published>
+    <updated>2026-12-09T09:51:59.425000Z</updated>
+    <summary type="text">DevOps / Cloud · United Kingdom (+7) · Remote · Stack: Go, Python, TypeScript, Kubernetes, Terraform, GCP, CI/CD · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="GCP" />
+    <category term="CI/CD" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/graphcore/jobs/8976158002</id>
@@ -241,6 +270,20 @@
     <category term="Linux" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/bd09305e-d58b-49f2-a975-2c47668f1c3f</id>
+    <title>Senior Platform Security Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/bd09305e-d58b-49f2-a975-2c47668f1c3f" />
+    <published>2026-11-30T22:40:57Z</published>
+    <updated>2026-11-30T22:40:57Z</updated>
+    <summary type="text">Security · Senior · Poland · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="CI/CD" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd</id>
     <title>Staff Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd" />
@@ -264,6 +307,17 @@
     <category term="AWS" />
     <category term="CI/CD" />
     <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://flix.careers/job/8980765002?gh_jid=8980765002</id>
+    <title>Data Scientist - Team BusFactor — Flix (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/8980765002?gh_jid=8980765002" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Data · Poland · Stack: Python, SQL · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8935315002</id>
@@ -315,22 +369,5 @@
     <category term="Terraform" />
     <category term="AWS" />
     <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725</id>
-    <title>Senior Solutions Engineer (Remote Europe) — n8n (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725" />
-    <published>2026-11-26T16:16:41.328000Z</published>
-    <updated>2026-11-26T16:16:41.328000Z</updated>
-    <summary type="text">Other Tech · Senior · Germany (+25) · Remote · Stack: LLM, RAG, CI/CD, Python, JavaScript, Docker, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="JavaScript" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
   </entry>
 </feed>

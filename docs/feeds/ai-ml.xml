@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-09T21:15:28Z</updated>
+  <updated>2026-12-10T22:58:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -11,6 +11,41 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0</id>
+    <title>Senior Machine Learning Researcher — Malt (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0" />
+    <published>2026-12-10T20:20:02.716000Z</published>
+    <updated>2026-12-10T20:20:02.716000Z</updated>
+    <summary type="text">AI / ML · Senior · France (+1) · Hybrid · Stack: LLM, NLP, Python, SQL, PyTorch · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="NLP" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="PyTorch" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f</id>
+    <title>Data Analyst - Growth &amp; Marketing — Satispay (Italy)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f" />
+    <published>2026-12-10T09:50:47.784000Z</published>
+    <updated>2026-12-10T09:50:47.784000Z</updated>
+    <summary type="text">Data · Italy · Hybrid · Salary: €43K – €50K / year · Stack: SQL, dbt, Databricks · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Databricks" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004</id>
+    <title>Senior Technical Program Manager [AI Research], London — Isomorphic Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004" />
+    <published>2026-12-10T09:43:51Z</published>
+    <updated>2026-12-10T09:43:51Z</updated>
+    <summary type="text">AI / ML · Senior · United Kingdom · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Wise/744000166291229</id>
     <title>Lead Data Scientist - ML Research Lab — Wise (United Kingdom)</title>
@@ -42,15 +77,6 @@
     <published>2026-12-09T14:19:43.918000Z</published>
     <updated>2026-12-09T14:19:43.918000Z</updated>
     <summary type="text">Data · Staff / Principal / Lead · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166151449</id>
-    <title>Product Data Scientist I — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166151449" />
-    <published>2026-12-09T08:57:48.455000Z</published>
-    <updated>2026-12-09T08:57:48.455000Z</updated>
-    <summary type="text">Data · Junior / New Grad · Spain · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
   </entry>
   <entry>
@@ -207,11 +233,28 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c" />
     <published>2026-12-03T22:29:32.995000Z</published>
     <updated>2026-12-03T22:29:32.995000Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Germany · On-site · Salary: €130K – €240K / year · Stack: PyTorch, LLM, CUDA · Apply directly via ashby</summary>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Germany · On-site · Stack: PyTorch, LLM, CUDA · Apply directly via ashby</summary>
     <category term="AI / ML" />
     <category term="PyTorch" />
     <category term="LLM" />
     <category term="CUDA" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/black-forest-labs/78d05e87-8200-4916-b616-6d67ee677012</id>
+    <title>Member of Technical Staff - Model Serving / API Backend Engineer — Black Forest Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/black-forest-labs/78d05e87-8200-4916-b616-6d67ee677012" />
+    <published>2026-12-03T22:29:06.608000Z</published>
+    <updated>2026-12-03T22:29:06.608000Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Germany · On-site · Stack: CUDA, Python, React, FastAPI, PostgreSQL, Redis, Docker, Kubernetes · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="CUDA" />
+    <category term="Python" />
+    <category term="React" />
+    <category term="FastAPI" />
+    <category term="PostgreSQL" />
+    <category term="Redis" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000165091479</id>
@@ -221,6 +264,19 @@
     <updated>2026-12-03T16:52:30.329000Z</updated>
     <summary type="text">Data · Intern / Working Student · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200</id>
+    <title>Conversational Banking AI Specialist — N26 (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200" />
+    <published>2026-12-03T15:22:46Z</published>
+    <updated>2026-12-03T15:22:46Z</updated>
+    <summary type="text">AI / ML · Spain (+1) · Visa offered (stated in posting) · Stack: LLM, RAG, Python, JavaScript · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="RAG" />
+    <category term="Python" />
+    <category term="JavaScript" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/deliveroo/jobs/8441622</id>
@@ -252,12 +308,12 @@
     <category term="AI / ML" />
   </entry>
   <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004</id>
-    <title>Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004" />
-    <published>2026-12-02T21:54:27Z</published>
-    <updated>2026-12-02T21:54:27Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £107.1K – £133.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004" />
+    <published>2026-12-02T22:04:23Z</published>
+    <updated>2026-12-02T22:04:23Z</updated>
+    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="AI / ML" />
     <category term="LLM" />
     <category term="Docker" />
@@ -268,12 +324,12 @@
     <category term="Azure" />
   </entry>
   <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004</id>
-    <title>Staff AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004" />
-    <published>2026-12-02T21:52:26Z</published>
-    <updated>2026-12-02T21:52:26Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €96.8K – €121.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004" />
+    <published>2026-12-02T22:01:12Z</published>
+    <updated>2026-12-02T22:01:12Z</updated>
+    <summary type="text">AI / ML · Senior · Ireland (+4) · Remote · Salary: €107.1K – €133.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="AI / ML" />
     <category term="LLM" />
     <category term="Docker" />
@@ -284,12 +340,12 @@
     <category term="Azure" />
   </entry>
   <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004</id>
-    <title>Staff AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004" />
-    <published>2026-12-02T21:51:01Z</published>
-    <updated>2026-12-02T21:51:01Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €121.1K – €151.4K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004" />
+    <published>2026-12-02T22:00:15Z</published>
+    <updated>2026-12-02T22:00:15Z</updated>
+    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Salary: €99.9K – €124.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="AI / ML" />
     <category term="LLM" />
     <category term="Docker" />
@@ -300,12 +356,12 @@
     <category term="Azure" />
   </entry>
   <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004</id>
-    <title>Staff AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004" />
-    <published>2026-12-02T21:50:11Z</published>
-    <updated>2026-12-02T21:50:11Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €113K – €141.3K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004" />
+    <published>2026-12-02T21:59:07Z</published>
+    <updated>2026-12-02T21:59:07Z</updated>
+    <summary type="text">AI / ML · Senior · Spain (+4) · Remote · Salary: €85.5K – €106.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="AI / ML" />
     <category term="LLM" />
     <category term="Docker" />
@@ -316,12 +372,12 @@
     <category term="Azure" />
   </entry>
   <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004</id>
-    <title>Staff AI Engineer - Grafana AI/ML | Sweden | Remote — Grafana Labs (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004" />
-    <published>2026-12-02T21:48:46Z</published>
-    <updated>2026-12-02T21:48:46Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 922.5K – 1,153.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004</id>
+    <title>Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004" />
+    <published>2026-12-02T21:57:35Z</published>
+    <updated>2026-12-02T21:57:35Z</updated>
+    <summary type="text">AI / ML · Senior · United Kingdom (+4) · Remote · Salary: £94.5K – £118.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="AI / ML" />
     <category term="LLM" />
     <category term="Docker" />
@@ -355,6 +411,20 @@
     <category term="C++" />
     <category term="PyTorch" />
     <category term="MLOps" />
+  </entry>
+  <entry>
+    <id>https://sumup.com/careers/positions/8938524002?gh_jid=8938524002</id>
+    <title>Analytics Engineer - Global Fraud Prevention — SumUp (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://sumup.com/careers/positions/8938524002?gh_jid=8938524002" />
+    <published>2026-12-02T10:44:26Z</published>
+    <updated>2026-12-02T10:44:26Z</updated>
+    <summary type="text">Data · Germany · Remote · Stack: dbt, Python, Airflow, Snowflake, AWS · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="dbt" />
+    <category term="Python" />
+    <category term="Airflow" />
+    <category term="Snowflake" />
+    <category term="AWS" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/faculty/3e259132-15f7-42fe-857f-ed1c13ebd009</id>
@@ -548,76 +618,5 @@
     <updated>2026-11-30T10:54:58Z</updated>
     <summary type="text">Data · Staff / Principal / Lead · Germany · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597</id>
-    <title>Senior Data Analyst (Customer Success Operations) — Docplanner (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · Senior · Spain · Remote · No visa sponsorship (stated in posting) · Stack: SQL, Python, LLM · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="Python" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b</id>
-    <title>Director of AI Developer Experience - Platform Engineering (x/f/m) — Doctolib (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">AI / ML · Manager / Director · France · Hybrid · Stack: CI/CD, Python, TypeScript, Java, Kotlin, Ruby, Swift, React · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Ruby" />
-    <category term="Swift" />
-    <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/faculty/0b52cd82-02b2-46c2-aa1b-9fbe08f2875a</id>
-    <title>Data Scientist — Faculty (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/0b52cd82-02b2-46c2-aa1b-9fbe08f2875a" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · United Kingdom · Hybrid · Stack: Python, PyTorch, TensorFlow, LLM, NLP · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="PyTorch" />
-    <category term="TensorFlow" />
-    <category term="LLM" />
-    <category term="NLP" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/faculty/a3cebc63-07df-426b-8156-4526481f488c</id>
-    <title>Lead Data Scientist — Faculty (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/a3cebc63-07df-426b-8156-4526481f488c" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · Staff / Principal / Lead · United Kingdom · Hybrid · Stack: Python, PyTorch, LLM, NLP · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="PyTorch" />
-    <category term="LLM" />
-    <category term="NLP" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970</id>
-    <title>Analytics Engineer — Lovable (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · United Kingdom (+1) · Hybrid · Salary: $141.5K – $192K • Offers Equity · Stack: Python, SQL, LLM, dbt, Snowflake, Databricks · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="LLM" />
-    <category term="dbt" />
-    <category term="Snowflake" />
-    <category term="Databricks" />
   </entry>
 </feed>

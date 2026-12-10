@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-09T21:15:28Z</updated>
+  <updated>2026-12-10T22:58:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -11,6 +11,30 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0</id>
+    <title>Senior Machine Learning Researcher — Malt (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0" />
+    <published>2026-12-10T20:20:02.716000Z</published>
+    <updated>2026-12-10T20:20:02.716000Z</updated>
+    <summary type="text">AI / ML · Senior · France (+1) · Hybrid · Stack: LLM, NLP, Python, SQL, PyTorch · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="NLP" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="PyTorch" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8967026002</id>
+    <title>Professional Services Technical Architect — GitLab (France)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8967026002" />
+    <published>2026-12-10T11:15:56Z</published>
+    <updated>2026-12-10T11:15:56Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · France · Remote · Stack: Security · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+  </entry>
   <entry>
     <id>https://job-boards.eu.greenhouse.io/proton/jobs/5073594101</id>
     <title>Product Security Lead — Proton (Switzerland)</title>
@@ -288,120 +312,5 @@
     <category term="Software Engineering" />
     <category term="Linux" />
     <category term="Go" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/uipath/5e7cf364-8056-491c-ba08-e3d6411712ab</id>
-    <title>Senior Forward Deployed Engineer — UiPath (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/5e7cf364-8056-491c-ba08-e3d6411712ab" />
-    <published>2026-11-27T08:58:50.223000Z</published>
-    <updated>2026-11-27T08:58:50.223000Z</updated>
-    <summary type="text">Other Tech · Senior · France · On-site · Stack: Python, TypeScript, LLM · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5049662101</id>
-    <title>Senior Mobile Product Engineer — Proton (France)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5049662101" />
-    <published>2026-11-26T19:36:05Z</published>
-    <updated>2026-11-26T19:36:05Z</updated>
-    <summary type="text">Mobile · Senior · France (+3) · Salary: €54K – €106K / year · Stack: Swift, iOS, Android, Rust, Kotlin · Apply directly via greenhouse</summary>
-    <category term="Mobile" />
-    <category term="Swift" />
-    <category term="iOS" />
-    <category term="Android" />
-    <category term="Rust" />
-    <category term="Kotlin" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5049658101</id>
-    <title>Senior Product Engineer (Full-Stack) — Proton (France)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5049658101" />
-    <published>2026-11-26T19:35:05Z</published>
-    <updated>2026-11-26T19:35:05Z</updated>
-    <summary type="text">Full-Stack · Senior · France (+3) · Salary: €54K – €106K / year · Stack: Go, Python, TypeScript, JavaScript, Rust, Java, PHP, React · Apply directly via greenhouse</summary>
-    <category term="Full-Stack" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="JavaScript" />
-    <category term="Rust" />
-    <category term="Java" />
-    <category term="PHP" />
-    <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666</id>
-    <title>Staff Product Engineer - AI Core - remote friendly — Qonto (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/b822acb0-0283-408b-9d45-6ea6e4a2d666" />
-    <published>2026-11-26T16:54:15.940000Z</published>
-    <updated>2026-11-26T16:54:15.940000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · France (+3) · Hybrid · Stack: Python · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725</id>
-    <title>Senior Solutions Engineer (Remote Europe) — n8n (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725" />
-    <published>2026-11-26T16:16:41.328000Z</published>
-    <updated>2026-11-26T16:16:41.328000Z</updated>
-    <summary type="text">Other Tech · Senior · Germany (+25) · Remote · Stack: LLM, RAG, CI/CD, Python, JavaScript, Docker, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="JavaScript" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28</id>
-    <title>Fullstack Software Engineer (x/f/m) - Mo Companion — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28" />
-    <published>2026-11-26T16:14:15.037000Z</published>
-    <updated>2026-11-26T16:14:15.037000Z</updated>
-    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, RAG, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0</id>
-    <title>Fullstack Software Engineer (x/f/m) - Mo Medical — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/365d6221-3e0f-4243-a1fe-7dd1c284f1c0" />
-    <published>2026-11-26T16:11:58.303000Z</published>
-    <updated>2026-11-26T16:11:58.303000Z</updated>
-    <summary type="text">Full-Stack · France (+2) · Remote · No visa sponsorship (stated in posting) · Stack: Python, LLM, RAG, React, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/doctolib/07c51ee8-97fe-4aaf-bdcc-dd65188d599d</id>
-    <title>Senior/Staff AI Engineer - Python (x/f/m) — Doctolib (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/07c51ee8-97fe-4aaf-bdcc-dd65188d599d" />
-    <published>2026-11-26T13:24:09.507000Z</published>
-    <updated>2026-11-26T13:24:09.507000Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · France · Hybrid · Stack: Python, TypeScript, Java, Kotlin, Ruby, Swift, LLM, LangChain · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Ruby" />
-    <category term="Swift" />
-    <category term="LLM" />
-    <category term="LangChain" />
   </entry>
 </feed>

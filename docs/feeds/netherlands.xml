@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-09T21:15:28Z</updated>
+  <updated>2026-12-10T22:58:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
   <author>
@@ -11,6 +11,17 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2</id>
+    <title>Backend Engineer - Decision Intelligence — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2" />
+    <published>2026-12-10T07:16:25.521000Z</published>
+    <updated>2026-12-10T07:16:25.521000Z</updated>
+    <summary type="text">Backend · United Kingdom (+4) · Remote · Stack: Python, Kotlin · Apply directly via ashby</summary>
+    <category term="Backend" />
+    <category term="Python" />
+    <category term="Kotlin" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8972492002</id>
     <title>Solutions Architect - NL — GitLab (Netherlands)</title>
@@ -103,22 +114,5 @@
     <updated>2026-11-27T09:58:44.972000Z</updated>
     <summary type="text">DevOps / Cloud · Senior · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725</id>
-    <title>Senior Solutions Engineer (Remote Europe) — n8n (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725" />
-    <published>2026-11-26T16:16:41.328000Z</published>
-    <updated>2026-11-26T16:16:41.328000Z</updated>
-    <summary type="text">Other Tech · Senior · Germany (+25) · Remote · Stack: LLM, RAG, CI/CD, Python, JavaScript, Docker, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="JavaScript" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
   </entry>
 </feed>
