@@ -3,24 +3,27 @@
 
 # 🎓 Internships, Working Student & Junior Tech Jobs in Europe
 
-Fresh intern, working-student and junior / new-grad tech roles. **15 active jobs** · last sync `2026-12-10T22:58:42Z`.
+Fresh intern, working-student and junior / new-grad tech roles. **18 active jobs** · last sync `2026-12-11T23:40:54Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Werkstudent im Fertigungsbereich Backend - Management Assistant (w/m/div.) | Backend · Intern / Working Student · Part-time | 🇩🇪 Germany · On-site | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166245081) |
-| **Bosch** | Working Student Data Management & Reporting | Data · Intern / Working Student | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165990035) |
-| **Bosch** | Working Student - Data Integration Analyst | Data · Intern / Working Student | 🇷🇴 Romania · On-site | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165189311) |
-| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
-| **Bosch** | Mandatory Internship Data Analysis & Quality Management in Automotive | Data · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
-| **Pennylane** | Software Engineering Internship (CI, AI Security & Engineering Factory) | Software Engineering · Intern / Working Student · `Ruby`, `Rust`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) |
-| **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce | Mobile · Junior / New Grad · `Android` | 🇪🇸 Spain · On-site | 🛂 Visa Likely · `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164846989) |
-| **Graphcore** | Cloud Software Engineering Intern | Software Engineering · Intern / Working Student · `Kubernetes`, `Go`, `CI/CD` | 🇵🇱 Poland | 🚫 No Sponsorship · `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |
-| **Bosch** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) |
-| **Bosch** | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) |
-| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | AI / ML · Intern / Working Student · `Computer Vision` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
-| **Delivery Hero** | Quality Assurance Analyst | QA / Test · Junior / New Grad | 🇭🇺 Hungary · On-site | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000166383539) |
-| **Doctolib** | Software Engineering intern - Fullstack (x/f/m) - Nantes | Full-Stack · Intern / Working Student · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f) |
-| **KPN** | Internship Shape the Future of Mobile Networks | Mobile · Intern / Working Student | 🇳🇱 Netherlands · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000165996445) |
-| **Bosch** | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Embedded / Robotics · Intern / Working Student · `Embedded` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) |
+| **Bosch** | Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 🔥 14h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166609019) |
+| **Bosch** | Backend development és QA support gyakornok | QA / Test · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 🔥 15h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166600359) |
+| **UiPath** | Software Engineer I-Orchestrator | Software Engineering · Junior / New Grad · `C#`, `Java`, `AWS` | 🇷🇴 Romania · On-site | `Ashby` | 🔥 15h · [Apply ↗](https://jobs.ashbyhq.com/uipath/9a27e0cc-ad53-4b7d-8bee-9d3ba1e7ce50) |
+| **Bosch** | Werkstudent im Fertigungsbereich Backend - Management Assistant (w/m/div.) | Backend · Intern / Working Student · Part-time | 🇩🇪 Germany · On-site | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166245081) |
+| **Delivery Hero** | Backend Engineer I (They/She/He) | Backend · Junior / New Grad | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000166713649) |
+| **Bosch** | Working Student Data Management & Reporting | Data · Intern / Working Student | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165990035) |
+| **Bosch** | Working Student - Data Integration Analyst | Data · Intern / Working Student | 🇷🇴 Romania · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165189311) |
+| **Bosch** | Data Engineer gyakornok | Data · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
+| **Bosch** | Mandatory Internship Data Analysis & Quality Management in Automotive | Data · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
+| **Pennylane** | Software Engineering Internship (CI, AI Security & Engineering Factory) | Software Engineering · Intern / Working Student · `Ruby`, `Rust`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) |
+| **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce | Mobile · Junior / New Grad · `Android` | 🇪🇸 Spain · On-site | 🛂 Visa Likely · `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000164846989) |
+| **Graphcore** | Cloud Software Engineering Intern | Software Engineering · Intern / Working Student · `Kubernetes`, `Go`, `CI/CD` | 🇵🇱 Poland | 🚫 No Sponsorship · `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |
+| **Bosch** | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) |
+| **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | AI / ML · Intern / Working Student · `Computer Vision` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
+| **Delivery Hero** | Quality Assurance Analyst | QA / Test · Junior / New Grad | 🇭🇺 Hungary · On-site | 🛂 Visa Likely · `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000166383539) |
+| **Doctolib** | Software Engineering intern - Fullstack (x/f/m) - Nantes | Full-Stack · Intern / Working Student · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f) |
+| **KPN** | Internship Shape the Future of Mobile Networks | Mobile · Intern / Working Student | 🇳🇱 Netherlands · On-site | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000165996445) |
+| **Bosch** | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Embedded / Robotics · Intern / Working Student · `Embedded` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student)

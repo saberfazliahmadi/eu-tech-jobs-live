@@ -3,12 +3,12 @@
 
 # 🇧🇬 Bulgaria Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Bulgaria. **3 active jobs** · last sync `2026-12-10T22:58:42Z`.
+Fresh, English-friendly tech & AI roles in Bulgaria. **3 active jobs** · last sync `2026-12-11T23:40:54Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior · `Go`, `Kubernetes`, `AWS` | 🇩🇪 Germany +3 | `Greenhouse` | 9d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
-| **Tide** | IT Platforms Engineer | Other Tech · `Python`, `Terraform`, `GCP` | 🇧🇬 Bulgaria | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220799003) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior · `Go`, `Kubernetes`, `AWS` | 🇩🇪 Germany +3 | `Greenhouse` | 10d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
+| **Tide** | IT Platforms Engineer | Other Tech · `Python`, `Terraform`, `GCP` | 🇧🇬 Bulgaria | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/tide/jobs/8220799003) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Bulgaria)

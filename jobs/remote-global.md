@@ -3,14 +3,15 @@
 
 # 🌍 Remote (Global) Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Remote (Global). **5 active jobs** · last sync `2026-12-10T22:58:42Z`.
+Fresh, English-friendly tech & AI roles in Remote (Global). **6 active jobs** · last sync `2026-12-11T23:40:54Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **GitLab** | Solutions Architect (Singapore) | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD` | 🌍 Remote (Global) · Remote | `Greenhouse` | 🔥 21h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8977518002) |
-| **Supabase** | Engineering Manager - Data API | Engineering Management · Manager / Director · `PostgreSQL`, `SQL` | 🌍 Remote (Global) · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc) |
-| **Supabase** | Engineering Manager - Warehouse | Engineering Management · Manager / Director · `Rust`, `PostgreSQL` | 🌍 Remote (Global) · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba) |
-| **GitLab** | Solutions Architect | Other Tech · Staff / Principal / Lead · `CI/CD`, `Security` | 🌍 Remote (Global) · Remote | `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8943104002) |
-| **Supabase** | Software Engineer - Pipelines | Software Engineering · `Rust`, `PostgreSQL`, `Snowflake` | 🌍 Remote (Global) · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
+| **GitLab** | Senior Solutions Architect (South Korea) | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD` | 🌍 Remote (Global) · Remote | `Greenhouse` | 🔥 22h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8980159002) |
+| **GitLab** | Solutions Architect (Singapore) | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD` | 🌍 Remote (Global) · Remote | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8977518002) |
+| **Supabase** | Engineering Manager - Data API | Engineering Management · Manager / Director · `PostgreSQL`, `SQL` | 🌍 Remote (Global) · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc) |
+| **Supabase** | Engineering Manager - Warehouse | Engineering Management · Manager / Director · `Rust`, `PostgreSQL` | 🌍 Remote (Global) · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba) |
+| **GitLab** | Solutions Architect | Other Tech · Staff / Principal / Lead · `CI/CD`, `Security` | 🌍 Remote (Global) · Remote | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8943104002) |
+| **Supabase** | Software Engineer - Pipelines | Software Engineering · `Rust`, `PostgreSQL`, `Snowflake` | 🌍 Remote (Global) · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Global%29)

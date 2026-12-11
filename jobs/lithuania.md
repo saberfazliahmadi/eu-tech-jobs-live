@@ -3,10 +3,10 @@
 
 # 🇱🇹 Lithuania Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Lithuania. **1 active job** · last sync `2026-12-10T22:58:42Z`.
+Fresh, English-friendly tech & AI roles in Lithuania. **1 active job** · last sync `2026-12-11T23:40:54Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior · `Go`, `Kubernetes`, `AWS` | 🇩🇪 Germany +3 | `Greenhouse` | 9d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
+| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior · `Go`, `Kubernetes`, `AWS` | 🇩🇪 Germany +3 | `Greenhouse` | 10d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Lithuania)

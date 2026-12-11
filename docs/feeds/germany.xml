@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-10T22:58:42Z</updated>
+  <updated>2026-12-11T23:40:54Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -11,6 +11,58 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077474101</id>
+    <title>(Senior) Telemetry Operations Engineer (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077474101" />
+    <published>2026-12-11T19:38:20Z</published>
+    <updated>2026-12-11T19:38:20Z</updated>
+    <summary type="text">Software Engineering · Senior · Germany · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593</id>
+    <title>Senior Business Intelligence Manager - Pricing (m/f/x) — FINN (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593" />
+    <published>2026-12-11T16:55:04.488000Z</published>
+    <updated>2026-12-11T16:55:04.488000Z</updated>
+    <summary type="text">Data · Manager / Director · Germany · Hybrid · Salary: EUR 73,000 - 85,000 per year · Stack: LLM · Apply directly via lever</summary>
+    <category term="Data" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8469190&amp;gh_jid=8469190</id>
+    <title>Principal Infrastructure Architect, Curriculum (Platform Engineering) — Elastic (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8469190&amp;gh_jid=8469190" />
+    <published>2026-12-11T16:12:32Z</published>
+    <updated>2026-12-11T16:12:32Z</updated>
+    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · France (+5) · Visa likely (employer-level, unverified) · Stack: CI/CD, Python, Terraform, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166641189</id>
+    <title>Staff Security Engineer, GSOC — Delivery Hero (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166641189" />
+    <published>2026-12-11T12:11:26.928000Z</published>
+    <updated>2026-12-11T12:11:26.928000Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166609019</id>
+    <title>Internship in Web App Development for Cloud-Based Manufacturing Tools — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166609019" />
+    <published>2026-12-11T09:20:28.624000Z</published>
+    <updated>2026-12-11T09:20:28.624000Z</updated>
+    <summary type="text">DevOps / Cloud · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/GetYourGuide/582795d4-ea9e-49ff-98e2-7518e6c0a9ce</id>
     <title>Senior Engineering Manager, AI Build — GetYourGuide (Germany)</title>
@@ -171,15 +223,6 @@
     <category term="C++" />
     <category term="Linux" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165941613</id>
-    <title>Senior Equipment Engineer Lithography (w/m/div.) — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165941613" />
-    <published>2026-12-08T09:53:58.911000Z</published>
-    <updated>2026-12-08T09:53:58.911000Z</updated>
-    <summary type="text">Software Engineering · Senior · Germany · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000165935829</id>
@@ -355,13 +398,22 @@
     <category term="Go" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000164956989</id>
-    <title>(Senior) AI Engineer Pricing &amp; Yield Manager (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000164956989" />
-    <published>2026-12-03T06:02:40.889000Z</published>
-    <updated>2026-12-03T06:02:40.889000Z</updated>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000166589926</id>
+    <title>(Senior) AI Engineer Pricing &amp; Yield Manager (m/w/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000166589926" />
+    <published>2026-12-03T07:41:08Z</published>
+    <updated>2026-12-03T07:41:08Z</updated>
     <summary type="text">AI / ML · Manager / Director · Germany · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000166650194</id>
+    <title>Senior Full Stack Engineer — Fleet Management (m/f/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000166650194" />
+    <published>2026-12-03T07:41:08Z</published>
+    <updated>2026-12-03T07:41:08Z</updated>
+    <summary type="text">Full-Stack · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Full-Stack" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
@@ -442,15 +494,6 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000164827399</id>
-    <title>Senior Full Stack Engineer — Fleet Management (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000164827399" />
-    <published>2026-12-02T15:50:57.823000Z</published>
-    <updated>2026-12-02T15:50:57.823000Z</updated>
-    <summary type="text">Full-Stack · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Full-Stack" />
   </entry>
   <entry>
     <id>https://flix.careers/job/8968291002?gh_jid=8968291002</id>
@@ -584,15 +627,6 @@
     <category term="Terraform" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164590420</id>
-    <title>Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164590420" />
-    <published>2026-12-01T15:59:43.331000Z</published>
-    <updated>2026-12-01T15:59:43.331000Z</updated>
-    <summary type="text">DevOps / Cloud · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003</id>
     <title>Technical Program Manager - Data &amp; Context Model — Celonis (Germany)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003" />
@@ -619,33 +653,5 @@
     <category term="Kafka" />
     <category term="SQL" />
     <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000164540739</id>
-    <title>Senior Automation &amp; AI Engineer SEO (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000164540739" />
-    <published>2026-12-01T12:05:44.661000Z</published>
-    <updated>2026-12-01T12:05:44.661000Z</updated>
-    <summary type="text">AI / ML · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000164496314</id>
-    <title>Security Engineer II - (Product Security) — Delivery Hero (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164496314" />
-    <published>2026-12-01T08:18:20.245000Z</published>
-    <updated>2026-12-01T08:18:20.245000Z</updated>
-    <summary type="text">Security · Mid-Level · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164305545</id>
-    <title>Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164305545" />
-    <published>2026-11-30T13:51:38.178000Z</published>
-    <updated>2026-11-30T13:51:38.178000Z</updated>
-    <summary type="text">AI / ML · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
   </entry>
 </feed>

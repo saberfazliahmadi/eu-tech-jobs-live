@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml</id>
   <title>EU Tech &amp; AI Jobs — Internships, working student &amp; junior jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-10T22:58:42Z</updated>
+  <updated>2026-12-11T23:40:54Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student" />
   <author>
@@ -12,12 +12,53 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166609019</id>
+    <title>Internship in Web App Development for Cloud-Based Manufacturing Tools — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166609019" />
+    <published>2026-12-11T09:20:28.624000Z</published>
+    <updated>2026-12-11T09:20:28.624000Z</updated>
+    <summary type="text">DevOps / Cloud · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166600359</id>
+    <title>Backend development és QA support gyakornok — Bosch (Hungary)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166600359" />
+    <published>2026-12-11T08:32:03.606000Z</published>
+    <updated>2026-12-11T08:32:03.606000Z</updated>
+    <summary type="text">QA / Test · Intern / Working Student · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="QA / Test" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/uipath/9a27e0cc-ad53-4b7d-8bee-9d3ba1e7ce50</id>
+    <title>Software Engineer I-Orchestrator — UiPath (Romania)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/9a27e0cc-ad53-4b7d-8bee-9d3ba1e7ce50" />
+    <published>2026-12-11T07:45:21.698000Z</published>
+    <updated>2026-12-11T07:45:21.698000Z</updated>
+    <summary type="text">Software Engineering · Junior / New Grad · Romania · On-site · Stack: C#, Java, AWS, GCP, Azure · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="C#" />
+    <category term="Java" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000166245081</id>
     <title>Werkstudent im Fertigungsbereich Backend - Management Assistant (w/m/div.) — Bosch (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166245081" />
     <published>2026-12-09T14:50:24.517000Z</published>
     <updated>2026-12-09T14:50:24.517000Z</updated>
     <summary type="text">Backend · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166713649</id>
+    <title>Backend Engineer I (They/She/He) — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166713649" />
+    <published>2026-12-08T18:40:42Z</published>
+    <updated>2026-12-08T18:40:42Z</updated>
+    <summary type="text">Backend · Junior / New Grad · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Backend" />
   </entry>
   <entry>
@@ -96,15 +137,6 @@
     <category term="C++" />
     <category term="Docker" />
     <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164590420</id>
-    <title>Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164590420" />
-    <published>2026-12-01T15:59:43.331000Z</published>
-    <updated>2026-12-01T15:59:43.331000Z</updated>
-    <summary type="text">DevOps / Cloud · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000164305545</id>

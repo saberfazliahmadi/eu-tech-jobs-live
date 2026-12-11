@@ -280,6 +280,14 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "alice-bob::staff software engineer pulse::France": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "anybotics::head of software infrastructure::Switzerland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "anybotics::internship reinforcement learning for navigation::Switzerland": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -412,6 +420,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "black-forest-labs::forward deployed engineer ml infrastructure inference::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "black-forest-labs::member of technical staff image video generation::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -430,7 +442,7 @@
     },
     "black-forest-labs::member of technical staff research engineer::Germany": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "black-forest-labs::member of technical staff safety research::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -460,6 +472,10 @@
       "first_seen_at": "2026-12-03T07:41:08Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
     },
+    "bosch::ai software developer::Hungary": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "bosch::asic digital lead atpg methodology::Germany": {
       "first_seen_at": "2026-12-03T07:41:08Z",
       "last_seen_at": "2026-12-03T07:41:08Z"
@@ -467,6 +483,10 @@
     "bosch::automation engineer for server hardware::Poland": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
+    },
+    "bosch::backend development és qa support gyakornok::Hungary": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "bosch::controls engineer::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -479,6 +499,10 @@
     "bosch::data engineer gyakornok::Hungary": {
       "first_seen_at": "2026-12-03T20:51:28Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
+    },
+    "bosch::data engineer::Hungary": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "bosch::data engineer::Romania": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -494,7 +518,7 @@
     },
     "bosch::development engineer for mems technology::Germany": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "bosch::devops engineer::Romania": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -560,9 +584,25 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
     },
+    "bosch::internship in web app development for cloud based manufacturing tools::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch::java backend engineer for cloud based solution::Portugal": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "bosch::junior software developer react::Poland": {
       "first_seen_at": "2026-12-04T11:46:50Z",
       "last_seen_at": "2026-12-04T11:46:50Z"
+    },
+    "bosch::lead embedded deep learning engineer::Romania": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch::lead embedded software engineer::Romania": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "bosch::mandatory internship data analysis quality management in automotive::Germany": {
       "first_seen_at": "2026-12-03T20:51:28Z",
@@ -587,6 +627,10 @@
     "bosch::medior fullstack developer::Hungary": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
+    },
+    "bosch::mes application engineer manufacturing traceability systems::Hungary": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "bosch::mid level embedded software engineer adas functions realization for driving::Romania": {
       "first_seen_at": "2026-12-07T19:50:26Z",
@@ -666,7 +710,7 @@
     },
     "bosch::working student data integration analyst::Romania": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "bosch::working student data management reporting::Romania": {
       "first_seen_at": "2026-12-08T18:40:42Z",
@@ -980,6 +1024,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "canonical::senior site reliability engineer public cloud::Remote (Europe)": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "canonical::senior site reliability engineer::Remote (Global)": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -1272,6 +1320,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "celonis::lead deployment engineer::Spain": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "celonis::lead solutions architect::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -1356,6 +1408,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "cognite::principal software engineer::Norway": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "cognite::senior data scientist::Norway": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
@@ -1422,7 +1478,7 @@
     },
     "deliveroo::aviation regulatory lead drone delivery::United Kingdom": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "deliveroo::data science manager::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -1588,6 +1644,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "deliveroo::software engineer ii full stack user data service team::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "deliveroo::software engineer ii new verticals::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -1706,7 +1766,7 @@
     },
     "delivery-hero::senior security engineer::Greece": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "delivery-hero::senior software engineer::Greece": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -1723,6 +1783,10 @@
     "delivery-hero::staff data scientist global search consumer::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "delivery-hero::staff security engineer gsoc::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "delivery-hero::system administrator::Greece": {
       "first_seen_at": "2026-12-07T19:50:26Z",
@@ -2036,6 +2100,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "elastic::customer architect observability::Spain": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "elastic::director of product management observability::Greece": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -2058,15 +2126,15 @@
     },
     "elastic::full stack engineer ii observability::Greece": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::full stack engineer ii observability::Portugal": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::full stack engineer ii observability::Spain": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::principal ai engineer context agents and context::Greece": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -2087,6 +2155,10 @@
     "elastic::principal ai engineer context agents and context::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "elastic::principal infrastructure architect curriculum platform engineering::France": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::principal java developer distributed systems serverless elasticsearch::Remote (Global)": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -2354,23 +2426,23 @@
     },
     "elastic::senior engineering manager platform infrastructure::Greece": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::senior engineering manager platform infrastructure::Ireland": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::senior engineering manager platform infrastructure::Poland": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::senior engineering manager platform infrastructure::Portugal": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::senior engineering manager platform infrastructure::Spain": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::senior engineering manager platform infrastructure::Switzerland": {
       "first_seen_at": "2026-12-03T23:34:21Z",
@@ -2378,15 +2450,15 @@
     },
     "elastic::senior engineering manager platform infrastructure::United Kingdom": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::senior full stack engineer observability::Greece": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::senior full stack engineer observability::Spain": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::senior go kubernetes engineer core infra elasticsearch::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -2543,6 +2615,10 @@
     "elastic::senior software engineer query engine database internals elasticsearch::Remote (Global)": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "elastic::senior software engineer search engineering elasticsearch::Greece": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::senior software engineer serverless platform control plane::Greece": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -2718,15 +2794,39 @@
     },
     "elastic::software engineer ii go observability integrations::Greece": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::software engineer ii go observability integrations::Portugal": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::software engineer ii go observability integrations::Spain": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic::software engineer ii platform observability analytics::Greece": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic::software engineer ii platform observability analytics::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic::software engineer ii platform observability analytics::Poland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic::software engineer ii platform observability analytics::Portugal": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic::software engineer ii platform observability analytics::Spain": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic::software engineer ii platform observability analytics::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic::software engineering manager global ux applications platform::Greece": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -2991,6 +3091,10 @@
     "finn::engineering manager cloud security::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "finn::senior business intelligence manager pricing::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "finn::senior data analyst operations::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -3288,6 +3392,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "gitlab::senior backend engineer gitlab orbit::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "gitlab::senior backend engineer::Poland": {
       "first_seen_at": "2026-12-09T21:15:28Z",
       "last_seen_at": "2026-12-09T21:15:28Z"
@@ -3304,13 +3412,17 @@
       "first_seen_at": "2026-12-03T20:51:28Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
     },
+    "gitlab::senior solutions architect south korea::Remote (Global)": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "gitlab::senior solutions architect swe::Sweden": {
       "first_seen_at": "2026-12-03T20:51:28Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
     },
     "gitlab::senior solutions architect::Germany": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "gitlab::senior staff sre architecture engineering hosted runners::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -3992,6 +4104,14 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "hellofresh::senior data product engineer::Poland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "hellofresh::senior data scientist consumer::Poland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "hellofresh::senior frontend engineer::Poland": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
@@ -4022,7 +4142,7 @@
     },
     "hellofresh::senior machine learning product engineer growth alliance::Poland": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "hellofresh::senior marketing data analyst pricing::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -4494,7 +4614,7 @@
     },
     "iceye::qa engineer sovereign ground systems::Finland": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "iceye::radio frequency engineer::Spain": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -4548,6 +4668,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "iceye::senior embedded systems engineer satellite real time control systems::Poland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "iceye::senior flight dynamics engineer::Finland": {
       "first_seen_at": "2026-11-30T22:40:57Z",
       "last_seen_at": "2026-12-08T18:40:42Z"
@@ -4574,7 +4698,7 @@
     },
     "iceye::senior qa engineer sovereign ground systems::Finland": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "iceye::senior radio frequency engineer::Spain": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -4678,7 +4802,7 @@
     },
     "intercom::application security engineer::Ireland": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "intercom::cloud security engineer::Ireland": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -4687,6 +4811,10 @@
     "intercom::cloud security engineer::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "intercom::director of ml science::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "intercom::engineering manager ai group::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -4716,6 +4844,38 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "intercom::principal machine learning scientist::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::principal machine learning scientist::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::principal product engineer ai::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::principal product engineer ai::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::principal product engineer ai::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::principal product engineer::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::principal product engineer::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::principal product engineer::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "intercom::principal software engineer::Germany": {
       "first_seen_at": "2026-12-09T21:15:28Z",
       "last_seen_at": "2026-12-09T21:15:28Z"
@@ -4727,6 +4887,22 @@
     "intercom::senior data scientist product analytics::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
+    },
+    "intercom::senior engineering manager ai group::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::senior engineering manager ai models infrastructure::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::senior forward deployed engineer::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::senior gtm engineer applied ai::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "intercom::senior machine learning scientist::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -4748,6 +4924,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "intercom::senior product engineer::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "intercom::senior product engineer::Ireland": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -4767,6 +4947,18 @@
     "intercom::solutions architect::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "intercom::staff ai infrastructure engineer::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::staff ai infrastructure engineer::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom::staff machine learning scientist::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "intercom::staff machine learning scientist::Ireland": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -4799,6 +4991,10 @@
     "intercom::staff product engineer::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "intercom::staff software engineer::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "intercom::staff software engineer::United Kingdom": {
       "first_seen_at": "2026-12-09T21:15:28Z",
@@ -4940,6 +5136,10 @@
       "first_seen_at": "2026-12-08T18:40:42Z",
       "last_seen_at": "2026-12-08T18:40:42Z"
     },
+    "isar-aerospace::senior telemetry operations engineer::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "isar-aerospace::software test engineer ground systems::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -4967,6 +5167,10 @@
     "isomorphic-labs::ml research engineer london::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "isomorphic-labs::principal security engineering lead london or lausanne::Switzerland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "isomorphic-labs::principal software engineer ml infrastructure london::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -5108,6 +5312,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "kpler::senior data analyst revenue intelligence::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "kpler::senior data engineer::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -5179,6 +5387,10 @@
     "kpn::senior openshift platform engineer::Netherlands": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "kpn::senior platform engineer cloud enablement aws eks::Netherlands": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "legora::ai software engineer::Sweden": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -5596,6 +5808,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
     },
+    "mollie::analytics engineer ii::Netherlands": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "mollie::analytics engineer::Italy": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -5620,9 +5836,17 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "mollie::machine learning engineer ii::Italy": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "mollie::machine learning engineer ii::Portugal": {
       "first_seen_at": "2026-11-30T22:40:57Z",
       "last_seen_at": "2026-12-08T18:40:42Z"
+    },
+    "mollie::machine learning platform engineer ii::Portugal": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "mollie::platform engineer ii observability::Italy": {
       "first_seen_at": "2026-12-08T18:40:42Z",
@@ -5844,9 +6068,17 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "nexthink::staff senior software engineer desktop application::Spain": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "nexthink::staff senior software engineer desktop application::Switzerland": {
       "first_seen_at": "2026-11-30T10:54:58Z",
-      "last_seen_at": "2026-11-30T10:54:58Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "ottonova::senior ai engineer solutions architecture platform::Germany": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "ottonova::senior application engineer versicherungssystem::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -5918,7 +6150,7 @@
     },
     "pennylane::senior ai engineer::France": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "pennylane::senior backend software engineer::Remote (Europe)": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -6119,6 +6351,10 @@
     "pleo::backend engineer decision intelligence::United Kingdom": {
       "first_seen_at": "2026-12-10T22:58:42Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
+    },
+    "pleo::senior staff engineer business spend::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "pleo::staff analytics engineer::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -7012,6 +7248,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "stripe::partner solutions architect::Ireland": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "stripe::security engineer ace::Ireland": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -7800,6 +8040,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "truecaller::engineering manager::Sweden": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "truecaller::senior data analyst::Sweden": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -7858,11 +8102,11 @@
     },
     "trustpilot::data analyst trust::Denmark": {
       "first_seen_at": "2026-12-02T00:17:12Z",
-      "last_seen_at": "2026-12-02T00:17:12Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "trustpilot::data analyst trust::United Kingdom": {
       "first_seen_at": "2026-12-02T00:17:12Z",
-      "last_seen_at": "2026-12-02T00:17:12Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "trustpilot::senior salesforce developer::Denmark": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -8030,7 +8274,11 @@
     },
     "uipath::senior solution engineer::Poland": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "uipath::software engineer i orchestrator::Romania": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "upvest::head of engineering platform::Germany": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -8798,7 +9046,7 @@
     },
     "wise::software engineer gbp::Estonia": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "wise::software engineer swift global expansion::Hungary": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -8991,6 +9239,14 @@
     "zopa::senior java kotlin software engineer london::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "zopa::senior platform engineer cloud infrastructure::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "zopa::senior platform engineer devx::United Kingdom": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "zopa::senior platform engineer::United Kingdom": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -9258,6 +9514,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "alice-bob:077df214-a37c-4b56-96c3-c7696994cd40": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "alice-bob:089b6db2-4c3a-44f3-aa92-c8ed23bdecc1": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
@@ -9301,6 +9561,10 @@
     "anybotics:9d34ce1f-0dae-4cf3-85b0-d231dfb4851b": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "anybotics:a4531e9b-c912-4a65-bab0-12304771eb77": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "anybotics:bfe43888-eee4-488f-817b-e674634398ee": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -9410,9 +9674,13 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
     },
+    "black-forest-labs:077c8cc1-90ce-4c82-a262-f53cac85fb03": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "black-forest-labs:362e79d1-1b62-4a28-ba4d-46484cbfcf3c": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "black-forest-labs:5c4034d7-c6de-4010-ac39-40e810d95f07": {
       "first_seen_at": "2026-12-05T15:44:12Z",
@@ -9652,7 +9920,7 @@
     },
     "bosch:744000165189311": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "bosch:744000165195953": {
       "first_seen_at": "2026-12-04T11:46:50Z",
@@ -9660,7 +9928,7 @@
     },
     "bosch:744000165255380": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "bosch:744000165736449": {
       "first_seen_at": "2026-12-07T19:50:26Z",
@@ -9697,6 +9965,42 @@
     "bosch:744000166245081": {
       "first_seen_at": "2026-12-09T21:15:28Z",
       "last_seen_at": "2026-12-09T21:15:28Z"
+    },
+    "bosch:744000166586099": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch:744000166586579": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch:744000166600359": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch:744000166609019": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch:744000166640914": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch:744000166641980": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch:744000166669955": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch:744000166673829": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "bosch:744000166677459": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "canonical:1747487": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -10282,6 +10586,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "canonical:8476430": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "celonis:6672115003": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -10405,6 +10713,10 @@
     "cognite:5037088101": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "cognite:5074080101": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "contentful:8221365": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -10646,6 +10958,10 @@
       "first_seen_at": "2026-12-05T15:44:12Z",
       "last_seen_at": "2026-12-05T15:44:12Z"
     },
+    "deliveroo:8476426": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "delivery-hero:744000135969869": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -10746,6 +11062,18 @@
       "first_seen_at": "2026-12-10T22:58:42Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
     },
+    "delivery-hero:744000166605559": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "delivery-hero:744000166641189": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "delivery-hero:744000166713649": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "docplanner:070711a1-35a6-4524-8525-deb00de93e93": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -10777,6 +11105,10 @@
     "docplanner:7b4577e9-a005-4a0a-bd2d-8213042380b2": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
+    },
+    "docplanner:8940e253-f338-459f-8877-8f8382a93489": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "docplanner:9031585a-7b58-4d06-8d4d-6bf6522a5dda": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -11216,7 +11548,7 @@
     },
     "elastic:8245848": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8255435": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -11330,6 +11662,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "elastic:8313426": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "elastic:8314209": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
@@ -11384,7 +11720,7 @@
     },
     "elastic:8346198": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8346201": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -11672,11 +12008,15 @@
     },
     "elastic:8412112": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8412114": {
       "first_seen_at": "2026-12-03T07:41:08Z",
       "last_seen_at": "2026-12-03T07:41:08Z"
+    },
+    "elastic:8412118": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8418949": {
       "first_seen_at": "2026-12-07T19:50:26Z",
@@ -11788,27 +12128,27 @@
     },
     "elastic:8441086": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8444006": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8444035": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8444036": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8444037": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8444041": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8444042": {
       "first_seen_at": "2026-12-03T23:34:21Z",
@@ -11816,31 +12156,59 @@
     },
     "elastic:8444043": {
       "first_seen_at": "2026-12-03T23:34:21Z",
-      "last_seen_at": "2026-12-03T23:34:21Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8446115": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8446116": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8446123": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8446124": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8446448": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elastic:8468827": {
       "first_seen_at": "2026-12-09T21:15:28Z",
       "last_seen_at": "2026-12-09T21:15:28Z"
+    },
+    "elastic:8469190": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic:8476465": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic:8477757": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic:8477759": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic:8477762": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic:8477763": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "elastic:8477764": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "elevenlabs:0547cf3a-856f-4db2-8307-73db634c4096": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -11960,7 +12328,7 @@
     },
     "faculty:0b52cd82-02b2-46c2-aa1b-9fbe08f2875a": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "faculty:0b6ad03f-8633-47ef-9dec-a8eb3cebf9b2": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -12185,6 +12553,10 @@
     "faculty:ffb24889-b115-4f6e-8d69-cc385b95dac7": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "finn:06be5bbc-a607-4755-b5ae-aae1b2f77593": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "finn:e79dcd50-2487-4b40-a169-b80dc81ee2e8": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -12552,7 +12924,7 @@
     },
     "gitlab:8968272002": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "gitlab:8970731002": {
       "first_seen_at": "2026-12-03T20:51:28Z",
@@ -12574,6 +12946,10 @@
       "first_seen_at": "2026-12-05T15:44:12Z",
       "last_seen_at": "2026-12-05T15:44:12Z"
     },
+    "gitlab:8974592002": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "gitlab:8977518002": {
       "first_seen_at": "2026-12-10T22:58:42Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
@@ -12581,6 +12957,10 @@
     "gitlab:8978340002": {
       "first_seen_at": "2026-12-10T22:58:42Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
+    },
+    "gitlab:8980159002": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "gocardless:7525953": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -13260,7 +13640,7 @@
     },
     "hellofresh:8066655": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "hellofresh:8105156": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -13353,6 +13733,10 @@
     "hellofresh:8442064": {
       "first_seen_at": "2026-12-03T20:51:28Z",
       "last_seen_at": "2026-12-03T20:51:28Z"
+    },
+    "hellofresh:8468891": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "helsing:4125061101": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -13708,7 +14092,7 @@
     },
     "iceye:0a262d9e-0837-45d1-93a6-50329b964935": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "iceye:0b21baf2-aca9-49d5-8a8e-d49803845f14": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -13778,6 +14162,10 @@
       "first_seen_at": "2026-12-03T20:51:28Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
     },
+    "iceye:6b02dba6-03aa-455d-b30e-ac23db3bbf5f": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "iceye:6f4bda4b-388e-40e5-b2ef-0e8a98eb18e3": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -13832,7 +14220,7 @@
     },
     "iceye:8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "iceye:9291f281-9da4-482b-a7ce-bb6775668b3b": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -13950,6 +14338,14 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "intercom:4763626": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "intercom:4763765": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "intercom:5082494": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -13957,6 +14353,10 @@
     "intercom:5107681": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "intercom:6096533": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "intercom:6276021": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -14005,6 +14405,10 @@
     "intercom:7271914": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "intercom:7364402": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "intercom:7371916": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -14080,7 +14484,7 @@
     },
     "intercom:8446044": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "isar-aerospace:4587242101": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -14234,6 +14638,10 @@
       "first_seen_at": "2026-12-08T18:40:42Z",
       "last_seen_at": "2026-12-08T18:40:42Z"
     },
+    "isar-aerospace:5077474101": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "isomorphic-labs:5224363004": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -14289,6 +14697,10 @@
     "isomorphic-labs:6282440004": {
       "first_seen_at": "2026-12-10T22:58:42Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
+    },
+    "isomorphic-labs:6288982004": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "kpler:06747d49-ea1e-458c-93e6-1489a1a9c612": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -14414,6 +14826,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "kpler:f96acb17-fbd1-4ed5-a4db-d7ac53466d66": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "kpler:fd027bed-7a3f-4e51-ab7b-6da91fcf26bb": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -14473,6 +14889,10 @@
     "kpn:744000165996445": {
       "first_seen_at": "2026-12-08T18:40:42Z",
       "last_seen_at": "2026-12-08T18:40:42Z"
+    },
+    "kpn:744000166661528": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "legora:056d9fc6-431c-40b6-b6ff-3a147b23b5c8": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -14898,6 +15318,10 @@
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
     },
+    "mollie:22f159f1-1b2e-4f7c-bec0-d4c7e1d42297": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "mollie:2417aed9-cd4c-4366-aae8-42ca887326b8": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -14957,6 +15381,10 @@
     "mollie:ddf75627-d6bc-49cf-92d0-c986157887ef": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "mollie:e3263299-cbe5-4eb6-90f8-a62e9897cf0c": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "monzo:5018066": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -15158,6 +15586,26 @@
       "first_seen_at": "2026-12-10T22:58:42Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
     },
+    "nexthink:744000166616257": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "nexthink:744000166653379": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "nexthink:744000166656159": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "nexthink:744000166699349": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "ottonova:2690964": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "ottonova:2902591": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
@@ -15252,7 +15700,7 @@
     },
     "pennylane:e890b119-1c67-46da-b916-88dbb1603b9c": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "pennylane:ef6211d7-777e-4fd7-ae8f-d25c17df144d": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -15422,6 +15870,10 @@
       "first_seen_at": "2026-12-10T22:58:42Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
     },
+    "pleo:74ab58cc-8c4b-4a2a-a7d3-87256aff36fe": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "pleo:8280ad09-b4fb-4e5c-8d12-7899800d51e2": {
       "first_seen_at": "2026-12-10T22:58:42Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
@@ -15429,6 +15881,10 @@
     "pleo:8a9edc9a-32f1-4bf0-b017-d12f691850fe": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
+    },
+    "pleo:ac560967-5a32-4b2b-8eee-ad8a71fb30a1": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "pleo:ee1f47b7-d660-486f-9b9d-17b95f68b39c": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -16030,6 +16486,18 @@
       "first_seen_at": "2026-12-09T21:15:28Z",
       "last_seen_at": "2026-12-09T21:15:28Z"
     },
+    "sixt:744000166589926": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "sixt:744000166650194": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
+    "sixt:744000166651595": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "smartly:5599636004": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-11-30T10:54:58Z"
@@ -16505,6 +16973,10 @@
     "stripe:8419657": {
       "first_seen_at": "2026-12-08T18:40:42Z",
       "last_seen_at": "2026-12-08T18:40:42Z"
+    },
+    "stripe:8465131": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "sumup:6651430002": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -17240,7 +17712,7 @@
     },
     "trustpilot:8395886": {
       "first_seen_at": "2026-12-02T00:17:12Z",
-      "last_seen_at": "2026-12-02T00:17:12Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "trustpilot:8402084": {
       "first_seen_at": "2026-12-02T00:17:12Z",
@@ -17268,11 +17740,11 @@
     },
     "trustpilot:8434138": {
       "first_seen_at": "2026-12-02T00:17:12Z",
-      "last_seen_at": "2026-12-02T00:17:12Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "trustpilot:8434200": {
       "first_seen_at": "2026-12-02T00:17:12Z",
-      "last_seen_at": "2026-12-02T00:17:12Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "ubisoft:744000112493097": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -17410,9 +17882,13 @@
       "first_seen_at": "2026-12-03T20:51:28Z",
       "last_seen_at": "2026-12-10T22:58:42Z"
     },
+    "uipath:9a27e0cc-ad53-4b7d-8bee-9d3ba1e7ce50": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
+    },
     "uipath:bb60f840-1745-4f5e-a48c-41d67993b1f4": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "uipath:bcfde637-b051-4438-a1af-dfc4f8349b7d": {
       "first_seen_at": "2026-11-30T10:54:58Z",
@@ -18264,11 +18740,11 @@
     },
     "wise:744000165213091": {
       "first_seen_at": "2026-12-04T11:46:50Z",
-      "last_seen_at": "2026-12-04T11:46:50Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "wise:744000165246379": {
       "first_seen_at": "2026-12-04T14:58:36Z",
-      "last_seen_at": "2026-12-04T14:58:36Z"
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "wise:744000165302566": {
       "first_seen_at": "2026-12-05T15:44:12Z",
@@ -18497,6 +18973,10 @@
     "zopa:f43d5c6a-7306-4a83-b72f-81cf7d1f68eb": {
       "first_seen_at": "2026-11-30T10:54:58Z",
       "last_seen_at": "2026-12-07T19:50:26Z"
+    },
+    "zopa:fa7fb06e-39e3-4327-a4e1-1a3cd537f1aa": {
+      "first_seen_at": "2026-12-11T23:40:54Z",
+      "last_seen_at": "2026-12-11T23:40:54Z"
     },
     "zopa:fd815001-859f-447f-96e1-6f38026636e5": {
       "first_seen_at": "2026-11-30T10:54:58Z",

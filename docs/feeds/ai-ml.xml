@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-10T22:58:42Z</updated>
+  <updated>2026-12-11T23:40:54Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -11,6 +11,75 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593</id>
+    <title>Senior Business Intelligence Manager - Pricing (m/f/x) — FINN (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593" />
+    <published>2026-12-11T16:55:04.488000Z</published>
+    <updated>2026-12-11T16:55:04.488000Z</updated>
+    <summary type="text">Data · Manager / Director · Germany · Hybrid · Salary: EUR 73,000 - 85,000 per year · Stack: LLM · Apply directly via lever</summary>
+    <category term="Data" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8468891?gh_jid=8468891</id>
+    <title>Senior Data Scientist, Consumer (all genders) — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8468891?gh_jid=8468891" />
+    <published>2026-12-11T16:09:04Z</published>
+    <updated>2026-12-11T16:09:04Z</updated>
+    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Python, Spark, Databricks, AWS, SQL, Scikit-learn · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="Spark" />
+    <category term="Databricks" />
+    <category term="AWS" />
+    <category term="SQL" />
+    <category term="Scikit-learn" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c</id>
+    <title>Machine Learning Engineer II — Mollie (Italy)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c" />
+    <published>2026-12-11T15:26:12.164000Z</published>
+    <updated>2026-12-11T15:26:12.164000Z</updated>
+    <summary type="text">AI / ML · Mid-Level · Italy · Visa likely (employer-level, unverified) · Stack: Python, SQL, Scikit-learn, GCP · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="Scikit-learn" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166673829</id>
+    <title>Data Engineer — Bosch (Hungary)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166673829" />
+    <published>2026-12-11T14:45:18.152000Z</published>
+    <updated>2026-12-11T14:45:18.152000Z</updated>
+    <summary type="text">Data · Manager / Director · Hungary (+1) · Remote · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297</id>
+    <title>Analytics Engineer II — Mollie (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297" />
+    <published>2026-12-11T13:05:53.365000Z</published>
+    <updated>2026-12-11T13:05:53.365000Z</updated>
+    <summary type="text">Data · Mid-Level · Netherlands · Visa likely (employer-level, unverified) · Stack: dbt, SQL, Airflow, GCP · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="dbt" />
+    <category term="SQL" />
+    <category term="Airflow" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166586099</id>
+    <title>Lead Embedded Deep Learning Engineer — Bosch (Romania)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166586099" />
+    <published>2026-12-11T06:24:24.357000Z</published>
+    <updated>2026-12-11T06:24:24.357000Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Romania · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
   <entry>
     <id>https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0</id>
     <title>Senior Machine Learning Researcher — Malt (France)</title>
@@ -57,7 +126,7 @@
   </entry>
   <entry>
     <id>https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341</id>
-    <title>Senior Data Engineer — HelloFresh (Poland)</title>
+    <title>Senior Data Product Engineer — HelloFresh (Poland)</title>
     <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341" />
     <published>2026-12-09T15:52:15Z</published>
     <updated>2026-12-09T15:52:15Z</updated>
@@ -69,15 +138,6 @@
     <category term="Airflow" />
     <category term="Databricks" />
     <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000166238179</id>
-    <title>Staff Product Analyst – Product Growth — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166238179" />
-    <published>2026-12-09T14:19:43.918000Z</published>
-    <updated>2026-12-09T14:19:43.918000Z</updated>
-    <summary type="text">Data · Staff / Principal / Lead · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4</id>
@@ -137,16 +197,6 @@
     <updated>2026-12-08T14:00:24.658000Z</updated>
     <summary type="text">Data · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a</id>
-    <title>Senior Data Analyst, New Games — Supercell (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/704c6dda-6fad-48b4-95df-14d6c1afbe9a" />
-    <published>2026-12-07T19:50:26Z</published>
-    <updated>2026-12-07T19:50:26Z</updated>
-    <summary type="text">Data · Senior · Finland (+1) · On-site · Visa likely (employer-level, unverified) · Stack: SQL · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/GetYourGuide/37b59529-a57f-4261-88f8-9a56db420ac5</id>
@@ -299,11 +349,11 @@
     <category term="Data" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000164956989</id>
-    <title>(Senior) AI Engineer Pricing &amp; Yield Manager (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000164956989" />
-    <published>2026-12-03T06:02:40.889000Z</published>
-    <updated>2026-12-03T06:02:40.889000Z</updated>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000166589926</id>
+    <title>(Senior) AI Engineer Pricing &amp; Yield Manager (m/w/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000166589926" />
+    <published>2026-12-03T07:41:08Z</published>
+    <updated>2026-12-03T07:41:08Z</updated>
     <summary type="text">AI / ML · Manager / Director · Germany · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
   </entry>
@@ -427,6 +477,15 @@
     <category term="AWS" />
   </entry>
   <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166641980</id>
+    <title>Senior AI Software Engineer (w/m/div.) — Bosch (Austria)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166641980" />
+    <published>2026-12-02T00:17:12Z</published>
+    <updated>2026-12-02T00:17:12Z</updated>
+    <summary type="text">AI / ML · Senior · Austria · On-site · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/faculty/3e259132-15f7-42fe-857f-ed1c13ebd009</id>
     <title>Senior Data Engineer — Faculty (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/3e259132-15f7-42fe-857f-ed1c13ebd009" />
@@ -444,13 +503,16 @@
     <category term="Databricks" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164577929</id>
-    <title>Senior AI Software Engineer (w/m/div.) — Bosch (Austria)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164577929" />
-    <published>2026-12-01T15:01:25.873000Z</published>
-    <updated>2026-12-01T15:01:25.873000Z</updated>
-    <summary type="text">AI / ML · Senior · Austria · On-site · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
+    <id>https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200</id>
+    <title>Data Analyst - Trust — Trustpilot (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200" />
+    <published>2026-12-01T17:15:21Z</published>
+    <updated>2026-12-01T17:15:21Z</updated>
+    <summary type="text">Data · United Kingdom (+1) · Stack: SQL, Python, dbt · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="Python" />
+    <category term="dbt" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a</id>
@@ -514,7 +576,7 @@
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211</id>
-    <title>Machine Learning Engineer II — Mollie (Portugal)</title>
+    <title>Machine Learning Platform Engineer II — Mollie (Portugal)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211" />
     <published>2026-11-30T15:01:14.324000Z</published>
     <updated>2026-11-30T15:01:14.324000Z</updated>
@@ -528,15 +590,6 @@
     <category term="Kubernetes" />
     <category term="Scikit-learn" />
     <category term="Docker" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000164318689</id>
-    <title>Lead Analytics Engineer - Product — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000164318689" />
-    <published>2026-11-30T14:32:39.513000Z</published>
-    <updated>2026-11-30T14:32:39.513000Z</updated>
-    <summary type="text">Data · Staff / Principal / Lead · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Wise/744000164309044</id>
@@ -582,41 +635,5 @@
     <category term="Terraform" />
     <category term="AWS" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165000670</id>
-    <title>Data Engineer — Bosch (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165000670" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · Senior · Romania · Remote · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165052577</id>
-    <title>Senior AI Solution Developer - CRM (f/m/div.) — Bosch (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165052577" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">AI / ML · Senior · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165053179</id>
-    <title>Senior AI Solution Developer - ERP (f/m/div.) — Bosch (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165053179" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">AI / ML · Senior · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000165694349</id>
-    <title>Senior / Staff Product Analyst - (Logistics, Service) — Delivery Hero (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000165694349" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · Staff / Principal / Lead · Germany · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
   </entry>
 </feed>

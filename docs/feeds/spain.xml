@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-10T22:58:42Z</updated>
+  <updated>2026-12-11T23:40:54Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -12,11 +12,89 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
-    <id>https://jobs.smartrecruiters.com/nexthink/744000166474399</id>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8477764&amp;gh_jid=8477764</id>
+    <title>Software Engineer II – Platform Observability &amp; Analytics — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8477764&amp;gh_jid=8477764" />
+    <published>2026-12-11T22:33:45Z</published>
+    <updated>2026-12-11T22:33:45Z</updated>
+    <summary type="text">DevOps / Cloud · Mid-Level · United Kingdom (+5) · Salary: PLN 296.5K – 389.4K / year · Visa likely (employer-level, unverified) · Stack: Python, Go, Kubernetes, Terraform, dbt · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Python" />
+    <category term="Go" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="dbt" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8313426&amp;gh_jid=8313426</id>
+    <title>Customer Architect Observability — Elastic (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8313426&amp;gh_jid=8313426" />
+    <published>2026-12-11T17:46:46Z</published>
+    <updated>2026-12-11T17:46:46Z</updated>
+    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Spain · Visa likely (employer-level, unverified) · Stack: Kubernetes, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8469190&amp;gh_jid=8469190</id>
+    <title>Principal Infrastructure Architect, Curriculum (Platform Engineering) — Elastic (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8469190&amp;gh_jid=8469190" />
+    <published>2026-12-11T16:12:32Z</published>
+    <updated>2026-12-11T16:12:32Z</updated>
+    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · France (+5) · Visa likely (employer-level, unverified) · Stack: CI/CD, Python, Terraform, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8476465&amp;gh_jid=8476465</id>
+    <title>Senior Software Engineer - Search Engineering - Elasticsearch — Elastic (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8476465&amp;gh_jid=8476465" />
+    <published>2026-12-11T14:53:31Z</published>
+    <updated>2026-12-11T14:53:31Z</updated>
+    <summary type="text">Software Engineering · Senior · Greece (+8) · Visa likely (employer-level, unverified) · Stack: Java, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Java" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/nexthink/744000166656159</id>
+    <title>Staff/Senior Software Engineer - Desktop Application — Nexthink (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000166656159" />
+    <published>2026-12-11T13:31:57.800000Z</published>
+    <updated>2026-12-11T13:31:57.800000Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain (+1) · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1</id>
+    <title>Senior Staff Engineer - Business Spend — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1" />
+    <published>2026-12-11T09:14:51.731000Z</published>
+    <updated>2026-12-11T09:14:51.731000Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+4) · Remote · Stack: TypeScript, Kotlin, Kafka, Java, React, Spring, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="TypeScript" />
+    <category term="Kotlin" />
+    <category term="Kafka" />
+    <category term="Java" />
+    <category term="React" />
+    <category term="Spring" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/nexthink/744000166616257</id>
     <title>Engineering Manager – Developer Experience — Nexthink (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000166474399" />
-    <published>2026-12-10T15:31:09.641000Z</published>
-    <updated>2026-12-10T15:31:09.641000Z</updated>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000166616257" />
+    <published>2026-12-10T22:58:42Z</published>
+    <updated>2026-12-10T22:58:42Z</updated>
     <summary type="text">DevOps / Cloud · Manager / Director · Spain · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="DevOps / Cloud" />
   </entry>
@@ -145,6 +223,15 @@
     <category term="Terraform" />
     <category term="GCP" />
     <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166713649</id>
+    <title>Backend Engineer I (They/She/He) — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166713649" />
+    <published>2026-12-08T18:40:42Z</published>
+    <updated>2026-12-08T18:40:42Z</updated>
+    <summary type="text">Backend · Junior / New Grad · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000166006349</id>
@@ -501,6 +588,20 @@
     <category term="CI/CD" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/8940e253-f338-459f-8877-8f8382a93489</id>
+    <title>Senior Platform Security Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/8940e253-f338-459f-8877-8f8382a93489" />
+    <published>2026-11-30T22:40:57Z</published>
+    <updated>2026-11-30T22:40:57Z</updated>
+    <summary type="text">Security · Senior · Spain · Hybrid · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="CI/CD" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
     <id>https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9</id>
     <title>Senior Data Scientist — TomTom (Spain)</title>
     <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9" />
@@ -564,6 +665,16 @@
     <category term="DevOps / Cloud" />
   </entry>
   <entry>
+    <id>https://jobs.smartrecruiters.com/nexthink/744000166699349</id>
+    <title>Senior Security Engineer — Nexthink (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000166699349" />
+    <published>2026-11-30T10:54:58Z</published>
+    <updated>2026-11-30T10:54:58Z</updated>
+    <summary type="text">Security · Senior · Spain · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0</id>
     <title>Senior AI Engineer — Qonto (France)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0" />
@@ -574,54 +685,5 @@
     <category term="LLM" />
     <category term="Python" />
     <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Ubisoft2/744000164617409</id>
-    <title>Senior Data Analyst — Ubisoft (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Ubisoft2/744000164617409" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · Senior · Spain · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8429139&amp;gh_jid=8429139</id>
-    <title>Senior Software Engineer - Node - Search Inference - Platform — Elastic (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8429139&amp;gh_jid=8429139" />
-    <published>2026-11-30T10:37:22Z</published>
-    <updated>2026-11-30T10:37:22Z</updated>
-    <summary type="text">AI / ML · Senior · United Kingdom (+2) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: TypeScript, NLP, Node.js, GCP · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="TypeScript" />
-    <category term="NLP" />
-    <category term="Node.js" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d</id>
-    <title>GTM Engineer — n8n (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d" />
-    <published>2026-11-30T09:41:37.604000Z</published>
-    <updated>2026-11-30T09:41:37.604000Z</updated>
-    <summary type="text">Other Tech · Germany (+18) · Remote · Stack: Python, TypeScript, JavaScript, SQL · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="JavaScript" />
-    <category term="SQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8423011&amp;gh_jid=8423011</id>
-    <title>Senior Software Engineer - Serverless - Platform Control Plane — Elastic (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8423011&amp;gh_jid=8423011" />
-    <published>2026-11-28T19:29:25Z</published>
-    <updated>2026-11-28T19:29:25Z</updated>
-    <summary type="text">Software Engineering · Senior · Greece (+4) · Salary: €61.1K – €96.6K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Go, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Kubernetes" />
-    <category term="Go" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
   </entry>
 </feed>

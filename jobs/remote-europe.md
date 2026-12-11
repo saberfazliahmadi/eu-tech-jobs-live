@@ -3,10 +3,11 @@
 
 # 🇪🇺 Remote (Europe) Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Remote (Europe). **1 active job** · last sync `2026-12-10T22:58:42Z`.
+Fresh, English-friendly tech & AI roles in Remote (Europe). **2 active jobs** · last sync `2026-12-11T23:40:54Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **ElevenLabs** | IT Engineer | DevOps / Cloud · `Python`, `Terraform` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1) |
+| **Canonical** | Senior Site Reliability Engineer - Public Cloud | DevOps / Cloud · Senior · `Python`, `Terraform`, `AWS` | 🇪🇺 Remote (Europe) · Remote | `Greenhouse` | 🔥 9h · [Apply ↗](https://job-boards.greenhouse.io/canonical/jobs/8476430) |
+| **ElevenLabs** | IT Engineer | DevOps / Cloud · `Python`, `Terraform` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Europe%29)

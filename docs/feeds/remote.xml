@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-10T22:58:42Z</updated>
+  <updated>2026-12-11T23:40:54Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -11,6 +11,75 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166673829</id>
+    <title>Data Engineer — Bosch (Hungary)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166673829" />
+    <published>2026-12-11T14:45:18.152000Z</published>
+    <updated>2026-12-11T14:45:18.152000Z</updated>
+    <summary type="text">Data · Manager / Director · Hungary (+1) · Remote · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/canonical/jobs/8476430</id>
+    <title>Senior Site Reliability Engineer - Public Cloud — Canonical (Remote (Europe))</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/canonical/jobs/8476430" />
+    <published>2026-12-11T14:39:36Z</published>
+    <updated>2026-12-11T14:39:36Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Remote (Europe) · Remote · Stack: Python, Terraform, AWS, GCP, Azure, Go, PostgreSQL, Redis · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Python" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+    <category term="Go" />
+    <category term="PostgreSQL" />
+    <category term="Redis" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1</id>
+    <title>Senior Staff Engineer - Business Spend — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1" />
+    <published>2026-12-11T09:14:51.731000Z</published>
+    <updated>2026-12-11T09:14:51.731000Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+4) · Remote · Stack: TypeScript, Kotlin, Kafka, Java, React, Spring, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="TypeScript" />
+    <category term="Kotlin" />
+    <category term="Kafka" />
+    <category term="Java" />
+    <category term="React" />
+    <category term="Spring" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8974592002</id>
+    <title>Senior Backend Engineer, GitLab Orbit — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8974592002" />
+    <published>2026-12-11T02:07:52Z</published>
+    <updated>2026-12-11T02:07:52Z</updated>
+    <summary type="text">Backend · Senior · United Kingdom · Remote · Stack: Rust, Ruby, Go, ClickHouse, TypeScript, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Rust" />
+    <category term="Ruby" />
+    <category term="Go" />
+    <category term="ClickHouse" />
+    <category term="TypeScript" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8980159002</id>
+    <title>Senior Solutions Architect (South Korea) — GitLab (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8980159002" />
+    <published>2026-12-11T01:39:06Z</published>
+    <updated>2026-12-11T01:39:06Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Remote (Global) · Remote · Stack: Security, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8978340002</id>
     <title>Staff Backend Engineer, Trusted Agentic Development — GitLab (Poland)</title>
@@ -22,16 +91,6 @@
     <category term="Go" />
     <category term="Rust" />
     <category term="Ruby" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8967026002</id>
-    <title>Professional Services Technical Architect — GitLab (France)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8967026002" />
-    <published>2026-12-10T11:15:56Z</published>
-    <updated>2026-12-10T11:15:56Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · France · Remote · Stack: Security · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
     <category term="Security" />
   </entry>
   <entry>
@@ -55,6 +114,15 @@
     <category term="Other Tech" />
     <category term="Security" />
     <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166605559</id>
+    <title>Software Engineer — Delivery Hero (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166605559" />
+    <published>2026-12-09T21:15:28Z</published>
+    <updated>2026-12-09T21:15:28Z</updated>
+    <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8965472002</id>
@@ -183,15 +251,6 @@
     <category term="Terraform" />
     <category term="GCP" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166150779</id>
-    <title>Software Engineer — Delivery Hero (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166150779" />
-    <published>2026-12-09T08:54:37.524000Z</published>
-    <updated>2026-12-09T08:54:37.524000Z</updated>
-    <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8955478002</id>
@@ -601,15 +660,6 @@
     <category term="Terraform" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165000670</id>
-    <title>Data Engineer — Bosch (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165000670" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · Senior · Romania · Remote · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
     <id>https://jobs.ashbyhq.com/docplanner/084f0626-8e97-4c49-9908-a8c45dcd2dcf</id>
     <title>Staff Platform Security Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/084f0626-8e97-4c49-9908-a8c45dcd2dcf" />
@@ -656,45 +706,5 @@
     <category term="Software Engineering" />
     <category term="PHP" />
     <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb</id>
-    <title>Staff Platform Security Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Poland · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="CI/CD" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1</id>
-    <title>IT Engineer — ElevenLabs (Remote (Europe))</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">DevOps / Cloud · Remote (Europe) · Remote · Stack: Python, Terraform · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Python" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8935315002</id>
-    <title>Backend Engineer, Trusted Agentic Development — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8935315002" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Backend · Poland · Remote · Salary: PLN 248K – 372K / year · Stack: Go, Rust, Ruby, Python, Kubernetes, Security · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Go" />
-    <category term="Rust" />
-    <category term="Ruby" />
-    <category term="Python" />
-    <category term="Kubernetes" />
-    <category term="Security" />
   </entry>
 </feed>
