@@ -3,15 +3,15 @@
 
 # 🇩🇰 Denmark Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Denmark. **6 active jobs** · last sync `2026-12-11T23:40:54Z`.
+Fresh, English-friendly tech & AI roles in Denmark. **6 active jobs** · last sync `2026-12-12T22:23:05Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Pleo** | Senior Staff Engineer - Business Spend | Software Engineering · Staff / Principal / Lead · `TypeScript`, `Kotlin`, `Kafka` | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 🔥 14h · [Apply ↗](https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1) |
-| **Pleo** | Backend Engineer - Decision Intelligence | Backend · `Python`, `Kotlin` | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2) |
-| **Trustpilot** | Data Analyst - Trust | Data · `SQL`, `Python`, `dbt` | 🇬🇧 United Kingdom +1 | `Greenhouse` | 10d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
-| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 10d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
-| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 10d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Pleo** | Senior Staff Engineer - Business Spend | Software Engineering · Staff / Principal / Lead · `TypeScript`, `Kotlin`, `Kafka` | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1) |
+| **Pleo** | Backend Engineer - Decision Intelligence | Backend · `Python`, `Kotlin` | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2) |
+| **Trustpilot** | Data Analyst - Trust | Data · `SQL`, `Python`, `dbt` | 🇬🇧 United Kingdom +1 | `Greenhouse` | 11d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
+| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 11d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
+| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 11d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
+| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark)

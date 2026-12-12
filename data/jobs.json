@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T23:40:54Z",
+  "generated_at": "2026-12-12T22:23:05Z",
   "max_age_days": 14,
-  "total_jobs": 280,
+  "total_jobs": 279,
   "companies_synced": 100,
   "jobs": [
     {
@@ -7995,41 +7995,6 @@
         "iOS"
       ],
       "employment_type": "full_time"
-    },
-    {
-      "uid": "elastic:8423011",
-      "company_slug": "elastic",
-      "company_name": "Elastic",
-      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
-      "role_category": "Software Engineering",
-      "seniority": "Senior",
-      "country": "Greece",
-      "additional_countries": [
-        "United Kingdom",
-        "Portugal",
-        "Spain",
-        "Ireland"
-      ],
-      "location_raw": "Greece; Portugal; Spain; Ireland; United Kingdom",
-      "workplace_type": "Unknown",
-      "visa_sponsorship": "likely",
-      "salary_range": "€61.1K – €96.6K / year",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011",
-      "published_at": "2026-11-28T19:29:25Z",
-      "date_precision": "published",
-      "ats_provider": "greenhouse",
-      "salary_source": "posting",
-      "visa_evidence": "unknown",
-      "relocation_support": null,
-      "language_check": "description_verified",
-      "tech_tags": [
-        "Kubernetes",
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "employment_type": null
     }
   ]
 }
