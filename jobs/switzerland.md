@@ -3,20 +3,20 @@
 
 # 🇨🇭 Switzerland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Switzerland. **11 active jobs** · last sync `2026-12-12T22:23:05Z`.
+Fresh, English-friendly tech & AI roles in Switzerland. **11 active jobs** · last sync `2026-12-13T21:51:55Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
-| **Nexthink** | Staff/Senior Software Engineer - Desktop Application | Software Engineering · Staff / Principal / Lead | 🇪🇸 Spain +1 · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000166656159) |
-| **Isomorphic Labs** | Principal, Security Engineering Lead, London or Lausanne | Security · Staff / Principal / Lead · `Security`, `Python`, `Go` | 🇨🇭 Switzerland +1 | `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6288982004) |
-| **Proton** | Product Security Lead | Security · Staff / Principal / Lead · `Security`, `Linux`, `iOS` | 🇨🇭 Switzerland +3 | `Greenhouse` | 3d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5073594101) |
-| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
-| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
-| **Nexthink** | Senior Software Engineer & Tech Lead | Software Engineering · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165926599) |
-| **Nexthink** | Senior Backend Engineer / Tech Lead | Backend · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165261974) |
-| **Proton** | Engineering Manager - VPN | Engineering Management · Manager / Director · `Linux`, `Python`, `Rust` | 🇨🇭 Switzerland +1 | 💰 €72K – €111K / year · `Greenhouse` | 9d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049597101) |
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) |
-| **Proton** | Engineering Manager | Engineering Management · Manager / Director | 🇪🇸 Spain +2 | `Greenhouse` | 10d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5056937101) |
+| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
+| **Nexthink** | Staff/Senior Software Engineer - Desktop Application | Software Engineering · Staff / Principal / Lead | 🇪🇸 Spain +1 · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000166656159) |
+| **Isomorphic Labs** | Principal, Security Engineering Lead, London or Lausanne | Security · Staff / Principal / Lead · `Security`, `Python`, `Go` | 🇨🇭 Switzerland +1 | `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6288982004) |
+| **Proton** | Product Security Lead | Security · Staff / Principal / Lead · `Security`, `Linux`, `iOS` | 🇨🇭 Switzerland +3 | `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5073594101) |
+| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
+| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
+| **Nexthink** | Senior Software Engineer & Tech Lead | Software Engineering · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165926599) |
+| **Nexthink** | Senior Backend Engineer / Tech Lead | Backend · Staff / Principal / Lead | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000165261974) |
+| **Proton** | Engineering Manager - VPN | Engineering Management · Manager / Director · `Linux`, `Python`, `Rust` | 🇨🇭 Switzerland +1 | 💰 €72K – €111K / year · `Greenhouse` | 10d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5049597101) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) |
+| **Proton** | Engineering Manager | Engineering Management · Manager / Director | 🇪🇸 Spain +2 | `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5056937101) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland)

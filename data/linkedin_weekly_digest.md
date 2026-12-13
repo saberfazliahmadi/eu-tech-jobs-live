@@ -1,20 +1,20 @@
-# LinkedIn Weekly Digest — 12 Dec 2026
+# LinkedIn Weekly Digest — 13 Dec 2026
 
-Auto-drafted from `data/weekly_stats.json` (window 2026-12-05T22:23:05Z → 2026-12-12T22:23:05Z). Review before posting.
+Auto-drafted from `data/weekly_stats.json` (window 2026-12-06T21:51:55Z → 2026-12-13T21:51:55Z). Review before posting.
 
 ## Post 1 — Weekly Market Pulse
 
-🇪🇺 EU Tech & AI job market — week of 12 Dec 2026
+🇪🇺 EU Tech & AI job market — week of 13 Dec 2026
 
-This week we scanned 11,679 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
+This week we scanned 11,666 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
 
-11,400 of them (97.6%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
+11,387 of them (97.6%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
 
 What's left: 279 fresh, English-friendly tech roles across 64 companies — 104 of them new in the last 7 days.
 
 Top 5 hiring companies right now:
 1. Bosch — 28 open roles
-2. Wise — 27 open roles
+2. Wise — 26 open roles
 3. GitLab — 17 open roles
 4. Grafana Labs — 15 open roles
 5. Elastic — 13 open roles
@@ -33,7 +33,7 @@ Every role links directly to the employer's own application page, and stale, eve
 
 🛂 5 postings explicitly mention visa sponsorship, and 75 roles in total carry a visa flag (incl. our employer-level "Visa Likely" indicator: Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting).
 
-Where the jobs are: United Kingdom (74), Germany (43), Spain (22).
+Where the jobs are: United Kingdom (73), Germany (43), Spain (23).
 
 💰 36 postings disclose salary. A few highlights:
 • Software Engineer II – Platform Observability & Analytics @ Elastic (United Kingdom): PLN 296.5K – 389.4K / year

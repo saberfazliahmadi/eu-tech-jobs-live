@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-12T22:23:05Z",
+  "generated_at": "2026-12-13T21:51:55Z",
   "summary": {
     "companies_total": 100,
     "companies_ok": 100,
     "companies_error": 0,
-    "raw_jobs": 11679,
+    "raw_jobs": 11666,
     "kept_jobs": 279,
     "hidden_local_lang_filtered": 143,
     "funnel": {
-      "raw": 11679,
-      "non_evergreen": 11639,
-      "fresh": 3118,
-      "europe": 1827,
-      "english": 1272,
+      "raw": 11666,
+      "non_evergreen": 11626,
+      "fresh": 3155,
+      "europe": 1831,
+      "english": 1275,
       "tech": 327,
       "deduped": 279
     }
@@ -26,7 +26,7 @@
       "raw_jobs_count": 355,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.045163Z"
+      "checked_at": "2026-12-13T21:51:55.803971Z"
     },
     {
       "company_slug": "adyen",
@@ -36,7 +36,7 @@
       "raw_jobs_count": 239,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.583882Z"
+      "checked_at": "2026-12-13T21:51:55.530662Z"
     },
     {
       "company_slug": "agicap",
@@ -46,7 +46,7 @@
       "raw_jobs_count": 23,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.123484Z"
+      "checked_at": "2026-12-13T21:51:55.736640Z"
     },
     {
       "company_slug": "alan",
@@ -56,7 +56,7 @@
       "raw_jobs_count": 135,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.466434Z"
+      "checked_at": "2026-12-13T21:51:55.387998Z"
     },
     {
       "company_slug": "alice-bob",
@@ -66,7 +66,7 @@
       "raw_jobs_count": 38,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.112673Z"
+      "checked_at": "2026-12-13T21:51:55.603689Z"
     },
     {
       "company_slug": "anybotics",
@@ -76,7 +76,7 @@
       "raw_jobs_count": 29,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.987210Z"
+      "checked_at": "2026-12-13T21:51:55.597540Z"
     },
     {
       "company_slug": "auto1",
@@ -86,7 +86,7 @@
       "raw_jobs_count": 0,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.589460Z"
+      "checked_at": "2026-12-13T21:51:55.532386Z"
     },
     {
       "company_slug": "believe",
@@ -96,7 +96,7 @@
       "raw_jobs_count": 22,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.591745Z"
+      "checked_at": "2026-12-13T21:51:55.538804Z"
     },
     {
       "company_slug": "bitpanda",
@@ -106,7 +106,7 @@
       "raw_jobs_count": 26,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.426894Z"
+      "checked_at": "2026-12-13T21:51:55.407689Z"
     },
     {
       "company_slug": "bitvavo",
@@ -116,7 +116,7 @@
       "raw_jobs_count": 14,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.385506Z"
+      "checked_at": "2026-12-13T21:51:55.346630Z"
     },
     {
       "company_slug": "blablacar",
@@ -126,7 +126,7 @@
       "raw_jobs_count": 7,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.272617Z"
+      "checked_at": "2026-12-13T21:51:58.275889Z"
     },
     {
       "company_slug": "black-forest-labs",
@@ -136,7 +136,7 @@
       "raw_jobs_count": 17,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.472282Z"
+      "checked_at": "2026-12-13T21:51:55.452251Z"
     },
     {
       "company_slug": "bosch",
@@ -145,8 +145,8 @@
       "http_status": 200,
       "raw_jobs_count": 1000,
       "kept_jobs_count": 28,
-      "error_message": "truncated at 10 pages (1000 of 5056 postings)",
-      "checked_at": "2026-12-12T22:23:08.463479Z"
+      "error_message": "truncated at 10 pages (1000 of 5090 postings)",
+      "checked_at": "2026-12-13T21:51:58.291731Z"
     },
     {
       "company_slug": "canonical",
@@ -156,27 +156,27 @@
       "raw_jobs_count": 320,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.763284Z"
+      "checked_at": "2026-12-13T21:51:55.722729Z"
     },
     {
       "company_slug": "celonis",
       "ats_provider": "greenhouse",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 249,
-      "kept_jobs_count": 1,
+      "raw_jobs_count": 250,
+      "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:05.973049Z"
+      "checked_at": "2026-12-13T21:51:55.906708Z"
     },
     {
       "company_slug": "cognite",
       "ats_provider": "greenhouse",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 56,
+      "raw_jobs_count": 55,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.100713Z"
+      "checked_at": "2026-12-13T21:51:55.757909Z"
     },
     {
       "company_slug": "contentful",
@@ -186,7 +186,7 @@
       "raw_jobs_count": 47,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.072106Z"
+      "checked_at": "2026-12-13T21:51:55.771975Z"
     },
     {
       "company_slug": "contentsquare",
@@ -196,7 +196,7 @@
       "raw_jobs_count": 22,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.682279Z"
+      "checked_at": "2026-12-13T21:51:55.739001Z"
     },
     {
       "company_slug": "deepl",
@@ -206,7 +206,7 @@
       "raw_jobs_count": 7,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.073049Z"
+      "checked_at": "2026-12-13T21:51:55.733633Z"
     },
     {
       "company_slug": "deliveroo",
@@ -216,7 +216,7 @@
       "raw_jobs_count": 186,
       "kept_jobs_count": 7,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.263171Z"
+      "checked_at": "2026-12-13T21:51:55.983697Z"
     },
     {
       "company_slug": "delivery-hero",
@@ -226,7 +226,7 @@
       "raw_jobs_count": 796,
       "kept_jobs_count": 11,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.435578Z"
+      "checked_at": "2026-12-13T21:51:57.832441Z"
     },
     {
       "company_slug": "docplanner",
@@ -236,7 +236,7 @@
       "raw_jobs_count": 32,
       "kept_jobs_count": 7,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.143756Z"
+      "checked_at": "2026-12-13T21:51:55.811141Z"
     },
     {
       "company_slug": "doctolib",
@@ -246,7 +246,7 @@
       "raw_jobs_count": 124,
       "kept_jobs_count": 4,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.297355Z"
+      "checked_at": "2026-12-13T21:51:56.003543Z"
     },
     {
       "company_slug": "doctrine",
@@ -256,27 +256,27 @@
       "raw_jobs_count": 46,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.334686Z"
+      "checked_at": "2026-12-13T21:51:56.281957Z"
     },
     {
       "company_slug": "elastic",
       "ats_provider": "greenhouse",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 347,
+      "raw_jobs_count": 341,
       "kept_jobs_count": 13,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.651738Z"
+      "checked_at": "2026-12-13T21:51:56.259844Z"
     },
     {
       "company_slug": "elevenlabs",
       "ats_provider": "ashby",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 84,
+      "raw_jobs_count": 83,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.356391Z"
+      "checked_at": "2026-12-13T21:51:56.053149Z"
     },
     {
       "company_slug": "everphone",
@@ -286,7 +286,7 @@
       "raw_jobs_count": 9,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.864032Z"
+      "checked_at": "2026-12-13T21:51:56.040968Z"
     },
     {
       "company_slug": "faculty",
@@ -296,7 +296,7 @@
       "raw_jobs_count": 95,
       "kept_jobs_count": 8,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.320505Z"
+      "checked_at": "2026-12-13T21:51:56.007815Z"
     },
     {
       "company_slug": "finn",
@@ -306,7 +306,7 @@
       "raw_jobs_count": 31,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.667959Z"
+      "checked_at": "2026-12-13T21:51:56.113357Z"
     },
     {
       "company_slug": "flix",
@@ -316,7 +316,7 @@
       "raw_jobs_count": 179,
       "kept_jobs_count": 4,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.834749Z"
+      "checked_at": "2026-12-13T21:51:56.348988Z"
     },
     {
       "company_slug": "getyourguide",
@@ -326,7 +326,7 @@
       "raw_jobs_count": 76,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.382329Z"
+      "checked_at": "2026-12-13T21:51:56.089253Z"
     },
     {
       "company_slug": "gitlab",
@@ -336,7 +336,7 @@
       "raw_jobs_count": 229,
       "kept_jobs_count": 17,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.111309Z"
+      "checked_at": "2026-12-13T21:51:56.433907Z"
     },
     {
       "company_slug": "gocardless",
@@ -346,17 +346,17 @@
       "raw_jobs_count": 28,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.711595Z"
+      "checked_at": "2026-12-13T21:51:56.271661Z"
     },
     {
       "company_slug": "grafana-labs",
       "ats_provider": "greenhouse",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 118,
+      "raw_jobs_count": 116,
       "kept_jobs_count": 15,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.493400Z"
+      "checked_at": "2026-12-13T21:51:56.736924Z"
     },
     {
       "company_slug": "graphcore",
@@ -366,7 +366,7 @@
       "raw_jobs_count": 131,
       "kept_jobs_count": 7,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.947344Z"
+      "checked_at": "2026-12-13T21:51:56.868578Z"
     },
     {
       "company_slug": "h-company",
@@ -376,7 +376,7 @@
       "raw_jobs_count": 28,
       "kept_jobs_count": 4,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:06.847821Z"
+      "checked_at": "2026-12-13T21:51:56.357172Z"
     },
     {
       "company_slug": "hellofresh",
@@ -386,7 +386,7 @@
       "raw_jobs_count": 356,
       "kept_jobs_count": 4,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.406064Z"
+      "checked_at": "2026-12-13T21:51:56.588041Z"
     },
     {
       "company_slug": "helsing",
@@ -396,17 +396,17 @@
       "raw_jobs_count": 164,
       "kept_jobs_count": 3,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.258957Z"
+      "checked_at": "2026-12-13T21:51:56.675695Z"
     },
     {
       "company_slug": "iceye",
       "ats_provider": "ashby",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 189,
+      "raw_jobs_count": 192,
       "kept_jobs_count": 11,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.294494Z"
+      "checked_at": "2026-12-13T21:51:56.702000Z"
     },
     {
       "company_slug": "intercom",
@@ -416,7 +416,7 @@
       "raw_jobs_count": 142,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.404073Z"
+      "checked_at": "2026-12-13T21:51:56.499487Z"
     },
     {
       "company_slug": "isar-aerospace",
@@ -426,7 +426,7 @@
       "raw_jobs_count": 149,
       "kept_jobs_count": 3,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.741891Z"
+      "checked_at": "2026-12-13T21:51:56.817429Z"
     },
     {
       "company_slug": "isomorphic-labs",
@@ -436,7 +436,7 @@
       "raw_jobs_count": 41,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.323598Z"
+      "checked_at": "2026-12-13T21:51:56.751237Z"
     },
     {
       "company_slug": "kpler",
@@ -446,7 +446,7 @@
       "raw_jobs_count": 98,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.526549Z"
+      "checked_at": "2026-12-13T21:51:56.829901Z"
     },
     {
       "company_slug": "kpn",
@@ -456,7 +456,7 @@
       "raw_jobs_count": 44,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.542559Z"
+      "checked_at": "2026-12-13T21:51:56.955853Z"
     },
     {
       "company_slug": "legora",
@@ -466,7 +466,7 @@
       "raw_jobs_count": 332,
       "kept_jobs_count": 4,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.580851Z"
+      "checked_at": "2026-12-13T21:51:56.897108Z"
     },
     {
       "company_slug": "linear",
@@ -476,7 +476,7 @@
       "raw_jobs_count": 30,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.501323Z"
+      "checked_at": "2026-12-13T21:51:56.870463Z"
     },
     {
       "company_slug": "lovable",
@@ -486,7 +486,7 @@
       "raw_jobs_count": 79,
       "kept_jobs_count": 3,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.534113Z"
+      "checked_at": "2026-12-13T21:51:56.906058Z"
     },
     {
       "company_slug": "magazino",
@@ -496,7 +496,7 @@
       "raw_jobs_count": 13,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.863188Z"
+      "checked_at": "2026-12-13T21:51:59.433373Z"
     },
     {
       "company_slug": "malt",
@@ -506,7 +506,7 @@
       "raw_jobs_count": 27,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:22.324862Z"
+      "checked_at": "2026-12-13T21:51:56.952939Z"
     },
     {
       "company_slug": "merantix",
@@ -516,7 +516,7 @@
       "raw_jobs_count": 10,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.881811Z"
+      "checked_at": "2026-12-13T21:52:00.117455Z"
     },
     {
       "company_slug": "mews",
@@ -526,7 +526,7 @@
       "raw_jobs_count": 37,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.620626Z"
+      "checked_at": "2026-12-13T21:51:56.973542Z"
     },
     {
       "company_slug": "mollie",
@@ -536,7 +536,7 @@
       "raw_jobs_count": 49,
       "kept_jobs_count": 5,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.747930Z"
+      "checked_at": "2026-12-13T21:51:56.978695Z"
     },
     {
       "company_slug": "monzo",
@@ -546,7 +546,7 @@
       "raw_jobs_count": 65,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.821070Z"
+      "checked_at": "2026-12-13T21:51:57.004956Z"
     },
     {
       "company_slug": "n26",
@@ -556,17 +556,17 @@
       "raw_jobs_count": 27,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.772364Z"
+      "checked_at": "2026-12-13T21:51:57.028228Z"
     },
     {
       "company_slug": "n8n",
       "ats_provider": "ashby",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 84,
+      "raw_jobs_count": 80,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.857826Z"
+      "checked_at": "2026-12-13T21:51:57.018255Z"
     },
     {
       "company_slug": "nexthink",
@@ -576,7 +576,7 @@
       "raw_jobs_count": 60,
       "kept_jobs_count": 6,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.969349Z"
+      "checked_at": "2026-12-13T21:51:57.178131Z"
     },
     {
       "company_slug": "ottonova",
@@ -586,17 +586,17 @@
       "raw_jobs_count": 10,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.286277Z"
+      "checked_at": "2026-12-13T21:51:59.355308Z"
     },
     {
       "company_slug": "oura",
       "ats_provider": "greenhouse",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 106,
+      "raw_jobs_count": 105,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.953821Z"
+      "checked_at": "2026-12-13T21:51:57.130115Z"
     },
     {
       "company_slug": "parloa",
@@ -606,7 +606,7 @@
       "raw_jobs_count": 37,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.887654Z"
+      "checked_at": "2026-12-13T21:51:57.088442Z"
     },
     {
       "company_slug": "pennylane",
@@ -616,7 +616,7 @@
       "raw_jobs_count": 206,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.052316Z"
+      "checked_at": "2026-12-13T21:51:57.173109Z"
     },
     {
       "company_slug": "perk",
@@ -626,7 +626,7 @@
       "raw_jobs_count": 104,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.985132Z"
+      "checked_at": "2026-12-13T21:51:57.187510Z"
     },
     {
       "company_slug": "pigment",
@@ -636,7 +636,7 @@
       "raw_jobs_count": 125,
       "kept_jobs_count": 3,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.118557Z"
+      "checked_at": "2026-12-13T21:51:57.249145Z"
     },
     {
       "company_slug": "pleo",
@@ -646,7 +646,7 @@
       "raw_jobs_count": 23,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:07.997357Z"
+      "checked_at": "2026-12-13T21:51:57.257961Z"
     },
     {
       "company_slug": "posthog",
@@ -656,7 +656,7 @@
       "raw_jobs_count": 11,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.061068Z"
+      "checked_at": "2026-12-13T21:51:57.252536Z"
     },
     {
       "company_slug": "prewave",
@@ -666,7 +666,7 @@
       "raw_jobs_count": 8,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.532195Z"
+      "checked_at": "2026-12-13T21:52:00.093222Z"
     },
     {
       "company_slug": "proton",
@@ -676,7 +676,7 @@
       "raw_jobs_count": 46,
       "kept_jobs_count": 4,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.166700Z"
+      "checked_at": "2026-12-13T21:51:57.342431Z"
     },
     {
       "company_slug": "proxima-fusion",
@@ -686,7 +686,7 @@
       "raw_jobs_count": 58,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.087094Z"
+      "checked_at": "2026-12-13T21:51:57.384960Z"
     },
     {
       "company_slug": "qonto",
@@ -696,7 +696,7 @@
       "raw_jobs_count": 60,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.134613Z"
+      "checked_at": "2026-12-13T21:51:57.325683Z"
     },
     {
       "company_slug": "raisin",
@@ -706,7 +706,7 @@
       "raw_jobs_count": 35,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.183632Z"
+      "checked_at": "2026-12-13T21:51:57.395191Z"
     },
     {
       "company_slug": "rohlik",
@@ -716,7 +716,7 @@
       "raw_jobs_count": 69,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.198950Z"
+      "checked_at": "2026-12-13T21:51:57.414111Z"
     },
     {
       "company_slug": "satispay",
@@ -726,7 +726,7 @@
       "raw_jobs_count": 81,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.224851Z"
+      "checked_at": "2026-12-13T21:51:57.466895Z"
     },
     {
       "company_slug": "scaleway",
@@ -736,7 +736,7 @@
       "raw_jobs_count": 36,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.902610Z"
+      "checked_at": "2026-12-13T21:51:57.671312Z"
     },
     {
       "company_slug": "siteimprove",
@@ -746,7 +746,7 @@
       "raw_jobs_count": 11,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.722805Z"
+      "checked_at": "2026-12-13T21:51:57.991852Z"
     },
     {
       "company_slug": "sixt",
@@ -756,7 +756,7 @@
       "raw_jobs_count": 714,
       "kept_jobs_count": 8,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:10.210829Z"
+      "checked_at": "2026-12-13T21:51:59.426935Z"
     },
     {
       "company_slug": "smartly",
@@ -766,7 +766,7 @@
       "raw_jobs_count": 68,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.500062Z"
+      "checked_at": "2026-12-13T21:51:57.755443Z"
     },
     {
       "company_slug": "snyk",
@@ -776,7 +776,7 @@
       "raw_jobs_count": 36,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.511028Z"
+      "checked_at": "2026-12-13T21:51:57.835758Z"
     },
     {
       "company_slug": "spotify",
@@ -786,17 +786,17 @@
       "raw_jobs_count": 0,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.556704Z"
+      "checked_at": "2026-12-13T21:51:57.907314Z"
     },
     {
       "company_slug": "stripe",
       "ats_provider": "greenhouse",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 732,
+      "raw_jobs_count": 730,
       "kept_jobs_count": 3,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.274811Z"
+      "checked_at": "2026-12-13T21:51:58.165841Z"
     },
     {
       "company_slug": "sumup",
@@ -806,7 +806,7 @@
       "raw_jobs_count": 341,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.892089Z"
+      "checked_at": "2026-12-13T21:51:58.270373Z"
     },
     {
       "company_slug": "supabase",
@@ -816,7 +816,7 @@
       "raw_jobs_count": 80,
       "kept_jobs_count": 3,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.547846Z"
+      "checked_at": "2026-12-13T21:51:58.175603Z"
     },
     {
       "company_slug": "supercell",
@@ -826,7 +826,7 @@
       "raw_jobs_count": 30,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.554617Z"
+      "checked_at": "2026-12-13T21:51:58.294767Z"
     },
     {
       "company_slug": "synthesia",
@@ -836,7 +836,7 @@
       "raw_jobs_count": 19,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.565906Z"
+      "checked_at": "2026-12-13T21:51:58.293019Z"
     },
     {
       "company_slug": "tanso",
@@ -846,7 +846,7 @@
       "raw_jobs_count": 5,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.940635Z"
+      "checked_at": "2026-12-13T21:51:59.985504Z"
     },
     {
       "company_slug": "tide",
@@ -856,7 +856,7 @@
       "raw_jobs_count": 88,
       "kept_jobs_count": 5,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.711475Z"
+      "checked_at": "2026-12-13T21:51:58.420813Z"
     },
     {
       "company_slug": "tomtom",
@@ -866,7 +866,7 @@
       "raw_jobs_count": 19,
       "kept_jobs_count": 1,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.295310Z"
+      "checked_at": "2026-12-13T21:51:58.523151Z"
     },
     {
       "company_slug": "too-good-to-go",
@@ -876,7 +876,7 @@
       "raw_jobs_count": 53,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.929472Z"
+      "checked_at": "2026-12-13T21:51:58.367006Z"
     },
     {
       "company_slug": "trade-republic",
@@ -886,7 +886,7 @@
       "raw_jobs_count": 36,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.921922Z"
+      "checked_at": "2026-12-13T21:51:58.375438Z"
     },
     {
       "company_slug": "truecaller",
@@ -896,7 +896,7 @@
       "raw_jobs_count": 36,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.970121Z"
+      "checked_at": "2026-12-13T21:51:58.438958Z"
     },
     {
       "company_slug": "trustpilot",
@@ -906,7 +906,7 @@
       "raw_jobs_count": 53,
       "kept_jobs_count": 3,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.031931Z"
+      "checked_at": "2026-12-13T21:51:58.493868Z"
     },
     {
       "company_slug": "ubisoft",
@@ -916,7 +916,7 @@
       "raw_jobs_count": 242,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.679797Z"
+      "checked_at": "2026-12-13T21:51:58.845993Z"
     },
     {
       "company_slug": "uipath",
@@ -926,7 +926,7 @@
       "raw_jobs_count": 108,
       "kept_jobs_count": 5,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.001587Z"
+      "checked_at": "2026-12-13T21:51:58.511656Z"
     },
     {
       "company_slug": "upvest",
@@ -936,7 +936,7 @@
       "raw_jobs_count": 34,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:08.982187Z"
+      "checked_at": "2026-12-13T21:51:58.558727Z"
     },
     {
       "company_slug": "veriff",
@@ -946,7 +946,7 @@
       "raw_jobs_count": 9,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.041165Z"
+      "checked_at": "2026-12-13T21:51:58.576746Z"
     },
     {
       "company_slug": "wandelbots",
@@ -956,7 +956,7 @@
       "raw_jobs_count": 8,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.927591Z"
+      "checked_at": "2026-12-13T21:51:59.366028Z"
     },
     {
       "company_slug": "wayve",
@@ -966,7 +966,7 @@
       "raw_jobs_count": 143,
       "kept_jobs_count": 3,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.332609Z"
+      "checked_at": "2026-12-13T21:51:58.686172Z"
     },
     {
       "company_slug": "westwing",
@@ -976,27 +976,27 @@
       "raw_jobs_count": 53,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.371278Z"
+      "checked_at": "2026-12-13T21:51:59.465296Z"
     },
     {
       "company_slug": "wise",
       "ats_provider": "smartrecruiters",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 374,
-      "kept_jobs_count": 27,
+      "raw_jobs_count": 375,
+      "kept_jobs_count": 26,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:10.241393Z"
+      "checked_at": "2026-12-13T21:51:59.686944Z"
     },
     {
       "company_slug": "wolt",
       "ats_provider": "greenhouse",
       "status": "ok",
       "http_status": 200,
-      "raw_jobs_count": 199,
+      "raw_jobs_count": 198,
       "kept_jobs_count": 2,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.480862Z"
+      "checked_at": "2026-12-13T21:51:58.993586Z"
     },
     {
       "company_slug": "xentral",
@@ -1006,7 +1006,7 @@
       "raw_jobs_count": 3,
       "kept_jobs_count": 0,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.485939Z"
+      "checked_at": "2026-12-13T21:51:59.110109Z"
     },
     {
       "company_slug": "zopa",
@@ -1016,7 +1016,7 @@
       "raw_jobs_count": 31,
       "kept_jobs_count": 3,
       "error_message": null,
-      "checked_at": "2026-12-12T22:23:09.501568Z"
+      "checked_at": "2026-12-13T21:51:59.251514Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:23:05Z",
+  "generated_at": "2026-12-13T21:51:55Z",
   "max_age_days": 14,
   "total_jobs": 279,
   "companies_synced": 100,
@@ -3990,6 +3990,30 @@
       "employment_type": null
     },
     {
+      "uid": "celonis:8104007003",
+      "company_slug": "celonis",
+      "company_name": "Celonis",
+      "title": "Demo Engineer",
+      "role_category": "Software Engineering",
+      "seniority": "Unspecified",
+      "country": "Spain",
+      "additional_countries": [],
+      "location_raw": "Madrid, Spain",
+      "workplace_type": "Unknown",
+      "visa_sponsorship": "likely",
+      "salary_range": null,
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003",
+      "published_at": "2026-12-03T10:08:18Z",
+      "date_precision": "published",
+      "ats_provider": "greenhouse",
+      "salary_source": null,
+      "visa_evidence": "unknown",
+      "relocation_support": null,
+      "language_check": "description_verified",
+      "tech_tags": [],
+      "employment_type": null
+    },
+    {
       "uid": "bosch:744000164981395",
       "company_slug": "bosch",
       "company_name": "Bosch",
@@ -7967,32 +7991,6 @@
         "Docker",
         "Kubernetes",
         "AWS"
-      ],
-      "employment_type": "full_time"
-    },
-    {
-      "uid": "wise:744000164186399",
-      "company_slug": "wise",
-      "company_name": "Wise",
-      "title": "Senior iOS Engineer II - Account Mobile",
-      "role_category": "Mobile",
-      "seniority": "Senior",
-      "country": "United Kingdom",
-      "additional_countries": [],
-      "location_raw": "London, United Kingdom",
-      "workplace_type": "Hybrid",
-      "visa_sponsorship": "likely",
-      "salary_range": null,
-      "url": "https://jobs.smartrecruiters.com/Wise/744000164186399",
-      "published_at": "2026-11-29T19:19:26.233000Z",
-      "date_precision": "published",
-      "ats_provider": "smartrecruiters",
-      "salary_source": null,
-      "visa_evidence": "unknown",
-      "relocation_support": null,
-      "language_check": "title_only",
-      "tech_tags": [
-        "iOS"
       ],
       "employment_type": "full_time"
     }

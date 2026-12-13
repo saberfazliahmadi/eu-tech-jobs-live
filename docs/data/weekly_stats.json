@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-12T22:23:05Z",
+  "generated_at": "2026-12-13T21:51:55Z",
   "window": {
-    "start_utc": "2026-12-05T22:23:05Z",
-    "end_utc": "2026-12-12T22:23:05Z",
+    "start_utc": "2026-12-06T21:51:55Z",
+    "end_utc": "2026-12-13T21:51:55Z",
     "days": 7
   },
   "max_age_days": 14,
   "headline": {
     "active_fresh_jobs": 279,
     "new_in_last_7d": 104,
-    "new_in_last_24h": 1,
+    "new_in_last_24h": 0,
     "active_companies": 64,
-    "raw_jobs_scanned": 11679,
-    "ghost_and_noise_filtered": 11400,
+    "raw_jobs_scanned": 11666,
+    "ghost_and_noise_filtered": 11387,
     "visa_likely_jobs": 75,
     "remote_jobs": 56,
     "intern_working_student_jobs": 14,
@@ -26,17 +26,17 @@
     "visa_offered_jobs": 5,
     "visa_not_offered_jobs": 5,
     "relocation_support_jobs": 15,
-    "english_verified_jobs": 195,
+    "english_verified_jobs": 196,
     "hidden_local_lang_filtered": 143
   },
   "top_countries": [
     {
       "country": "United Kingdom",
-      "active_jobs": 74,
+      "active_jobs": 73,
       "new_last_7d": 25,
-      "share_pct": 26.5,
-      "visa_likely_jobs": 27,
-      "pay_transparency_pct": 12.2,
+      "share_pct": 26.2,
+      "visa_likely_jobs": 26,
+      "pay_transparency_pct": 12.3,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom"
     },
     {
@@ -50,11 +50,11 @@
     },
     {
       "country": "Spain",
-      "active_jobs": 22,
+      "active_jobs": 23,
       "new_last_7d": 7,
-      "share_pct": 7.9,
-      "visa_likely_jobs": 8,
-      "pay_transparency_pct": 27.3,
+      "share_pct": 8.2,
+      "visa_likely_jobs": 9,
+      "pay_transparency_pct": 26.1,
       "dashboard_url": "https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain"
     },
     {
@@ -255,7 +255,7 @@
       "company_slug": "wise",
       "company_name": "Wise",
       "hq_country": "United Kingdom",
-      "active_fresh_jobs": 27,
+      "active_fresh_jobs": 26,
       "new_last_7d": 7,
       "top_roles": [
         "Software Engineering",
@@ -423,8 +423,8 @@
   "role_breakdown": [
     {
       "name": "Software Engineering",
-      "count": 53,
-      "share_pct": 19.0
+      "count": 54,
+      "share_pct": 19.4
     },
     {
       "name": "DevOps / Cloud",
@@ -472,14 +472,14 @@
       "share_pct": 2.5
     },
     {
-      "name": "Mobile",
+      "name": "QA / Test",
       "count": 6,
       "share_pct": 2.2
     },
     {
-      "name": "QA / Test",
-      "count": 6,
-      "share_pct": 2.2
+      "name": "Mobile",
+      "count": 5,
+      "share_pct": 1.8
     },
     {
       "name": "Frontend",
@@ -490,8 +490,8 @@
   "seniority_breakdown": [
     {
       "name": "Senior",
-      "count": 101,
-      "share_pct": 36.2
+      "count": 100,
+      "share_pct": 35.8
     },
     {
       "name": "Staff / Principal / Lead",
@@ -500,8 +500,8 @@
     },
     {
       "name": "Unspecified",
-      "count": 49,
-      "share_pct": 17.6
+      "count": 50,
+      "share_pct": 17.9
     },
     {
       "name": "Manager / Director",
@@ -527,13 +527,13 @@
   "workplace_breakdown": [
     {
       "name": "Hybrid",
-      "count": 113,
-      "share_pct": 40.5
+      "count": 112,
+      "share_pct": 40.1
     },
     {
       "name": "Unknown",
-      "count": 73,
-      "share_pct": 26.2
+      "count": 74,
+      "share_pct": 26.5
     },
     {
       "name": "Remote",
@@ -549,13 +549,13 @@
   "ats_breakdown": [
     {
       "name": "greenhouse",
-      "count": 103,
-      "share_pct": 36.9
+      "count": 104,
+      "share_pct": 37.3
     },
     {
       "name": "smartrecruiters",
-      "count": 84,
-      "share_pct": 30.1
+      "count": 83,
+      "share_pct": 29.7
     },
     {
       "name": "ashby",
@@ -576,13 +576,13 @@
   "employment_breakdown": [
     {
       "name": "full_time",
-      "count": 168,
-      "share_pct": 60.2
+      "count": 167,
+      "share_pct": 59.9
     },
     {
       "name": "unspecified",
-      "count": 105,
-      "share_pct": 37.6
+      "count": 106,
+      "share_pct": 38.0
     },
     {
       "name": "internship",
