@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-13T21:51:55Z</updated>
+  <updated>2026-12-15T02:00:15Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -12,13 +12,32 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166673829</id>
-    <title>Data Engineer — Bosch (Hungary)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166673829" />
-    <published>2026-12-11T14:45:18.152000Z</published>
-    <updated>2026-12-11T14:45:18.152000Z</updated>
-    <summary type="text">Data · Manager / Director · Hungary (+1) · Remote · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
+    <id>https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567</id>
+    <title>Full-Stack Engineer (Frontend Leaning) - ElevenAI — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567" />
+    <published>2026-12-14T21:21:29.973000Z</published>
+    <updated>2026-12-14T21:21:29.973000Z</updated>
+    <summary type="text">Full-Stack · United Kingdom (+9) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="TypeScript" />
+    <category term="JavaScript" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
+    <title>Safety Engineer (Backend Leaning) — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95" />
+    <published>2026-12-14T21:19:39.611000Z</published>
+    <updated>2026-12-14T21:19:39.611000Z</updated>
+    <summary type="text">Backend · United Kingdom (+5) · Remote · Stack: Python, React, Redis, Kafka, Docker, Kubernetes, AWS, GCP · Apply directly via ashby</summary>
+    <category term="Backend" />
+    <category term="Python" />
+    <category term="React" />
+    <category term="Redis" />
+    <category term="Kafka" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/canonical/jobs/8476430</id>
@@ -92,17 +111,6 @@
     <category term="Rust" />
     <category term="Ruby" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2</id>
-    <title>Backend Engineer - Decision Intelligence — Pleo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2" />
-    <published>2026-12-10T07:16:25.521000Z</published>
-    <updated>2026-12-10T07:16:25.521000Z</updated>
-    <summary type="text">Backend · United Kingdom (+4) · Remote · Stack: Python, Kotlin · Apply directly via ashby</summary>
-    <category term="Backend" />
-    <category term="Python" />
-    <category term="Kotlin" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8977518002</id>
@@ -251,6 +259,18 @@
     <category term="Terraform" />
     <category term="GCP" />
     <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8955474002</id>
+    <title>Associate Backend Engineer — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955474002" />
+    <published>2026-12-09T00:03:42Z</published>
+    <updated>2026-12-09T00:03:42Z</updated>
+    <summary type="text">Backend · Junior / New Grad · United Kingdom · Remote · Stack: PostgreSQL, Redis, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="PostgreSQL" />
+    <category term="Redis" />
+    <category term="Security" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8955478002</id>
@@ -644,67 +664,5 @@
     <category term="iOS" />
     <category term="LLM" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/bd09305e-d58b-49f2-a975-2c47668f1c3f</id>
-    <title>Senior Platform Security Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/bd09305e-d58b-49f2-a975-2c47668f1c3f" />
-    <published>2026-11-30T22:40:57Z</published>
-    <updated>2026-11-30T22:40:57Z</updated>
-    <summary type="text">Security · Senior · Poland · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="CI/CD" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/084f0626-8e97-4c49-9908-a8c45dcd2dcf</id>
-    <title>Staff Platform Security Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/084f0626-8e97-4c49-9908-a8c45dcd2dcf" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Spain · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="CI/CD" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597</id>
-    <title>Senior Data Analyst (Customer Success Operations) — Docplanner (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · Senior · Spain · Remote · No visa sponsorship (stated in posting) · Stack: SQL, Python, LLM · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="Python" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42</id>
-    <title>Staff Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain · Remote · Stack: PHP, React · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="PHP" />
-    <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd</id>
-    <title>Staff Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Remote · Stack: PHP, React · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="PHP" />
-    <category term="React" />
   </entry>
 </feed>

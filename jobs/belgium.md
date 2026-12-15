@@ -3,11 +3,11 @@
 
 # 🇧🇪 Belgium Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Belgium. **2 active jobs** · last sync `2026-12-13T21:51:55Z`.
+Fresh, English-friendly tech & AI roles in Belgium. **2 active jobs** · last sync `2026-12-15T02:00:15Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering · `Python`, `TypeScript`, `React` | 🇫🇷 France +2 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
-| **n8n** | GTM Engineer | Other Tech · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany +18 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) |
+| **Bosch** | Global Operations and Quality Support for Quality Assurance (m/f/div.) | QA / Test · Senior | 🇩🇪 Germany +1 · Hybrid | `SmartRecruiters` | 🔥 16h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166897790) |
+| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering · `Python`, `TypeScript`, `React` | 🇫🇷 France +2 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Belgium)

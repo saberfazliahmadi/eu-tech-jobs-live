@@ -3,18 +3,16 @@
 
 # 🇮🇹 Italy Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Italy. **9 active jobs** · last sync `2026-12-13T21:51:55Z`.
+Fresh, English-friendly tech & AI roles in Italy. **7 active jobs** · last sync `2026-12-15T02:00:15Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
-| **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level · `Python`, `SQL`, `Scikit-learn` | 🇮🇹 Italy | 🛂 Visa Likely · `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c) |
-| **Satispay** | Data Analyst - Growth & Marketing | Data · `SQL`, `dbt`, `Databricks` | 🇮🇹 Italy · Hybrid | 💰 €43K – €50K / year · `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f) |
-| **Mollie** | Platform Engineer II - Observability | DevOps / Cloud · Mid-Level · `Go`, `Python`, `Java` | 🇮🇹 Italy +1 · Hybrid | 🛂 Visa Offered · 💰 €54K – €61K • 10 % variable company bonus · `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e) |
-| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
-| **Bosch** | Senior Application Engineer | Other Tech · Senior | 🇮🇹 Italy · On-site | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164752325) |
-| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead · `Python`, `dbt`, `CI/CD` | 🇮🇹 Italy · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
-| **Mollie** | Senior Application Engineer | Other Tech · Senior · `Java`, `Python`, `Go` | 🇮🇹 Italy | 🛂 Visa Likely · `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/mollie/7e52baa0-6b68-4b93-b388-7c88feda7103) |
-| **Qonto** | Senior AI Engineer | AI / ML · Senior · `LLM`, `Python`, `AWS` | 🇫🇷 France +3 · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0) |
+| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 3d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
+| **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level · `Python`, `SQL`, `Scikit-learn` | 🇮🇹 Italy | 🛂 Visa Likely · `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c) |
+| **Satispay** | Data Analyst - Growth & Marketing | Data · `SQL`, `dbt`, `Databricks` | 🇮🇹 Italy · Hybrid | 💰 €43K – €50K / year · `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f) |
+| **Mollie** | Platform Engineer II - Observability | DevOps / Cloud · Mid-Level · `Go`, `Python`, `Java` | 🇮🇹 Italy · Hybrid | 🛂 Visa Offered · `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e) |
+| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
+| **Bosch** | Senior Application Engineer | Other Tech · Senior | 🇮🇹 Italy · On-site | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164752325) |
+| **Satispay** | Staff Data Engineer | Data · Staff / Principal / Lead · `Python`, `dbt`, `CI/CD` | 🇮🇹 Italy · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy)

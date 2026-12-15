@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-13T21:51:55Z</updated>
+  <updated>2026-12-15T02:00:15Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -11,6 +11,106 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000167036220</id>
+    <title>Senior Software Engineer - Wise Platform — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000167036220" />
+    <published>2026-12-14T21:05:53.728000Z</published>
+    <updated>2026-12-14T21:05:53.728000Z</updated>
+    <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8485156</id>
+    <title>Senior Engineering Manager — Intercom (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8485156" />
+    <published>2026-12-14T15:52:55Z</published>
+    <updated>2026-12-14T15:52:55Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Ireland (+2) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/wolt/jobs/8484980</id>
+    <title>Engineering Manager, Growth Pod (New Verticals Retail) — Wolt (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8484980" />
+    <published>2026-12-14T14:34:00Z</published>
+    <updated>2026-12-14T14:34:00Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Germany (+2) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216</id>
+    <title>Recipe Developer (all genders) — HelloFresh (Denmark)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216" />
+    <published>2026-12-14T13:34:12Z</published>
+    <updated>2026-12-14T13:34:12Z</updated>
+    <summary type="text">Software Engineering · Denmark · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000166947340</id>
+    <title>Backend Engineer - Account Capabilities Team — Wise (Hungary)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166947340" />
+    <published>2026-12-14T13:32:32.369000Z</published>
+    <updated>2026-12-14T13:32:32.369000Z</updated>
+    <summary type="text">Backend · Senior · Hungary · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166940039</id>
+    <title>Sr Data Analyst CPO Optimization — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166940039" />
+    <published>2026-12-14T12:49:59.694000Z</published>
+    <updated>2026-12-14T12:49:59.694000Z</updated>
+    <summary type="text">Data · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/GetYourGuide/f79f44a2-8ab9-4864-bf51-cb4a3f867e09</id>
+    <title>Data Science Manager, Activity Ranking — GetYourGuide (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/GetYourGuide/f79f44a2-8ab9-4864-bf51-cb4a3f867e09" />
+    <published>2026-12-14T12:10:30.730000Z</published>
+    <updated>2026-12-14T12:10:30.730000Z</updated>
+    <summary type="text">Data · Manager / Director · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: MLOps, Python, Spark, Airflow, Databricks · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="MLOps" />
+    <category term="Python" />
+    <category term="Spark" />
+    <category term="Airflow" />
+    <category term="Databricks" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166896109</id>
+    <title>Senior Data Scientist, Retrieval &amp; Query Understanding - (Search Intelligence, Consumer) — Delivery Hero (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166896109" />
+    <published>2026-12-14T08:55:40.939000Z</published>
+    <updated>2026-12-14T08:55:40.939000Z</updated>
+    <summary type="text">Data · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000166895135</id>
+    <title>Senior Software Engineer - Screening Engine — Wise (Estonia)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166895135" />
+    <published>2026-12-14T08:55:08.298000Z</published>
+    <updated>2026-12-14T08:55:08.298000Z</updated>
+    <summary type="text">Software Engineering · Senior · Estonia · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8468824?gh_jid=8468824</id>
+    <title>Backend Engineer - Marketing Automation (m,f,x) — HelloFresh (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8468824?gh_jid=8468824" />
+    <published>2026-12-14T08:19:12Z</published>
+    <updated>2026-12-14T08:19:12Z</updated>
+    <summary type="text">Backend · Germany · Visa likely (employer-level, unverified) · Stack: Python, SQL, FastAPI, AWS, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="FastAPI" />
+    <category term="AWS" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8477764&amp;gh_jid=8477764</id>
     <title>Software Engineer II – Platform Observability &amp; Analytics — Elastic (United Kingdom)</title>
@@ -258,7 +358,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/95309d2e-3f83-4601-a1d0-85bce08d995e" />
     <published>2026-12-08T14:34:48.476000Z</published>
     <updated>2026-12-08T14:34:48.476000Z</updated>
-    <summary type="text">DevOps / Cloud · Mid-Level · Italy (+1) · Hybrid · Salary: €54K – €61K • 10 % variable company bonus · Visa offered (stated in posting) · Stack: Go, Python, Java, PHP, Docker, Kubernetes, Terraform, Linux · Apply directly via ashby</summary>
+    <summary type="text">DevOps / Cloud · Mid-Level · Italy · Hybrid · Visa offered (stated in posting) · Stack: Go, Python, Java, PHP, Docker, Kubernetes, Terraform, Linux · Apply directly via ashby</summary>
     <category term="DevOps / Cloud" />
     <category term="Go" />
     <category term="Python" />
@@ -347,6 +447,18 @@
     <category term="CI/CD" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/GetYourGuide/12922a16-8d39-4690-bad7-d7dfdf343733</id>
+    <title>Senior Data Analyst, Product — GetYourGuide (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/GetYourGuide/12922a16-8d39-4690-bad7-d7dfdf343733" />
+    <published>2026-12-05T10:53:11.984000Z</published>
+    <updated>2026-12-05T10:53:11.984000Z</updated>
+    <summary type="text">Data · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Python, SQL, LLM · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="LLM" />
+  </entry>
+  <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448</id>
     <title>Senior Full Stack Engineer - Observability — Elastic (Greece)</title>
     <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448" />
@@ -431,28 +543,6 @@
     <category term="Azure" />
   </entry>
   <entry>
-    <id>https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200</id>
-    <title>Conversational Banking AI Specialist — N26 (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200" />
-    <published>2026-12-03T15:22:46Z</published>
-    <updated>2026-12-03T15:22:46Z</updated>
-    <summary type="text">AI / ML · Spain (+1) · Visa offered (stated in posting) · Stack: LLM, RAG, Python, JavaScript · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="Python" />
-    <category term="JavaScript" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/wolt/jobs/8441755</id>
-    <title>Software Engineer III (Backend) - Growth Platform — Wolt (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8441755" />
-    <published>2026-12-03T12:53:41Z</published>
-    <updated>2026-12-03T12:53:41Z</updated>
-    <summary type="text">Backend · Senior · Finland (+1) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/wolt/jobs/8441740</id>
     <title>Software Engineer III (Backend) - Wolt+ — Wolt (Finland)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8441740" />
@@ -473,109 +563,5 @@
     <category term="Terraform" />
     <category term="Azure" />
     <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003</id>
-    <title>Demo Engineer — Celonis (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/celonis/jobs/8104007003?gh_jid=8104007003" />
-    <published>2026-12-03T10:08:18Z</published>
-    <updated>2026-12-03T10:08:18Z</updated>
-    <summary type="text">Software Engineering · Spain · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8468827&amp;gh_jid=8468827</id>
-    <title>Software Engineering Manager - Search Relevance - Elasticsearch — Elastic (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8468827&amp;gh_jid=8468827" />
-    <published>2026-12-03T07:41:08Z</published>
-    <updated>2026-12-03T07:41:08Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Greece (+8) · Visa likely (employer-level, unverified) · Stack: Java · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-    <category term="Java" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8438487&amp;gh_jid=8438487</id>
-    <title>Principal Software Engineer (Java) - Security - Elasticsearch — Elastic (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8438487&amp;gh_jid=8438487" />
-    <published>2026-12-02T18:00:31Z</published>
-    <updated>2026-12-02T18:00:31Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain (+2) · Salary: €80.4K – €127.2K / year · Visa likely (employer-level, unverified) · Stack: Java, Security · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000164846989</id>
-    <title>Android Engineer I, Local Shops - Quick Commerce — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164846989" />
-    <published>2026-12-02T17:00:03.127000Z</published>
-    <updated>2026-12-02T17:00:03.127000Z</updated>
-    <summary type="text">Mobile · Junior / New Grad · Spain · On-site · Visa likely (employer-level, unverified) · Stack: Android · Apply directly via smartrecruiters</summary>
-    <category term="Mobile" />
-    <category term="Android" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003</id>
-    <title>Technical Program Manager - Data &amp; Context Model — Celonis (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003" />
-    <published>2026-12-01T15:27:44Z</published>
-    <updated>2026-12-01T15:27:44Z</updated>
-    <summary type="text">Other Tech · Germany · Visa likely (employer-level, unverified) · Stack: Python, SQL · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-    <category term="Python" />
-    <category term="SQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000164496314</id>
-    <title>Security Engineer II - (Product Security) — Delivery Hero (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164496314" />
-    <published>2026-12-01T08:18:20.245000Z</published>
-    <updated>2026-12-01T08:18:20.245000Z</updated>
-    <summary type="text">Security · Mid-Level · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9</id>
-    <title>Senior Data Scientist — TomTom (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9" />
-    <published>2026-11-30T15:09:11.509000Z</published>
-    <updated>2026-11-30T15:09:11.509000Z</updated>
-    <summary type="text">Data · Senior · Spain · Hybrid · Salary: EUR 50,500 - 60,000 per year · Visa likely (employer-level, unverified) · Stack: Spark, Python, Scala, SQL, LLM, Databricks, Kubernetes, AWS · Apply directly via lever</summary>
-    <category term="Data" />
-    <category term="Spark" />
-    <category term="Python" />
-    <category term="Scala" />
-    <category term="SQL" />
-    <category term="LLM" />
-    <category term="Databricks" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211</id>
-    <title>Machine Learning Platform Engineer II — Mollie (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/507decd5-c6df-44b3-b744-82905b63e211" />
-    <published>2026-11-30T15:01:14.324000Z</published>
-    <updated>2026-11-30T15:01:14.324000Z</updated>
-    <summary type="text">AI / ML · Mid-Level · Portugal · Hybrid · Visa likely (employer-level, unverified) · Stack: Python, Terraform, GCP, CI/CD, MLOps, Kubernetes, Scikit-learn, Docker · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="Terraform" />
-    <category term="GCP" />
-    <category term="CI/CD" />
-    <category term="MLOps" />
-    <category term="Kubernetes" />
-    <category term="Scikit-learn" />
-    <category term="Docker" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000164309044</id>
-    <title>Staff Platform ML Engineer - Financial Crime — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000164309044" />
-    <published>2026-11-30T14:00:51.067000Z</published>
-    <updated>2026-11-30T14:00:51.067000Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
   </entry>
 </feed>

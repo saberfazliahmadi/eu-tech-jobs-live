@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-13T21:51:55Z</updated>
+  <updated>2026-12-15T02:00:15Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -11,6 +11,64 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567</id>
+    <title>Full-Stack Engineer (Frontend Leaning) - ElevenAI — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567" />
+    <published>2026-12-14T21:21:29.973000Z</published>
+    <updated>2026-12-14T21:21:29.973000Z</updated>
+    <summary type="text">Full-Stack · United Kingdom (+9) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="TypeScript" />
+    <category term="JavaScript" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
+    <title>Safety Engineer (Backend Leaning) — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95" />
+    <published>2026-12-14T21:19:39.611000Z</published>
+    <updated>2026-12-14T21:19:39.611000Z</updated>
+    <summary type="text">Backend · United Kingdom (+5) · Remote · Stack: Python, React, Redis, Kafka, Docker, Kubernetes, AWS, GCP · Apply directly via ashby</summary>
+    <category term="Backend" />
+    <category term="Python" />
+    <category term="React" />
+    <category term="Redis" />
+    <category term="Kafka" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://flix.careers/job/8985337002?gh_jid=8985337002</id>
+    <title>Senior Cloud Infrastructure Engineer (Identity and Access Management) — Flix (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/8985337002?gh_jid=8985337002" />
+    <published>2026-12-14T15:22:34Z</published>
+    <updated>2026-12-14T15:22:34Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Poland (+1) · Salary: PLN 136 – 172 / hour · Stack: Python, React, Docker, Kubernetes, Terraform, AWS · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Python" />
+    <category term="React" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://flix.careers/job/8985338002?gh_jid=8985338002</id>
+    <title>Senior Identity Engineer (Cloud and Automation) — Flix (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/8985338002?gh_jid=8985338002" />
+    <published>2026-12-14T15:21:00Z</published>
+    <updated>2026-12-14T15:21:00Z</updated>
+    <summary type="text">Other Tech · Senior · Poland (+1) · Salary: PLN 136 – 172 / hour · Stack: Python, React, Docker, Kubernetes, Terraform, AWS · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="React" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8477764&amp;gh_jid=8477764</id>
     <title>Software Engineer II – Platform Observability &amp; Analytics — Elastic (United Kingdom)</title>
@@ -304,107 +362,6 @@
     <category term="Python" />
     <category term="C++" />
     <category term="Docker" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/bd09305e-d58b-49f2-a975-2c47668f1c3f</id>
-    <title>Senior Platform Security Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/bd09305e-d58b-49f2-a975-2c47668f1c3f" />
-    <published>2026-11-30T22:40:57Z</published>
-    <updated>2026-11-30T22:40:57Z</updated>
-    <summary type="text">Security · Senior · Poland · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="CI/CD" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd</id>
-    <title>Staff Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/50abe173-4ad4-4662-9d74-c7b68d9e17bd" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Remote · Stack: PHP, React · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="PHP" />
-    <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb</id>
-    <title>Staff Platform Security Engineer (100% Remote within Poland) — Docplanner (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/cfda99ea-cee4-4bfc-a0d2-b9a4d585fadb" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Poland · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="CI/CD" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://flix.careers/job/8980765002?gh_jid=8980765002</id>
-    <title>Data Scientist - Team BusFactor — Flix (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://flix.careers/job/8980765002?gh_jid=8980765002" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · Poland · Stack: Python, SQL · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8935315002</id>
-    <title>Backend Engineer, Trusted Agentic Development — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8935315002" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Backend · Poland · Remote · Salary: PLN 248K – 372K / year · Stack: Go, Rust, Ruby, Python, Kubernetes, Security · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Go" />
-    <category term="Rust" />
-    <category term="Ruby" />
-    <category term="Python" />
-    <category term="Kubernetes" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6</id>
-    <title>System Engineer — ICEYE (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">DevOps / Cloud · Finland (+1) · Hybrid · Stack: Kubernetes, Embedded · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-    <category term="Embedded" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d</id>
-    <title>GTM Engineer — n8n (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d" />
-    <published>2026-11-30T09:41:37.604000Z</published>
-    <updated>2026-11-30T09:41:37.604000Z</updated>
-    <summary type="text">Other Tech · Germany (+18) · Remote · Stack: Python, TypeScript, JavaScript, SQL · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="JavaScript" />
-    <category term="SQL" />
-  </entry>
-  <entry>
-    <id>https://flix.careers/job/8964923002?gh_jid=8964923002</id>
-    <title>Senior DevOps / Cloud Infrastructure Engineer — Flix (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://flix.careers/job/8964923002?gh_jid=8964923002" />
-    <published>2026-11-30T08:47:49Z</published>
-    <updated>2026-11-30T08:47:49Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Poland · Salary: PLN 136 – 172 / hour · Stack: Terraform, AWS, Linux · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Terraform" />
-    <category term="AWS" />
     <category term="Linux" />
   </entry>
 </feed>

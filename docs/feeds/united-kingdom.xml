@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-13T21:51:55Z</updated>
+  <updated>2026-12-15T02:00:15Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -11,6 +11,52 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567</id>
+    <title>Full-Stack Engineer (Frontend Leaning) - ElevenAI — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567" />
+    <published>2026-12-14T21:21:29.973000Z</published>
+    <updated>2026-12-14T21:21:29.973000Z</updated>
+    <summary type="text">Full-Stack · United Kingdom (+9) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="TypeScript" />
+    <category term="JavaScript" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
+    <title>Safety Engineer (Backend Leaning) — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95" />
+    <published>2026-12-14T21:19:39.611000Z</published>
+    <updated>2026-12-14T21:19:39.611000Z</updated>
+    <summary type="text">Backend · United Kingdom (+5) · Remote · Stack: Python, React, Redis, Kafka, Docker, Kubernetes, AWS, GCP · Apply directly via ashby</summary>
+    <category term="Backend" />
+    <category term="Python" />
+    <category term="React" />
+    <category term="Redis" />
+    <category term="Kafka" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000167036220</id>
+    <title>Senior Software Engineer - Wise Platform — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000167036220" />
+    <published>2026-12-14T21:05:53.728000Z</published>
+    <updated>2026-12-14T21:05:53.728000Z</updated>
+    <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8485156</id>
+    <title>Senior Engineering Manager — Intercom (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8485156" />
+    <published>2026-12-14T15:52:55Z</published>
+    <updated>2026-12-14T15:52:55Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Ireland (+2) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8477764&amp;gh_jid=8477764</id>
     <title>Software Engineer II – Platform Observability &amp; Analytics — Elastic (United Kingdom)</title>
@@ -151,23 +197,12 @@
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004</id>
-    <title>Senior Technical Program Manager [AI Research], London — Isomorphic Labs (United Kingdom)</title>
+    <title>Senior Technical Program Manager (AI Research), London — Isomorphic Labs (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004" />
     <published>2026-12-10T09:43:51Z</published>
     <updated>2026-12-10T09:43:51Z</updated>
     <summary type="text">AI / ML · Senior · United Kingdom · Apply directly via greenhouse</summary>
     <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2</id>
-    <title>Backend Engineer - Decision Intelligence — Pleo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2" />
-    <published>2026-12-10T07:16:25.521000Z</published>
-    <updated>2026-12-10T07:16:25.521000Z</updated>
-    <summary type="text">Backend · United Kingdom (+4) · Remote · Stack: Python, Kotlin · Apply directly via ashby</summary>
-    <category term="Backend" />
-    <category term="Python" />
-    <category term="Kotlin" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a</id>
@@ -259,20 +294,6 @@
     <category term="Embedded / Robotics" />
     <category term="Python" />
     <category term="C++" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5073594101</id>
-    <title>Product Security Lead — Proton (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5073594101" />
-    <published>2026-12-09T14:46:36Z</published>
-    <updated>2026-12-09T14:46:36Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Switzerland (+3) · Stack: Security, Linux, iOS, CI/CD, Android · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Linux" />
-    <category term="iOS" />
-    <category term="CI/CD" />
-    <category term="Android" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Wise/744000166209769</id>
@@ -385,6 +406,18 @@
     <category term="CI/CD" />
   </entry>
   <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8955474002</id>
+    <title>Associate Backend Engineer — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955474002" />
+    <published>2026-12-09T00:03:42Z</published>
+    <updated>2026-12-09T00:03:42Z</updated>
+    <summary type="text">Backend · Junior / New Grad · United Kingdom · Remote · Stack: PostgreSQL, Redis, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="PostgreSQL" />
+    <category term="Redis" />
+    <category term="Security" />
+  </entry>
+  <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8955478002</id>
     <title>Intermediate Backend Engineer — GitLab (Poland)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955478002" />
@@ -402,36 +435,36 @@
     <category term="Security" />
   </entry>
   <entry>
-    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8205958</id>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8485321</id>
     <title>Senior Network Engineer — Deliveroo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8205958" />
-    <published>2026-12-08T16:40:14Z</published>
-    <updated>2026-12-08T16:40:14Z</updated>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8485321" />
+    <published>2026-12-08T18:40:42Z</published>
+    <updated>2026-12-08T18:40:42Z</updated>
     <summary type="text">DevOps / Cloud · Senior · United Kingdom · Apply directly via greenhouse</summary>
     <category term="DevOps / Cloud" />
   </entry>
   <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8485322</id>
+    <title>Network Engineer — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8485322" />
+    <published>2026-12-08T18:40:42Z</published>
+    <updated>2026-12-08T18:40:42Z</updated>
+    <summary type="text">DevOps / Cloud · United Kingdom · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5</id>
-    <title>Software Engineer, Coding Agents — Lovable (United Kingdom)</title>
+    <title>Staff/Principal Software Engineer, Coding Agents — Lovable (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5" />
     <published>2026-12-08T16:25:07.144000Z</published>
     <updated>2026-12-08T16:25:07.144000Z</updated>
-    <summary type="text">Software Engineering · United Kingdom · On-site · Stack: Go, Rust, React, Kubernetes, GCP · Apply directly via ashby</summary>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom · On-site · Stack: Go, Rust, React, Kubernetes, GCP · Apply directly via ashby</summary>
     <category term="Software Engineering" />
     <category term="Go" />
     <category term="Rust" />
     <category term="React" />
     <category term="Kubernetes" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8205956</id>
-    <title>Network Engineer — Deliveroo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8205956" />
-    <published>2026-12-08T16:20:24Z</published>
-    <updated>2026-12-08T16:20:24Z</updated>
-    <summary type="text">DevOps / Cloud · United Kingdom · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Wise/744000166013224</id>
@@ -495,18 +528,6 @@
     <category term="Python" />
     <category term="LLM" />
     <category term="NLP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8446872</id>
-    <title>Staff Software Engineer, Backend - Product Engineering (DD-UK) — Deliveroo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8446872" />
-    <published>2026-12-04T17:21:30Z</published>
-    <updated>2026-12-04T17:21:30Z</updated>
-    <summary type="text">Backend · Staff / Principal / Lead · United Kingdom · Salary: £111.2K – £139K / year · Stack: SQL, PostgreSQL, Redis · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="SQL" />
-    <category term="PostgreSQL" />
-    <category term="Redis" />
   </entry>
   <entry>
     <id>https://jobs.lever.co/zopa/db63d6d3-fe04-411d-ab70-ad18336a0be8</id>
@@ -645,31 +666,5 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004" />
-    <published>2026-12-02T21:57:35Z</published>
-    <updated>2026-12-02T21:57:35Z</updated>
-    <summary type="text">AI / ML · Senior · United Kingdom (+4) · Remote · Salary: £94.5K – £118.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2</id>
-    <title>Developer Experience Engineer - Paris — H Company (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2" />
-    <published>2026-12-02T14:37:47.409000Z</published>
-    <updated>2026-12-02T14:37:47.409000Z</updated>
-    <summary type="text">DevOps / Cloud · France (+1) · Hybrid · Stack: CI/CD · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="CI/CD" />
   </entry>
 </feed>

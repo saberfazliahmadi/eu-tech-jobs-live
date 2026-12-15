@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-13T21:51:55Z</updated>
+  <updated>2026-12-15T02:00:15Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -11,6 +11,19 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.lever.co/alice-bob/4e892e2d-7b39-4d9c-bd1f-c918370c0124</id>
+    <title>Senior Software Engineer - Applications — Alice &amp; Bob (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/alice-bob/4e892e2d-7b39-4d9c-bd1f-c918370c0124" />
+    <published>2026-12-14T16:07:23.166000Z</published>
+    <updated>2026-12-14T16:07:23.166000Z</updated>
+    <summary type="text">Software Engineering · Senior · France · Hybrid · Stack: CI/CD, Python, Rust, C++ · Apply directly via lever</summary>
+    <category term="Software Engineering" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="Rust" />
+    <category term="C++" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8469190&amp;gh_jid=8469190</id>
     <title>Principal Infrastructure Architect, Curriculum (Platform Engineering) — Elastic (France)</title>
@@ -38,20 +51,6 @@
     <category term="Python" />
     <category term="SQL" />
     <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5073594101</id>
-    <title>Product Security Lead — Proton (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5073594101" />
-    <published>2026-12-09T14:46:36Z</published>
-    <updated>2026-12-09T14:46:36Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Switzerland (+3) · Stack: Security, Linux, iOS, CI/CD, Android · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Linux" />
-    <category term="iOS" />
-    <category term="CI/CD" />
-    <category term="Android" />
   </entry>
   <entry>
     <id>https://jobs.lever.co/alice-bob/077df214-a37c-4b56-96c3-c7696994cd40</id>
@@ -173,21 +172,6 @@
     <category term="Engineering Management" />
   </entry>
   <entry>
-    <id>https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c</id>
-    <title>Software Engineering Internship (CI, AI Security &amp; Engineering Factory) — Pennylane (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c" />
-    <published>2026-12-02T17:55:15.926000Z</published>
-    <updated>2026-12-02T17:55:15.926000Z</updated>
-    <summary type="text">Software Engineering · Intern / Working Student · France · Hybrid · Stack: Ruby, Rust, TypeScript, React, PostgreSQL, AWS · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Ruby" />
-    <category term="Rust" />
-    <category term="TypeScript" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-    <category term="AWS" />
-  </entry>
-  <entry>
     <id>https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2</id>
     <title>Developer Experience Engineer - Paris — H Company (France)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2" />
@@ -253,79 +237,5 @@
     <category term="PostgreSQL" />
     <category term="Redis" />
     <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/4fc680ff-7972-4540-92b2-5886cb531003</id>
-    <title>Data Engineer — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/4fc680ff-7972-4540-92b2-5886cb531003" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · France · Hybrid · Stack: Python, Airflow, SQL, dbt, Snowflake, Terraform, AWS, GCP · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="Airflow" />
-    <category term="SQL" />
-    <category term="dbt" />
-    <category term="Snowflake" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f</id>
-    <title>Software Engineering intern - Fullstack (x/f/m) - Nantes — Doctolib (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Full-Stack · Intern / Working Student · France · Hybrid · Stack: Python, TypeScript, Java, Kotlin, Ruby, Swift, React · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Ruby" />
-    <category term="Swift" />
-    <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b</id>
-    <title>Director of AI Developer Experience - Platform Engineering (x/f/m) — Doctolib (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">AI / ML · Manager / Director · France · Hybrid · Stack: CI/CD, Python, TypeScript, Java, Kotlin, Ruby, Swift, React · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Ruby" />
-    <category term="Swift" />
-    <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0</id>
-    <title>Senior AI Engineer — Qonto (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/91ac24cd-5445-4882-ae22-9d65446196a0" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">AI / ML · Senior · France (+3) · Hybrid · Stack: LLM, Python, AWS · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Python" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/uipath/5e7cf364-8056-491c-ba08-e3d6411712ab</id>
-    <title>Senior Forward Deployed Engineer — UiPath (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/5e7cf364-8056-491c-ba08-e3d6411712ab" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Other Tech · Senior · France · On-site · Stack: Python, TypeScript, LLM · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="LLM" />
   </entry>
 </feed>

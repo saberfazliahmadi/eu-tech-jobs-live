@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-13T21:51:55Z</updated>
+  <updated>2026-12-15T02:00:15Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -11,6 +11,32 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
+    <title>Safety Engineer (Backend Leaning) — ElevenLabs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95" />
+    <published>2026-12-14T21:19:39.611000Z</published>
+    <updated>2026-12-14T21:19:39.611000Z</updated>
+    <summary type="text">Backend · United Kingdom (+5) · Remote · Stack: Python, React, Redis, Kafka, Docker, Kubernetes, AWS, GCP · Apply directly via ashby</summary>
+    <category term="Backend" />
+    <category term="Python" />
+    <category term="React" />
+    <category term="Redis" />
+    <category term="Kafka" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166940039</id>
+    <title>Sr Data Analyst CPO Optimization — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166940039" />
+    <published>2026-12-14T12:49:59.694000Z</published>
+    <updated>2026-12-14T12:49:59.694000Z</updated>
+    <summary type="text">Data · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8477764&amp;gh_jid=8477764</id>
     <title>Software Engineer II – Platform Observability &amp; Analytics — Elastic (United Kingdom)</title>
@@ -69,7 +95,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000166656159" />
     <published>2026-12-11T13:31:57.800000Z</published>
     <updated>2026-12-11T13:31:57.800000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain (+1) · Hybrid · Apply directly via smartrecruiters</summary>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="Software Engineering" />
   </entry>
   <entry>
@@ -97,31 +123,6 @@
     <updated>2026-12-10T22:58:42Z</updated>
     <summary type="text">DevOps / Cloud · Manager / Director · Spain · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2</id>
-    <title>Backend Engineer - Decision Intelligence — Pleo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/8280ad09-b4fb-4e5c-8d12-7899800d51e2" />
-    <published>2026-12-10T07:16:25.521000Z</published>
-    <updated>2026-12-10T07:16:25.521000Z</updated>
-    <summary type="text">Backend · United Kingdom (+4) · Remote · Stack: Python, Kotlin · Apply directly via ashby</summary>
-    <category term="Backend" />
-    <category term="Python" />
-    <category term="Kotlin" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5073594101</id>
-    <title>Product Security Lead — Proton (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5073594101" />
-    <published>2026-12-09T14:46:36Z</published>
-    <updated>2026-12-09T14:46:36Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Switzerland (+3) · Stack: Security, Linux, iOS, CI/CD, Android · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Linux" />
-    <category term="iOS" />
-    <category term="CI/CD" />
-    <category term="Android" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004</id>
@@ -323,19 +324,6 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200</id>
-    <title>Conversational Banking AI Specialist — N26 (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200" />
-    <published>2026-12-03T15:22:46Z</published>
-    <updated>2026-12-03T15:22:46Z</updated>
-    <summary type="text">AI / ML · Spain (+1) · Visa offered (stated in posting) · Stack: LLM, RAG, Python, JavaScript · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="RAG" />
-    <category term="Python" />
-    <category term="JavaScript" />
   </entry>
   <entry>
     <id>https://job-boards.eu.greenhouse.io/proton/jobs/5049597101</id>
@@ -595,92 +583,5 @@
     <category term="iOS" />
     <category term="LLM" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/8940e253-f338-459f-8877-8f8382a93489</id>
-    <title>Senior Platform Security Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/8940e253-f338-459f-8877-8f8382a93489" />
-    <published>2026-11-30T22:40:57Z</published>
-    <updated>2026-11-30T22:40:57Z</updated>
-    <summary type="text">Security · Senior · Spain · Hybrid · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="CI/CD" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9</id>
-    <title>Senior Data Scientist — TomTom (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/b210eab0-bb70-4a4c-a4a3-1d3f32367bf9" />
-    <published>2026-11-30T15:09:11.509000Z</published>
-    <updated>2026-11-30T15:09:11.509000Z</updated>
-    <summary type="text">Data · Senior · Spain · Hybrid · Salary: EUR 50,500 - 60,000 per year · Visa likely (employer-level, unverified) · Stack: Spark, Python, Scala, SQL, LLM, Databricks, Kubernetes, AWS · Apply directly via lever</summary>
-    <category term="Data" />
-    <category term="Spark" />
-    <category term="Python" />
-    <category term="Scala" />
-    <category term="SQL" />
-    <category term="LLM" />
-    <category term="Databricks" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/084f0626-8e97-4c49-9908-a8c45dcd2dcf</id>
-    <title>Staff Platform Security Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/084f0626-8e97-4c49-9908-a8c45dcd2dcf" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Spain · Remote · Stack: Security, Kubernetes, AWS, CI/CD, Terraform · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="CI/CD" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597</id>
-    <title>Senior Data Analyst (Customer Success Operations) — Docplanner (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/3718bcdc-32d5-46c0-9da3-1100e0c8d597" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Data · Senior · Spain · Remote · No visa sponsorship (stated in posting) · Stack: SQL, Python, LLM · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="Python" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42</id>
-    <title>Staff Engineer (100% Remote within Spain) — Docplanner (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/4b870241-58e4-448b-888b-6ad193f66d42" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain · Remote · Stack: PHP, React · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="PHP" />
-    <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/nexthink/744000164321746</id>
-    <title>Senior Site Reliability Engineer — Nexthink (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000164321746" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Spain · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/nexthink/744000166699349</id>
-    <title>Senior Security Engineer — Nexthink (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000166699349" />
-    <published>2026-11-30T10:54:58Z</published>
-    <updated>2026-11-30T10:54:58Z</updated>
-    <summary type="text">Security · Senior · Spain · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
   </entry>
 </feed>
