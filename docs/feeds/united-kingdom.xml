@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-16T02:26:42Z</updated>
+  <updated>2026-12-16T17:21:57Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -11,6 +11,60 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8989026002</id>
+    <title>Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff) — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8989026002" />
+    <published>2026-12-16T17:16:27Z</published>
+    <updated>2026-12-16T17:16:27Z</updated>
+    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Poland (+1) · Remote · Stack: Kubernetes, Ruby, Terraform, AWS, GCP, CI/CD, Security · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+    <category term="Ruby" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="CI/CD" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8495047&amp;gh_jid=8495047</id>
+    <title>Senior Software Engineer - Agent Framework — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8495047&amp;gh_jid=8495047" />
+    <published>2026-12-16T16:45:11Z</published>
+    <updated>2026-12-16T16:45:11Z</updated>
+    <summary type="text">Software Engineering · Senior · United Kingdom (+3) · Visa likely (employer-level, unverified) · Stack: Go, Linux · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8494028&amp;gh_jid=8494028</id>
+    <title>Senior Software Engineer, AI Observability — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8494028&amp;gh_jid=8494028" />
+    <published>2026-12-16T16:44:42Z</published>
+    <updated>2026-12-16T16:44:42Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: TypeScript, LLM, React, Node.js · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="TypeScript" />
+    <category term="LLM" />
+    <category term="React" />
+    <category term="Node.js" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8494577</id>
+    <title>Engineering Manager - Catalog Enrichment — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8494577" />
+    <published>2026-12-16T15:16:14Z</published>
+    <updated>2026-12-16T15:16:14Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · United Kingdom · Stack: LLM, MLOps, Kafka, Spark, Databricks · Apply directly via greenhouse</summary>
+    <category term="Engineering Management" />
+    <category term="LLM" />
+    <category term="MLOps" />
+    <category term="Kafka" />
+    <category term="Spark" />
+    <category term="Databricks" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/Snyk/229a9513-3eb6-4549-a0a0-05cd4bf3359d</id>
     <title>Platform Engineer — Snyk (United Kingdom)</title>
@@ -60,17 +114,6 @@
     <category term="dbt" />
     <category term="Python" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567</id>
-    <title>Full-Stack Engineer (Frontend Leaning) - ElevenAI — ElevenLabs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567" />
-    <published>2026-12-14T21:21:29.973000Z</published>
-    <updated>2026-12-14T21:21:29.973000Z</updated>
-    <summary type="text">Full-Stack · United Kingdom (+8) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="TypeScript" />
-    <category term="JavaScript" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
@@ -255,6 +298,19 @@
     <category term="AI / ML" />
   </entry>
   <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8979358002</id>
+    <title>Senior Backend Engineer — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8979358002" />
+    <published>2026-12-09T21:15:28Z</published>
+    <updated>2026-12-09T21:15:28Z</updated>
+    <summary type="text">Backend · Senior · Poland (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Ruby, SQL, PostgreSQL, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Ruby" />
+    <category term="SQL" />
+    <category term="PostgreSQL" />
+    <category term="Security" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a</id>
     <title>Sensor Calibration Engineering Manager — Wayve (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a" />
@@ -322,16 +378,6 @@
     <category term="SQL" />
     <category term="Vue" />
     <category term="PostgreSQL" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8955472002</id>
-    <title>Senior Backend Engineer — GitLab (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955472002" />
-    <published>2026-12-09T15:57:21Z</published>
-    <updated>2026-12-09T15:57:21Z</updated>
-    <summary type="text">Backend · Senior · United Kingdom (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Security · Apply directly via greenhouse</summary>
-    <category term="Backend" />
     <category term="Security" />
   </entry>
   <entry>
@@ -618,39 +664,5 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8441622</id>
-    <title>Senior Machine Learning Engineer - Search — Deliveroo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8441622" />
-    <published>2026-12-03T11:48:59Z</published>
-    <updated>2026-12-03T11:48:59Z</updated>
-    <summary type="text">AI / ML · Senior · United Kingdom · Stack: Python, NLP · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="NLP" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/wayve/36ebd7ef-764b-4136-926c-035ef6524be1</id>
-    <title>Senior Network Engineer — Wayve (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/36ebd7ef-764b-4136-926c-035ef6524be1" />
-    <published>2026-12-03T11:13:39.413000Z</published>
-    <updated>2026-12-03T11:13:39.413000Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · United Kingdom · Hybrid · Visa offered (stated in posting) · Stack: Python, Terraform, Azure, Linux · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Python" />
-    <category term="Terraform" />
-    <category term="Azure" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8468827&amp;gh_jid=8468827</id>
-    <title>Software Engineering Manager - Search Relevance - Elasticsearch — Elastic (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8468827&amp;gh_jid=8468827" />
-    <published>2026-12-03T07:41:08Z</published>
-    <updated>2026-12-03T07:41:08Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Greece (+8) · Visa likely (employer-level, unverified) · Stack: Java · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-    <category term="Java" />
   </entry>
 </feed>

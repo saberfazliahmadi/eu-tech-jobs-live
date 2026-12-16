@@ -3,20 +3,25 @@
 
 # 🇫🇮 Finland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Finland. **11 active jobs** · last sync `2026-12-16T02:26:42Z`.
+Fresh, English-friendly tech & AI roles in Finland. **16 active jobs** · last sync `2026-12-16T17:21:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Wolt** | Engineering Manager, Growth Pod (New Verticals Retail) | Engineering Management · Manager / Director | 🇩🇪 Germany +2 | 🛂 Visa Likely · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8484980) |
-| **ICEYE** | Senior Embedded Systems Engineer - Satellite Real-Time Control Systems | Embedded / Robotics · Senior · `Embedded`, `Linux` | 🇵🇱 Poland +1 · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/iceye/6b02dba6-03aa-455d-b30e-ac23db3bbf5f) |
-| **Smartly** | Senior Security Architect | Security · Staff / Principal / Lead · `Security`, `Python`, `Ruby` | 🇫🇮 Finland | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/smartlyio/jobs/6271885004) |
-| **Oura** | Senior Fullstack Engineer, Membership | Full-Stack · Senior · `TypeScript`, `React`, `Node.js` | 🇫🇮 Finland · Hybrid | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4514271009) |
-| **ICEYE** | Senior Kubernetes Deployment Engineer - Sovereign Ground Systems | DevOps / Cloud · Senior · `Kubernetes`, `Linux`, `Python` | 🇫🇮 Finland · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/iceye/948517be-7169-46d5-a640-6c81fa7aaf3f) |
-| **ICEYE** | Engineering Manager - Platform Engineering | DevOps / Cloud · Manager / Director · `Kubernetes`, `AWS`, `Python` | 🇫🇮 Finland · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/iceye/c880a66c-e686-4623-ac28-72926d73f06d) |
-| **ICEYE** | QA Engineer - Sovereign Ground Systems | QA / Test · `Kubernetes`, `Docker`, `AWS` | 🇫🇮 Finland +1 · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/iceye/0a262d9e-0837-45d1-93a6-50329b964935) |
-| **ICEYE** | Senior QA Engineer - Sovereign Ground Systems | QA / Test · Senior · `Kubernetes`, `Docker`, `AWS` | 🇫🇮 Finland +1 · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/iceye/8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa) |
+| **Wolt** | Senior Software Engineer, Support Engineering | Software Engineering · Senior · `Go`, `SQL`, `Node.js` | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 3h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8262197) |
+| **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Software Engineering · Intern / Working Student · `Python`, `Java`, `Kotlin` | 🇫🇮 Finland | `Greenhouse` | 🔥 3h · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
+| **ICEYE** | AI Solutions Engineer | AI / ML · `PostgreSQL`, `Python`, `TypeScript` | 🇫🇮 Finland · Hybrid | `Ashby` | 🔥 4h · [Apply ↗](https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8) |
+| **Bosch** | Wafer Technology Development Engineer – MEMS or Integrated Photonics | Software Engineering · Mid-Level | 🇫🇮 Finland · On-site | `SmartRecruiters` | 🔥 7h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167387099) |
+| **Wolt** | Engineering Manager, Growth Pod (New Verticals Retail) | Engineering Management · Manager / Director | 🇩🇪 Germany +1 | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8484980) |
+| **ICEYE** | Senior Embedded Systems Engineer - Satellite Real-Time Control Systems | Embedded / Robotics · Senior · `Embedded`, `Linux` | 🇵🇱 Poland +1 · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/iceye/6b02dba6-03aa-455d-b30e-ac23db3bbf5f) |
+| **Smartly** | Senior Security Architect | Security · Staff / Principal / Lead · `Security`, `Python`, `Ruby` | 🇫🇮 Finland | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/smartlyio/jobs/6271885004) |
+| **Oura** | Fullstack Engineer, Membership | Full-Stack · `TypeScript`, `React`, `Node.js` | 🇫🇮 Finland · Hybrid | `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4514271009) |
+| **ICEYE** | Senior Kubernetes Deployment Engineer - Sovereign Ground Systems | DevOps / Cloud · Senior · `Kubernetes`, `Linux`, `Python` | 🇫🇮 Finland · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/iceye/948517be-7169-46d5-a640-6c81fa7aaf3f) |
+| **ICEYE** | Engineering Manager - Platform Engineering | DevOps / Cloud · Manager / Director · `Kubernetes`, `AWS`, `Python` | 🇫🇮 Finland · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/iceye/c880a66c-e686-4623-ac28-72926d73f06d) |
+| **ICEYE** | Patent Engineer (Technical) | Software Engineering | 🇫🇮 Finland · Hybrid | 💰 €6K – €8K / month · `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/iceye/7a3f2f78-0cff-4956-9e83-21786d69a8dd) |
+| **ICEYE** | QA Engineer - Sovereign Ground Systems | QA / Test · `Kubernetes`, `Docker`, `AWS` | 🇫🇮 Finland +1 · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/iceye/0a262d9e-0837-45d1-93a6-50329b964935) |
+| **ICEYE** | Senior QA Engineer - Sovereign Ground Systems | QA / Test · Senior · `Kubernetes`, `Docker`, `AWS` | 🇫🇮 Finland +1 · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/iceye/8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa) |
 | **ICEYE** | Senior Cloud Network Engineer | DevOps / Cloud · Senior · `AWS`, `Terraform`, `CI/CD` | 🇫🇮 Finland +1 · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/iceye/65672a82-d0bd-4f86-99d6-5d35432453fd) |
-| **Wolt** | Software Engineer III (Backend) - Wolt+ | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441740) |
-| **ICEYE** | Security Engineer - HW | Security · `Security`, `Linux`, `Embedded` | 🇫🇮 Finland · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2) |
+| **Wolt** | Software Engineer III (Backend) - Wolt+ | Backend · Senior | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8441740) |
+| **ICEYE** | Security Engineer - HW | Security · `Security`, `Linux`, `Embedded` | 🇫🇮 Finland · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland)

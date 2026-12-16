@@ -3,19 +3,20 @@
 
 # 🇬🇷 Greece Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Greece. **10 active jobs** · last sync `2026-12-16T02:26:42Z`.
+Fresh, English-friendly tech & AI roles in Greece. **11 active jobs** · last sync `2026-12-16T17:21:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
+| **Elastic** | Senior Software Engineer - Agent Framework | Software Engineering · Senior · `Go`, `Linux` | 🇬🇧 United Kingdom +3 | 🛂 Visa Likely · `Greenhouse` | 🔥 <1h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047) |
 | **Elastic** | Software Engineer II – Platform Observability & Analytics | DevOps / Cloud · Mid-Level · `Python`, `Go`, `Kubernetes` | 🇬🇧 United Kingdom +5 | 🛂 Visa Likely · 💰 PLN 296.5K – 389.4K / year · `Greenhouse` | 4d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8477764&gh_jid=8477764) |
-| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 4d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
+| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
 | **Delivery Hero** | Software Engineer | Software Engineering · Senior | 🇬🇷 Greece · Remote | 🛂 Visa Likely · `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000167126630) |
-| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
-| **Elastic** | Senior Full Stack Engineer - Observability | DevOps / Cloud · Senior · `TypeScript`, `Go`, `Node.js` | 🇬🇷 Greece +1 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448) |
-| **Delivery Hero** | Senior Security Engineer | Security · Senior · `Security` | 🇬🇷 Greece · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000165698549) |
-| **Elastic** | Full Stack Engineer II - Observability | DevOps / Cloud · Mid-Level · `TypeScript`, `LLM`, `React` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) |
-| **Elastic** | Software Engineer II (Go) - Observability - Integrations | DevOps / Cloud · Mid-Level · `Go`, `CI/CD`, `TypeScript` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116) |
+| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
+| **Elastic** | Senior Full Stack Engineer - Observability | DevOps / Cloud · Senior · `TypeScript`, `Go`, `Node.js` | 🇬🇷 Greece +1 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448) |
+| **Delivery Hero** | Senior Security Engineer | Security · Senior · `Security` | 🇬🇷 Greece · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000165698549) |
+| **Elastic** | Software Engineer II - AI Observability | DevOps / Cloud · Mid-Level · `TypeScript`, `LLM`, `React` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) |
+| **Elastic** | Software Engineer II (Go) - Observability - Integrations | DevOps / Cloud · Mid-Level · `Go`, `CI/CD`, `TypeScript` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116) |
 | **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +5 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8441086&gh_jid=8441086) |
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Greece)

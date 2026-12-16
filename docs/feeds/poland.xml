@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-16T02:26:42Z</updated>
+  <updated>2026-12-16T17:21:57Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -11,6 +11,56 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8989026002</id>
+    <title>Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff) — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8989026002" />
+    <published>2026-12-16T17:16:27Z</published>
+    <updated>2026-12-16T17:16:27Z</updated>
+    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Poland (+1) · Remote · Stack: Kubernetes, Ruby, Terraform, AWS, GCP, CI/CD, Security · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+    <category term="Ruby" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="CI/CD" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167412474</id>
+    <title>Public Cloud Data Engineer (f/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167412474" />
+    <published>2026-12-16T11:36:58.052000Z</published>
+    <updated>2026-12-16T11:36:58.052000Z</updated>
+    <summary type="text">Data · Mid-Level · Poland · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8353083?gh_jid=8353083</id>
+    <title>Senior Data Analyst, People Data Products — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8353083?gh_jid=8353083" />
+    <published>2026-12-16T10:23:20Z</published>
+    <updated>2026-12-16T10:23:20Z</updated>
+    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Databricks, SQL, dbt, Snowflake · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Databricks" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Snowflake" />
+  </entry>
+  <entry>
+    <id>https://flix.careers/job/8988040002?gh_jid=8988040002</id>
+    <title>Senior Cloud Infrastructure Engineer (m/f/d) — Flix (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/8988040002?gh_jid=8988040002" />
+    <published>2026-12-16T08:10:02Z</published>
+    <updated>2026-12-16T08:10:02Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Germany (+1) · Stack: Terraform, AWS, Linux · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="Linux" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b</id>
     <title>Full-Stack Engineer (Backend Leaning) - Poland — ElevenLabs (Poland)</title>
@@ -162,13 +212,16 @@
     <category term="Security" />
   </entry>
   <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8955472002</id>
-    <title>Senior Backend Engineer — GitLab (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955472002" />
-    <published>2026-12-09T15:57:21Z</published>
-    <updated>2026-12-09T15:57:21Z</updated>
-    <summary type="text">Backend · Senior · United Kingdom (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Security · Apply directly via greenhouse</summary>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8979358002</id>
+    <title>Senior Backend Engineer — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8979358002" />
+    <published>2026-12-09T21:15:28Z</published>
+    <updated>2026-12-09T21:15:28Z</updated>
+    <summary type="text">Backend · Senior · Poland (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Ruby, SQL, PostgreSQL, Security · Apply directly via greenhouse</summary>
     <category term="Backend" />
+    <category term="Ruby" />
+    <category term="SQL" />
+    <category term="PostgreSQL" />
     <category term="Security" />
   </entry>
   <entry>
@@ -329,67 +382,5 @@
     <category term="Software Engineering" />
     <category term="Java" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164787179</id>
-    <title>Cybersecurity Manager (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164787179" />
-    <published>2026-12-02T12:44:21.147000Z</published>
-    <updated>2026-12-02T12:44:21.147000Z</updated>
-    <summary type="text">Security · Manager / Director · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164786929</id>
-    <title>AI Cybersecurity Manager (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164786929" />
-    <published>2026-12-02T12:43:10.515000Z</published>
-    <updated>2026-12-02T12:43:10.515000Z</updated>
-    <summary type="text">Security · Manager / Director · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://flix.careers/job/8968291002?gh_jid=8968291002</id>
-    <title>ERP Integration Engineer — Flix (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://flix.careers/job/8968291002?gh_jid=8968291002" />
-    <published>2026-12-02T12:11:51Z</published>
-    <updated>2026-12-02T12:11:51Z</updated>
-    <summary type="text">Other Tech · Germany (+1) · Stack: AWS, Terraform, Python, Kubernetes, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-    <category term="AWS" />
-    <category term="Terraform" />
-    <category term="Python" />
-    <category term="Kubernetes" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://flix.careers/job/8968265002?gh_jid=8968265002</id>
-    <title>Senior Data Scientist – Marketing Measurement &amp; Causal Inference (m/f/d) — Flix (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://flix.careers/job/8968265002?gh_jid=8968265002" />
-    <published>2026-12-02T11:49:20Z</published>
-    <updated>2026-12-02T11:49:20Z</updated>
-    <summary type="text">AI / ML · Senior · Poland (+1) · Stack: Python, SQL, Snowflake · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="Snowflake" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8959826002</id>
-    <title>Cloud Software Engineering Intern — Graphcore (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8959826002" />
-    <published>2026-12-02T09:20:25Z</published>
-    <updated>2026-12-02T09:20:25Z</updated>
-    <summary type="text">Software Engineering · Intern / Working Student · Poland · No visa sponsorship (stated in posting) · Stack: Kubernetes, Go, CI/CD, Python, C++, Docker, Linux · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Kubernetes" />
-    <category term="Go" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="C++" />
-    <category term="Docker" />
-    <category term="Linux" />
   </entry>
 </feed>

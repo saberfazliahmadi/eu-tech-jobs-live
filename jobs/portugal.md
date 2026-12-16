@@ -3,25 +3,27 @@
 
 # 🇵🇹 Portugal Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Portugal. **16 active jobs** · last sync `2026-12-16T02:26:42Z`.
+Fresh, English-friendly tech & AI roles in Portugal. **18 active jobs** · last sync `2026-12-16T17:21:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **SIXT** | Software Engineer - Fullstack Go/React (m/f/d) | Full-Stack · Mid-Level · `Go`, `React` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 🔥 10h · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000167254060) |
-| **Pleo** | Senior Fullstack Data Analyst (Commercial Analytics) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Hybrid | `Ashby` | 🔥 17h · [Apply ↗](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58) |
+| **Bosch** | Sensor Software Development Team Leader (f/m/div.) | Software Engineering · Manager / Director | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 🔥 <1h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167485408) |
+| **Elastic** | Senior Software Engineer - Agent Framework | Software Engineering · Senior · `Go`, `Linux` | 🇬🇧 United Kingdom +3 | 🛂 Visa Likely · `Greenhouse` | 🔥 <1h · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047) |
+| **Bosch** | Principal R&D Engineer (f/m/div.) | Other Tech · Staff / Principal / Lead | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 🔥 9h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167373344) |
+| **SIXT** | Software Engineer - Fullstack Go/React (m/f/d) | Full-Stack · Mid-Level · `Go`, `React` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000167254060) |
+| **Pleo** | Senior Fullstack Data Analyst (Commercial Analytics) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58) |
 | **Elastic** | Software Engineer II – Platform Observability & Analytics | DevOps / Cloud · Mid-Level · `Python`, `Go`, `Kubernetes` | 🇬🇧 United Kingdom +5 | 🛂 Visa Likely · 💰 PLN 296.5K – 389.4K / year · `Greenhouse` | 4d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8477764&gh_jid=8477764) |
-| **Bosch** | Java Backend Engineer for Cloud-based Solution (f/m/div.) | Backend · Mid-Level · `Java` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166677459) |
-| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 4d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
-| **Pleo** | Senior Staff Engineer - Business Spend | Software Engineering · Staff / Principal / Lead · `TypeScript`, `Kotlin`, `Kafka` | 🇬🇧 United Kingdom +4 · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1) |
+| **Bosch** | Java Backend Engineer for Cloud-based Solution (f/m/div.) | Backend · Mid-Level · `Java` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166677459) |
+| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
+| **Pleo** | Senior Staff Engineer - Business Spend | Software Engineering · Staff / Principal / Lead · `TypeScript`, `Kotlin`, `Kafka` | 🇬🇧 United Kingdom +4 · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1) |
 | **Bosch** | Design Engineer (f/m/div.) | Frontend · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165808529) |
-| **Bosch** | Technical Writer (f/m/div.) | Other Tech · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165801934) |
-| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
-| **Bosch** | MLOps Engineer (f/m/div.) | AI / ML · Senior · `MLOps` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165736449) |
-| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
-| **Elastic** | Full Stack Engineer II - Observability | DevOps / Cloud · Mid-Level · `TypeScript`, `LLM`, `React` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) |
-| **Elastic** | Software Engineer II (Go) - Observability - Integrations | DevOps / Cloud · Mid-Level · `Go`, `CI/CD`, `TypeScript` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116) |
+| **Bosch** | Technical Writer (f/m/div.) | Other Tech · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165801934) |
+| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
+| **Bosch** | MLOps Engineer (f/m/div.) | AI / ML · Senior · `MLOps` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165736449) |
+| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
+| **Elastic** | Software Engineer II - AI Observability | DevOps / Cloud · Mid-Level · `TypeScript`, `LLM`, `React` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) |
+| **Elastic** | Software Engineer II (Go) - Observability - Integrations | DevOps / Cloud · Mid-Level · `Go`, `CI/CD`, `TypeScript` | 🇵🇹 Portugal +2 | 🛂 Visa Likely · 💰 €46.5K – €73.6K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116) |
 | **Elastic** | Senior Engineering Manager - Platform Infrastructure | Engineering Management · Manager / Director · `Kubernetes`, `Terraform`, `AWS` | 🇬🇷 Greece +5 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8441086&gh_jid=8441086) |
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) |
-| **Flix** | Senior Data Scientist – Marketing Measurement & Causal Inference (m/f/d) | AI / ML · Senior · `Python`, `SQL`, `Snowflake` | 🇵🇱 Poland +1 | `Greenhouse` | 13d · [Apply ↗](https://flix.careers/job/8968265002?gh_jid=8968265002) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Portugal)

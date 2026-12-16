@@ -3,14 +3,10 @@
 
 # 🌍 Remote (Global) Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Remote (Global). **7 active jobs** · last sync `2026-12-16T02:26:42Z`.
+Fresh, English-friendly tech & AI roles in Remote (Global). **3 active jobs** · last sync `2026-12-16T17:21:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **GitLab** | Staff Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Security` | 🌍 Remote (Global) · Remote | `Greenhouse` | 🔥 3h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8976711002) |
-| **GitLab** | Senior Solutions Architect (Japan) | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD`, `RAG` | 🌍 Remote (Global) · Remote | `Greenhouse` | 🔥 19h · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8977490002) |
-| **GitLab** | Senior Solutions Architect (South Korea) | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD` | 🌍 Remote (Global) · Remote | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8980159002) |
-| **GitLab** | Solutions Architect (Singapore) | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD` | 🌍 Remote (Global) · Remote | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8977518002) |
 | **Supabase** | Engineering Manager - Data API | Engineering Management · Manager / Director · `PostgreSQL`, `SQL` | 🌍 Remote (Global) · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc) |
 | **Supabase** | Engineering Manager - Warehouse | Engineering Management · Manager / Director · `Rust`, `PostgreSQL` | 🌍 Remote (Global) · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba) |
 | **GitLab** | Solutions Architect | Other Tech · Staff / Principal / Lead · `CI/CD`, `Security` | 🌍 Remote (Global) · Remote | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8943104002) |

@@ -3,10 +3,10 @@
 
 # 🇧🇪 Belgium Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Belgium. **1 active job** · last sync `2026-12-16T02:26:42Z`.
+Fresh, English-friendly tech & AI roles in Belgium. **1 active job** · last sync `2026-12-16T17:21:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Global Operations and Quality Support for Quality Assurance (m/f/div.) | QA / Test · Senior | 🇩🇪 Germany +1 · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166897790) |
+| **Bosch** | Global Operations and Quality Support for Quality Assurance (m/f/div.) | QA / Test · Senior | 🇩🇪 Germany +1 · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166897790) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Belgium)

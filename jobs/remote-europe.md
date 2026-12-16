@@ -3,11 +3,11 @@
 
 # 🇪🇺 Remote (Europe) Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Remote (Europe). **2 active jobs** · last sync `2026-12-16T02:26:42Z`.
+Fresh, English-friendly tech & AI roles in Remote (Europe). **2 active jobs** · last sync `2026-12-16T17:21:57Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Cognite** | Data Engineer | Data · `Python`, `SQL`, `Java` | 🇩🇪 Germany +1 | `Greenhouse` | 🔥 16h · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101) |
-| **Canonical** | Senior Site Reliability Engineer - Public Cloud | DevOps / Cloud · Senior · `Python`, `Terraform`, `AWS` | 🇪🇺 Remote (Europe) · Remote | `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/canonical/jobs/8476430) |
+| **Cognite** | Data Engineer | Data · `Python`, `SQL`, `Java` | 🇩🇪 Germany +1 | `Greenhouse` | 1d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101) |
+| **Canonical** | Senior Site Reliability Engineer - Public Cloud | DevOps / Cloud · Senior · `Python`, `Terraform`, `AWS` | 🇪🇺 Remote (Europe) · Remote | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/canonical/jobs/8476430) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Europe%29)

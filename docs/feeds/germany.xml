@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-16T02:26:42Z</updated>
+  <updated>2026-12-16T17:21:57Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -11,6 +11,59 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/iceye/436ce3d4-64dd-49da-8f7c-594ae1bd292f</id>
+    <title>Senior Production Engineer - Telescope — ICEYE (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/436ce3d4-64dd-49da-8f7c-594ae1bd292f" />
+    <published>2026-12-16T14:51:39.235000Z</published>
+    <updated>2026-12-16T14:51:39.235000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Germany · On-site · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/wolt/jobs/8262197</id>
+    <title>Senior Software Engineer, Support Engineering — Wolt (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8262197" />
+    <published>2026-12-16T14:17:09Z</published>
+    <updated>2026-12-16T14:17:09Z</updated>
+    <summary type="text">Software Engineering · Senior · Finland (+1) · Visa likely (employer-level, unverified) · Stack: Go, SQL, Node.js, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="SQL" />
+    <category term="Node.js" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://stripe.com/jobs/search?gh_jid=8468513</id>
+    <title>Software Engineer, ProServ Operations — Stripe (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8468513" />
+    <published>2026-12-16T11:53:19Z</published>
+    <updated>2026-12-16T11:53:19Z</updated>
+    <summary type="text">Software Engineering · Ireland (+1) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167380829</id>
+    <title>Senior Full-Stack Software Engineer (w/m/div.) — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167380829" />
+    <published>2026-12-16T08:58:13.971000Z</published>
+    <updated>2026-12-16T08:58:13.971000Z</updated>
+    <summary type="text">Full-Stack · Senior · Germany · Remote · Apply directly via smartrecruiters</summary>
+    <category term="Full-Stack" />
+  </entry>
+  <entry>
+    <id>https://flix.careers/job/8988040002?gh_jid=8988040002</id>
+    <title>Senior Cloud Infrastructure Engineer (m/f/d) — Flix (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/8988040002?gh_jid=8988040002" />
+    <published>2026-12-16T08:10:02Z</published>
+    <updated>2026-12-16T08:10:02Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Germany (+1) · Stack: Terraform, AWS, Linux · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="Linux" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000167243428</id>
     <title>Lead Engineer Analog ASIC Design (f/m/div.) — Bosch (Germany)</title>
@@ -87,6 +140,20 @@
     <category term="CI/CD" />
   </entry>
   <entry>
+    <id>https://jobs.lever.co/finn/4331d901-4d33-487c-ac94-53a3b63c21b7</id>
+    <title>AI Analytics Engineer (m/f/x) — FINN (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/4331d901-4d33-487c-ac94-53a3b63c21b7" />
+    <published>2026-12-15T08:47:54.615000Z</published>
+    <updated>2026-12-15T08:47:54.615000Z</updated>
+    <summary type="text">AI / ML · Germany · On-site · Salary: EUR 63,000 - 73,000 per year · Stack: Python, SQL, LLM, dbt, CI/CD · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="LLM" />
+    <category term="dbt" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/parloa/ce7d31bb-54d0-456a-95ca-ec9cff1a263e</id>
     <title>Principal Platform Engineer — Parloa (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/parloa/ce7d31bb-54d0-456a-95ca-ec9cff1a263e" />
@@ -97,17 +164,6 @@
     <category term="Kubernetes" />
     <category term="Azure" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567</id>
-    <title>Full-Stack Engineer (Frontend Leaning) - ElevenAI — ElevenLabs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567" />
-    <published>2026-12-14T21:21:29.973000Z</published>
-    <updated>2026-12-14T21:21:29.973000Z</updated>
-    <summary type="text">Full-Stack · United Kingdom (+8) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="TypeScript" />
-    <category term="JavaScript" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/intercom/jobs/8485156</id>
@@ -139,7 +195,7 @@
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8484980" />
     <published>2026-12-14T14:34:00Z</published>
     <updated>2026-12-14T14:34:00Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Germany (+2) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <summary type="text">Engineering Management · Manager / Director · Germany (+1) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
   </entry>
   <entry>
@@ -352,11 +408,11 @@
     <category term="GCP" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000166033342</id>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000167429439</id>
     <title>(Senior) Backend Engineer (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000166033342" />
-    <published>2026-12-08T17:37:47.475000Z</published>
-    <updated>2026-12-08T17:37:47.475000Z</updated>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000167429439" />
+    <published>2026-12-08T18:40:42Z</published>
+    <updated>2026-12-08T18:40:42Z</updated>
     <summary type="text">Backend · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="Backend" />
   </entry>
@@ -528,15 +584,6 @@
     <category term="Backend" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164981395</id>
-    <title>Mandatory Internship Data Analysis &amp; Quality Management in Automotive — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164981395" />
-    <published>2026-12-03T09:09:49.653000Z</published>
-    <updated>2026-12-03T09:09:49.653000Z</updated>
-    <summary type="text">Data · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
     <id>https://jobs.smartrecruiters.com/Sixt/744000165024839</id>
     <title>Senior Go Developer (m/f/d) — SIXT (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000165024839" />
@@ -545,62 +592,5 @@
     <summary type="text">Backend · Senior · Germany · Hybrid · Stack: Go · Apply directly via smartrecruiters</summary>
     <category term="Backend" />
     <category term="Go" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000166650194</id>
-    <title>Senior Full Stack Engineer — Fleet Management (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000166650194" />
-    <published>2026-12-03T07:41:08Z</published>
-    <updated>2026-12-03T07:41:08Z</updated>
-    <summary type="text">Full-Stack · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Full-Stack" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004" />
-    <published>2026-12-02T22:04:23Z</published>
-    <updated>2026-12-02T22:04:23Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004" />
-    <published>2026-12-02T22:01:12Z</published>
-    <updated>2026-12-02T22:01:12Z</updated>
-    <summary type="text">AI / ML · Senior · Ireland (+4) · Remote · Salary: €107.1K – €133.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004" />
-    <published>2026-12-02T22:00:15Z</published>
-    <updated>2026-12-02T22:00:15Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Salary: €99.9K – €124.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
   </entry>
 </feed>

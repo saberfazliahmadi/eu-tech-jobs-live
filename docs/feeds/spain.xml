@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-16T02:26:42Z</updated>
+  <updated>2026-12-16T17:21:57Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -11,6 +11,30 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8495047&amp;gh_jid=8495047</id>
+    <title>Senior Software Engineer - Agent Framework — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8495047&amp;gh_jid=8495047" />
+    <published>2026-12-16T16:45:11Z</published>
+    <updated>2026-12-16T16:45:11Z</updated>
+    <summary type="text">Software Engineering · Senior · United Kingdom (+3) · Visa likely (employer-level, unverified) · Stack: Go, Linux · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8494028&amp;gh_jid=8494028</id>
+    <title>Senior Software Engineer, AI Observability — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8494028&amp;gh_jid=8494028" />
+    <published>2026-12-16T16:44:42Z</published>
+    <updated>2026-12-16T16:44:42Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: TypeScript, LLM, React, Node.js · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="TypeScript" />
+    <category term="LLM" />
+    <category term="React" />
+    <category term="Node.js" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/Perk/fff4e484-7eb0-4cf6-8a09-526768061e40</id>
     <title>Site Reliability Engineer — Perk (formerly TravelPerk) (Spain)</title>
@@ -140,15 +164,6 @@
     <category term="Software Engineering" />
     <category term="Java" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/nexthink/744000166656159</id>
-    <title>Staff/Senior Software Engineer - Desktop Application — Nexthink (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000166656159" />
-    <published>2026-12-11T13:31:57.800000Z</published>
-    <updated>2026-12-11T13:31:57.800000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1</id>
@@ -337,7 +352,7 @@
   </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8446124&amp;gh_jid=8446124</id>
-    <title>Full Stack Engineer II - Observability — Elastic (Portugal)</title>
+    <title>Software Engineer II - AI Observability — Elastic (Portugal)</title>
     <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8446124&amp;gh_jid=8446124" />
     <published>2026-12-04T11:20:32Z</published>
     <updated>2026-12-04T11:20:32Z</updated>
@@ -510,100 +525,5 @@
     <category term="Software Engineering" />
     <category term="Java" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000164846989</id>
-    <title>Android Engineer I, Local Shops - Quick Commerce — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164846989" />
-    <published>2026-12-02T17:00:03.127000Z</published>
-    <updated>2026-12-02T17:00:03.127000Z</updated>
-    <summary type="text">Mobile · Junior / New Grad · Spain · On-site · Visa likely (employer-level, unverified) · Stack: Android · Apply directly via smartrecruiters</summary>
-    <category term="Mobile" />
-    <category term="Android" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8961873002</id>
-    <title>Professional Services Technical Architect, EMEA — GitLab (France)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8961873002" />
-    <published>2026-12-02T10:45:56Z</published>
-    <updated>2026-12-02T10:45:56Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · France (+1) · Remote · Stack: Security · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004</id>
-    <title>Senior Software Engineer - Databases SRE | Sweden | Remote — Grafana Labs (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004" />
-    <published>2026-12-02T10:07:58Z</published>
-    <updated>2026-12-02T10:07:58Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Sweden (+3) · Remote · Salary: SEK 814.2K – 977.1K / year · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004</id>
-    <title>Senior Software Engineer - Databases SRE | Gemany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004" />
-    <published>2026-12-02T10:06:38Z</published>
-    <updated>2026-12-02T10:06:38Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Germany (+3) · Remote · Salary: €99.9K – €119.9K / year · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277262004</id>
-    <title>Senior Software Engineer - Databases SRE | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6277262004" />
-    <published>2026-12-02T10:05:21Z</published>
-    <updated>2026-12-02T10:05:21Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Spain (+3) · Remote · Salary: €85.5K – €102.6K / year · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004</id>
-    <title>Senior Software Engineer - Databases SRE | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004" />
-    <published>2026-12-02T10:02:52Z</published>
-    <updated>2026-12-02T10:02:52Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Ireland (+4) · Remote · Salary: €107.1K – €128.5K / year · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6230937004</id>
-    <title>Senior Software Engineer - Databases SRE | UK | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6230937004" />
-    <published>2026-12-02T10:01:45Z</published>
-    <updated>2026-12-02T10:01:45Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · United Kingdom (+3) · Remote · Stack: AWS, GCP, Azure, Kubernetes, Terraform, Linux · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="Linux" />
   </entry>
 </feed>

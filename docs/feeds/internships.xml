@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml</id>
   <title>EU Tech &amp; AI Jobs — Internships, working student &amp; junior jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-16T02:26:42Z</updated>
+  <updated>2026-12-16T17:21:57Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student" />
   <author>
@@ -11,6 +11,20 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/wolt/jobs/8414461</id>
+    <title>Software Engineering Summer Internship 2027 (Helsinki) — Wolt (Finland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8414461" />
+    <published>2026-12-16T13:56:40Z</published>
+    <updated>2026-12-16T13:56:40Z</updated>
+    <summary type="text">Software Engineering · Intern / Working Student · Finland · Stack: Python, Java, Kotlin, SQL, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Python" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="SQL" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000167179938</id>
     <title>Internship IoT, Software &amp; GenAI — Bosch (Germany)</title>
@@ -31,15 +45,6 @@
     <category term="Python" />
     <category term="Linux" />
     <category term="Embedded" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/KPN/744000166974949</id>
-    <title>KPN Portal &amp; Backend Engineering Internship — KPN (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000166974949" />
-    <published>2026-12-14T15:16:29.111000Z</published>
-    <updated>2026-12-14T15:16:29.111000Z</updated>
-    <summary type="text">Backend · Intern / Working Student · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Backend" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Ubisoft2/744000166965229</id>
@@ -147,40 +152,5 @@
     <updated>2026-12-03T16:52:30.329000Z</updated>
     <summary type="text">Data · Intern / Working Student · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000164981395</id>
-    <title>Mandatory Internship Data Analysis &amp; Quality Management in Automotive — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000164981395" />
-    <published>2026-12-03T09:09:49.653000Z</published>
-    <updated>2026-12-03T09:09:49.653000Z</updated>
-    <summary type="text">Data · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000164846989</id>
-    <title>Android Engineer I, Local Shops - Quick Commerce — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000164846989" />
-    <published>2026-12-02T17:00:03.127000Z</published>
-    <updated>2026-12-02T17:00:03.127000Z</updated>
-    <summary type="text">Mobile · Junior / New Grad · Spain · On-site · Visa likely (employer-level, unverified) · Stack: Android · Apply directly via smartrecruiters</summary>
-    <category term="Mobile" />
-    <category term="Android" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8959826002</id>
-    <title>Cloud Software Engineering Intern — Graphcore (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8959826002" />
-    <published>2026-12-02T09:20:25Z</published>
-    <updated>2026-12-02T09:20:25Z</updated>
-    <summary type="text">Software Engineering · Intern / Working Student · Poland · No visa sponsorship (stated in posting) · Stack: Kubernetes, Go, CI/CD, Python, C++, Docker, Linux · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Kubernetes" />
-    <category term="Go" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="C++" />
-    <category term="Docker" />
-    <category term="Linux" />
   </entry>
 </feed>
