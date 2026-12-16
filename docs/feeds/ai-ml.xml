@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-15T02:00:15Z</updated>
+  <updated>2026-12-16T02:26:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -11,6 +11,64 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000167238225</id>
+    <title>(Senior) AI Engineer Pricing &amp; Yield Management (m/f/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000167238225" />
+    <published>2026-12-15T14:55:29.393000Z</published>
+    <updated>2026-12-15T14:55:29.393000Z</updated>
+    <summary type="text">AI / ML · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167179938</id>
+    <title>Internship IoT, Software &amp; GenAI — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167179938" />
+    <published>2026-12-15T11:29:23.781000Z</published>
+    <updated>2026-12-15T11:29:23.781000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077909101</id>
+    <title>Data Analyst (m/f/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077909101" />
+    <published>2026-12-15T10:04:58Z</published>
+    <updated>2026-12-15T10:04:58Z</updated>
+    <summary type="text">Data · Germany · Stack: Python, SQL · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101</id>
+    <title>Data Engineer — Cognite (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101" />
+    <published>2026-12-15T09:35:59Z</published>
+    <updated>2026-12-15T09:35:59Z</updated>
+    <summary type="text">Data · Germany (+1) · Stack: Python, SQL, Java, Kubernetes, GCP, Azure, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="Java" />
+    <category term="Kubernetes" />
+    <category term="GCP" />
+    <category term="Azure" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58</id>
+    <title>Senior Fullstack Data Analyst (Commercial Analytics) — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58" />
+    <published>2026-12-15T09:13:15.829000Z</published>
+    <updated>2026-12-15T09:13:15.829000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom (+3) · Hybrid · Stack: SQL, dbt, Python, CI/CD · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Python" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Ubisoft2/744000166965229</id>
     <title>Junior Data Analyst — Ubisoft (Romania)</title>
@@ -143,18 +201,6 @@
     <category term="Python" />
     <category term="SQL" />
     <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f</id>
-    <title>Data Analyst - Growth &amp; Marketing — Satispay (Italy)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f" />
-    <published>2026-12-10T09:50:47.784000Z</published>
-    <updated>2026-12-10T09:50:47.784000Z</updated>
-    <summary type="text">Data · Italy · Hybrid · Salary: €43K – €50K / year · Stack: SQL, dbt, Databricks · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="dbt" />
-    <category term="Databricks" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004</id>
@@ -398,15 +444,6 @@
     <category term="Data" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000166589926</id>
-    <title>(Senior) AI Engineer Pricing &amp; Yield Manager (m/w/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000166589926" />
-    <published>2026-12-03T07:41:08Z</published>
-    <updated>2026-12-03T07:41:08Z</updated>
-    <summary type="text">AI / ML · Manager / Director · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
     <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote — Grafana Labs (Germany)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004" />
@@ -524,86 +561,5 @@
     <category term="Airflow" />
     <category term="Snowflake" />
     <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166641980</id>
-    <title>Senior AI Software Engineer (w/m/div.) — Bosch (Austria)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166641980" />
-    <published>2026-12-02T00:17:12Z</published>
-    <updated>2026-12-02T00:17:12Z</updated>
-    <summary type="text">AI / ML · Senior · Austria · On-site · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/faculty/3e259132-15f7-42fe-857f-ed1c13ebd009</id>
-    <title>Senior Data Engineer — Faculty (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/3e259132-15f7-42fe-857f-ed1c13ebd009" />
-    <published>2026-12-02T00:17:12Z</published>
-    <updated>2026-12-02T00:17:12Z</updated>
-    <summary type="text">Data · Senior · United Kingdom · Hybrid · Stack: Spark, SQL, Python, Scala, LLM, dbt, Airflow, Databricks · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="Spark" />
-    <category term="SQL" />
-    <category term="Python" />
-    <category term="Scala" />
-    <category term="LLM" />
-    <category term="dbt" />
-    <category term="Airflow" />
-    <category term="Databricks" />
-  </entry>
-  <entry>
-    <id>https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200</id>
-    <title>Data Analyst - Trust — Trustpilot (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200" />
-    <published>2026-12-01T17:15:21Z</published>
-    <updated>2026-12-01T17:15:21Z</updated>
-    <summary type="text">Data · United Kingdom (+1) · Stack: SQL, Python, dbt · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="Python" />
-    <category term="dbt" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a</id>
-    <title>Data Engineer — Faculty (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a" />
-    <published>2026-12-01T14:59:49.157000Z</published>
-    <updated>2026-12-01T14:59:49.157000Z</updated>
-    <summary type="text">Data · United Kingdom · Hybrid · Stack: Python, LLM, AWS, CI/CD, SQL, FastAPI, dbt, Snowflake · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="AWS" />
-    <category term="CI/CD" />
-    <category term="SQL" />
-    <category term="FastAPI" />
-    <category term="dbt" />
-    <category term="Snowflake" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051</id>
-    <title>Staff Data Engineer — Satispay (Italy)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051" />
-    <published>2026-12-01T14:32:48.211000Z</published>
-    <updated>2026-12-01T14:32:48.211000Z</updated>
-    <summary type="text">Data · Staff / Principal / Lead · Italy · Hybrid · Stack: Python, dbt, CI/CD, Java, Scala, SQL, LLM, Spark · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="dbt" />
-    <category term="CI/CD" />
-    <category term="Java" />
-    <category term="Scala" />
-    <category term="SQL" />
-    <category term="LLM" />
-    <category term="Spark" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000164540739</id>
-    <title>Senior Automation &amp; AI Engineer SEO (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000164540739" />
-    <published>2026-12-01T12:05:44.661000Z</published>
-    <updated>2026-12-01T12:05:44.661000Z</updated>
-    <summary type="text">AI / ML · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
   </entry>
 </feed>

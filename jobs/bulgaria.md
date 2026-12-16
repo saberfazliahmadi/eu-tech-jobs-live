@@ -3,11 +3,10 @@
 
 # 🇧🇬 Bulgaria Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Bulgaria. **2 active jobs** · last sync `2026-12-15T02:00:15Z`.
+Fresh, English-friendly tech & AI roles in Bulgaria. **1 active job** · last sync `2026-12-16T02:26:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **ElevenLabs** | Full-Stack Engineer (Frontend Leaning) - ElevenAI | Full-Stack · `TypeScript`, `JavaScript` | 🇬🇧 United Kingdom +9 · Remote | `Ashby` | 🔥 4h · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567) |
-| **SumUp** | Senior Backend Engineer (Golang) - Business Account | Backend · Senior · `Go`, `Kubernetes`, `AWS` | 🇩🇪 Germany +3 | `Greenhouse` | 13d · [Apply ↗](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) |
+| **ElevenLabs** | Full-Stack Engineer (Frontend Leaning) - ElevenAI | Full-Stack · `TypeScript`, `JavaScript` | 🇬🇧 United Kingdom +8 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Bulgaria)

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml</id>
   <title>EU Tech &amp; AI Jobs — All fresh EU tech &amp; AI jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-15T02:00:15Z</updated>
+  <updated>2026-12-16T02:26:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/" />
   <author>
@@ -12,12 +12,317 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8976711002</id>
+    <title>Staff Forward Deployed Engineer — GitLab (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8976711002" />
+    <published>2026-12-15T22:39:37Z</published>
+    <updated>2026-12-15T22:39:37Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Remote (Global) · Remote · Stack: Security · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b</id>
+    <title>Full-Stack Engineer (Backend Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b" />
+    <published>2026-12-15T17:17:39.971000Z</published>
+    <updated>2026-12-15T17:17:39.971000Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: Python, Kubernetes · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df</id>
+    <title>Full-Stack Engineer (Front-End Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df" />
+    <published>2026-12-15T17:17:28.335000Z</published>
+    <updated>2026-12-15T17:17:28.335000Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: TypeScript, React · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="TypeScript" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b</id>
+    <title>Full-Stack Engineer - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b" />
+    <published>2026-12-15T17:15:59.422000Z</published>
+    <updated>2026-12-15T17:15:59.422000Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: Python, TypeScript, React · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000167254060</id>
+    <title>Software Engineer - Fullstack Go/React (m/f/d) — SIXT (Portugal)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000167254060" />
+    <published>2026-12-15T16:06:40.096000Z</published>
+    <updated>2026-12-15T16:06:40.096000Z</updated>
+    <summary type="text">Full-Stack · Mid-Level · Portugal · Hybrid · Stack: Go, React · Apply directly via smartrecruiters</summary>
+    <category term="Full-Stack" />
+    <category term="Go" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/Perk/fff4e484-7eb0-4cf6-8a09-526768061e40</id>
+    <title>Site Reliability Engineer — Perk (formerly TravelPerk) (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/Perk/fff4e484-7eb0-4cf6-8a09-526768061e40" />
+    <published>2026-12-15T15:44:55.274000Z</published>
+    <updated>2026-12-15T15:44:55.274000Z</updated>
+    <summary type="text">DevOps / Cloud · Spain · Hybrid · Salary: €56K – €71K • Offers Equity · Stack: AWS, Python, Node.js, Docker, Kubernetes, Terraform · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="AWS" />
+    <category term="Python" />
+    <category term="Node.js" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/Perk/185f1689-24d7-477d-b5bd-6c4c6e3055e0</id>
+    <title>Senior Site Reliability Engineer — Perk (formerly TravelPerk) (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/Perk/185f1689-24d7-477d-b5bd-6c4c6e3055e0" />
+    <published>2026-12-15T15:43:35.433000Z</published>
+    <updated>2026-12-15T15:43:35.433000Z</updated>
+    <summary type="text">DevOps / Cloud · Senior · Spain · Hybrid · Salary: €69K – €87K • Offers Equity · Stack: AWS, Python, Node.js, Docker, Terraform, CI/CD · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="AWS" />
+    <category term="Python" />
+    <category term="Node.js" />
+    <category term="Docker" />
+    <category term="Terraform" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/Snyk/229a9513-3eb6-4549-a0a0-05cd4bf3359d</id>
+    <title>Platform Engineer — Snyk (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/Snyk/229a9513-3eb6-4549-a0a0-05cd4bf3359d" />
+    <published>2026-12-15T15:29:59.548000Z</published>
+    <updated>2026-12-15T15:29:59.548000Z</updated>
+    <summary type="text">DevOps / Cloud · United Kingdom · Hybrid · Stack: Kubernetes, Terraform, Python, TypeScript, Go, LLM, AWS, GCP · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Go" />
+    <category term="LLM" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167243428</id>
+    <title>Lead Engineer Analog ASIC Design (f/m/div.) — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167243428" />
+    <published>2026-12-15T15:13:54.796000Z</published>
+    <updated>2026-12-15T15:13:54.796000Z</updated>
+    <summary type="text">Embedded / Robotics · Staff / Principal / Lead · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Embedded / Robotics" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167239746</id>
+    <title>Data Engineer – Cybersecurity &amp; AI (F/M) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167239746" />
+    <published>2026-12-15T15:03:49.846000Z</published>
+    <updated>2026-12-15T15:03:49.846000Z</updated>
+    <summary type="text">Security · Senior · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000167238225</id>
+    <title>(Senior) AI Engineer Pricing &amp; Yield Management (m/f/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000167238225" />
+    <published>2026-12-15T14:55:29.393000Z</published>
+    <updated>2026-12-15T14:55:29.393000Z</updated>
+    <summary type="text">AI / ML · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167224949</id>
+    <title>Senior / Medior Fullstack (Java) Developer — Bosch (Hungary)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167224949" />
+    <published>2026-12-15T14:02:36.009000Z</published>
+    <updated>2026-12-15T14:02:36.009000Z</updated>
+    <summary type="text">Full-Stack · Senior · Hungary · Hybrid · Stack: Java · Apply directly via smartrecruiters</summary>
+    <category term="Full-Stack" />
+    <category term="Java" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Sixt/744000167213179</id>
+    <title>(Staff) Software Engineer – Rental Software (m/f/d) — SIXT (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000167213179" />
+    <published>2026-12-15T13:13:32.343000Z</published>
+    <updated>2026-12-15T13:13:32.343000Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167179938</id>
+    <title>Internship IoT, Software &amp; GenAI — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167179938" />
+    <published>2026-12-15T11:29:23.781000Z</published>
+    <updated>2026-12-15T11:29:23.781000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000167125259</id>
+    <title>Senior Backend Engineer - Case Lifecycle Platform — Wise (Hungary)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000167125259" />
+    <published>2026-12-15T10:26:26.586000Z</published>
+    <updated>2026-12-15T10:26:26.586000Z</updated>
+    <summary type="text">Backend · Senior · Hungary · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004</id>
+    <title>Senior Solutions Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004" />
+    <published>2026-12-15T10:16:39Z</published>
+    <updated>2026-12-15T10:16:39Z</updated>
+    <summary type="text">Other Tech · Senior · United Kingdom · Remote · Salary: £124K – £145K / year · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077909101</id>
+    <title>Data Analyst (m/f/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077909101" />
+    <published>2026-12-15T10:04:58Z</published>
+    <updated>2026-12-15T10:04:58Z</updated>
+    <summary type="text">Data · Germany · Stack: Python, SQL · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://magazino.jobs.personio.de/job/2936346</id>
+    <title>Robot Software QA Engineer (f/m/d) — Magazino (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://magazino.jobs.personio.de/job/2936346" />
+    <published>2026-12-15T10:02:51Z</published>
+    <updated>2026-12-15T10:02:51Z</updated>
+    <summary type="text">Embedded / Robotics · Junior / New Grad · Germany · Stack: Python, Linux, Embedded · Apply directly via personio</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Python" />
+    <category term="Linux" />
+    <category term="Embedded" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101</id>
+    <title>Data Engineer — Cognite (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101" />
+    <published>2026-12-15T09:35:59Z</published>
+    <updated>2026-12-15T09:35:59Z</updated>
+    <summary type="text">Data · Germany (+1) · Stack: Python, SQL, Java, Kubernetes, GCP, Azure, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="Java" />
+    <category term="Kubernetes" />
+    <category term="GCP" />
+    <category term="Azure" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/legora/9c1f431c-12ca-46fc-bd48-72bb16b08229</id>
+    <title>Solutions Architect - London — Legora (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/legora/9c1f431c-12ca-46fc-bd48-72bb16b08229" />
+    <published>2026-12-15T09:19:03.838000Z</published>
+    <updated>2026-12-15T09:19:03.838000Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom · On-site · Stack: LLM, Security · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="LLM" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/legora/393f0491-8be5-41f9-a3e6-58392457848d</id>
+    <title>Solutions Architect - Stockholm — Legora (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/legora/393f0491-8be5-41f9-a3e6-58392457848d" />
+    <published>2026-12-15T09:16:42.475000Z</published>
+    <updated>2026-12-15T09:16:42.475000Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Sweden · On-site · Stack: LLM, Security · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="LLM" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58</id>
+    <title>Senior Fullstack Data Analyst (Commercial Analytics) — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58" />
+    <published>2026-12-15T09:13:15.829000Z</published>
+    <updated>2026-12-15T09:13:15.829000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom (+3) · Hybrid · Stack: SQL, dbt, Python, CI/CD · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Python" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167104896</id>
+    <title>Server Hardware Security Engineer (f/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167104896" />
+    <published>2026-12-15T08:45:58.421000Z</published>
+    <updated>2026-12-15T08:45:58.421000Z</updated>
+    <summary type="text">Security · Mid-Level · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/parloa/ce7d31bb-54d0-456a-95ca-ec9cff1a263e</id>
+    <title>Principal Platform Engineer — Parloa (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/parloa/ce7d31bb-54d0-456a-95ca-ec9cff1a263e" />
+    <published>2026-12-15T08:37:01.854000Z</published>
+    <updated>2026-12-15T08:37:01.854000Z</updated>
+    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Germany · Hybrid · Stack: Kubernetes, Azure, CI/CD · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+    <category term="Azure" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/nexthink/744000167103559</id>
+    <title>Platform Software Engineer 3 (Engineering Productivity team) — Nexthink (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000167103559" />
+    <published>2026-12-15T08:23:24.970000Z</published>
+    <updated>2026-12-15T08:23:24.970000Z</updated>
+    <summary type="text">Software Engineering · Senior · Spain · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/uipath/1da52524-3db1-4e0a-a8f1-7bba5440805f</id>
+    <title>Principal Forward Deployed Engineer — UiPath (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/1da52524-3db1-4e0a-a8f1-7bba5440805f" />
+    <published>2026-12-15T07:14:43.617000Z</published>
+    <updated>2026-12-15T07:14:43.617000Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · France · On-site · Stack: Python, TypeScript, LLM · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8977490002</id>
+    <title>Senior Solutions Architect (Japan) — GitLab (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8977490002" />
+    <published>2026-12-15T06:46:06Z</published>
+    <updated>2026-12-15T06:46:06Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Remote (Global) · Remote · Stack: Security, CI/CD, RAG · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="RAG" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567</id>
     <title>Full-Stack Engineer (Frontend Leaning) - ElevenAI — ElevenLabs (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567" />
     <published>2026-12-14T21:21:29.973000Z</published>
     <updated>2026-12-14T21:21:29.973000Z</updated>
-    <summary type="text">Full-Stack · United Kingdom (+9) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
+    <summary type="text">Full-Stack · United Kingdom (+8) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
     <category term="Full-Stack" />
     <category term="TypeScript" />
     <category term="JavaScript" />
@@ -78,21 +383,6 @@
     <updated>2026-12-14T15:22:34Z</updated>
     <summary type="text">DevOps / Cloud · Senior · Poland (+1) · Salary: PLN 136 – 172 / hour · Stack: Python, React, Docker, Kubernetes, Terraform, AWS · Apply directly via greenhouse</summary>
     <category term="DevOps / Cloud" />
-    <category term="Python" />
-    <category term="React" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://flix.careers/job/8985338002?gh_jid=8985338002</id>
-    <title>Senior Identity Engineer (Cloud and Automation) — Flix (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://flix.careers/job/8985338002?gh_jid=8985338002" />
-    <published>2026-12-14T15:21:00Z</published>
-    <updated>2026-12-14T15:21:00Z</updated>
-    <summary type="text">Other Tech · Senior · Poland (+1) · Salary: PLN 136 – 172 / hour · Stack: Python, React, Docker, Kubernetes, Terraform, AWS · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
     <category term="Python" />
     <category term="React" />
     <category term="Docker" />
@@ -230,15 +520,6 @@
     <category term="Data" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000166895135</id>
-    <title>Senior Software Engineer - Screening Engine — Wise (Estonia)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166895135" />
-    <published>2026-12-14T08:55:08.298000Z</published>
-    <updated>2026-12-14T08:55:08.298000Z</updated>
-    <summary type="text">Software Engineering · Senior · Estonia · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
     <id>https://job-boards.eu.greenhouse.io/cognite/jobs/5074082101</id>
     <title>Engineering Manager - Knowledge Graph — Cognite (Norway)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/cognite/jobs/5074082101" />
@@ -246,20 +527,6 @@
     <updated>2026-12-14T08:26:25Z</updated>
     <summary type="text">Engineering Management · Manager / Director · Norway · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8468824?gh_jid=8468824</id>
-    <title>Backend Engineer - Marketing Automation (m,f,x) — HelloFresh (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8468824?gh_jid=8468824" />
-    <published>2026-12-14T08:19:12Z</published>
-    <updated>2026-12-14T08:19:12Z</updated>
-    <summary type="text">Backend · Germany · Visa likely (employer-level, unverified) · Stack: Python, SQL, FastAPI, AWS, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="FastAPI" />
-    <category term="AWS" />
-    <category term="CI/CD" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000166878610</id>
@@ -292,293 +559,5 @@
     <updated>2026-12-11T19:38:20Z</updated>
     <summary type="text">Software Engineering · Senior · Germany · Apply directly via greenhouse</summary>
     <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8313426&amp;gh_jid=8313426</id>
-    <title>Customer Architect Observability — Elastic (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8313426&amp;gh_jid=8313426" />
-    <published>2026-12-11T17:46:46Z</published>
-    <updated>2026-12-11T17:46:46Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Spain · Visa likely (employer-level, unverified) · Stack: Kubernetes, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593</id>
-    <title>Senior Business Intelligence Manager - Pricing (m/f/x) — FINN (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593" />
-    <published>2026-12-11T16:55:04.488000Z</published>
-    <updated>2026-12-11T16:55:04.488000Z</updated>
-    <summary type="text">Data · Manager / Director · Germany · Hybrid · Salary: EUR 73,000 - 85,000 per year · Stack: LLM · Apply directly via lever</summary>
-    <category term="Data" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8469190&amp;gh_jid=8469190</id>
-    <title>Principal Infrastructure Architect, Curriculum (Platform Engineering) — Elastic (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8469190&amp;gh_jid=8469190" />
-    <published>2026-12-11T16:12:32Z</published>
-    <updated>2026-12-11T16:12:32Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · France (+5) · Visa likely (employer-level, unverified) · Stack: CI/CD, Python, Terraform, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8468891?gh_jid=8468891</id>
-    <title>Senior Data Scientist, Consumer (all genders) — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8468891?gh_jid=8468891" />
-    <published>2026-12-11T16:09:04Z</published>
-    <updated>2026-12-11T16:09:04Z</updated>
-    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Python, Spark, Databricks, AWS, SQL, Scikit-learn · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="Spark" />
-    <category term="Databricks" />
-    <category term="AWS" />
-    <category term="SQL" />
-    <category term="Scikit-learn" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c</id>
-    <title>Machine Learning Engineer II — Mollie (Italy)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c" />
-    <published>2026-12-11T15:26:12.164000Z</published>
-    <updated>2026-12-11T15:26:12.164000Z</updated>
-    <summary type="text">AI / ML · Mid-Level · Italy · Visa likely (employer-level, unverified) · Stack: Python, SQL, Scikit-learn, GCP · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="Scikit-learn" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://stripe.com/jobs/search?gh_jid=8465131</id>
-    <title>Partner Solutions Architect — Stripe (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8465131" />
-    <published>2026-12-11T14:57:21Z</published>
-    <updated>2026-12-11T14:57:21Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · Ireland · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166677459</id>
-    <title>Java Backend Engineer for Cloud-based Solution (f/m/div.) — Bosch (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166677459" />
-    <published>2026-12-11T14:57:19.895000Z</published>
-    <updated>2026-12-11T14:57:19.895000Z</updated>
-    <summary type="text">Backend · Mid-Level · Portugal · Hybrid · Stack: Java · Apply directly via smartrecruiters</summary>
-    <category term="Backend" />
-    <category term="Java" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8476465&amp;gh_jid=8476465</id>
-    <title>Senior Software Engineer - Search Engineering - Elasticsearch — Elastic (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8476465&amp;gh_jid=8476465" />
-    <published>2026-12-11T14:53:31Z</published>
-    <updated>2026-12-11T14:53:31Z</updated>
-    <summary type="text">Software Engineering · Senior · Greece (+8) · Visa likely (employer-level, unverified) · Stack: Java, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166673829</id>
-    <title>Data Engineer — Bosch (Hungary)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166673829" />
-    <published>2026-12-11T14:45:18.152000Z</published>
-    <updated>2026-12-11T14:45:18.152000Z</updated>
-    <summary type="text">Data · Manager / Director · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/cognite/jobs/5074080101</id>
-    <title>Principal Software Engineer — Cognite (Norway)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/cognite/jobs/5074080101" />
-    <published>2026-12-11T14:40:31Z</published>
-    <updated>2026-12-11T14:40:31Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Norway · Stack: Java, Kotlin, Docker, Kubernetes, AWS, GCP, Azure, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/canonical/jobs/8476430</id>
-    <title>Senior Site Reliability Engineer - Public Cloud — Canonical (Remote (Europe))</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/canonical/jobs/8476430" />
-    <published>2026-12-11T14:39:36Z</published>
-    <updated>2026-12-11T14:39:36Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Remote (Europe) · Remote · Stack: Python, Terraform, AWS, GCP, Azure, Go, PostgreSQL, Redis · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Python" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-    <category term="Go" />
-    <category term="PostgreSQL" />
-    <category term="Redis" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166669955</id>
-    <title>AI &amp; Software Developer — Bosch (Hungary)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166669955" />
-    <published>2026-12-11T14:39:23.958000Z</published>
-    <updated>2026-12-11T14:39:23.958000Z</updated>
-    <summary type="text">Software Engineering · Manager / Director · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8476426</id>
-    <title>Software Engineer II - Full-Stack (User Data &amp; Service team) — Deliveroo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8476426" />
-    <published>2026-12-11T14:37:00Z</published>
-    <updated>2026-12-11T14:37:00Z</updated>
-    <summary type="text">Full-Stack · Mid-Level · United Kingdom · Stack: Ruby, Python, TypeScript, Go, Rust, Scala, React, PostgreSQL · Apply directly via greenhouse</summary>
-    <category term="Full-Stack" />
-    <category term="Ruby" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Go" />
-    <category term="Rust" />
-    <category term="Scala" />
-    <category term="React" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/KPN/744000166661528</id>
-    <title>Senior platform engineer - Cloud enablement AWS EKS — KPN (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000166661528" />
-    <published>2026-12-11T13:55:48.847000Z</published>
-    <updated>2026-12-11T13:55:48.847000Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Netherlands · Hybrid · Stack: AWS · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/nexthink/744000166656159</id>
-    <title>Staff/Senior Software Engineer - Desktop Application — Nexthink (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000166656159" />
-    <published>2026-12-11T13:31:57.800000Z</published>
-    <updated>2026-12-11T13:31:57.800000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Spain · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297</id>
-    <title>Analytics Engineer II — Mollie (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297" />
-    <published>2026-12-11T13:05:53.365000Z</published>
-    <updated>2026-12-11T13:05:53.365000Z</updated>
-    <summary type="text">Data · Mid-Level · Netherlands · Visa likely (employer-level, unverified) · Stack: dbt, SQL, Airflow, GCP · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="dbt" />
-    <category term="SQL" />
-    <category term="Airflow" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/iceye/6b02dba6-03aa-455d-b30e-ac23db3bbf5f</id>
-    <title>Senior Embedded Systems Engineer - Satellite Real-Time Control Systems — ICEYE (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/6b02dba6-03aa-455d-b30e-ac23db3bbf5f" />
-    <published>2026-12-11T12:13:18.537000Z</published>
-    <updated>2026-12-11T12:13:18.537000Z</updated>
-    <summary type="text">Embedded / Robotics · Senior · Poland (+1) · Hybrid · Stack: Embedded, Linux · Apply directly via ashby</summary>
-    <category term="Embedded / Robotics" />
-    <category term="Embedded" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166641189</id>
-    <title>Staff Security Engineer, GSOC — Delivery Hero (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166641189" />
-    <published>2026-12-11T12:11:26.928000Z</published>
-    <updated>2026-12-11T12:11:26.928000Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166640914</id>
-    <title>MES Application Engineer (Manufacturing &amp; Traceability Systems) — Bosch (Hungary)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166640914" />
-    <published>2026-12-11T12:10:08.357000Z</published>
-    <updated>2026-12-11T12:10:08.357000Z</updated>
-    <summary type="text">Other Tech · Mid-Level · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/zopa/fa7fb06e-39e3-4327-a4e1-1a3cd537f1aa</id>
-    <title>Senior Platform Engineer - DevX — Zopa (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/zopa/fa7fb06e-39e3-4327-a4e1-1a3cd537f1aa" />
-    <published>2026-12-11T10:47:20.996000Z</published>
-    <updated>2026-12-11T10:47:20.996000Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · United Kingdom · Hybrid · Stack: CI/CD · Apply directly via lever</summary>
-    <category term="DevOps / Cloud" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/isomorphiclabs/jobs/6288982004</id>
-    <title>Principal, Security Engineering Lead, London or Lausanne — Isomorphic Labs (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/isomorphiclabs/jobs/6288982004" />
-    <published>2026-12-11T10:17:30Z</published>
-    <updated>2026-12-11T10:17:30Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Switzerland (+1) · Stack: Security, Python, Go, LLM, Docker, Kubernetes, Terraform, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Python" />
-    <category term="Go" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166609019</id>
-    <title>Internship in Web App Development for Cloud-Based Manufacturing Tools — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166609019" />
-    <published>2026-12-11T09:20:28.624000Z</published>
-    <updated>2026-12-11T09:20:28.624000Z</updated>
-    <summary type="text">DevOps / Cloud · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1</id>
-    <title>Senior Staff Engineer - Business Spend — Pleo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1" />
-    <published>2026-12-11T09:14:51.731000Z</published>
-    <updated>2026-12-11T09:14:51.731000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+4) · Remote · Stack: TypeScript, Kotlin, Kafka, Java, React, Spring, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="TypeScript" />
-    <category term="Kotlin" />
-    <category term="Kafka" />
-    <category term="Java" />
-    <category term="React" />
-    <category term="Spring" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166600359</id>
-    <title>Backend development és QA support gyakornok — Bosch (Hungary)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166600359" />
-    <published>2026-12-11T08:32:03.606000Z</published>
-    <updated>2026-12-11T08:32:03.606000Z</updated>
-    <summary type="text">QA / Test · Intern / Working Student · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="QA / Test" />
   </entry>
 </feed>

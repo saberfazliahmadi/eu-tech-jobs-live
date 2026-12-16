@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-15T02:00:15Z</updated>
+  <updated>2026-12-16T02:26:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -12,12 +12,62 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
+    <id>https://jobs.ashbyhq.com/Snyk/229a9513-3eb6-4549-a0a0-05cd4bf3359d</id>
+    <title>Platform Engineer — Snyk (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/Snyk/229a9513-3eb6-4549-a0a0-05cd4bf3359d" />
+    <published>2026-12-15T15:29:59.548000Z</published>
+    <updated>2026-12-15T15:29:59.548000Z</updated>
+    <summary type="text">DevOps / Cloud · United Kingdom · Hybrid · Stack: Kubernetes, Terraform, Python, TypeScript, Go, LLM, AWS, GCP · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Go" />
+    <category term="LLM" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004</id>
+    <title>Senior Solutions Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004" />
+    <published>2026-12-15T10:16:39Z</published>
+    <updated>2026-12-15T10:16:39Z</updated>
+    <summary type="text">Other Tech · Senior · United Kingdom · Remote · Salary: £124K – £145K / year · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/legora/9c1f431c-12ca-46fc-bd48-72bb16b08229</id>
+    <title>Solutions Architect - London — Legora (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/legora/9c1f431c-12ca-46fc-bd48-72bb16b08229" />
+    <published>2026-12-15T09:19:03.838000Z</published>
+    <updated>2026-12-15T09:19:03.838000Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom · On-site · Stack: LLM, Security · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="LLM" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58</id>
+    <title>Senior Fullstack Data Analyst (Commercial Analytics) — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58" />
+    <published>2026-12-15T09:13:15.829000Z</published>
+    <updated>2026-12-15T09:13:15.829000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom (+3) · Hybrid · Stack: SQL, dbt, Python, CI/CD · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Python" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567</id>
     <title>Full-Stack Engineer (Frontend Leaning) - ElevenAI — ElevenLabs (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567" />
     <published>2026-12-14T21:21:29.973000Z</published>
     <updated>2026-12-14T21:21:29.973000Z</updated>
-    <summary type="text">Full-Stack · United Kingdom (+9) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
+    <summary type="text">Full-Stack · United Kingdom (+8) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
     <category term="Full-Stack" />
     <category term="TypeScript" />
     <category term="JavaScript" />
@@ -146,7 +196,7 @@
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1" />
     <published>2026-12-11T09:14:51.731000Z</published>
     <updated>2026-12-11T09:14:51.731000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+4) · Remote · Stack: TypeScript, Kotlin, Kafka, Java, React, Spring, Kubernetes, AWS · Apply directly via ashby</summary>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+4) · Hybrid · Stack: TypeScript, Kotlin, Kafka, Java, React, Spring, Kubernetes, AWS · Apply directly via ashby</summary>
     <category term="Software Engineering" />
     <category term="TypeScript" />
     <category term="Kotlin" />
@@ -423,7 +473,7 @@
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955478002" />
     <published>2026-12-09T00:03:15Z</published>
     <updated>2026-12-09T00:03:15Z</updated>
-    <summary type="text">Backend · Mid-Level · Poland (+1) · Remote · Salary: PLN 248K – 372K / year · Stack: Go, Ruby, CI/CD, Rust, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
+    <summary type="text">Backend · Mid-Level · Poland (+1) · Remote · Stack: Go, Ruby, CI/CD, Rust, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
     <category term="Backend" />
     <category term="Go" />
     <category term="Ruby" />
@@ -556,12 +606,12 @@
     <category term="iOS" />
   </entry>
   <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035</id>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8441086&amp;gh_jid=8441086</id>
     <title>Senior Engineering Manager - Platform Infrastructure — Elastic (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035" />
-    <published>2026-12-03T21:23:18Z</published>
-    <updated>2026-12-03T21:23:18Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Greece (+5) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8441086&amp;gh_jid=8441086" />
+    <published>2026-12-03T21:23:16Z</published>
+    <updated>2026-12-03T21:23:16Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Greece (+5) · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
     <category term="Kubernetes" />
     <category term="Terraform" />
@@ -602,69 +652,5 @@
     <summary type="text">Engineering Management · Manager / Director · Greece (+8) · Visa likely (employer-level, unverified) · Stack: Java · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
     <category term="Java" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004" />
-    <published>2026-12-02T22:04:23Z</published>
-    <updated>2026-12-02T22:04:23Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004" />
-    <published>2026-12-02T22:01:12Z</published>
-    <updated>2026-12-02T22:01:12Z</updated>
-    <summary type="text">AI / ML · Senior · Ireland (+4) · Remote · Salary: €107.1K – €133.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004" />
-    <published>2026-12-02T22:00:15Z</published>
-    <updated>2026-12-02T22:00:15Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Salary: €99.9K – €124.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004" />
-    <published>2026-12-02T21:59:07Z</published>
-    <updated>2026-12-02T21:59:07Z</updated>
-    <summary type="text">AI / ML · Senior · Spain (+4) · Remote · Salary: €85.5K – €106.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
   </entry>
 </feed>

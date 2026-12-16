@@ -3,11 +3,10 @@
 
 # 🇧🇪 Belgium Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Belgium. **2 active jobs** · last sync `2026-12-15T02:00:15Z`.
+Fresh, English-friendly tech & AI roles in Belgium. **1 active job** · last sync `2026-12-16T02:26:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Global Operations and Quality Support for Quality Assurance (m/f/div.) | QA / Test · Senior | 🇩🇪 Germany +1 · Hybrid | `SmartRecruiters` | 🔥 16h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166897790) |
-| **Alan** | Security Software Engineer (x/f/m) - Tech Foundations | Software Engineering · `Python`, `TypeScript`, `React` | 🇫🇷 France +2 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2) |
+| **Bosch** | Global Operations and Quality Support for Quality Assurance (m/f/div.) | QA / Test · Senior | 🇩🇪 Germany +1 · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166897790) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Belgium)

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml</id>
   <title>EU Tech &amp; AI Jobs — Internships, working student &amp; junior jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-15T02:00:15Z</updated>
+  <updated>2026-12-16T02:26:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student" />
   <author>
@@ -11,6 +11,27 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167179938</id>
+    <title>Internship IoT, Software &amp; GenAI — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167179938" />
+    <published>2026-12-15T11:29:23.781000Z</published>
+    <updated>2026-12-15T11:29:23.781000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://magazino.jobs.personio.de/job/2936346</id>
+    <title>Robot Software QA Engineer (f/m/d) — Magazino (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://magazino.jobs.personio.de/job/2936346" />
+    <published>2026-12-15T10:02:51Z</published>
+    <updated>2026-12-15T10:02:51Z</updated>
+    <summary type="text">Embedded / Robotics · Junior / New Grad · Germany · Stack: Python, Linux, Embedded · Apply directly via personio</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Python" />
+    <category term="Linux" />
+    <category term="Embedded" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/KPN/744000166974949</id>
     <title>KPN Portal &amp; Backend Engineering Internship — KPN (Netherlands)</title>
@@ -99,6 +120,15 @@
     <updated>2026-12-08T14:14:48.327000Z</updated>
     <summary type="text">Data · Intern / Working Student · Romania · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5059039101</id>
+    <title>( Junior) AIT Engineer, Spectrum AIT (m/f/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5059039101" />
+    <published>2026-12-04T12:11:47Z</published>
+    <updated>2026-12-04T12:11:47Z</updated>
+    <summary type="text">Software Engineering · Junior / New Grad · Germany · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000165189311</id>

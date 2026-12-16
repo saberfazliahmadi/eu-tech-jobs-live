@@ -3,14 +3,14 @@
 
 # 🇳🇴 Norway Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Norway. **5 active jobs** · last sync `2026-12-15T02:00:15Z`.
+Fresh, English-friendly tech & AI roles in Norway. **5 active jobs** · last sync `2026-12-16T02:26:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Cognite** | Engineering Manager - Knowledge Graph | Engineering Management · Manager / Director | 🇳🇴 Norway | `Greenhouse` | 🔥 17h · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074082101) |
-| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 3d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
-| **Cognite** | Principal Software Engineer | Software Engineering · Staff / Principal / Lead · `Java`, `Kotlin`, `Docker` | 🇳🇴 Norway | `Greenhouse` | 3d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074080101) |
-| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
-| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) |
+| **Cognite** | Engineering Manager - Knowledge Graph | Engineering Management · Manager / Director | 🇳🇴 Norway | `Greenhouse` | 1d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074082101) |
+| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 4d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
+| **Cognite** | Principal Software Engineer | Software Engineering · Staff / Principal / Lead · `Java`, `Kotlin`, `Docker` | 🇳🇴 Norway | `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074080101) |
+| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
+| **Elastic** | Software Engineering Manager - Search Relevance - Elasticsearch | Engineering Management · Manager / Director · `Java` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Norway)

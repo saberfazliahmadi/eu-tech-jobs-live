@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-15T02:00:15Z</updated>
+  <updated>2026-12-16T02:26:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -12,15 +12,58 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567</id>
-    <title>Full-Stack Engineer (Frontend Leaning) - ElevenAI — ElevenLabs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567" />
-    <published>2026-12-14T21:21:29.973000Z</published>
-    <updated>2026-12-14T21:21:29.973000Z</updated>
-    <summary type="text">Full-Stack · United Kingdom (+9) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b</id>
+    <title>Full-Stack Engineer (Backend Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b" />
+    <published>2026-12-15T17:17:39.971000Z</published>
+    <updated>2026-12-15T17:17:39.971000Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: Python, Kubernetes · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df</id>
+    <title>Full-Stack Engineer (Front-End Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df" />
+    <published>2026-12-15T17:17:28.335000Z</published>
+    <updated>2026-12-15T17:17:28.335000Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: TypeScript, React · Apply directly via ashby</summary>
     <category term="Full-Stack" />
     <category term="TypeScript" />
-    <category term="JavaScript" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b</id>
+    <title>Full-Stack Engineer - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b" />
+    <published>2026-12-15T17:15:59.422000Z</published>
+    <updated>2026-12-15T17:15:59.422000Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: Python, TypeScript, React · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167239746</id>
+    <title>Data Engineer – Cybersecurity &amp; AI (F/M) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167239746" />
+    <published>2026-12-15T15:03:49.846000Z</published>
+    <updated>2026-12-15T15:03:49.846000Z</updated>
+    <summary type="text">Security · Senior · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167104896</id>
+    <title>Server Hardware Security Engineer (f/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167104896" />
+    <published>2026-12-15T08:45:58.421000Z</published>
+    <updated>2026-12-15T08:45:58.421000Z</updated>
+    <summary type="text">Security · Mid-Level · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
@@ -47,21 +90,6 @@
     <updated>2026-12-14T15:22:34Z</updated>
     <summary type="text">DevOps / Cloud · Senior · Poland (+1) · Salary: PLN 136 – 172 / hour · Stack: Python, React, Docker, Kubernetes, Terraform, AWS · Apply directly via greenhouse</summary>
     <category term="DevOps / Cloud" />
-    <category term="Python" />
-    <category term="React" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://flix.careers/job/8985338002?gh_jid=8985338002</id>
-    <title>Senior Identity Engineer (Cloud and Automation) — Flix (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://flix.careers/job/8985338002?gh_jid=8985338002" />
-    <published>2026-12-14T15:21:00Z</published>
-    <updated>2026-12-14T15:21:00Z</updated>
-    <summary type="text">Other Tech · Senior · Poland (+1) · Salary: PLN 136 – 172 / hour · Stack: Python, React, Docker, Kubernetes, Terraform, AWS · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
     <category term="Python" />
     <category term="React" />
     <category term="Docker" />
@@ -193,7 +221,7 @@
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955478002" />
     <published>2026-12-09T00:03:15Z</published>
     <updated>2026-12-09T00:03:15Z</updated>
-    <summary type="text">Backend · Mid-Level · Poland (+1) · Remote · Salary: PLN 248K – 372K / year · Stack: Go, Ruby, CI/CD, Rust, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
+    <summary type="text">Backend · Mid-Level · Poland (+1) · Remote · Stack: Go, Ruby, CI/CD, Rust, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
     <category term="Backend" />
     <category term="Go" />
     <category term="Ruby" />
@@ -256,12 +284,12 @@
     <category term="CI/CD" />
   </entry>
   <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035</id>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8441086&amp;gh_jid=8441086</id>
     <title>Senior Engineering Manager - Platform Infrastructure — Elastic (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8444035&amp;gh_jid=8444035" />
-    <published>2026-12-03T21:23:18Z</published>
-    <updated>2026-12-03T21:23:18Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Greece (+5) · Salary: €88.4K – €109.5K / year · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8441086&amp;gh_jid=8441086" />
+    <published>2026-12-03T21:23:16Z</published>
+    <updated>2026-12-03T21:23:16Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Greece (+5) · Visa likely (employer-level, unverified) · Stack: Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
     <category term="Kubernetes" />
     <category term="Terraform" />

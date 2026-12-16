@@ -3,15 +3,13 @@
 
 # 🇩🇰 Denmark Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Denmark. **6 active jobs** · last sync `2026-12-15T02:00:15Z`.
+Fresh, English-friendly tech & AI roles in Denmark. **4 active jobs** · last sync `2026-12-16T02:26:42Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **ElevenLabs** | Full-Stack Engineer (Frontend Leaning) - ElevenAI | Full-Stack · `TypeScript`, `JavaScript` | 🇬🇧 United Kingdom +9 · Remote | `Ashby` | 🔥 4h · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567) |
-| **HelloFresh** | Recipe Developer (all genders) | Software Engineering | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 🔥 12h · [Apply ↗](https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216) |
-| **Pleo** | Senior Staff Engineer - Business Spend | Software Engineering · Staff / Principal / Lead · `TypeScript`, `Kotlin`, `Kafka` | 🇬🇧 United Kingdom +4 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1) |
-| **Trustpilot** | Data Analyst - Trust | Data · `SQL`, `Python`, `dbt` | 🇬🇧 United Kingdom +1 | `Greenhouse` | 13d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8434200?gh_jid=8434200) |
-| **Trustpilot** | Trust Tech - Software Engineer II | Software Engineering · Mid-Level · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 13d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965) |
-| **Trustpilot** | Trust Tech - Software Engineer III | Software Engineering · Senior · `TypeScript`, `React`, `Node.js` | 🇩🇰 Denmark +1 | `Greenhouse` | 13d · [Apply ↗](https://corporate.trustpilot.com/careers/job/8433892?gh_jid=8433892) |
+| **Pleo** | Senior Fullstack Data Analyst (Commercial Analytics) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Hybrid | `Ashby` | 🔥 17h · [Apply ↗](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58) |
+| **ElevenLabs** | Full-Stack Engineer (Frontend Leaning) - ElevenAI | Full-Stack · `TypeScript`, `JavaScript` | 🇬🇧 United Kingdom +8 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567) |
+| **HelloFresh** | Recipe Developer (all genders) | Software Engineering | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 1d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216) |
+| **Pleo** | Senior Staff Engineer - Business Spend | Software Engineering · Staff / Principal / Lead · `TypeScript`, `Kotlin`, `Kafka` | 🇬🇧 United Kingdom +4 · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark)

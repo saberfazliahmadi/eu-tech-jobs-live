@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-15T02:00:15Z</updated>
+  <updated>2026-12-16T02:26:42Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -12,12 +12,77 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8976711002</id>
+    <title>Staff Forward Deployed Engineer — GitLab (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8976711002" />
+    <published>2026-12-15T22:39:37Z</published>
+    <updated>2026-12-15T22:39:37Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Remote (Global) · Remote · Stack: Security · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b</id>
+    <title>Full-Stack Engineer (Backend Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b" />
+    <published>2026-12-15T17:17:39.971000Z</published>
+    <updated>2026-12-15T17:17:39.971000Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: Python, Kubernetes · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df</id>
+    <title>Full-Stack Engineer (Front-End Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df" />
+    <published>2026-12-15T17:17:28.335000Z</published>
+    <updated>2026-12-15T17:17:28.335000Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: TypeScript, React · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="TypeScript" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b</id>
+    <title>Full-Stack Engineer - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b" />
+    <published>2026-12-15T17:15:59.422000Z</published>
+    <updated>2026-12-15T17:15:59.422000Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: Python, TypeScript, React · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="React" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004</id>
+    <title>Senior Solutions Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004" />
+    <published>2026-12-15T10:16:39Z</published>
+    <updated>2026-12-15T10:16:39Z</updated>
+    <summary type="text">Other Tech · Senior · United Kingdom · Remote · Salary: £124K – £145K / year · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8977490002</id>
+    <title>Senior Solutions Architect (Japan) — GitLab (Remote (Global))</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8977490002" />
+    <published>2026-12-15T06:46:06Z</published>
+    <updated>2026-12-15T06:46:06Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Remote (Global) · Remote · Stack: Security, CI/CD, RAG · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="RAG" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567</id>
     <title>Full-Stack Engineer (Frontend Leaning) - ElevenAI — ElevenLabs (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567" />
     <published>2026-12-14T21:21:29.973000Z</published>
     <updated>2026-12-14T21:21:29.973000Z</updated>
-    <summary type="text">Full-Stack · United Kingdom (+9) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
+    <summary type="text">Full-Stack · United Kingdom (+8) · Remote · Stack: TypeScript, JavaScript · Apply directly via ashby</summary>
     <category term="Full-Stack" />
     <category term="TypeScript" />
     <category term="JavaScript" />
@@ -55,23 +120,6 @@
     <category term="Go" />
     <category term="PostgreSQL" />
     <category term="Redis" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1</id>
-    <title>Senior Staff Engineer - Business Spend — Pleo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1" />
-    <published>2026-12-11T09:14:51.731000Z</published>
-    <updated>2026-12-11T09:14:51.731000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+4) · Remote · Stack: TypeScript, Kotlin, Kafka, Java, React, Spring, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="TypeScript" />
-    <category term="Kotlin" />
-    <category term="Kafka" />
-    <category term="Java" />
-    <category term="React" />
-    <category term="Spring" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8974592002</id>
@@ -124,9 +172,9 @@
     <category term="CI/CD" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166605559</id>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167126630</id>
     <title>Software Engineer — Delivery Hero (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166605559" />
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167126630" />
     <published>2026-12-09T21:15:28Z</published>
     <updated>2026-12-09T21:15:28Z</updated>
     <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
@@ -278,7 +326,7 @@
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955478002" />
     <published>2026-12-09T00:03:15Z</published>
     <updated>2026-12-09T00:03:15Z</updated>
-    <summary type="text">Backend · Mid-Level · Poland (+1) · Remote · Salary: PLN 248K – 372K / year · Stack: Go, Ruby, CI/CD, Rust, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
+    <summary type="text">Backend · Mid-Level · Poland (+1) · Remote · Stack: Go, Ruby, CI/CD, Rust, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
     <category term="Backend" />
     <category term="Go" />
     <category term="Ruby" />
@@ -588,81 +636,5 @@
     <category term="Kubernetes" />
     <category term="Terraform" />
     <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d</id>
-    <title>Software Engineer - Pipelines — Supabase (Remote (Global))</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d" />
-    <published>2026-12-01T21:47:41.357000Z</published>
-    <updated>2026-12-01T21:47:41.357000Z</updated>
-    <summary type="text">Software Engineering · Remote (Global) · Remote · Stack: Rust, PostgreSQL, Snowflake, ClickHouse, Kubernetes · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Rust" />
-    <category term="PostgreSQL" />
-    <category term="Snowflake" />
-    <category term="ClickHouse" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://1komma5grad.jobs.personio.de/job/2916697</id>
-    <title>Staff Engineer - Agentic Workflow Engine (m/f/d) — 1KOMMA5° (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://1komma5grad.jobs.personio.de/job/2916697" />
-    <published>2026-12-01T16:50:19Z</published>
-    <updated>2026-12-01T16:50:19Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Germany · Remote · Stack: Ruby, TypeScript, React, Next.js, Vue, PostgreSQL, Kubernetes, Terraform · Apply directly via personio</summary>
-    <category term="Software Engineering" />
-    <category term="Ruby" />
-    <category term="TypeScript" />
-    <category term="React" />
-    <category term="Next.js" />
-    <category term="Vue" />
-    <category term="PostgreSQL" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2</id>
-    <title>Security Software Engineer (x/f/m) - Tech Foundations — Alan (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2" />
-    <published>2026-12-01T14:58:51.677000Z</published>
-    <updated>2026-12-01T14:58:51.677000Z</updated>
-    <summary type="text">Software Engineering · France (+2) · Remote · Stack: Python, TypeScript, React, Terraform, LLM, PostgreSQL, Redis, Kubernetes · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="React" />
-    <category term="Terraform" />
-    <category term="LLM" />
-    <category term="PostgreSQL" />
-    <category term="Redis" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8962191002</id>
-    <title>Backend Engineer (Go), Primitives: Workflow Engine — GitLab (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8962191002" />
-    <published>2026-12-01T09:32:27Z</published>
-    <updated>2026-12-01T09:32:27Z</updated>
-    <summary type="text">Backend · United Kingdom · Remote · Stack: Go, Ruby, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Go" />
-    <category term="Ruby" />
-    <category term="PostgreSQL" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035</id>
-    <title>Senior Product Engineer - iOS/Swift — Qonto (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/b8f83116-0137-495e-a80e-6946a550e035" />
-    <published>2026-12-01T09:16:37.977000Z</published>
-    <updated>2026-12-01T09:16:37.977000Z</updated>
-    <summary type="text">Mobile · Senior · Spain · Remote · Stack: Swift, iOS, LLM, CI/CD · Apply directly via ashby</summary>
-    <category term="Mobile" />
-    <category term="Swift" />
-    <category term="iOS" />
-    <category term="LLM" />
-    <category term="CI/CD" />
   </entry>
 </feed>
