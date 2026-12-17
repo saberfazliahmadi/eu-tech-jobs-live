@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-16T17:21:57Z</updated>
+  <updated>2026-12-17T13:20:13Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -11,6 +11,131 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8988355002</id>
+    <title>Senior Backend Engineer (Python), AI Platform: AI Model Services — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8988355002" />
+    <published>2026-12-17T11:48:45Z</published>
+    <updated>2026-12-17T11:48:45Z</updated>
+    <summary type="text">AI / ML · Senior · Poland (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Python, Ruby, LLM, Kubernetes, AWS, GCP, Security · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="Ruby" />
+    <category term="LLM" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pennylane/c9e2bc2f-cb01-4584-a646-aa5fd06db461</id>
+    <title>Software Engineer – Frontend &amp; Acquisition — Pennylane (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/c9e2bc2f-cb01-4584-a646-aa5fd06db461" />
+    <published>2026-12-17T11:21:20.035000Z</published>
+    <updated>2026-12-17T11:21:20.035000Z</updated>
+    <summary type="text">Frontend · France · Remote · Stack: Ruby, Vue, JavaScript, React, Next.js, PostgreSQL · Apply directly via ashby</summary>
+    <category term="Frontend" />
+    <category term="Ruby" />
+    <category term="Vue" />
+    <category term="JavaScript" />
+    <category term="React" />
+    <category term="Next.js" />
+    <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809</id>
+    <title>Machine Learning Engineer for AI Engines — Qonto (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809" />
+    <published>2026-12-17T11:09:18.822000Z</published>
+    <updated>2026-12-17T11:09:18.822000Z</updated>
+    <summary type="text">AI / ML · France (+3) · Remote · Stack: Python, LLM, MLOps, FastAPI, PostgreSQL, Kafka, Airflow, Snowflake · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="MLOps" />
+    <category term="FastAPI" />
+    <category term="PostgreSQL" />
+    <category term="Kafka" />
+    <category term="Airflow" />
+    <category term="Snowflake" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296991004</id>
+    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296991004" />
+    <published>2026-12-16T22:18:36Z</published>
+    <updated>2026-12-16T22:18:36Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £107.1K – £133.8K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296990004</id>
+    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296990004" />
+    <published>2026-12-16T22:18:34Z</published>
+    <updated>2026-12-16T22:18:34Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €96.8K – €121.1K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004</id>
+    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004" />
+    <published>2026-12-16T22:18:32Z</published>
+    <updated>2026-12-16T22:18:32Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €121.1K – €151.4K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004</id>
+    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004" />
+    <published>2026-12-16T22:18:30Z</published>
+    <updated>2026-12-16T22:18:30Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €113K – €141.3K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296987004</id>
+    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote — Grafana Labs (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296987004" />
+    <published>2026-12-16T22:18:29Z</published>
+    <updated>2026-12-16T22:18:29Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 922.5K – 1,153.1K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296986004</id>
+    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Canada | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296986004" />
+    <published>2026-12-16T22:10:43Z</published>
+    <updated>2026-12-16T22:10:43Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004</id>
+    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004" />
+    <published>2026-12-16T22:09:35Z</published>
+    <updated>2026-12-16T22:09:35Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8989026002</id>
     <title>Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff) — GitLab (Poland)</title>
@@ -140,15 +265,6 @@
     <category term="Rust" />
     <category term="Ruby" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167126630</id>
-    <title>Software Engineer — Delivery Hero (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167126630" />
-    <published>2026-12-09T21:15:28Z</published>
-    <updated>2026-12-09T21:15:28Z</updated>
-    <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8979358002</id>
@@ -397,118 +513,5 @@
     <category term="Security" />
     <category term="CI/CD" />
     <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc</id>
-    <title>Engineering Manager - Data API — Supabase (Remote (Global))</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc" />
-    <published>2026-12-03T01:22:44.899000Z</published>
-    <updated>2026-12-03T01:22:44.899000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Remote (Global) · Remote · Stack: PostgreSQL, SQL · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-    <category term="PostgreSQL" />
-    <category term="SQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba</id>
-    <title>Engineering Manager - Warehouse — Supabase (Remote (Global))</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba" />
-    <published>2026-12-03T01:17:55.983000Z</published>
-    <updated>2026-12-03T01:17:55.983000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Remote (Global) · Remote · Stack: Rust, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-    <category term="Rust" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004" />
-    <published>2026-12-02T22:04:23Z</published>
-    <updated>2026-12-02T22:04:23Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004" />
-    <published>2026-12-02T22:01:12Z</published>
-    <updated>2026-12-02T22:01:12Z</updated>
-    <summary type="text">AI / ML · Senior · Ireland (+4) · Remote · Salary: €107.1K – €133.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004" />
-    <published>2026-12-02T22:00:15Z</published>
-    <updated>2026-12-02T22:00:15Z</updated>
-    <summary type="text">AI / ML · Senior · Germany (+4) · Remote · Salary: €99.9K – €124.9K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004" />
-    <published>2026-12-02T21:59:07Z</published>
-    <updated>2026-12-02T21:59:07Z</updated>
-    <summary type="text">AI / ML · Senior · Spain (+4) · Remote · Salary: €85.5K – €106.8K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004</id>
-    <title>Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004" />
-    <published>2026-12-02T21:57:35Z</published>
-    <updated>2026-12-02T21:57:35Z</updated>
-    <summary type="text">AI / ML · Senior · United Kingdom (+4) · Remote · Salary: £94.5K – £118.1K / year · Stack: LLM, Docker, Kubernetes, Terraform, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8943104002</id>
-    <title>Solutions Architect — GitLab (Remote (Global))</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8943104002" />
-    <published>2026-12-02T19:47:51Z</published>
-    <updated>2026-12-02T19:47:51Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · Remote (Global) · Remote · Stack: CI/CD, Security · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-    <category term="CI/CD" />
-    <category term="Security" />
   </entry>
 </feed>

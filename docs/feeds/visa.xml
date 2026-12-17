@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-16T17:21:57Z</updated>
+  <updated>2026-12-17T13:20:13Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -11,6 +11,33 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8497774</id>
+    <title>Senior Principal Engineer — Intercom (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8497774" />
+    <published>2026-12-17T11:27:01Z</published>
+    <updated>2026-12-17T11:27:01Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: Python, Ruby · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Python" />
+    <category term="Ruby" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003</id>
+    <title>Forward Deployed Engineer - CPG &amp; Retail — Celonis (Denmark)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003" />
+    <published>2026-12-17T09:58:08Z</published>
+    <updated>2026-12-17T09:58:08Z</updated>
+    <summary type="text">Other Tech · Denmark · Visa likely (employer-level, unverified) · Stack: Python, SQL, PyTorch, TensorFlow, LLM, RAG, Scikit-learn · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="PyTorch" />
+    <category term="TensorFlow" />
+    <category term="LLM" />
+    <category term="RAG" />
+    <category term="Scikit-learn" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8495047&amp;gh_jid=8495047</id>
     <title>Senior Software Engineer - Agent Framework — Elastic (United Kingdom)</title>
@@ -59,15 +86,6 @@
     <category term="Software Engineering" />
   </entry>
   <entry>
-    <id>https://stripe.com/jobs/search?gh_jid=8468513</id>
-    <title>Software Engineer, ProServ Operations — Stripe (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8468513" />
-    <published>2026-12-16T11:53:19Z</published>
-    <updated>2026-12-16T11:53:19Z</updated>
-    <summary type="text">Software Engineering · Ireland (+1) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
     <id>https://careers.hellofresh.com/global/en/job/8353083?gh_jid=8353083</id>
     <title>Senior Data Analyst, People Data Products — HelloFresh (Poland)</title>
     <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8353083?gh_jid=8353083" />
@@ -105,15 +123,6 @@
     <published>2026-12-14T15:52:55Z</published>
     <updated>2026-12-14T15:52:55Z</updated>
     <summary type="text">Engineering Management · Manager / Director · Ireland (+2) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/wolt/jobs/8484980</id>
-    <title>Engineering Manager, Growth Pod (New Verticals Retail) — Wolt (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8484980" />
-    <published>2026-12-14T14:34:00Z</published>
-    <updated>2026-12-14T14:34:00Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Germany (+1) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
   </entry>
   <entry>
@@ -165,20 +174,6 @@
     <updated>2026-12-14T08:55:40.939000Z</updated>
     <summary type="text">Data · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8477764&amp;gh_jid=8477764</id>
-    <title>Software Engineer II – Platform Observability &amp; Analytics — Elastic (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8477764&amp;gh_jid=8477764" />
-    <published>2026-12-11T22:33:45Z</published>
-    <updated>2026-12-11T22:33:45Z</updated>
-    <summary type="text">DevOps / Cloud · Mid-Level · United Kingdom (+5) · Salary: PLN 296.5K – 389.4K / year · Visa likely (employer-level, unverified) · Stack: Python, Go, Kubernetes, Terraform, dbt · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Python" />
-    <category term="Go" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="dbt" />
   </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8313426&amp;gh_jid=8313426</id>
@@ -285,15 +280,6 @@
     <published>2026-12-10T14:12:56.355000Z</published>
     <updated>2026-12-10T14:12:56.355000Z</updated>
     <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167126630</id>
-    <title>Software Engineer — Delivery Hero (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167126630" />
-    <published>2026-12-09T21:15:28Z</published>
-    <updated>2026-12-09T21:15:28Z</updated>
-    <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Software Engineering" />
   </entry>
   <entry>
@@ -559,5 +545,14 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165756410</id>
+    <title>Senior Software Engineer - Fraud Handling — Wise (Hungary)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165756410" />
+    <published>2026-12-03T20:51:28Z</published>
+    <updated>2026-12-03T20:51:28Z</updated>
+    <summary type="text">Software Engineering · Senior · Hungary · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
   </entry>
 </feed>

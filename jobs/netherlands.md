@@ -3,17 +3,18 @@
 
 # 🇳🇱 Netherlands Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Netherlands. **8 active jobs** · last sync `2026-12-16T17:21:57Z`.
+Fresh, English-friendly tech & AI roles in Netherlands. **9 active jobs** · last sync `2026-12-17T13:20:13Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
+| **Bitvavo** | Senior Front-End Engineer Web & Mobile | Mobile · Senior · `React`, `TypeScript`, `iOS` | 🇳🇱 Netherlands | `Ashby` | 🔥 <1h · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/e812c664-c12f-455e-8f9e-854b7c277907) |
 | **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
 | **KPN** | Senior platform engineer - Cloud enablement AWS EKS | DevOps / Cloud · Senior · `AWS` | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/KPN/744000166661528) |
-| **Mollie** | Analytics Engineer II | Data · Mid-Level · `dbt`, `SQL`, `Airflow` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297) |
-| **Pleo** | Senior Staff Engineer - Business Spend | Software Engineering · Staff / Principal / Lead · `TypeScript`, `Kotlin`, `Kafka` | 🇬🇧 United Kingdom +4 · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1) |
+| **Mollie** | Analytics Engineer II | Data · Mid-Level · `dbt`, `SQL`, `Airflow` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297) |
+| **Pleo** | Senior Staff Engineer - Business Spend | Software Engineering · Staff / Principal / Lead · `TypeScript`, `Kotlin`, `Kafka` | 🇬🇧 United Kingdom +4 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1) |
 | **GitLab** | Solutions Architect - NL | Other Tech · Staff / Principal / Lead · `CI/CD`, `Security` | 🇳🇱 Netherlands · Remote | `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8972492002) |
 | **Bitvavo** | Senior Security Operations Engineer - Cyber Defense | Security · Senior · `Python`, `LLM`, `AWS` | 🇳🇱 Netherlands | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/ba6f7b39-5213-4f93-97cd-d3d632bfd901) |
 | **HelloFresh** | Senior Infrastructure Engineer, Intelligent Platforms (all genders) | DevOps / Cloud · Senior · `Security`, `AWS`, `Azure` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8437361?gh_jid=8437361) |
-| **GitLab** | Senior Solutions Architect - NL | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD`, `Kubernetes` | 🇳🇱 Netherlands · Remote | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8970731002) |
+| **GitLab** | Senior Solutions Architect - NL | Other Tech · Staff / Principal / Lead · `Security`, `CI/CD`, `Kubernetes` | 🇳🇱 Netherlands · Remote | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8970731002) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands)

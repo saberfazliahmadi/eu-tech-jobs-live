@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-16T17:21:57Z</updated>
+  <updated>2026-12-17T13:20:13Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -11,6 +11,50 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pennylane/c9e2bc2f-cb01-4584-a646-aa5fd06db461</id>
+    <title>Software Engineer – Frontend &amp; Acquisition — Pennylane (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/c9e2bc2f-cb01-4584-a646-aa5fd06db461" />
+    <published>2026-12-17T11:21:20.035000Z</published>
+    <updated>2026-12-17T11:21:20.035000Z</updated>
+    <summary type="text">Frontend · France · Remote · Stack: Ruby, Vue, JavaScript, React, Next.js, PostgreSQL · Apply directly via ashby</summary>
+    <category term="Frontend" />
+    <category term="Ruby" />
+    <category term="Vue" />
+    <category term="JavaScript" />
+    <category term="React" />
+    <category term="Next.js" />
+    <category term="PostgreSQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809</id>
+    <title>Machine Learning Engineer for AI Engines — Qonto (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809" />
+    <published>2026-12-17T11:09:18.822000Z</published>
+    <updated>2026-12-17T11:09:18.822000Z</updated>
+    <summary type="text">AI / ML · France (+3) · Remote · Stack: Python, LLM, MLOps, FastAPI, PostgreSQL, Kafka, Airflow, Snowflake · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="MLOps" />
+    <category term="FastAPI" />
+    <category term="PostgreSQL" />
+    <category term="Kafka" />
+    <category term="Airflow" />
+    <category term="Snowflake" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be</id>
+    <title>Senior Engineering Manager - Platform — Malt (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be" />
+    <published>2026-12-16T09:50:14.143000Z</published>
+    <updated>2026-12-16T09:50:14.143000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · France · Hybrid · Stack: Vue, Java, Kotlin · Apply directly via lever</summary>
+    <category term="Engineering Management" />
+    <category term="Vue" />
+    <category term="Java" />
+    <category term="Kotlin" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/uipath/1da52524-3db1-4e0a-a8f1-7bba5440805f</id>
     <title>Principal Forward Deployed Engineer — UiPath (France)</title>
@@ -147,40 +191,5 @@
     <category term="RAG" />
     <category term="Kubernetes" />
     <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/scaleway/3fd119ec-7c47-4030-98cb-4152aa3aacc1</id>
-    <title>Developer Relations Engineer — Scaleway (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/scaleway/3fd119ec-7c47-4030-98cb-4152aa3aacc1" />
-    <published>2026-12-03T13:01:43.384000Z</published>
-    <updated>2026-12-03T13:01:43.384000Z</updated>
-    <summary type="text">Other Tech · France · Hybrid · Apply directly via lever</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb</id>
-    <title>Engineering Manager – Data Transformation (x/f/m) — Doctolib (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb" />
-    <published>2026-12-03T12:25:59.589000Z</published>
-    <updated>2026-12-03T12:25:59.589000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · France · Hybrid · Stack: Python, dbt, Airflow, TypeScript, Java, Kotlin, Ruby, Swift · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-    <category term="Python" />
-    <category term="dbt" />
-    <category term="Airflow" />
-    <category term="TypeScript" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Ruby" />
-    <category term="Swift" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5056937101</id>
-    <title>Engineering Manager — Proton (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5056937101" />
-    <published>2026-12-02T18:21:48Z</published>
-    <updated>2026-12-02T18:21:48Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Spain (+2) · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
   </entry>
 </feed>
