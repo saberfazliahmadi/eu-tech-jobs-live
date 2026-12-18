@@ -3,13 +3,12 @@
 
 # 🇩🇰 Denmark Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Denmark. **4 active jobs** · last sync `2026-12-17T13:20:13Z`.
+Fresh, English-friendly tech & AI roles in Denmark. **3 active jobs** · last sync `2026-12-18T12:56:22Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Celonis** | Forward Deployed Engineer - CPG & Retail | Other Tech · `Python`, `SQL`, `PyTorch` | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 🔥 3h · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003) |
-| **Pleo** | Senior Fullstack Data Analyst (Commercial Analytics) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58) |
-| **HelloFresh** | Recipe Developer (all genders) | Software Engineering | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216) |
-| **Pleo** | Senior Staff Engineer - Business Spend | Software Engineering · Staff / Principal / Lead · `TypeScript`, `Kotlin`, `Kafka` | 🇬🇧 United Kingdom +4 · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1) |
+| **Celonis** | Forward Deployed Engineer - CPG & Retail | Other Tech · `Python`, `SQL`, `PyTorch` | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003) |
+| **Pleo** | Senior Fullstack Data Analyst (Commercial Analytics) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Hybrid | 💰 £64K – £76K / year · `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58) |
+| **HelloFresh** | Recipe Developer (all genders) | Software Engineering | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 3d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark)

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-17T13:20:13Z</updated>
+  <updated>2026-12-18T12:56:22Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
   <author>
@@ -11,6 +11,16 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004</id>
+    <title>Senior Observability Architect | Netherlands | Remote — Grafana Labs (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004" />
+    <published>2026-12-17T17:22:21Z</published>
+    <updated>2026-12-17T17:22:21Z</updated>
+    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Netherlands (+1) · Remote · Salary: €136K – €162K / year · Stack: Kubernetes · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/bitvavo/e812c664-c12f-455e-8f9e-854b7c277907</id>
     <title>Senior Front-End Engineer Web &amp; Mobile — Bitvavo (Netherlands)</title>
@@ -62,23 +72,6 @@
     <category term="GCP" />
   </entry>
   <entry>
-    <id>https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1</id>
-    <title>Senior Staff Engineer - Business Spend — Pleo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/ac560967-5a32-4b2b-8eee-ad8a71fb30a1" />
-    <published>2026-12-11T09:14:51.731000Z</published>
-    <updated>2026-12-11T09:14:51.731000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+4) · Hybrid · Stack: TypeScript, Kotlin, Kafka, Java, React, Spring, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="TypeScript" />
-    <category term="Kotlin" />
-    <category term="Kafka" />
-    <category term="Java" />
-    <category term="React" />
-    <category term="Spring" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8972492002</id>
     <title>Solutions Architect - NL — GitLab (Netherlands)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8972492002" />
@@ -115,17 +108,5 @@
     <category term="Security" />
     <category term="AWS" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8970731002</id>
-    <title>Senior Solutions Architect - NL — GitLab (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8970731002" />
-    <published>2026-12-03T19:05:54Z</published>
-    <updated>2026-12-03T19:05:54Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · Netherlands · Remote · Stack: Security, CI/CD, Kubernetes · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-    <category term="Security" />
-    <category term="CI/CD" />
-    <category term="Kubernetes" />
   </entry>
 </feed>

@@ -3,22 +3,20 @@
 
 # 🇫🇷 France Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in France. **13 active jobs** · last sync `2026-12-17T13:20:13Z`.
+Fresh, English-friendly tech & AI roles in France. **11 active jobs** · last sync `2026-12-18T12:56:22Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Pennylane** | Software Engineer – Frontend & Acquisition | Frontend · `Ruby`, `Vue`, `JavaScript` | 🇫🇷 France · Remote | `Ashby` | 🔥 1h · [Apply ↗](https://jobs.ashbyhq.com/pennylane/c9e2bc2f-cb01-4584-a646-aa5fd06db461) |
-| **Qonto** | Machine Learning Engineer for AI Engines | AI / ML · `Python`, `LLM`, `MLOps` | 🇫🇷 France +3 · Remote | `Ashby` | 🔥 2h · [Apply ↗](https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809) |
-| **Malt** | Senior Engineering Manager - Platform | Engineering Management · Manager / Director · `Vue`, `Java`, `Kotlin` | 🇫🇷 France · Hybrid | `Lever` | 1d · [Apply ↗](https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be) |
-| **UiPath** | Principal Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Python`, `TypeScript`, `LLM` | 🇫🇷 France · On-site | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/uipath/1da52524-3db1-4e0a-a8f1-7bba5440805f) |
-| **Alice & Bob** | Senior Software Engineer - Applications | Software Engineering · Senior · `CI/CD`, `Python`, `Rust` | 🇫🇷 France · Hybrid | `Lever` | 2d · [Apply ↗](https://jobs.lever.co/alice-bob/4e892e2d-7b39-4d9c-bd1f-c918370c0124) |
-| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
-| **Malt** | Senior Machine Learning Researcher | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France +1 · Hybrid | `Lever` | 6d · [Apply ↗](https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0) |
-| **Alice & Bob** | Staff Software Engineer - Pulse | Software Engineering · Staff / Principal / Lead · `CI/CD` | 🇫🇷 France · Hybrid | `Lever` | 8d · [Apply ↗](https://jobs.lever.co/alice-bob/077df214-a37c-4b56-96c3-c7696994cd40) |
-| **Doctolib** | Principal AI Engineer (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4) |
-| **Pigment** | Senior GenAI Engineer - AI Backbone Community | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France · Remote | `Lever` | 8d · [Apply ↗](https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064) |
-| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 8d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
-| **Pigment** | Software Engineer (Compute) | Software Engineering · `C#`, `Snowflake` | 🇫🇷 France · Hybrid | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/pigment/87fc3651-cbb0-4236-8bc2-b3e86f238261) |
-| **Pennylane** | Senior AI Engineer 🇪🇺 | AI / ML · Senior · `LLM`, `Python`, `Ruby` | 🇫🇷 France +4 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c) |
+| **Qonto** | Machine Learning Engineer for AI Engines | AI / ML · `Python`, `LLM`, `MLOps` | 🇫🇷 France +3 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809) |
+| **Malt** | Senior Engineering Manager - Platform | Engineering Management · Manager / Director · `Vue`, `Java`, `Kotlin` | 🇫🇷 France · Hybrid | `Lever` | 2d · [Apply ↗](https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be) |
+| **UiPath** | Principal Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Python`, `TypeScript`, `LLM` | 🇫🇷 France · On-site | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/uipath/1da52524-3db1-4e0a-a8f1-7bba5440805f) |
+| **Alice & Bob** | Senior Software Engineer - Applications | Software Engineering · Senior · `CI/CD`, `Python`, `Rust` | 🇫🇷 France · Hybrid | `Lever` | 3d · [Apply ↗](https://jobs.lever.co/alice-bob/4e892e2d-7b39-4d9c-bd1f-c918370c0124) |
+| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
+| **Malt** | Senior Machine Learning Researcher | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France +1 · Hybrid | `Lever` | 7d · [Apply ↗](https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0) |
+| **Alice & Bob** | Staff Software Engineer - Pulse | Software Engineering · Staff / Principal / Lead · `CI/CD` | 🇫🇷 France · Hybrid | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/alice-bob/077df214-a37c-4b56-96c3-c7696994cd40) |
+| **Doctolib** | Principal AI Engineer (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4) |
+| **Pigment** | Senior GenAI Engineer - AI Backbone Community | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France · Remote | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064) |
+| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 9d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
+| **Pigment** | Software Engineer (Compute) | Software Engineering · `C#`, `Snowflake` | 🇫🇷 France · Hybrid | `Lever` | 10d · [Apply ↗](https://jobs.lever.co/pigment/87fc3651-cbb0-4236-8bc2-b3e86f238261) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France)

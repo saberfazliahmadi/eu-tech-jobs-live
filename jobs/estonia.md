@@ -3,11 +3,10 @@
 
 # 🇪🇪 Estonia Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Estonia. **2 active jobs** · last sync `2026-12-17T13:20:13Z`.
+Fresh, English-friendly tech & AI roles in Estonia. **1 active job** · last sync `2026-12-18T12:56:22Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Wise** | Senior Software Engineer- Risk & Control Governance team | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 23h · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000167438609) |
-| **Wise** | Software Engineer - GBP | Software Engineering · Senior | 🇪🇪 Estonia · On-site | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165213091) |
+| **Wise** | Senior Software Engineer- Risk & Control Governance team | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000167438609) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Estonia)

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-17T13:20:13Z</updated>
+  <updated>2026-12-18T12:56:22Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -11,6 +11,34 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167865109</id>
+    <title>Senior Mechatronik Design Engineer – Halbleiter-Automatisierung (w/m/div.) — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167865109" />
+    <published>2026-12-18T11:39:31.897000Z</published>
+    <updated>2026-12-18T11:39:31.897000Z</updated>
+    <summary type="text">Frontend · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Frontend" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004</id>
+    <title>Senior Observability Architect | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004" />
+    <published>2026-12-17T17:22:19Z</published>
+    <updated>2026-12-17T17:22:19Z</updated>
+    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Germany (+1) · Remote · Salary: €140K – €160K / year · Stack: Kubernetes · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167685135</id>
+    <title>Internship in GenAI Knowledge Assistant for Engineering — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167685135" />
+    <published>2026-12-17T14:36:01.071000Z</published>
+    <updated>2026-12-17T14:36:01.071000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809</id>
     <title>Machine Learning Engineer for AI Engines — Qonto (France)</title>
@@ -137,6 +165,15 @@
     <category term="Node.js" />
     <category term="AWS" />
     <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://stripe.com/jobs/search?gh_jid=8468513</id>
+    <title>Business Systems Engineer, ProServ Operations — Stripe (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8468513" />
+    <published>2026-12-16T11:53:19Z</published>
+    <updated>2026-12-16T11:53:19Z</updated>
+    <summary type="text">DevOps / Cloud · Ireland (+1) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000167380829</id>
@@ -306,15 +343,6 @@
     <updated>2026-12-14T10:57:31.967000Z</updated>
     <summary type="text">DevOps / Cloud · Germany · On-site · Apply directly via ashby</summary>
     <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166897790</id>
-    <title>Global Operations and Quality Support for Quality Assurance (m/f/div.) — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166897790" />
-    <published>2026-12-14T09:19:03.138000Z</published>
-    <updated>2026-12-14T09:19:03.138000Z</updated>
-    <summary type="text">QA / Test · Senior · Germany (+1) · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="QA / Test" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000166896109</id>
@@ -561,38 +589,5 @@
     <category term="Python" />
     <category term="SQL" />
     <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c</id>
-    <title>Senior AI Engineer 🇪🇺 — Pennylane (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c" />
-    <published>2026-12-04T14:45:55.684000Z</published>
-    <updated>2026-12-04T14:45:55.684000Z</updated>
-    <summary type="text">AI / ML · Senior · France (+4) · Remote · Stack: LLM, Python, Ruby, RAG, Kubernetes, AWS · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Python" />
-    <category term="Ruby" />
-    <category term="RAG" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165255380</id>
-    <title>Development Engineer for MEMS Technology (f/m/div.) — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165255380" />
-    <published>2026-12-04T14:39:13.374000Z</published>
-    <updated>2026-12-04T14:39:13.374000Z</updated>
-    <summary type="text">Software Engineering · Mid-Level · Germany · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5059039101</id>
-    <title>( Junior) AIT Engineer, Spectrum AIT (m/f/d) — Isar Aerospace (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5059039101" />
-    <published>2026-12-04T12:11:47Z</published>
-    <updated>2026-12-04T12:11:47Z</updated>
-    <summary type="text">Software Engineering · Junior / New Grad · Germany · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
   </entry>
 </feed>
