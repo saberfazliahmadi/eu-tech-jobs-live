@@ -3,11 +3,11 @@
 
 # 🇨🇿 Czechia Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Czechia. **2 active jobs** · last sync `2026-12-18T12:56:22Z`.
+Fresh, English-friendly tech & AI roles in Czechia. **2 active jobs** · last sync `2026-12-19T12:24:55Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Rohlik Group** | Kontrolor kvality / QA Lead | QA / Test · Staff / Principal / Lead | 🇨🇿 Czechia · On-site | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/rohlik/577eadec-5119-4ba3-a7ba-57bcc92e3293) |
-| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
+| **Rohlik Group** | Kontrolor kvality / QA Lead | QA / Test · Staff / Principal / Lead | 🇨🇿 Czechia · On-site | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/rohlik/577eadec-5119-4ba3-a7ba-57bcc92e3293) |
+| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Czechia)

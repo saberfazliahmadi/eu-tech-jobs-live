@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-18T12:56:22Z</updated>
+  <updated>2026-12-19T12:24:55Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -11,6 +11,40 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8501891&amp;gh_jid=8501891</id>
+    <title>Software Engineer II - Kibana Platform Security — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8501891&amp;gh_jid=8501891" />
+    <published>2026-12-18T19:56:33Z</published>
+    <updated>2026-12-18T19:56:33Z</updated>
+    <summary type="text">Security · Mid-Level · United Kingdom (+4) · Salary: €50.9K – €80.5K / year · Visa likely (employer-level, unverified) · Stack: JavaScript, Security, TypeScript, Node.js · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="JavaScript" />
+    <category term="Security" />
+    <category term="TypeScript" />
+    <category term="Node.js" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/graphcore/jobs/8458643002</id>
+    <title>Director, Silicon DFT — Graphcore (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8458643002" />
+    <published>2026-12-18T16:09:40Z</published>
+    <updated>2026-12-18T16:09:40Z</updated>
+    <summary type="text">Embedded / Robotics · Manager / Director · United Kingdom · Visa offered (stated in posting) · Stack: Python · Apply directly via greenhouse</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Python" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8500728</id>
+    <title>Senior Application Security Engineer — Intercom (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8500728" />
+    <published>2026-12-18T14:30:07Z</published>
+    <updated>2026-12-18T14:30:07Z</updated>
+    <summary type="text">Security · Senior · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: Security, LLM · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004</id>
     <title>Senior Software Engineer (Data Governance), London or Lausanne — Isomorphic Labs (Switzerland)</title>
@@ -64,7 +98,7 @@
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8976624002</id>
-    <title>Engineering Manager, Gitlab Ecosystem — GitLab (United Kingdom)</title>
+    <title>Engineering Manager, GitLab Ecosystem — GitLab (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8976624002" />
     <published>2026-12-17T16:15:32Z</published>
     <updated>2026-12-17T16:15:32Z</updated>
@@ -150,83 +184,6 @@
     <category term="Embedded / Robotics" />
   </entry>
   <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296991004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296991004" />
-    <published>2026-12-16T22:18:36Z</published>
-    <updated>2026-12-16T22:18:36Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £107.1K – £133.8K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296990004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296990004" />
-    <published>2026-12-16T22:18:34Z</published>
-    <updated>2026-12-16T22:18:34Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €96.8K – €121.1K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004" />
-    <published>2026-12-16T22:18:32Z</published>
-    <updated>2026-12-16T22:18:32Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €121.1K – €151.4K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004" />
-    <published>2026-12-16T22:18:30Z</published>
-    <updated>2026-12-16T22:18:30Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €113K – €141.3K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296987004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote — Grafana Labs (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296987004" />
-    <published>2026-12-16T22:18:29Z</published>
-    <updated>2026-12-16T22:18:29Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 922.5K – 1,153.1K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296986004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Canada | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296986004" />
-    <published>2026-12-16T22:10:43Z</published>
-    <updated>2026-12-16T22:10:43Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004" />
-    <published>2026-12-16T22:09:35Z</published>
-    <updated>2026-12-16T22:09:35Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/deliveroo/jobs/8488083</id>
     <title>Senior Technical Programme Manager, Foundations — Deliveroo (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8488083" />
@@ -234,22 +191,6 @@
     <updated>2026-12-16T19:36:26Z</updated>
     <summary type="text">Other Tech · Senior · United Kingdom · Apply directly via greenhouse</summary>
     <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8989026002</id>
-    <title>Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff) — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8989026002" />
-    <published>2026-12-16T17:16:27Z</published>
-    <updated>2026-12-16T17:16:27Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Poland (+1) · Remote · Stack: Kubernetes, Ruby, Terraform, AWS, GCP, CI/CD, Security · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-    <category term="Ruby" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="CI/CD" />
-    <category term="Security" />
   </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8495047&amp;gh_jid=8495047</id>
@@ -602,5 +543,90 @@
     <updated>2026-12-09T11:49:50.838000Z</updated>
     <summary type="text">Software Engineering · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004</id>
+    <title>AI Staff Application Security Engineer | Sweden | Remote — Grafana Labs (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004" />
+    <published>2026-12-09T11:38:53Z</published>
+    <updated>2026-12-09T11:38:53Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 1,046.7K – 1,308.3K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004</id>
+    <title>AI Staff Application Security Engineer | Germany | Remote — Grafana Labs (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004" />
+    <published>2026-12-09T11:28:29Z</published>
+    <updated>2026-12-09T11:28:29Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €128K – €160K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004</id>
+    <title>AI Staff Application Security Engineer | Spain | Remote — Grafana Labs (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004" />
+    <published>2026-12-09T11:23:23Z</published>
+    <updated>2026-12-09T11:23:23Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €110K – €137K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004</id>
+    <title>AI Staff Application Security Engineer | Ireland | Remote — Grafana Labs (Ireland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004" />
+    <published>2026-12-09T11:17:18Z</published>
+    <updated>2026-12-09T11:17:18Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €137K – €172K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004</id>
+    <title>AI Staff Application Security Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004" />
+    <published>2026-12-09T10:31:46Z</published>
+    <updated>2026-12-09T10:31:46Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £121K – £152K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+    <category term="GCP" />
   </entry>
 </feed>

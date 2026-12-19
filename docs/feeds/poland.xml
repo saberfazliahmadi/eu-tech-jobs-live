@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-18T12:56:22Z</updated>
+  <updated>2026-12-19T12:24:55Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -62,22 +62,6 @@
     <category term="Kubernetes" />
     <category term="AWS" />
     <category term="GCP" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8989026002</id>
-    <title>Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff) — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8989026002" />
-    <published>2026-12-16T17:16:27Z</published>
-    <updated>2026-12-16T17:16:27Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Poland (+1) · Remote · Stack: Kubernetes, Ruby, Terraform, AWS, GCP, CI/CD, Security · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-    <category term="Ruby" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="CI/CD" />
     <category term="Security" />
   </entry>
   <entry>
@@ -335,16 +319,5 @@
     <category term="Java" />
     <category term="PostgreSQL" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/uipath/bb60f840-1745-4f5e-a48c-41d67993b1f4</id>
-    <title>Senior Solution Engineer — UiPath (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/bb60f840-1745-4f5e-a48c-41d67993b1f4" />
-    <published>2026-12-04T14:43:47.810000Z</published>
-    <updated>2026-12-04T14:43:47.810000Z</updated>
-    <summary type="text">Other Tech · Senior · Poland · Hybrid · Stack: LLM, Security · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="LLM" />
-    <category term="Security" />
   </entry>
 </feed>

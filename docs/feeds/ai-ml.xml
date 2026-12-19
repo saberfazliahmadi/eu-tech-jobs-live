@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-18T12:56:22Z</updated>
+  <updated>2026-12-19T12:24:55Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -11,6 +11,15 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167940974</id>
+    <title>Data Analytics Engineer II — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167940974" />
+    <published>2026-12-18T17:38:06.541000Z</published>
+    <updated>2026-12-18T17:38:06.541000Z</updated>
+    <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000167873082</id>
     <title>Data Analyst Forecasting ITSEE — Delivery Hero (Spain)</title>
@@ -142,83 +151,6 @@
     <updated>2026-12-17T06:29:30.068000Z</updated>
     <summary type="text">AI / ML · Intern / Working Student · Sweden · On-site · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296991004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296991004" />
-    <published>2026-12-16T22:18:36Z</published>
-    <updated>2026-12-16T22:18:36Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £107.1K – £133.8K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296990004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296990004" />
-    <published>2026-12-16T22:18:34Z</published>
-    <updated>2026-12-16T22:18:34Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €96.8K – €121.1K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004" />
-    <published>2026-12-16T22:18:32Z</published>
-    <updated>2026-12-16T22:18:32Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €121.1K – €151.4K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004" />
-    <published>2026-12-16T22:18:30Z</published>
-    <updated>2026-12-16T22:18:30Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €113K – €141.3K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296987004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote — Grafana Labs (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296987004" />
-    <published>2026-12-16T22:18:29Z</published>
-    <updated>2026-12-16T22:18:29Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 922.5K – 1,153.1K / year · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296986004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Canada | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296986004" />
-    <published>2026-12-16T22:10:43Z</published>
-    <updated>2026-12-16T22:10:43Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004</id>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004" />
-    <published>2026-12-16T22:09:35Z</published>
-    <updated>2026-12-16T22:09:35Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Germany (+4) · Remote · Stack: Python, PyTorch · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="PyTorch" />
   </entry>
   <entry>
     <id>https://jobs.lever.co/zopa/795859dc-ecef-4985-9c7c-e5d0993f2ca1</id>
@@ -464,6 +396,18 @@
     <category term="AI / ML" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f</id>
+    <title>Data Analyst - Growth &amp; Marketing — Satispay (Italy)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f" />
+    <published>2026-12-10T22:58:42Z</published>
+    <updated>2026-12-10T22:58:42Z</updated>
+    <summary type="text">Data · Italy · Hybrid · Salary: €43K – €50K / year · Stack: SQL, dbt, Databricks · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Databricks" />
+  </entry>
+  <entry>
     <id>https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0</id>
     <title>Senior Machine Learning Researcher — Malt (France)</title>
     <link rel="alternate" type="text/html" href="https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0" />
@@ -582,5 +526,24 @@
     <category term="dbt" />
     <category term="Airflow" />
     <category term="Databricks" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000165780224</id>
+    <title>Analytics Manager - CRM — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165780224" />
+    <published>2026-12-07T15:24:55.203000Z</published>
+    <updated>2026-12-07T15:24:55.203000Z</updated>
+    <summary type="text">Data · Manager / Director · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165736449</id>
+    <title>MLOps Engineer (f/m/div.) — Bosch (Portugal)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165736449" />
+    <published>2026-12-07T12:09:05.173000Z</published>
+    <updated>2026-12-07T12:09:05.173000Z</updated>
+    <summary type="text">AI / ML · Senior · Portugal · Hybrid · Stack: MLOps · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+    <category term="MLOps" />
   </entry>
 </feed>

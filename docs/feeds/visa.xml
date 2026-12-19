@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-18T12:56:22Z</updated>
+  <updated>2026-12-19T12:24:55Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -11,6 +11,81 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8501891&amp;gh_jid=8501891</id>
+    <title>Software Engineer II - Kibana Platform Security — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8501891&amp;gh_jid=8501891" />
+    <published>2026-12-18T19:56:33Z</published>
+    <updated>2026-12-18T19:56:33Z</updated>
+    <summary type="text">Security · Mid-Level · United Kingdom (+4) · Salary: €50.9K – €80.5K / year · Visa likely (employer-level, unverified) · Stack: JavaScript, Security, TypeScript, Node.js · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="JavaScript" />
+    <category term="Security" />
+    <category term="TypeScript" />
+    <category term="Node.js" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8501881&amp;gh_jid=8501881</id>
+    <title>Backend Software Engineer - Response Ops (Application Experience) — Elastic (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8501881&amp;gh_jid=8501881" />
+    <published>2026-12-18T19:51:25Z</published>
+    <updated>2026-12-18T19:51:25Z</updated>
+    <summary type="text">Backend · Greece (+3) · Salary: €50.9K – €80.5K / year · Visa likely (employer-level, unverified) · Stack: Node.js, TypeScript, JavaScript, Docker, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Node.js" />
+    <category term="TypeScript" />
+    <category term="JavaScript" />
+    <category term="Docker" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167940974</id>
+    <title>Data Analytics Engineer II — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167940974" />
+    <published>2026-12-18T17:38:06.541000Z</published>
+    <updated>2026-12-18T17:38:06.541000Z</updated>
+    <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/graphcore/jobs/8458643002</id>
+    <title>Director, Silicon DFT — Graphcore (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8458643002" />
+    <published>2026-12-18T16:09:40Z</published>
+    <updated>2026-12-18T16:09:40Z</updated>
+    <summary type="text">Embedded / Robotics · Manager / Director · United Kingdom · Visa offered (stated in posting) · Stack: Python · Apply directly via greenhouse</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Python" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167901729</id>
+    <title>Engineer II Backend (Quick Commerce - Content) — Delivery Hero (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167901729" />
+    <published>2026-12-18T14:41:50.404000Z</published>
+    <updated>2026-12-18T14:41:50.404000Z</updated>
+    <summary type="text">Backend · Mid-Level · Germany · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8500728</id>
+    <title>Senior Application Security Engineer — Intercom (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8500728" />
+    <published>2026-12-18T14:30:07Z</published>
+    <updated>2026-12-18T14:30:07Z</updated>
+    <summary type="text">Security · Senior · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: Security, LLM · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000167895099</id>
+    <title>Engineering Lead - Fincrime (AUP) — Wise (Estonia)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000167895099" />
+    <published>2026-12-18T14:14:04.340000Z</published>
+    <updated>2026-12-18T14:14:04.340000Z</updated>
+    <summary type="text">Engineering Management · Staff / Principal / Lead · Estonia · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Engineering Management" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000167873082</id>
     <title>Data Analyst Forecasting ITSEE — Delivery Hero (Spain)</title>
@@ -327,6 +402,15 @@
     <category term="Software Engineering" />
   </entry>
   <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167886669</id>
+    <title>Software Engineer — Delivery Hero (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167886669" />
+    <published>2026-12-09T21:15:28Z</published>
+    <updated>2026-12-09T21:15:28Z</updated>
+    <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a</id>
     <title>Sensor Calibration Engineering Manager — Wayve (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a" />
@@ -469,64 +553,5 @@
     <updated>2026-12-07T15:24:55.203000Z</updated>
     <summary type="text">Data · Manager / Director · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957</id>
-    <title>Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch — Elastic (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957" />
-    <published>2026-12-07T13:01:15Z</published>
-    <updated>2026-12-07T13:01:15Z</updated>
-    <summary type="text">Software Engineering · Senior · Spain (+8) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java, PostgreSQL, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="PostgreSQL" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8418949&amp;gh_jid=8418949</id>
-    <title>Senior Software Developer - Storage Engine, Database Internals - Elasticsearch — Elastic (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8418949&amp;gh_jid=8418949" />
-    <published>2026-12-07T12:59:07Z</published>
-    <updated>2026-12-07T12:59:07Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom · Visa likely (employer-level, unverified) · Stack: Java, PostgreSQL, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="PostgreSQL" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/GetYourGuide/12922a16-8d39-4690-bad7-d7dfdf343733</id>
-    <title>Senior Data Analyst, Product — GetYourGuide (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/GetYourGuide/12922a16-8d39-4690-bad7-d7dfdf343733" />
-    <published>2026-12-05T10:53:11.984000Z</published>
-    <updated>2026-12-05T10:53:11.984000Z</updated>
-    <summary type="text">Data · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Python, SQL, LLM · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448</id>
-    <title>Senior Full Stack Engineer - Observability — Elastic (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448" />
-    <published>2026-12-04T13:42:51Z</published>
-    <updated>2026-12-04T13:42:51Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Greece (+1) · Salary: €61.1K – €96.6K / year · Visa likely (employer-level, unverified) · Stack: TypeScript, Go, Node.js · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="TypeScript" />
-    <category term="Go" />
-    <category term="Node.js" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/intercom/jobs/8446044</id>
-    <title>Senior Application Security Engineer — Intercom (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8446044" />
-    <published>2026-12-04T13:37:17Z</published>
-    <updated>2026-12-04T13:37:17Z</updated>
-    <summary type="text">Security · Senior · Ireland · Visa likely (employer-level, unverified) · Stack: Security, LLM · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
   </entry>
 </feed>
