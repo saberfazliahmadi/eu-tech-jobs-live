@@ -1,14 +1,14 @@
-# LinkedIn Weekly Digest — 19 Dec 2026
+# LinkedIn Weekly Digest — 20 Dec 2026
 
-Auto-drafted from `data/weekly_stats.json` (window 2026-12-12T12:24:55Z → 2026-12-19T12:24:55Z). Review before posting.
+Auto-drafted from `data/weekly_stats.json` (window 2026-12-13T12:31:23Z → 2026-12-20T12:31:23Z). Review before posting.
 
 ## Post 1 — Weekly Market Pulse
 
-🇪🇺 EU Tech & AI job market — week of 19 Dec 2026
+🇪🇺 EU Tech & AI job market — week of 20 Dec 2026
 
-This week we scanned 11,371 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
+This week we scanned 11,358 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
 
-11,168 of them (98.2%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
+11,155 of them (98.2%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
 
 What's left: 203 fresh, English-friendly tech roles across 55 companies — 111 of them new in the last 7 days.
 

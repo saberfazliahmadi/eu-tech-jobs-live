@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-19T12:24:55Z",
+  "generated_at": "2026-12-20T12:31:23Z",
   "window": {
-    "start_utc": "2026-12-12T12:24:55Z",
-    "end_utc": "2026-12-19T12:24:55Z",
+    "start_utc": "2026-12-13T12:31:23Z",
+    "end_utc": "2026-12-20T12:31:23Z",
     "days": 7
   },
   "max_age_days": 14,
   "headline": {
     "active_fresh_jobs": 203,
     "new_in_last_7d": 111,
-    "new_in_last_24h": 9,
+    "new_in_last_24h": 0,
     "active_companies": 55,
-    "raw_jobs_scanned": 11371,
-    "ghost_and_noise_filtered": 11168,
+    "raw_jobs_scanned": 11358,
+    "ghost_and_noise_filtered": 11155,
     "visa_likely_jobs": 52,
     "remote_jobs": 30,
     "intern_working_student_jobs": 9,

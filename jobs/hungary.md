@@ -3,20 +3,20 @@
 
 # 🇭🇺 Hungary Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Hungary. **11 active jobs** · last sync `2026-12-19T12:24:55Z`.
+Fresh, English-friendly tech & AI roles in Hungary. **11 active jobs** · last sync `2026-12-20T12:31:23Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | PLC programozó \| PLC Programmer | Software Engineering · Manager / Director | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167605115) |
-| **Bosch** | Senior / Medior Fullstack (Java) Developer | Full-Stack · Senior · `Java` | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167224949) |
-| **Wise** | Senior Backend Engineer - Case Lifecycle Platform | Backend · Senior | 🇭🇺 Hungary · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000167125259) |
-| **Bosch** | AI Engineer – Agentic AI | AI / ML · Senior | 🇭🇺 Hungary · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167376654) |
-| **ElevenLabs** | Safety Engineer (Backend Leaning) | Backend · `Python`, `React`, `Redis` | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
-| **Wise** | Backend Engineer - Account Capabilities Team | Backend · Senior | 🇭🇺 Hungary · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000166947340) |
-| **Bosch** | AI & Software Developer | Software Engineering · Manager / Director | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166669955) |
-| **Bosch** | MES Application Engineer (Manufacturing & Traceability Systems) | Other Tech · Mid-Level | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166640914) |
-| **Bosch** | Backend development és QA support gyakornok | QA / Test · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166600359) |
-| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
-| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
+| **Bosch** | PLC programozó \| PLC Programmer | Software Engineering · Manager / Director | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167605115) |
+| **Bosch** | Senior / Medior Fullstack (Java) Developer | Full-Stack · Senior · `Java` | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167224949) |
+| **Wise** | Senior Backend Engineer - Case Lifecycle Platform | Backend · Senior | 🇭🇺 Hungary · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000167125259) |
+| **Bosch** | AI Engineer – Agentic AI | AI / ML · Senior | 🇭🇺 Hungary · On-site | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167376654) |
+| **ElevenLabs** | Safety Engineer (Backend Leaning) | Backend · `Python`, `React`, `Redis` | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
+| **Wise** | Backend Engineer - Account Capabilities Team | Backend · Senior | 🇭🇺 Hungary · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000166947340) |
+| **Bosch** | AI & Software Developer | Software Engineering · Manager / Director | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166669955) |
+| **Bosch** | MES Application Engineer (Manufacturing & Traceability Systems) | Other Tech · Mid-Level | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166640914) |
+| **Bosch** | Backend development és QA support gyakornok | QA / Test · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166600359) |
+| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
+| **Elastic** | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Software Engineering · Senior · `Java`, `PostgreSQL`, `CI/CD` | 🇪🇸 Spain +8 | 🛂 Visa Likely · 💰 €67K – €106K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Hungary)

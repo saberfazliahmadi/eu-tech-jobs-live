@@ -3,20 +3,20 @@
 
 # 🇸🇪 Sweden Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Sweden. **11 active jobs** · last sync `2026-12-19T12:24:55Z`.
+Fresh, English-friendly tech & AI roles in Sweden. **11 active jobs** · last sync `2026-12-20T12:31:23Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Lovable** | Partner Systems Engineer | DevOps / Cloud | 🇸🇪 Sweden +1 · On-site | 🚫 No Sponsorship · 💰 $141.5K – $192K • Offers Equity · `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66) |
-| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167596321) |
-| **Legora** | Solutions Architect - Stockholm | Other Tech · Staff / Principal / Lead · `LLM`, `Security` | 🇸🇪 Sweden · On-site | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/legora/393f0491-8be5-41f9-a3e6-58392457848d) |
-| **Truecaller** | Engineering Manager | Engineering Management · Manager / Director · `AWS`, `GCP`, `Azure` | 🇸🇪 Sweden | `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8222926) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| Sweden \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇸🇪 Sweden +4 · Remote | 💰 SEK 1,046.7K – 1,308.3K / year · `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| Germany \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇩🇪 Germany +4 · Remote | 💰 €128K – €160K / year · `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| Spain \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇪🇸 Spain +4 · Remote | 💰 €110K – €137K / year · `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| Ireland \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇮🇪 Ireland +4 · Remote | 💰 €137K – €172K / year · `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004) |
-| **Truecaller** | Senior Staff Infrastructure Engineer | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes`, `Python`, `Go` | 🇸🇪 Sweden | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8467690) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| UK \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇬🇧 United Kingdom +4 · Remote | 💰 £121K – £152K / year · `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004) |
-| **Lovable** | Payments Engineer | Software Engineering | 🇸🇪 Sweden · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/lovable/8d462bf0-81a4-41b8-adcb-e83181178604) |
+| **Lovable** | Partner Systems Engineer | DevOps / Cloud | 🇸🇪 Sweden +1 · On-site | 🚫 No Sponsorship · 💰 $141.5K – $192K • Offers Equity · `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66) |
+| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167596321) |
+| **Legora** | Solutions Architect - Stockholm | Other Tech · Staff / Principal / Lead · `LLM`, `Security` | 🇸🇪 Sweden · On-site | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/legora/393f0491-8be5-41f9-a3e6-58392457848d) |
+| **Truecaller** | Engineering Manager | Engineering Management · Manager / Director · `AWS`, `GCP`, `Azure` | 🇸🇪 Sweden | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8222926) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| Sweden \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇸🇪 Sweden +4 · Remote | 💰 SEK 1,046.7K – 1,308.3K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| Germany \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇩🇪 Germany +4 · Remote | 💰 €128K – €160K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| Spain \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇪🇸 Spain +4 · Remote | 💰 €110K – €137K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| Ireland \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇮🇪 Ireland +4 · Remote | 💰 €137K – €172K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004) |
+| **Truecaller** | Senior Staff Infrastructure Engineer | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes`, `Python`, `Go` | 🇸🇪 Sweden | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8467690) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| UK \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇬🇧 United Kingdom +4 · Remote | 💰 £121K – £152K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004) |
+| **Lovable** | Payments Engineer | Software Engineering | 🇸🇪 Sweden · On-site | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/lovable/8d462bf0-81a4-41b8-adcb-e83181178604) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Sweden)
