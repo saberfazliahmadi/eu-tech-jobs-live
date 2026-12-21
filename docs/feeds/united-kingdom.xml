@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-20T12:31:23Z</updated>
+  <updated>2026-12-21T15:39:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -11,6 +11,32 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/DeepL/b4166ee6-5fab-4d97-afd2-7d2f3d29848f</id>
+    <title>Site Reliability Engineer — DeepL (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/DeepL/b4166ee6-5fab-4d97-afd2-7d2f3d29848f" />
+    <published>2026-12-21T10:22:51.586000Z</published>
+    <updated>2026-12-21T10:22:51.586000Z</updated>
+    <summary type="text">DevOps / Cloud · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Stack: LLM, Kubernetes, AWS · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="LLM" />
+    <category term="Kubernetes" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8982684002</id>
+    <title>Staff Backend Engineer (Go), Application Lifecycle — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8982684002" />
+    <published>2026-12-21T09:17:40Z</published>
+    <updated>2026-12-21T09:17:40Z</updated>
+    <summary type="text">Backend · Staff / Principal / Lead · United Kingdom (+1) · Remote · Stack: Go, Kubernetes, Terraform, Linux, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Linux" />
+    <category term="Security" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8501891&amp;gh_jid=8501891</id>
     <title>Software Engineer II - Kibana Platform Security — Elastic (United Kingdom)</title>
@@ -59,6 +85,19 @@
     <category term="GCP" />
   </entry>
   <entry>
+    <id>https://job-boards.greenhouse.io/graphcore/jobs/8990177002</id>
+    <title>Senior Software Engineer in Test - Firmware &amp; Systems — Graphcore (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8990177002" />
+    <published>2026-12-18T08:48:46Z</published>
+    <updated>2026-12-18T08:48:46Z</updated>
+    <summary type="text">Embedded / Robotics · Senior · United Kingdom (+1) · Salary: PLN 260.4K – 352.2K / year · No visa sponsorship (stated in posting) · Stack: Embedded, Python, C++, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Embedded" />
+    <category term="Python" />
+    <category term="C++" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f</id>
     <title>Senior Technical Program Manager - AV Engineering — Wayve (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f" />
@@ -66,15 +105,6 @@
     <updated>2026-12-17T20:39:41.520000Z</updated>
     <summary type="text">Other Tech · Senior · United Kingdom · Hybrid · Visa offered (stated in posting) · Apply directly via ashby</summary>
     <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66</id>
-    <title>Partner Systems Engineer — Lovable (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66" />
-    <published>2026-12-17T18:51:58.830000Z</published>
-    <updated>2026-12-17T18:51:58.830000Z</updated>
-    <summary type="text">DevOps / Cloud · Sweden (+1) · On-site · Salary: $141.5K – $192K • Offers Equity · No visa sponsorship (stated in posting) · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004</id>
@@ -465,15 +495,6 @@
     <category term="Computer Vision" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000166291229</id>
-    <title>Lead Data Scientist - ML Research Lab — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166291229" />
-    <published>2026-12-09T18:08:27.812000Z</published>
-    <updated>2026-12-09T18:08:27.812000Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
     <id>https://job-boards.greenhouse.io/tide/jobs/8229886003</id>
     <title>Senior Staff Software Engineer, Agentic Platform — Tide (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/tide/jobs/8229886003" />
@@ -602,23 +623,6 @@
     <published>2026-12-09T11:17:18Z</published>
     <updated>2026-12-09T11:17:18Z</updated>
     <summary type="text">Security · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €137K – €172K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004</id>
-    <title>AI Staff Application Security Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004" />
-    <published>2026-12-09T10:31:46Z</published>
-    <updated>2026-12-09T10:31:46Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £121K – £152K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
     <category term="Security" />
     <category term="Security" />
     <category term="LLM" />

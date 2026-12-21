@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-20T12:31:23Z</updated>
+  <updated>2026-12-21T15:39:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -11,6 +11,86 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://1komma5grad.jobs.personio.de/job/2946029</id>
+    <title>(Senior) Software Engineer - Device Connectivity (Go) (m/f/d) — 1KOMMA5° (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://1komma5grad.jobs.personio.de/job/2946029" />
+    <published>2026-12-21T15:39:43.237573Z</published>
+    <updated>2026-12-21T15:39:43.237573Z</updated>
+    <summary type="text">Software Engineering · Senior · Germany · Remote · Stack: Go, CI/CD, GCP · Apply directly via personio</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="CI/CD" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8977395002</id>
+    <title>Staff Software Engineer, Security Platform: Dependency Firewall and Build Security — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8977395002" />
+    <published>2026-12-21T15:01:46Z</published>
+    <updated>2026-12-21T15:01:46Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Remote · Salary: PLN 328K – 492K / year · Stack: Ruby, Go, CI/CD, Rust, Security · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Ruby" />
+    <category term="Go" />
+    <category term="CI/CD" />
+    <category term="Rust" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8977372002</id>
+    <title>Senior Software Engineer (Go), Security Platform: Secrets Manager — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8977372002" />
+    <published>2026-12-21T14:29:48Z</published>
+    <updated>2026-12-21T14:29:48Z</updated>
+    <summary type="text">Software Engineering · Manager / Director · Poland · Remote · Salary: PLN 272K – 408K / year · Stack: Go, Ruby, Kubernetes, PostgreSQL, Terraform, CI/CD, Security · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="Ruby" />
+    <category term="Kubernetes" />
+    <category term="PostgreSQL" />
+    <category term="Terraform" />
+    <category term="CI/CD" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8977328002</id>
+    <title>Staff Software Engineer (Go), Security Platform: Secrets Manager — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8977328002" />
+    <published>2026-12-21T14:17:33Z</published>
+    <updated>2026-12-21T14:17:33Z</updated>
+    <summary type="text">Software Engineering · Manager / Director · Poland · Remote · Salary: PLN 328K – 492K / year · Stack: Go, Ruby, Kubernetes, PostgreSQL, Terraform, Security · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="Ruby" />
+    <category term="Kubernetes" />
+    <category term="PostgreSQL" />
+    <category term="Terraform" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004</id>
+    <title>Senior Solutions Engineer | France | Remote — Grafana Labs (France)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004" />
+    <published>2026-12-21T12:46:11Z</published>
+    <updated>2026-12-21T12:46:11Z</updated>
+    <summary type="text">Other Tech · Senior · France · Remote · Salary: €127K – €150K / year · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8982684002</id>
+    <title>Staff Backend Engineer (Go), Application Lifecycle — GitLab (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8982684002" />
+    <published>2026-12-21T09:17:40Z</published>
+    <updated>2026-12-21T09:17:40Z</updated>
+    <summary type="text">Backend · Staff / Principal / Lead · United Kingdom (+1) · Remote · Stack: Go, Kubernetes, Terraform, Linux, Security · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Linux" />
+    <category term="Security" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000167869290</id>
     <title>Software Engineer AI &amp; Full-Stack Senior — Bosch (Romania)</title>
@@ -217,15 +297,6 @@
     <category term="Rust" />
     <category term="Ruby" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167886669</id>
-    <title>Software Engineer — Delivery Hero (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167886669" />
-    <published>2026-12-09T21:15:28Z</published>
-    <updated>2026-12-09T21:15:28Z</updated>
-    <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
   </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8979358002</id>

@@ -3,14 +3,14 @@
 
 # 🇮🇹 Italy Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Italy. **5 active jobs** · last sync `2026-12-20T12:31:23Z`.
+Fresh, English-friendly tech & AI roles in Italy. **5 active jobs** · last sync `2026-12-21T15:39:43Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 1d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
-| **Qonto** | Machine Learning Engineer for AI Engines | AI / ML · `Python`, `LLM`, `MLOps` | 🇫🇷 France +3 · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809) |
-| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
-| **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level · `Python`, `SQL`, `Scikit-learn` | 🇮🇹 Italy | 🛂 Visa Likely · `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c) |
-| **Satispay** | Data Analyst - Growth & Marketing | Data · `SQL`, `dbt`, `Databricks` | 🇮🇹 Italy · Hybrid | 💰 €43K – €50K / year · `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f) |
+| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 2d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
+| **Qonto** | Machine Learning Engineer for AI Engines | AI / ML · `Python`, `LLM`, `MLOps` | 🇫🇷 France +3 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809) |
+| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
+| **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level · `Python`, `SQL`, `Scikit-learn` | 🇮🇹 Italy | 🛂 Visa Likely · `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c) |
+| **Satispay** | Data Analyst - Growth & Marketing | Data · `SQL`, `dbt`, `Databricks` | 🇮🇹 Italy · Hybrid | 💰 €43K – €50K / year · `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy)

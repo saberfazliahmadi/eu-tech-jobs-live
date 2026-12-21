@@ -3,11 +3,10 @@
 
 # 🇪🇪 Estonia Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Estonia. **2 active jobs** · last sync `2026-12-20T12:31:23Z`.
+Fresh, English-friendly tech & AI roles in Estonia. **1 active job** · last sync `2026-12-21T15:39:43Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Wise** | Engineering Lead - Fincrime (AUP) | Engineering Management · Staff / Principal / Lead | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000167895099) |
-| **Wise** | Senior Software Engineer- Risk & Control Governance team | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000167438609) |
+| **Wise** | Senior Software Engineer- Risk & Control Governance team | Software Engineering · Senior | 🇪🇪 Estonia · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000167438609) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Estonia)

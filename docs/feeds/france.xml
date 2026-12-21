@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-20T12:31:23Z</updated>
+  <updated>2026-12-21T15:39:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -11,6 +11,36 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.lever.co/scaleway/6f6b72b0-1b4b-479d-8e85-701cf4f983e2</id>
+    <title>Network Engineer — Scaleway (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/scaleway/6f6b72b0-1b4b-479d-8e85-701cf4f983e2" />
+    <published>2026-12-21T15:11:42.318000Z</published>
+    <updated>2026-12-21T15:11:42.318000Z</updated>
+    <summary type="text">DevOps / Cloud · France · Hybrid · Stack: Python · Apply directly via lever</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Python" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004</id>
+    <title>Senior Solutions Engineer | France | Remote — Grafana Labs (France)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004" />
+    <published>2026-12-21T12:46:11Z</published>
+    <updated>2026-12-21T12:46:11Z</updated>
+    <summary type="text">Other Tech · Senior · France · Remote · Salary: €127K – €150K / year · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c</id>
+    <title>Software Engineer GO - IAM &amp; API Gateway — Scaleway (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c" />
+    <published>2026-12-21T11:24:50.891000Z</published>
+    <updated>2026-12-21T11:24:50.891000Z</updated>
+    <summary type="text">Software Engineering · France (+1) · Hybrid · Stack: CI/CD, SQL · Apply directly via lever</summary>
+    <category term="Software Engineering" />
+    <category term="CI/CD" />
+    <category term="SQL" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809</id>
     <title>Machine Learning Engineer for AI Engines — Qonto (France)</title>

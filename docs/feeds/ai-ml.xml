@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-20T12:31:23Z</updated>
+  <updated>2026-12-21T15:39:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -21,11 +21,11 @@
     <category term="Data" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167873082</id>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168209054</id>
     <title>Data Analyst Forecasting ITSEE — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167873082" />
-    <published>2026-12-18T12:34:10.884000Z</published>
-    <updated>2026-12-18T12:34:10.884000Z</updated>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168209054" />
+    <published>2026-12-18T12:56:22Z</published>
+    <updated>2026-12-18T12:56:22Z</updated>
     <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
   </entry>
@@ -92,6 +92,15 @@
     <category term="AI / ML" />
   </entry>
   <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168250950</id>
+    <title>AI-Native Software Engineering Intern — Bosch (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168250950" />
+    <published>2026-12-17T13:20:13Z</published>
+    <updated>2026-12-17T13:20:13Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · Sweden · On-site · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000167658299</id>
     <title>AI Security Engineer (f/m) — Bosch (Poland)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167658299" />
@@ -141,15 +150,6 @@
     <published>2026-12-17T08:15:43.626000Z</published>
     <updated>2026-12-17T08:15:43.626000Z</updated>
     <summary type="text">AI / ML · Senior · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167596321</id>
-    <title>AI-Native Software Engineering Intern — Bosch (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167596321" />
-    <published>2026-12-17T06:29:30.068000Z</published>
-    <updated>2026-12-17T06:29:30.068000Z</updated>
-    <summary type="text">AI / ML · Intern / Working Student · Sweden · On-site · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
   </entry>
   <entry>
@@ -304,11 +304,11 @@
     <category term="AI / ML" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166940039</id>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168239874</id>
     <title>Sr Data Analyst CPO Optimization — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166940039" />
-    <published>2026-12-14T12:49:59.694000Z</published>
-    <updated>2026-12-14T12:49:59.694000Z</updated>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168239874" />
+    <published>2026-12-15T02:00:15Z</published>
+    <updated>2026-12-15T02:00:15Z</updated>
     <summary type="text">Data · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
   </entry>
@@ -431,15 +431,6 @@
     <category term="AI / ML" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000166291229</id>
-    <title>Lead Data Scientist - ML Research Lab — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166291229" />
-    <published>2026-12-09T18:08:27.812000Z</published>
-    <updated>2026-12-09T18:08:27.812000Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
     <id>https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341</id>
     <title>Senior Data Product Engineer — HelloFresh (Poland)</title>
     <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341" />
@@ -487,24 +478,6 @@
     <category term="Kubernetes" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000166013224</id>
-    <title>Data Science Lead – KYC/Onboarding — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166013224" />
-    <published>2026-12-08T15:56:00.058000Z</published>
-    <updated>2026-12-08T15:56:00.058000Z</updated>
-    <summary type="text">Data · Staff / Principal / Lead · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165990035</id>
-    <title>Working Student Data Management &amp; Reporting — Bosch (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165990035" />
-    <published>2026-12-08T14:14:48.327000Z</published>
-    <updated>2026-12-08T14:14:48.327000Z</updated>
-    <summary type="text">Data · Intern / Working Student · Romania · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
     <id>https://jobs.smartrecruiters.com/Wise/744000165987350</id>
     <title>Senior Product Data Analyst - WISE Platform - Send for Partners — Wise (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165987350" />
@@ -526,24 +499,5 @@
     <category term="dbt" />
     <category term="Airflow" />
     <category term="Databricks" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000165780224</id>
-    <title>Analytics Manager - CRM — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000165780224" />
-    <published>2026-12-07T15:24:55.203000Z</published>
-    <updated>2026-12-07T15:24:55.203000Z</updated>
-    <summary type="text">Data · Manager / Director · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000165736449</id>
-    <title>MLOps Engineer (f/m/div.) — Bosch (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000165736449" />
-    <published>2026-12-07T12:09:05.173000Z</published>
-    <updated>2026-12-07T12:09:05.173000Z</updated>
-    <summary type="text">AI / ML · Senior · Portugal · Hybrid · Stack: MLOps · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-    <category term="MLOps" />
   </entry>
 </feed>

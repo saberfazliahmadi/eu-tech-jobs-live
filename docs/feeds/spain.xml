@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-20T12:31:23Z</updated>
+  <updated>2026-12-21T15:39:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -11,6 +11,25 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://stripe.com/jobs/search?gh_jid=8488438</id>
+    <title>Solutions Architect, Platforms — Stripe (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8488438" />
+    <published>2026-12-21T14:21:17Z</published>
+    <updated>2026-12-21T14:21:17Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · Spain · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168208649</id>
+    <title>Senior Backend Engineer, Golang - Quick Commerce — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168208649" />
+    <published>2026-12-21T11:03:43.227000Z</published>
+    <updated>2026-12-21T11:03:43.227000Z</updated>
+    <summary type="text">Backend · Senior · Spain · On-site · Visa likely (employer-level, unverified) · Stack: Go · Apply directly via smartrecruiters</summary>
+    <category term="Backend" />
+    <category term="Go" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8501891&amp;gh_jid=8501891</id>
     <title>Software Engineer II - Kibana Platform Security — Elastic (United Kingdom)</title>
@@ -48,11 +67,11 @@
     <category term="Data" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167873082</id>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168209054</id>
     <title>Data Analyst Forecasting ITSEE — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167873082" />
-    <published>2026-12-18T12:34:10.884000Z</published>
-    <updated>2026-12-18T12:34:10.884000Z</updated>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168209054" />
+    <published>2026-12-18T12:56:22Z</published>
+    <updated>2026-12-18T12:56:22Z</updated>
     <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
   </entry>
@@ -159,6 +178,15 @@
     <category term="Software Engineering" />
   </entry>
   <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168239874</id>
+    <title>Sr Data Analyst CPO Optimization — Delivery Hero (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168239874" />
+    <published>2026-12-15T02:00:15Z</published>
+    <updated>2026-12-15T02:00:15Z</updated>
+    <summary type="text">Data · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
     <title>Safety Engineer (Backend Leaning) — ElevenLabs (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95" />
@@ -174,15 +202,6 @@
     <category term="Kubernetes" />
     <category term="AWS" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166940039</id>
-    <title>Sr Data Analyst CPO Optimization — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166940039" />
-    <published>2026-12-14T12:49:59.694000Z</published>
-    <updated>2026-12-14T12:49:59.694000Z</updated>
-    <summary type="text">Data · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
   </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8313426&amp;gh_jid=8313426</id>
@@ -350,17 +369,5 @@
     <summary type="text">Security · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
     <category term="Security" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957</id>
-    <title>Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch — Elastic (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957" />
-    <published>2026-12-07T13:01:15Z</published>
-    <updated>2026-12-07T13:01:15Z</updated>
-    <summary type="text">Software Engineering · Senior · Spain (+8) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java, PostgreSQL, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="PostgreSQL" />
-    <category term="CI/CD" />
   </entry>
 </feed>

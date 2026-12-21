@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-20T12:31:23Z</updated>
+  <updated>2026-12-21T15:39:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -11,6 +11,38 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://1komma5grad.jobs.personio.de/job/2946029</id>
+    <title>(Senior) Software Engineer - Device Connectivity (Go) (m/f/d) — 1KOMMA5° (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://1komma5grad.jobs.personio.de/job/2946029" />
+    <published>2026-12-21T15:39:43.237573Z</published>
+    <updated>2026-12-21T15:39:43.237573Z</updated>
+    <summary type="text">Software Engineering · Senior · Germany · Remote · Stack: Go, CI/CD, GCP · Apply directly via personio</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="CI/CD" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168200370</id>
+    <title>Technology Development Engineer – SiC Power Semiconductors (w/m/div.) — Bosch (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168200370" />
+    <published>2026-12-21T10:22:57.074000Z</published>
+    <updated>2026-12-21T10:22:57.074000Z</updated>
+    <summary type="text">Software Engineering · Mid-Level · Germany · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://westwing.jobs.personio.de/job/2945054</id>
+    <title>Principal Engineer ERP (all genders) — Westwing (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://westwing.jobs.personio.de/job/2945054" />
+    <published>2026-12-21T09:49:34Z</published>
+    <updated>2026-12-21T09:49:34Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Germany · Stack: Azure, CI/CD · Apply directly via personio</summary>
+    <category term="Software Engineering" />
+    <category term="Azure" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000167901729</id>
     <title>Engineer II Backend (Quick Commerce - Content) — Delivery Hero (Germany)</title>

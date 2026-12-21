@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-20T12:31:23Z</updated>
+  <updated>2026-12-21T15:39:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -11,6 +11,77 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8977395002</id>
+    <title>Staff Software Engineer, Security Platform: Dependency Firewall and Build Security — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8977395002" />
+    <published>2026-12-21T15:01:46Z</published>
+    <updated>2026-12-21T15:01:46Z</updated>
+    <summary type="text">Software Engineering · Staff / Principal / Lead · Poland · Remote · Salary: PLN 328K – 492K / year · Stack: Ruby, Go, CI/CD, Rust, Security · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Ruby" />
+    <category term="Go" />
+    <category term="CI/CD" />
+    <category term="Rust" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8977372002</id>
+    <title>Senior Software Engineer (Go), Security Platform: Secrets Manager — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8977372002" />
+    <published>2026-12-21T14:29:48Z</published>
+    <updated>2026-12-21T14:29:48Z</updated>
+    <summary type="text">Software Engineering · Manager / Director · Poland · Remote · Salary: PLN 272K – 408K / year · Stack: Go, Ruby, Kubernetes, PostgreSQL, Terraform, CI/CD, Security · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="Ruby" />
+    <category term="Kubernetes" />
+    <category term="PostgreSQL" />
+    <category term="Terraform" />
+    <category term="CI/CD" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/gitlab/jobs/8977328002</id>
+    <title>Staff Software Engineer (Go), Security Platform: Secrets Manager — GitLab (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8977328002" />
+    <published>2026-12-21T14:17:33Z</published>
+    <updated>2026-12-21T14:17:33Z</updated>
+    <summary type="text">Software Engineering · Manager / Director · Poland · Remote · Salary: PLN 328K – 492K / year · Stack: Go, Ruby, Kubernetes, PostgreSQL, Terraform, Security · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Go" />
+    <category term="Ruby" />
+    <category term="Kubernetes" />
+    <category term="PostgreSQL" />
+    <category term="Terraform" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/graphcore/jobs/8988070002</id>
+    <title>Staff Software Engineer in Test - Firmware &amp; Systems — Graphcore (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8988070002" />
+    <published>2026-12-21T10:40:49Z</published>
+    <updated>2026-12-21T10:40:49Z</updated>
+    <summary type="text">Embedded / Robotics · Staff / Principal / Lead · Poland · Salary: PLN 350.7K – 474.4K / year · No visa sponsorship (stated in posting) · Stack: Embedded, Python, C++, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Embedded" />
+    <category term="Python" />
+    <category term="C++" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/graphcore/jobs/8990177002</id>
+    <title>Senior Software Engineer in Test - Firmware &amp; Systems — Graphcore (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8990177002" />
+    <published>2026-12-18T08:48:46Z</published>
+    <updated>2026-12-18T08:48:46Z</updated>
+    <summary type="text">Embedded / Robotics · Senior · United Kingdom (+1) · Salary: PLN 260.4K – 352.2K / year · No visa sponsorship (stated in posting) · Stack: Embedded, Python, C++, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Embedded" />
+    <category term="Python" />
+    <category term="C++" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/graphcore/jobs/8988104002</id>
     <title>Senior DevOps Engineer — Graphcore (Poland)</title>
@@ -307,17 +378,5 @@
     <category term="Docker" />
     <category term="Kubernetes" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957</id>
-    <title>Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch — Elastic (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957" />
-    <published>2026-12-07T13:01:15Z</published>
-    <updated>2026-12-07T13:01:15Z</updated>
-    <summary type="text">Software Engineering · Senior · Spain (+8) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: Java, PostgreSQL, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="PostgreSQL" />
-    <category term="CI/CD" />
   </entry>
 </feed>
