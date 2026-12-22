@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-21T15:39:43Z</updated>
+  <updated>2026-12-22T14:15:36Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -12,11 +12,40 @@
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/6be4bed3-22e6-4b4e-b13c-188563097a12</id>
+    <title>Engineering Director (100% Remote within Poland) — Docplanner (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/6be4bed3-22e6-4b4e-b13c-188563097a12" />
+    <published>2026-12-21T20:46:15.276000Z</published>
+    <updated>2026-12-21T20:46:15.276000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Poland · Remote · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/PostHog/f154781c-0777-4374-8108-5140de5f3871</id>
+    <title>Data Scientist (Sales) — PostHog (Remote (Europe))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/PostHog/f154781c-0777-4374-8108-5140de5f3871" />
+    <published>2026-12-21T17:18:46.677000Z</published>
+    <updated>2026-12-21T17:18:46.677000Z</updated>
+    <summary type="text">Data · Remote (Europe) · Remote · Stack: SQL, Python · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="Python" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/synthesia/d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17</id>
+    <title>Engineering Director — Synthesia (Remote (Europe))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/synthesia/d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17" />
+    <published>2026-12-21T16:13:10.637000Z</published>
+    <updated>2026-12-21T16:13:10.637000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · Remote (Europe) · Remote · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+  </entry>
+  <entry>
     <id>https://1komma5grad.jobs.personio.de/job/2946029</id>
     <title>(Senior) Software Engineer - Device Connectivity (Go) (m/f/d) — 1KOMMA5° (Germany)</title>
     <link rel="alternate" type="text/html" href="https://1komma5grad.jobs.personio.de/job/2946029" />
-    <published>2026-12-21T15:39:43.237573Z</published>
-    <updated>2026-12-21T15:39:43.237573Z</updated>
+    <published>2026-12-21T15:39:43Z</published>
+    <updated>2026-12-21T15:39:43Z</updated>
     <summary type="text">Software Engineering · Senior · Germany · Remote · Stack: Go, CI/CD, GCP · Apply directly via personio</summary>
     <category term="Software Engineering" />
     <category term="Go" />
@@ -166,23 +195,6 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809</id>
-    <title>Machine Learning Engineer for AI Engines — Qonto (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809" />
-    <published>2026-12-17T11:09:18.822000Z</published>
-    <updated>2026-12-17T11:09:18.822000Z</updated>
-    <summary type="text">AI / ML · France (+3) · Remote · Stack: Python, LLM, MLOps, FastAPI, PostgreSQL, Kafka, Airflow, Snowflake · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="MLOps" />
-    <category term="FastAPI" />
-    <category term="PostgreSQL" />
-    <category term="Kafka" />
-    <category term="Airflow" />
-    <category term="Snowflake" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000167380829</id>

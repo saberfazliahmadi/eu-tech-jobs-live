@@ -3,51 +3,53 @@
 
 # 🤖 AI, ML & Data Jobs in Europe
 
-Fresh AI / ML and Data roles across Europe. **42 active jobs** · last sync `2026-12-21T15:39:43Z`.
+Fresh AI / ML and Data roles across Europe. **44 active jobs** · last sync `2026-12-22T14:15:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Delivery Hero** | Data Analytics Engineer II | Data · Mid-Level | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000167940974) |
-| **Delivery Hero** | Data Analyst Forecasting ITSEE | Data · Mid-Level | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168209054) |
-| **Nexthink** | Senior AI Agent Engineer | AI / ML · Senior | 🇪🇸 Spain · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000167867293) |
-| **Supercell** | Senior Machine Learning Engineer | AI / ML · Senior · `Spark`, `Databricks`, `Python` | 🇫🇮 Finland · On-site | 🛂 Visa Likely · `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f) |
-| **Bosch** | AI Forward Deployed Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167768204) |
-| **Bosch** | AI Engineering Manager (f/m/div.) | AI / ML · Manager / Director | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167767309) |
-| **Bosch** | AI Analytics Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167766819) |
+| **Bosch** | Senior Data Engineer for Connected Services | Data · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 🔥 <1h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168530880) |
+| **Isar Aerospace** | Forward Deployed AI Engineer (f/m/d) | AI / ML · `Python`, `LLM` | 🇩🇪 Germany | `Greenhouse` | 🔥 <1h · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101) |
+| **Delivery Hero** | Data Analyst Partner Revenue Global | Data · Mid-Level | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 🔥 <1h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168520395) |
+| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 🔥 3h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
+| **Black Forest Labs** | Member of Technical Staff – Research (Efficiency) | AI / ML · Staff / Principal / Lead · `PyTorch` | 🇩🇪 Germany · On-site | `Ashby` | 🔥 13h · [Apply ↗](https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c) |
+| **PostHog** | Data Scientist (Sales) | Data · `SQL`, `Python` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 🔥 20h · [Apply ↗](https://jobs.ashbyhq.com/PostHog/f154781c-0777-4374-8108-5140de5f3871) |
+| **Delivery Hero** | Data Analytics Engineer II | Data · Mid-Level | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000167940974) |
+| **Delivery Hero** | Data Analyst Forecasting ITSEE | Data · Mid-Level | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168493330) |
+| **Nexthink** | Senior AI Agent Engineer | AI / ML · Senior | 🇪🇸 Spain · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000167867293) |
+| **Supercell** | Senior Machine Learning Engineer | AI / ML · Senior · `Spark`, `Databricks`, `Python` | 🇫🇮 Finland · On-site | 🛂 Visa Likely · `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f) |
+| **Bosch** | AI Forward Deployed Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167768204) |
+| **Bosch** | AI Engineering Manager (f/m/div.) | AI / ML · Manager / Director | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167767309) |
+| **Bosch** | AI Analytics Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167766819) |
 | **Bosch** | Internship in GenAI Knowledge Assistant for Engineering | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) |
-| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
-| **Bosch** | AI Security Engineer (f/m) | AI / ML · Senior · `Security` | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167658299) |
-| **GitLab** | Senior Backend Engineer (Python), AI Platform: AI Model Services | AI / ML · Senior · `Python`, `Ruby`, `LLM` | 🇵🇱 Poland +1 · Remote | 💰 PLN 272K – 408K / year · `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8988355002) |
-| **Qonto** | Machine Learning Engineer for AI Engines | AI / ML · `Python`, `LLM`, `MLOps` | 🇫🇷 France +3 · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809) |
-| **SIXT** | Cloud, Application & AI Security Analyst (m/f/d) | AI / ML · Senior · Contract | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000167608517) |
-| **Zopa** | Process Automation & AI Lead | AI / ML · Staff / Principal / Lead · `Python` | 🇬🇧 United Kingdom · Hybrid | `Lever` | 5d · [Apply ↗](https://jobs.lever.co/zopa/795859dc-ecef-4985-9c7c-e5d0993f2ca1) |
-| **ICEYE** | AI Solutions Engineer | AI / ML · `PostgreSQL`, `Python`, `TypeScript` | 🇫🇮 Finland · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8) |
-| **Bosch** | Public Cloud Data Engineer (f/m) | Data · Mid-Level | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167412474) |
-| **HelloFresh** | Senior Data Analyst, People Data Products | Data · Senior · `Databricks`, `SQL`, `dbt` | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8353083?gh_jid=8353083) |
-| **UiPath** | Senior Applied Scientist | AI / ML · Senior · `LLM`, `Python`, `RAG` | 🇷🇴 Romania · On-site | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/uipath/a324180c-1256-4dcb-9bc2-8940b10b2019) |
-| **Ubisoft** | Data Analyst \[The Division 2\] | Data · Senior | 🇷🇴 Romania · On-site | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000167370275) |
-| **SIXT** | (Senior) AI Engineer Pricing & Yield Management (m/f/d) | AI / ML · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000167238225) |
-| **Bosch** | Internship IoT, Software & GenAI | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
-| **Isar Aerospace** | Data Analyst (m/f/d) | Data · `Python`, `SQL` | 🇩🇪 Germany | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077909101) |
-| **Cognite** | Data Engineer | Data · `Python`, `SQL`, `Java` | 🇩🇪 Germany +1 | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101) |
-| **Pleo** | Senior Fullstack Data Analyst (Commercial Analytics) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Hybrid | 💰 £64K – £76K / year · `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58) |
-| **FINN** | AI Analytics Engineer (m/f/x) | AI / ML · `Python`, `SQL`, `LLM` | 🇩🇪 Germany · On-site | 💰 EUR 63,000 - 73,000 per year · `Lever` | 6d · [Apply ↗](https://jobs.lever.co/finn/4331d901-4d33-487c-ac94-53a3b63c21b7) |
-| **Bosch** | AI Engineer – Agentic AI | AI / ML · Senior | 🇭🇺 Hungary · On-site | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167376654) |
-| **Delivery Hero** | Sr Data Analyst CPO Optimization | Data · Senior | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168239874) |
-| **GetYourGuide** | Data Science Manager, Activity Ranking | Data · Manager / Director · `MLOps`, `Python`, `Spark` | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/GetYourGuide/f79f44a2-8ab9-4864-bf51-cb4a3f867e09) |
-| **Delivery Hero** | Senior Data Scientist, Retrieval & Query Understanding - (Search Intelligence, Consumer) | Data · Senior | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000166896109) |
-| **FINN** | Senior Business Intelligence Manager - Pricing (m/f/x) | Data · Manager / Director · `LLM` | 🇩🇪 Germany · Hybrid | 💰 EUR 73,000 - 85,000 per year · `Lever` | 9d · [Apply ↗](https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593) |
-| **HelloFresh** | Senior Data Scientist, Consumer (all genders) | Data · Senior · `Python`, `Spark`, `Databricks` | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 9d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8468891?gh_jid=8468891) |
+| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
+| **Bosch** | AI Security Engineer (f/m) | AI / ML · Senior · `Security` | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167658299) |
+| **GitLab** | Senior Backend Engineer (Python), AI Platform: AI Model Services | AI / ML · Senior · `Python`, `Ruby`, `LLM` | 🇵🇱 Poland +1 · Remote | 💰 PLN 272K – 408K / year · `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8988355002) |
+| **SIXT** | Cloud, Application & AI Security Analyst (m/f/d) | AI / ML · Senior · Contract | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000167608517) |
+| **Zopa** | Process Automation & AI Lead | AI / ML · Staff / Principal / Lead · `Python` | 🇬🇧 United Kingdom · Hybrid | `Lever` | 6d · [Apply ↗](https://jobs.lever.co/zopa/795859dc-ecef-4985-9c7c-e5d0993f2ca1) |
+| **ICEYE** | AI Solutions Engineer | AI / ML · `PostgreSQL`, `Python`, `TypeScript` | 🇫🇮 Finland · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8) |
+| **Bosch** | Public Cloud Data Engineer (f/m) | Data · Mid-Level | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167412474) |
+| **HelloFresh** | Senior Data Analyst, People Data Products | Data · Senior · `Databricks`, `SQL`, `dbt` | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8353083?gh_jid=8353083) |
+| **UiPath** | Senior Applied Scientist | AI / ML · Senior · `LLM`, `Python`, `RAG` | 🇷🇴 Romania · On-site | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/uipath/a324180c-1256-4dcb-9bc2-8940b10b2019) |
+| **Ubisoft** | Data Analyst \[The Division 2\] | Data · Senior | 🇷🇴 Romania · On-site | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000167370275) |
+| **Bosch** | Internship IoT, Software & GenAI | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
+| **Isar Aerospace** | Data Analyst (m/f/d) | Data · `Python`, `SQL` | 🇩🇪 Germany | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077909101) |
+| **Cognite** | Data Engineer | Data · `Python`, `SQL`, `Java` | 🇩🇪 Germany +1 | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101) |
+| **Pleo** | Senior Fullstack Data Analyst (Commercial Analytics) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Hybrid | 💰 £64K – £76K / year · `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58) |
+| **FINN** | AI Analytics Engineer (m/f/x) | AI / ML · `Python`, `SQL`, `LLM` | 🇩🇪 Germany · On-site | 💰 EUR 63,000 - 73,000 per year · `Lever` | 7d · [Apply ↗](https://jobs.lever.co/finn/4331d901-4d33-487c-ac94-53a3b63c21b7) |
+| **Bosch** | AI Engineer – Agentic AI | AI / ML · Senior | 🇭🇺 Hungary · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167376654) |
+| **Delivery Hero** | Sr Data Analyst CPO Optimization | Data · Senior | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168492191) |
+| **GetYourGuide** | Data Science Manager, Activity Ranking | Data · Manager / Director · `MLOps`, `Python`, `Spark` | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/GetYourGuide/f79f44a2-8ab9-4864-bf51-cb4a3f867e09) |
+| **Delivery Hero** | Senior Data Scientist, Retrieval & Query Understanding - (Search Intelligence, Consumer) | Data · Senior | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000166896109) |
+| **FINN** | Senior Business Intelligence Manager - Pricing (m/f/x) | Data · Manager / Director · `LLM` | 🇩🇪 Germany · Hybrid | 💰 EUR 73,000 - 85,000 per year · `Lever` | 10d · [Apply ↗](https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593) |
+| **HelloFresh** | Senior Data Scientist, Consumer (all genders) | Data · Senior · `Python`, `Spark`, `Databricks` | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8468891?gh_jid=8468891) |
 | **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level · `Python`, `SQL`, `Scikit-learn` | 🇮🇹 Italy | 🛂 Visa Likely · `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c) |
-| **Mollie** | Analytics Engineer II | Data · Mid-Level · `dbt`, `SQL`, `Airflow` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297) |
-| **Bosch** | Lead Embedded Deep Learning Engineer | AI / ML · Staff / Principal / Lead | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166586099) |
-| **Satispay** | Data Analyst - Growth & Marketing | Data · `SQL`, `dbt`, `Databricks` | 🇮🇹 Italy · Hybrid | 💰 €43K – €50K / year · `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f) |
-| **Malt** | Senior Machine Learning Researcher | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France +1 · Hybrid | `Lever` | 10d · [Apply ↗](https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0) |
-| **Isomorphic Labs** | Senior Technical Program Manager (AI Research), London | AI / ML · Senior | 🇬🇧 United Kingdom | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004) |
-| **HelloFresh** | Senior Data Product Engineer | Data · Senior · `Python`, `SQL`, `dbt` | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341) |
-| **Doctolib** | Principal AI Engineer (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4) |
-| **Pigment** | Senior GenAI Engineer - AI Backbone Community | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France · Remote | `Lever` | 12d · [Apply ↗](https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064) |
-| **Wise** | Senior Product Data Analyst - WISE Platform - Send for Partners | Data · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000165987350) |
-| **GetYourGuide** | Data Engineering Manager, Finance | Data · Manager / Director · `Python`, `SQL`, `dbt` | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/GetYourGuide/37b59529-a57f-4261-88f8-9a56db420ac5) |
+| **Mollie** | Analytics Engineer II | Data · Mid-Level · `dbt`, `SQL`, `Airflow` | 🇳🇱 Netherlands | 🛂 Visa Likely · `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297) |
+| **Bosch** | Lead Embedded Deep Learning Engineer | AI / ML · Staff / Principal / Lead | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166586099) |
+| **Satispay** | Data Analyst - Growth & Marketing | Data · `SQL`, `dbt`, `Databricks` | 🇮🇹 Italy · Hybrid | 💰 €43K – €50K / year · `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f) |
+| **Malt** | Senior Machine Learning Researcher | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France +1 · Hybrid | `Lever` | 11d · [Apply ↗](https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0) |
+| **Isomorphic Labs** | Senior Technical Program Manager (AI Research), London | AI / ML · Senior | 🇬🇧 United Kingdom | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004) |
+| **HelloFresh** | Senior Data Product Engineer | Data · Senior · `Python`, `SQL`, `dbt` | 🇵🇱 Poland | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341) |
+| **Doctolib** | Principal AI Engineer (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4) |
+| **Pigment** | Senior GenAI Engineer - AI Backbone Community | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France · Remote | `Lever` | 13d · [Apply ↗](https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML)

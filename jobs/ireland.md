@@ -3,25 +3,25 @@
 
 # 🇮🇪 Ireland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Ireland. **16 active jobs** · last sync `2026-12-21T15:39:43Z`.
+Fresh, English-friendly tech & AI roles in Ireland. **16 active jobs** · last sync `2026-12-22T14:15:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Stripe** | Backend Engineer, Datalake | Backend · `Spark`, `Airflow` | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 🔥 1h · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8318745) |
+| **Stripe** | Backend Engineer, Datalake | Backend · `Spark`, `Airflow` | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 🔥 23h · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8318745) |
 | **Intercom** | Senior Application Security Engineer | Security · Senior · `Security`, `LLM` | 🇬🇧 United Kingdom +1 | 🛂 Visa Likely · `Greenhouse` | 3d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8500728) |
-| **Intercom** | Senior Principal Engineer | Software Engineering · Staff / Principal / Lead · `Python`, `Ruby` | 🇬🇧 United Kingdom +1 | 🛂 Visa Likely · `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8497774) |
-| **Stripe** | Business Systems Engineer, ProServ Operations | DevOps / Cloud | 🇮🇪 Ireland +1 | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8468513) |
-| **ElevenLabs** | Safety Engineer (Backend Leaning) | Backend · `Python`, `React`, `Redis` | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
-| **Intercom** | Senior Engineering Manager | Engineering Management · Manager / Director | 🇮🇪 Ireland +2 | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8485156) |
+| **Intercom** | Senior Principal Engineer | Software Engineering · Staff / Principal / Lead · `Python`, `Ruby` | 🇬🇧 United Kingdom +1 | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8497774) |
+| **Stripe** | Business Systems Engineer, ProServ Operations | DevOps / Cloud | 🇮🇪 Ireland +1 | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8468513) |
+| **ElevenLabs** | Safety Engineer (Backend Leaning) | Backend · `Python`, `React`, `Redis` | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
+| **Intercom** | Senior Engineering Manager | Engineering Management · Manager / Director | 🇮🇪 Ireland +2 | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8485156) |
 | **Stripe** | Partner Solutions Architect | Other Tech · Staff / Principal / Lead | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8465131) |
 | **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| Sweden \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇸🇪 Sweden +4 · Remote | 💰 SEK 1,046.7K – 1,308.3K / year · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| Germany \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇩🇪 Germany +4 · Remote | 💰 €128K – €160K / year · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| Spain \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇪🇸 Spain +4 · Remote | 💰 €110K – €137K / year · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| Ireland \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇮🇪 Ireland +4 · Remote | 💰 €137K – €172K / year · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004) |
-| **Stripe** | Engineering Manager - Risk Engineering | Engineering Management · Manager / Director | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8405750) |
-| **Grafana Labs** | AI Staff Application Security Engineer \| UK \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇬🇧 United Kingdom +4 · Remote | 💰 £121K – £152K / year · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004) |
-| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
-| **Stripe** | Software Engineer, Differentiated Onboarding | Software Engineering | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8419657) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| Sweden \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇸🇪 Sweden +4 · Remote | 💰 SEK 1,046.7K – 1,308.3K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| Germany \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇩🇪 Germany +4 · Remote | 💰 €128K – €160K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| Spain \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇪🇸 Spain +4 · Remote | 💰 €110K – €137K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| Ireland \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇮🇪 Ireland +4 · Remote | 💰 €137K – €172K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004) |
+| **Stripe** | Engineering Manager - Risk Engineering | Engineering Management · Manager / Director | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8405750) |
+| **Grafana Labs** | AI Staff Application Security Engineer \| UK \| Remote | Security · Staff / Principal / Lead · `Security`, `LLM`, `Go` | 🇬🇧 United Kingdom +4 · Remote | 💰 £121K – £152K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004) |
+| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
+| **Stripe** | Software Engineer, Differentiated Onboarding | Software Engineering | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8419657) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Ireland)

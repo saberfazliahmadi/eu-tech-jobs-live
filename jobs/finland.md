@@ -3,19 +3,17 @@
 
 # 🇫🇮 Finland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Finland. **10 active jobs** · last sync `2026-12-21T15:39:43Z`.
+Fresh, English-friendly tech & AI roles in Finland. **8 active jobs** · last sync `2026-12-22T14:15:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Supercell** | Senior Machine Learning Engineer | AI / ML · Senior · `Spark`, `Databricks`, `Python` | 🇫🇮 Finland · On-site | 🛂 Visa Likely · `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f) |
+| **Supercell** | Senior Machine Learning Engineer | AI / ML · Senior · `Spark`, `Databricks`, `Python` | 🇫🇮 Finland · On-site | 🛂 Visa Likely · `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f) |
 | **Wolt** | Senior Software Engineer, Support Engineering | Software Engineering · Senior · `Go`, `SQL`, `Node.js` | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8262197) |
-| **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Software Engineering · Intern / Working Student · `Python`, `Java`, `Kotlin` | 🇫🇮 Finland | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
-| **ICEYE** | AI Solutions Engineer | AI / ML · `PostgreSQL`, `Python`, `TypeScript` | 🇫🇮 Finland · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8) |
-| **Bosch** | Wafer Technology Development Engineer – MEMS or Integrated Photonics | Software Engineering · Mid-Level | 🇫🇮 Finland · On-site | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167387099) |
-| **ICEYE** | Senior Embedded Systems Engineer - Satellite Real-Time Control Systems | Embedded / Robotics · Senior · `Embedded`, `Linux` | 🇵🇱 Poland +1 · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/iceye/6b02dba6-03aa-455d-b30e-ac23db3bbf5f) |
+| **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Software Engineering · Intern / Working Student · `Python`, `Java`, `Kotlin` | 🇫🇮 Finland | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
+| **ICEYE** | AI Solutions Engineer | AI / ML · `PostgreSQL`, `Python`, `TypeScript` | 🇫🇮 Finland · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8) |
+| **Bosch** | Wafer Technology Development Engineer – MEMS or Integrated Photonics | Software Engineering · Mid-Level | 🇫🇮 Finland · On-site | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167387099) |
+| **ICEYE** | Senior Embedded Systems Engineer - Satellite Real-Time Control Systems | Embedded / Robotics · Senior · `Embedded`, `Linux` | 🇵🇱 Poland +1 · Hybrid | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/iceye/6b02dba6-03aa-455d-b30e-ac23db3bbf5f) |
 | **Smartly** | Senior Security Architect | Security · Staff / Principal / Lead · `Security`, `Python`, `Ruby` | 🇫🇮 Finland | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/smartlyio/jobs/6271885004) |
-| **Oura** | Fullstack Engineer, Membership | Full-Stack · `TypeScript`, `React`, `Node.js` | 🇫🇮 Finland · Hybrid | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4514271009) |
-| **ICEYE** | Senior Kubernetes Deployment Engineer - Sovereign Ground Systems | DevOps / Cloud · Senior · `Kubernetes`, `Linux`, `Python` | 🇫🇮 Finland · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/iceye/948517be-7169-46d5-a640-6c81fa7aaf3f) |
-| **ICEYE** | Engineering Manager - Platform Engineering | DevOps / Cloud · Manager / Director · `Kubernetes`, `AWS`, `Python` | 🇫🇮 Finland · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/iceye/c880a66c-e686-4623-ac28-72926d73f06d) |
+| **Oura** | Fullstack Engineer, Membership | Full-Stack · `TypeScript`, `React`, `Node.js` | 🇫🇮 Finland · Hybrid | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4514271009) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland)

@@ -3,12 +3,12 @@
 
 # 🇩🇰 Denmark Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Denmark. **3 active jobs** · last sync `2026-12-21T15:39:43Z`.
+Fresh, English-friendly tech & AI roles in Denmark. **3 active jobs** · last sync `2026-12-22T14:15:36Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Celonis** | Forward Deployed Engineer - CPG & Retail | Other Tech · `Python`, `SQL`, `PyTorch` | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003) |
-| **Pleo** | Senior Fullstack Data Analyst (Commercial Analytics) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Hybrid | 💰 £64K – £76K / year · `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58) |
-| **HelloFresh** | Recipe Developer (all genders) | Software Engineering | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216) |
+| **Celonis** | Forward Deployed Engineer - CPG & Retail | Other Tech · `Python`, `SQL`, `PyTorch` | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003) |
+| **Pleo** | Senior Fullstack Data Analyst (Commercial Analytics) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Hybrid | 💰 £64K – £76K / year · `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58) |
+| **HelloFresh** | Recipe Developer (all genders) | Software Engineering | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://careers.hellofresh.com/global/en/job/8431216?gh_jid=8431216) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark)
