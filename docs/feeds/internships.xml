@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml</id>
   <title>EU Tech &amp; AI Jobs — Internships, working student &amp; junior jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-22T14:15:36Z</updated>
+  <updated>2026-12-23T13:57:56Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student" />
   <author>
@@ -11,6 +11,27 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f</id>
+    <title>Research Intern (PhD), Reinforcement Learning Team — H Company (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f" />
+    <published>2026-12-23T13:32:28.126000Z</published>
+    <updated>2026-12-23T13:32:28.126000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · United Kingdom · Hybrid · No visa sponsorship (stated in posting) · Stack: Python, PyTorch, LLM · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168589847</id>
+    <title>Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168589847" />
+    <published>2026-12-22T17:57:09.965000Z</published>
+    <updated>2026-12-22T17:57:09.965000Z</updated>
+    <summary type="text">Software Engineering · Intern / Working Student · Poland · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000168499159</id>
     <title>Brand Ads Data Analyst Intern Spain — Delivery Hero (Spain)</title>
@@ -121,27 +142,6 @@
     <published>2026-12-09T14:50:24.517000Z</published>
     <updated>2026-12-09T14:50:24.517000Z</updated>
     <summary type="text">Backend · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Backend" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8955474002</id>
-    <title>Associate Backend Engineer — GitLab (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955474002" />
-    <published>2026-12-09T00:03:42Z</published>
-    <updated>2026-12-09T00:03:42Z</updated>
-    <summary type="text">Backend · Junior / New Grad · United Kingdom · Remote · Stack: PostgreSQL, Redis, Security · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="PostgreSQL" />
-    <category term="Redis" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166713649</id>
-    <title>Backend Engineer I (They/She/He) — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166713649" />
-    <published>2026-12-08T18:40:42Z</published>
-    <updated>2026-12-08T18:40:42Z</updated>
-    <summary type="text">Backend · Junior / New Grad · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Backend" />
   </entry>
 </feed>

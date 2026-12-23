@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-22T14:15:36Z</updated>
+  <updated>2026-12-23T13:57:56Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -11,6 +11,67 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f</id>
+    <title>Research Intern (PhD), Reinforcement Learning Team — H Company (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f" />
+    <published>2026-12-23T13:32:28.126000Z</published>
+    <updated>2026-12-23T13:32:28.126000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · United Kingdom · Hybrid · No visa sponsorship (stated in posting) · Stack: Python, PyTorch, LLM · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8509511&amp;gh_jid=8509511</id>
+    <title>Senior Solution Architect — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8509511&amp;gh_jid=8509511" />
+    <published>2026-12-23T11:54:33Z</published>
+    <updated>2026-12-23T11:54:33Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8511122</id>
+    <title>Staff Forward Deployed Engineer — Intercom (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8511122" />
+    <published>2026-12-23T09:35:03Z</published>
+    <updated>2026-12-23T09:35:03Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: Python, JavaScript, Ruby · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="JavaScript" />
+    <category term="Ruby" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/hcompany/c5152166-fe4a-4b26-876d-c5ba9de4fe81</id>
+    <title>Forward Deployed Engineer - London — H Company (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/c5152166-fe4a-4b26-876d-c5ba9de4fe81" />
+    <published>2026-12-23T09:01:15.729000Z</published>
+    <updated>2026-12-23T09:01:15.729000Z</updated>
+    <summary type="text">Other Tech · United Kingdom · Hybrid · Stack: Python, TypeScript, LLM, React, Next.js, FastAPI · Apply directly via ashby</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="LLM" />
+    <category term="React" />
+    <category term="Next.js" />
+    <category term="FastAPI" />
+  </entry>
+  <entry>
+    <id>https://helsing.ai/jobs/5082081101?gh_jid=5082081101</id>
+    <title>AI Research Engineer - Space — Helsing (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://helsing.ai/jobs/5082081101?gh_jid=5082081101" />
+    <published>2026-12-22T15:57:53Z</published>
+    <updated>2026-12-22T15:57:53Z</updated>
+    <summary type="text">AI / ML · Spain (+3) · Stack: Python, Rust, C++, Computer Vision · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="Rust" />
+    <category term="C++" />
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/DeepL/b4166ee6-5fab-4d97-afd2-7d2f3d29848f</id>
     <title>Site Reliability Engineer — DeepL (United Kingdom)</title>
@@ -555,82 +616,5 @@
     <category term="Embedded / Robotics" />
     <category term="Python" />
     <category term="C++" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000166209769</id>
-    <title>Senior Software Engineer I - KYC &amp; Onboarding — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166209769" />
-    <published>2026-12-09T11:49:50.838000Z</published>
-    <updated>2026-12-09T11:49:50.838000Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004</id>
-    <title>AI Staff Application Security Engineer | Sweden | Remote — Grafana Labs (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004" />
-    <published>2026-12-09T11:38:53Z</published>
-    <updated>2026-12-09T11:38:53Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 1,046.7K – 1,308.3K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004</id>
-    <title>AI Staff Application Security Engineer | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004" />
-    <published>2026-12-09T11:28:29Z</published>
-    <updated>2026-12-09T11:28:29Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €128K – €160K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004</id>
-    <title>AI Staff Application Security Engineer | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004" />
-    <published>2026-12-09T11:23:23Z</published>
-    <updated>2026-12-09T11:23:23Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €110K – €137K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004</id>
-    <title>AI Staff Application Security Engineer | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004" />
-    <published>2026-12-09T11:17:18Z</published>
-    <updated>2026-12-09T11:17:18Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €137K – €172K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
   </entry>
 </feed>

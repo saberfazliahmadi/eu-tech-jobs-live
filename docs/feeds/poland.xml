@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-22T14:15:36Z</updated>
+  <updated>2026-12-23T13:57:56Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -11,6 +11,88 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/iceye/d47ee5fc-6107-4678-bbd4-c67e77e8b081</id>
+    <title>Embedded Linux Engineer — ICEYE (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/d47ee5fc-6107-4678-bbd4-c67e77e8b081" />
+    <published>2026-12-23T08:49:45.624000Z</published>
+    <updated>2026-12-23T08:49:45.624000Z</updated>
+    <summary type="text">Embedded / Robotics · Poland · Hybrid · Stack: Linux, Embedded · Apply directly via ashby</summary>
+    <category term="Embedded / Robotics" />
+    <category term="Linux" />
+    <category term="Embedded" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/6ed854d2-6e44-48c5-b28a-26a15fc72bd0</id>
+    <title>Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland) — Docplanner (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/6ed854d2-6e44-48c5-b28a-26a15fc72bd0" />
+    <published>2026-12-23T06:58:53.162000Z</published>
+    <updated>2026-12-23T06:58:53.162000Z</updated>
+    <summary type="text">Software Engineering · Senior · Poland (+1) · Remote · Stack: Python, Go, Kubernetes, SQL, Terraform, AWS, GCP, Azure · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="Python" />
+    <category term="Go" />
+    <category term="Kubernetes" />
+    <category term="SQL" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/docplanner/0b9235f4-9786-47a8-9186-1e4f22f147c7</id>
+    <title>Senior Detection &amp; Response Engineer (SecOps)  (100% Remote within Spain) — Docplanner (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/0b9235f4-9786-47a8-9186-1e4f22f147c7" />
+    <published>2026-12-23T06:58:50.737000Z</published>
+    <updated>2026-12-23T06:58:50.737000Z</updated>
+    <summary type="text">Software Engineering · Senior · Spain (+1) · Remote · Stack: Python, Go, Kubernetes, SQL, Terraform, AWS, GCP, Azure · Apply directly via ashby</summary>
+    <category term="Software Engineering" />
+    <category term="Python" />
+    <category term="Go" />
+    <category term="Kubernetes" />
+    <category term="SQL" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168589847</id>
+    <title>Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168589847" />
+    <published>2026-12-22T17:57:09.965000Z</published>
+    <updated>2026-12-22T17:57:09.965000Z</updated>
+    <summary type="text">Software Engineering · Intern / Working Student · Poland · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168563575</id>
+    <title>Software Engineering Lead, Automation &amp; Service Reliability (f/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168563575" />
+    <published>2026-12-22T15:46:15.462000Z</published>
+    <updated>2026-12-22T15:46:15.462000Z</updated>
+    <summary type="text">Engineering Management · Staff / Principal / Lead · Poland · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Engineering Management" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168552344</id>
+    <title>Network and Security Architect – SASE (f/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168552344" />
+    <published>2026-12-22T15:09:03.717000Z</published>
+    <updated>2026-12-22T15:09:03.717000Z</updated>
+    <summary type="text">Security · Staff / Principal / Lead · Poland · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168544367</id>
+    <title>Secure Access Services Network Security Engineer (f/m) — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168544367" />
+    <published>2026-12-22T14:49:40.129000Z</published>
+    <updated>2026-12-22T14:49:40.129000Z</updated>
+    <summary type="text">Security · Senior · Poland · On-site · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/docplanner/6be4bed3-22e6-4b4e-b13c-188563097a12</id>
     <title>Engineering Director (100% Remote within Poland) — Docplanner (Poland)</title>
@@ -341,51 +423,5 @@
     <category term="Airflow" />
     <category term="Databricks" />
     <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104</id>
-    <title>Internal Developer Experience Engineer — ElevenLabs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104" />
-    <published>2026-12-09T09:51:59.425000Z</published>
-    <updated>2026-12-09T09:51:59.425000Z</updated>
-    <summary type="text">DevOps / Cloud · United Kingdom (+7) · Remote · Stack: Go, Python, TypeScript, Kubernetes, Terraform, GCP, CI/CD · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="GCP" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8976158002</id>
-    <title>Senior QA Engineer — Graphcore (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8976158002" />
-    <published>2026-12-09T07:34:07Z</published>
-    <updated>2026-12-09T07:34:07Z</updated>
-    <summary type="text">QA / Test · Senior · Poland · Salary: PLN 260.4K – 352.2K / year · No visa sponsorship (stated in posting) · Stack: Kubernetes, Python, CI/CD, Linux · Apply directly via greenhouse</summary>
-    <category term="QA / Test" />
-    <category term="Kubernetes" />
-    <category term="Python" />
-    <category term="CI/CD" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8955478002</id>
-    <title>Intermediate Backend Engineer — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8955478002" />
-    <published>2026-12-09T00:03:15Z</published>
-    <updated>2026-12-09T00:03:15Z</updated>
-    <summary type="text">Backend · Mid-Level · Poland (+1) · Remote · Stack: Go, Ruby, CI/CD, Rust, PostgreSQL, Docker, Kubernetes, Security · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Go" />
-    <category term="Ruby" />
-    <category term="CI/CD" />
-    <category term="Rust" />
-    <category term="PostgreSQL" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Security" />
   </entry>
 </feed>

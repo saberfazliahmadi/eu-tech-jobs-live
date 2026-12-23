@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-22T14:15:36Z</updated>
+  <updated>2026-12-23T13:57:56Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -11,6 +11,27 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.elastic.co/jobs?gh_jid=8509511&amp;gh_jid=8509511</id>
+    <title>Senior Solution Architect — Elastic (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8509511&amp;gh_jid=8509511" />
+    <published>2026-12-23T11:54:33Z</published>
+    <updated>2026-12-23T11:54:33Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8511122</id>
+    <title>Staff Forward Deployed Engineer — Intercom (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8511122" />
+    <published>2026-12-23T09:35:03Z</published>
+    <updated>2026-12-23T09:35:03Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: Python, JavaScript, Ruby · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="JavaScript" />
+    <category term="Ruby" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/deliveryhero/744000168520395</id>
     <title>Data Analyst Partner Revenue Global — Delivery Hero (Spain)</title>
@@ -129,15 +150,6 @@
     <category term="LLM" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168493330</id>
-    <title>Data Analyst Forecasting ITSEE — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168493330" />
-    <published>2026-12-18T12:56:22Z</published>
-    <updated>2026-12-18T12:56:22Z</updated>
-    <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
     <id>https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f</id>
     <title>Senior Machine Learning Engineer — Supercell (Finland)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f" />
@@ -239,7 +251,7 @@
   </entry>
   <entry>
     <id>https://stripe.com/jobs/search?gh_jid=8468513</id>
-    <title>Business Systems Engineer, ProServ Operations — Stripe (Ireland)</title>
+    <title>Business Systems Engineer — Stripe (Ireland)</title>
     <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8468513" />
     <published>2026-12-16T11:53:19Z</published>
     <updated>2026-12-16T11:53:19Z</updated>
@@ -444,6 +456,15 @@
     <category term="Software Engineering" />
   </entry>
   <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168695359</id>
+    <title>Software Engineer — Delivery Hero (Greece)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168695359" />
+    <published>2026-12-09T21:15:28Z</published>
+    <updated>2026-12-09T21:15:28Z</updated>
+    <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Software Engineering" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a</id>
     <title>Sensor Calibration Engineering Manager — Wayve (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a" />
@@ -478,51 +499,5 @@
     <category term="Engineering Management" />
     <category term="Go" />
     <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000166209769</id>
-    <title>Senior Software Engineer I - KYC &amp; Onboarding — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166209769" />
-    <published>2026-12-09T11:49:50.838000Z</published>
-    <updated>2026-12-09T11:49:50.838000Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://stripe.com/jobs/search?gh_jid=8405750</id>
-    <title>Engineering Manager - Risk Engineering — Stripe (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8405750" />
-    <published>2026-12-09T10:47:40Z</published>
-    <updated>2026-12-09T10:47:40Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Ireland · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166713649</id>
-    <title>Backend Engineer I (They/She/He) — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166713649" />
-    <published>2026-12-08T18:40:42Z</published>
-    <updated>2026-12-08T18:40:42Z</updated>
-    <summary type="text">Backend · Junior / New Grad · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Backend" />
-  </entry>
-  <entry>
-    <id>https://stripe.com/jobs/search?gh_jid=8419657</id>
-    <title>Software Engineer, Differentiated Onboarding — Stripe (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8419657" />
-    <published>2026-12-08T17:54:24Z</published>
-    <updated>2026-12-08T17:54:24Z</updated>
-    <summary type="text">Software Engineering · Ireland · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166006349</id>
-    <title>Senior Cyber Security GRC Engineer — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166006349" />
-    <published>2026-12-08T15:20:33.997000Z</published>
-    <updated>2026-12-08T15:20:33.997000Z</updated>
-    <summary type="text">Security · Senior · Spain · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
   </entry>
 </feed>

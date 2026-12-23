@@ -3,22 +3,20 @@
 
 # 🇫🇷 France Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in France. **13 active jobs** · last sync `2026-12-22T14:15:36Z`.
+Fresh, English-friendly tech & AI roles in France. **11 active jobs** · last sync `2026-12-23T13:57:56Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Pennylane** | Engineering Manager 🇪🇺 | Engineering Management · Manager / Director · `Ruby`, `React` | 🇫🇷 France +2 · Hybrid | `Ashby` | 🔥 20h · [Apply ↗](https://jobs.ashbyhq.com/pennylane/2749a26e-b58e-4c0f-9768-64863d7b6ff3) |
-| **Scaleway** | Network Reliability Engineer | Software Engineering · `Python` | 🇫🇷 France · Hybrid | `Lever` | 🔥 23h · [Apply ↗](https://jobs.lever.co/scaleway/6f6b72b0-1b4b-479d-8e85-701cf4f983e2) |
-| **Grafana Labs** | Senior Solutions Engineer \| France \| Remote | Other Tech · Senior | 🇫🇷 France · Remote | 💰 €127K – €150K / year · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) |
-| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 1d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
-| **Malt** | Senior Engineering Manager - Platform | Engineering Management · Manager / Director · `Vue`, `Java`, `Kotlin` | 🇫🇷 France · Hybrid | `Lever` | 6d · [Apply ↗](https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be) |
-| **UiPath** | Principal Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Python`, `TypeScript`, `LLM` | 🇫🇷 France · On-site | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/uipath/1da52524-3db1-4e0a-a8f1-7bba5440805f) |
-| **Alice & Bob** | Senior Software Engineer - Applications | Software Engineering · Senior · `CI/CD`, `Python`, `Rust` | 🇫🇷 France · Hybrid | `Lever` | 7d · [Apply ↗](https://jobs.lever.co/alice-bob/4e892e2d-7b39-4d9c-bd1f-c918370c0124) |
-| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
-| **Malt** | Senior Machine Learning Researcher | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France +1 · Hybrid | `Lever` | 11d · [Apply ↗](https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0) |
-| **Alice & Bob** | Staff Software Engineer - Pulse | Software Engineering · Staff / Principal / Lead · `CI/CD` | 🇫🇷 France · Hybrid | `Lever` | 13d · [Apply ↗](https://jobs.lever.co/alice-bob/077df214-a37c-4b56-96c3-c7696994cd40) |
-| **Doctolib** | Principal AI Engineer (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4) |
-| **Pigment** | Senior GenAI Engineer - AI Backbone Community | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France · Remote | `Lever` | 13d · [Apply ↗](https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064) |
-| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
+| **Qonto** | Operations Engineer | Software Engineering · `SQL` | 🇫🇷 France | `Ashby` | 🔥 3h · [Apply ↗](https://jobs.ashbyhq.com/qonto/e56ed7c9-7536-41d4-b1a4-463c7cd9c81f) |
+| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 🔥 22h · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
+| **Pennylane** | Engineering Manager 🇪🇺 | Engineering Management · Manager / Director · `Ruby`, `React` | 🇫🇷 France +2 · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/2749a26e-b58e-4c0f-9768-64863d7b6ff3) |
+| **Scaleway** | Network Reliability Engineer | Software Engineering · `Python` | 🇫🇷 France · Hybrid | `Lever` | 1d · [Apply ↗](https://jobs.lever.co/scaleway/6f6b72b0-1b4b-479d-8e85-701cf4f983e2) |
+| **Grafana Labs** | Senior Solutions Engineer \| France \| Remote | Other Tech · Senior | 🇫🇷 France · Remote | 💰 €127K – €150K / year · `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) |
+| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 2d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
+| **Malt** | Senior Engineering Manager - Platform | Engineering Management · Manager / Director · `Vue`, `Java`, `Kotlin` | 🇫🇷 France · Hybrid | `Lever` | 7d · [Apply ↗](https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be) |
+| **UiPath** | Principal Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Python`, `TypeScript`, `LLM` | 🇫🇷 France · On-site | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/uipath/1da52524-3db1-4e0a-a8f1-7bba5440805f) |
+| **Alice & Bob** | Senior Software Engineer - Applications | Software Engineering · Senior · `CI/CD`, `Python`, `Rust` | 🇫🇷 France · Hybrid | `Lever` | 8d · [Apply ↗](https://jobs.lever.co/alice-bob/4e892e2d-7b39-4d9c-bd1f-c918370c0124) |
+| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
+| **Malt** | Senior Machine Learning Researcher | AI / ML · Senior · `LLM`, `NLP`, `Python` | 🇫🇷 France +1 · Hybrid | `Lever` | 12d · [Apply ↗](https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France)

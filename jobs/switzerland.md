@@ -3,17 +3,16 @@
 
 # 🇨🇭 Switzerland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Switzerland. **8 active jobs** · last sync `2026-12-22T14:15:36Z`.
+Fresh, English-friendly tech & AI roles in Switzerland. **7 active jobs** · last sync `2026-12-23T13:57:56Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 1d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
-| **Isomorphic Labs** | Senior Software Engineer (Data Governance), London or Lausanne | Software Engineering · Senior · `Security`, `Python`, `LLM` | 🇨🇭 Switzerland +1 | `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004) |
-| **ElevenLabs** | Safety Engineer (Backend Leaning) | Backend · `Python`, `React`, `Redis` | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
-| **Kpler** | Commercial Development Manager - Dry - Europe | Engineering Management · Manager / Director | 🇨🇭 Switzerland · Hybrid | `Lever` | 8d · [Apply ↗](https://jobs.lever.co/kpler/2a712efa-d12b-4442-8eba-8d734a164029) |
-| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
-| **Isomorphic Labs** | Principal, Security Engineering Lead, London or Lausanne | Security · Staff / Principal / Lead · `Security`, `Python`, `Go` | 🇨🇭 Switzerland +1 | `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6288982004) |
-| **ElevenLabs** | Internal Developer Experience Engineer | DevOps / Cloud · `Go`, `Python`, `TypeScript` | 🇬🇧 United Kingdom +7 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104) |
-| **Proton** | Engineering Manager - Database Reliability | DevOps / Cloud · Manager / Director · `Kubernetes`, `Go`, `Linux` | 🇨🇭 Switzerland +1 | `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5072727101) |
+| **Bosch** | Product Development Engineer - Hand Tools 100% (w/m/div.) REF303971Q | Software Engineering · Mid-Level | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 🔥 3h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168717305) |
+| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 2d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
+| **Isomorphic Labs** | Senior Software Engineer (Data Governance), London or Lausanne | Software Engineering · Senior · `Security`, `Python`, `LLM` | 🇨🇭 Switzerland +1 | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004) |
+| **ElevenLabs** | Safety Engineer (Backend Leaning) | Backend · `Python`, `React`, `Redis` | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
+| **Kpler** | Commercial Development Manager - Dry - Europe | Engineering Management · Manager / Director | 🇨🇭 Switzerland · Hybrid | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/kpler/2a712efa-d12b-4442-8eba-8d734a164029) |
+| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
+| **Isomorphic Labs** | Principal, Security Engineering Lead, London or Lausanne | Security · Staff / Principal / Lead · `Security`, `Python`, `Go` | 🇨🇭 Switzerland +1 | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6288982004) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland)

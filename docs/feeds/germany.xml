@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-22T14:15:36Z</updated>
+  <updated>2026-12-23T13:57:56Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -11,6 +11,74 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101</id>
+    <title>Manager Data &amp; Analytics (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101" />
+    <published>2026-12-23T13:23:34Z</published>
+    <updated>2026-12-23T13:23:34Z</updated>
+    <summary type="text">Data · Manager / Director · Germany · Stack: Python, SQL, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088044101</id>
+    <title>Data &amp; Backend Software Engineer (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088044101" />
+    <published>2026-12-23T13:22:47Z</published>
+    <updated>2026-12-23T13:22:47Z</updated>
+    <summary type="text">Backend · Germany · Stack: Python, Rust, Java, Kafka, Snowflake, Databricks, ClickHouse, Azure · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Python" />
+    <category term="Rust" />
+    <category term="Java" />
+    <category term="Kafka" />
+    <category term="Snowflake" />
+    <category term="Databricks" />
+    <category term="ClickHouse" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178</id>
+    <title>Senior Decision Scientist - Pricing (m/f/x) — FINN (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178" />
+    <published>2026-12-23T11:20:02.293000Z</published>
+    <updated>2026-12-23T11:20:02.293000Z</updated>
+    <summary type="text">Data · Senior · Germany · Remote · Salary: EUR 69,000 - 92,000 per year · Stack: Python, SQL · Apply directly via lever</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101</id>
+    <title>AI Solutions Engineer, Business Automation (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101" />
+    <published>2026-12-23T11:18:38Z</published>
+    <updated>2026-12-23T11:18:38Z</updated>
+    <summary type="text">AI / ML · Germany · Stack: Python, TypeScript, JavaScript, LLM · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="JavaScript" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://helsing.ai/jobs/5082081101?gh_jid=5082081101</id>
+    <title>AI Research Engineer - Space — Helsing (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://helsing.ai/jobs/5082081101?gh_jid=5082081101" />
+    <published>2026-12-22T15:57:53Z</published>
+    <updated>2026-12-22T15:57:53Z</updated>
+    <summary type="text">AI / ML · Spain (+3) · Stack: Python, Rust, C++, Computer Vision · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="Rust" />
+    <category term="C++" />
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101</id>
     <title>Forward Deployed AI Engineer (f/m/d) — Isar Aerospace (Germany)</title>
@@ -161,7 +229,7 @@
   </entry>
   <entry>
     <id>https://stripe.com/jobs/search?gh_jid=8468513</id>
-    <title>Business Systems Engineer, ProServ Operations — Stripe (Ireland)</title>
+    <title>Business Systems Engineer — Stripe (Ireland)</title>
     <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8468513" />
     <published>2026-12-16T11:53:19Z</published>
     <updated>2026-12-16T11:53:19Z</updated>
@@ -419,109 +487,5 @@
     <category term="Engineering Management" />
     <category term="Go" />
     <category term="React" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004</id>
-    <title>AI Staff Application Security Engineer | Sweden | Remote — Grafana Labs (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004" />
-    <published>2026-12-09T11:38:53Z</published>
-    <updated>2026-12-09T11:38:53Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Sweden (+4) · Remote · Salary: SEK 1,046.7K – 1,308.3K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004</id>
-    <title>AI Staff Application Security Engineer | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004" />
-    <published>2026-12-09T11:28:29Z</published>
-    <updated>2026-12-09T11:28:29Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Germany (+4) · Remote · Salary: €128K – €160K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004</id>
-    <title>AI Staff Application Security Engineer | Spain | Remote — Grafana Labs (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004" />
-    <published>2026-12-09T11:23:23Z</published>
-    <updated>2026-12-09T11:23:23Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Spain (+4) · Remote · Salary: €110K – €137K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004</id>
-    <title>AI Staff Application Security Engineer | Ireland | Remote — Grafana Labs (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004" />
-    <published>2026-12-09T11:17:18Z</published>
-    <updated>2026-12-09T11:17:18Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Ireland (+4) · Remote · Salary: €137K – €172K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004</id>
-    <title>AI Staff Application Security Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004" />
-    <published>2026-12-09T10:31:46Z</published>
-    <updated>2026-12-09T10:31:46Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · United Kingdom (+4) · Remote · Salary: £121K – £152K / year · Stack: Security, LLM, Go, Python, TypeScript, Kubernetes, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-    <category term="Go" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000167429439</id>
-    <title>(Senior) Backend Engineer (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000167429439" />
-    <published>2026-12-08T18:40:42Z</published>
-    <updated>2026-12-08T18:40:42Z</updated>
-    <summary type="text">Backend · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Backend" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5060140101</id>
-    <title>(Senior) Systems Engineer, Spectrum Engineering (m/f/d) — Isar Aerospace (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5060140101" />
-    <published>2026-12-08T15:55:06Z</published>
-    <updated>2026-12-08T15:55:06Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Germany · Stack: Python · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Python" />
   </entry>
 </feed>

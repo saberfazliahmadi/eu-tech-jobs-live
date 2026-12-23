@@ -3,22 +3,22 @@
 
 # 🎓 Internships, Working Student & Junior Tech Jobs in Europe
 
-Fresh intern, working-student and junior / new-grad tech roles. **13 active jobs** · last sync `2026-12-22T14:15:36Z`.
+Fresh intern, working-student and junior / new-grad tech roles. **13 active jobs** · last sync `2026-12-23T13:57:56Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 🔥 3h · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
-| **Bosch** | Extracurricular Internship: EMC Test engineer (f/m/div.) | QA / Test · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167698280) |
-| **Bosch** | Internship in GenAI Knowledge Assistant for Engineering | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) |
-| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
-| **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Software Engineering · Intern / Working Student · `Python`, `Java`, `Kotlin` | 🇫🇮 Finland | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
-| **Bosch** | Internship IoT, Software & GenAI | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
-| **Magazino** | Robot Software QA Engineer (f/m/d) | Embedded / Robotics · Junior / New Grad · `Python`, `Linux`, `Embedded` | 🇩🇪 Germany | `Personio` | 7d · [Apply ↗](https://magazino.jobs.personio.de/job/2936346) |
-| **Bosch** | Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166609019) |
-| **Bosch** | Backend development és QA support gyakornok | QA / Test · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166600359) |
-| **UiPath** | Software Engineer I-Orchestrator | Software Engineering · Junior / New Grad · `C#`, `Java`, `AWS` | 🇷🇴 Romania · On-site | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/uipath/9a27e0cc-ad53-4b7d-8bee-9d3ba1e7ce50) |
-| **Bosch** | Werkstudent im Fertigungsbereich Backend - Management Assistant (w/m/div.) | Backend · Intern / Working Student · Part-time | 🇩🇪 Germany · On-site | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166245081) |
-| **GitLab** | Associate Backend Engineer | Backend · Junior / New Grad · `PostgreSQL`, `Redis`, `Security` | 🇬🇧 United Kingdom · Remote | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
-| **Delivery Hero** | Backend Engineer I (They/She/He) | Backend · Junior / New Grad | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000166713649) |
+| **H Company** | Research Intern (PhD), Reinforcement Learning Team | AI / ML · Intern / Working Student · `Python`, `PyTorch`, `LLM` | 🇬🇧 United Kingdom · Hybrid | 🚫 No Sponsorship · `Ashby` | 🔥 <1h · [Apply ↗](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) |
+| **Bosch** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) | Software Engineering · Intern / Working Student | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 🔥 20h · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
+| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
+| **Bosch** | Extracurricular Internship: EMC Test engineer (f/m/div.) | QA / Test · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167698280) |
+| **Bosch** | Internship in GenAI Knowledge Assistant for Engineering | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) |
+| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
+| **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Software Engineering · Intern / Working Student · `Python`, `Java`, `Kotlin` | 🇫🇮 Finland | `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
+| **Bosch** | Internship IoT, Software & GenAI | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
+| **Magazino** | Robot Software QA Engineer (f/m/d) | Embedded / Robotics · Junior / New Grad · `Python`, `Linux`, `Embedded` | 🇩🇪 Germany | `Personio` | 8d · [Apply ↗](https://magazino.jobs.personio.de/job/2936346) |
+| **Bosch** | Internship in Web App Development for Cloud-Based Manufacturing Tools | DevOps / Cloud · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166609019) |
+| **Bosch** | Backend development és QA support gyakornok | QA / Test · Intern / Working Student | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166600359) |
+| **UiPath** | Software Engineer I-Orchestrator | Software Engineering · Junior / New Grad · `C#`, `Java`, `AWS` | 🇷🇴 Romania · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/uipath/9a27e0cc-ad53-4b7d-8bee-9d3ba1e7ce50) |
+| **Bosch** | Werkstudent im Fertigungsbereich Backend - Management Assistant (w/m/div.) | Backend · Intern / Working Student · Part-time | 🇩🇪 Germany · On-site | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166245081) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student)

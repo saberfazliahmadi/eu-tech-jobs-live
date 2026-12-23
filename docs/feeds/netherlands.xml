@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-22T14:15:36Z</updated>
+  <updated>2026-12-23T13:57:56Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
   <author>
@@ -92,31 +92,5 @@
     <category term="SQL" />
     <category term="Airflow" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8972492002</id>
-    <title>Solutions Architect - NL — GitLab (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8972492002" />
-    <published>2026-12-08T16:39:25Z</published>
-    <updated>2026-12-08T16:39:25Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · Netherlands · Remote · Stack: CI/CD, Security · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-    <category term="CI/CD" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/bitvavo/ba6f7b39-5213-4f93-97cd-d3d632bfd901</id>
-    <title>Senior Security Operations Engineer - Cyber Defense — Bitvavo (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/bitvavo/ba6f7b39-5213-4f93-97cd-d3d632bfd901" />
-    <published>2026-12-08T14:27:45.063000Z</published>
-    <updated>2026-12-08T14:27:45.063000Z</updated>
-    <summary type="text">Security · Senior · Netherlands · Stack: Python, LLM, AWS, GCP, Azure, Security · Apply directly via ashby</summary>
-    <category term="Security" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-    <category term="Security" />
   </entry>
 </feed>

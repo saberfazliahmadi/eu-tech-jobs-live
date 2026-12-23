@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-22T14:15:36Z</updated>
+  <updated>2026-12-23T13:57:56Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -11,6 +11,69 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f</id>
+    <title>Research Intern (PhD), Reinforcement Learning Team — H Company (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f" />
+    <published>2026-12-23T13:32:28.126000Z</published>
+    <updated>2026-12-23T13:32:28.126000Z</updated>
+    <summary type="text">AI / ML · Intern / Working Student · United Kingdom · Hybrid · No visa sponsorship (stated in posting) · Stack: Python, PyTorch, LLM · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="PyTorch" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101</id>
+    <title>Manager Data &amp; Analytics (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101" />
+    <published>2026-12-23T13:23:34Z</published>
+    <updated>2026-12-23T13:23:34Z</updated>
+    <summary type="text">Data · Manager / Director · Germany · Stack: Python, SQL, AWS, GCP, Azure · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Azure" />
+  </entry>
+  <entry>
+    <id>https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178</id>
+    <title>Senior Decision Scientist - Pricing (m/f/x) — FINN (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178" />
+    <published>2026-12-23T11:20:02.293000Z</published>
+    <updated>2026-12-23T11:20:02.293000Z</updated>
+    <summary type="text">Data · Senior · Germany · Remote · Salary: EUR 69,000 - 92,000 per year · Stack: Python, SQL · Apply directly via lever</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101</id>
+    <title>AI Solutions Engineer, Business Automation (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101" />
+    <published>2026-12-23T11:18:38Z</published>
+    <updated>2026-12-23T11:18:38Z</updated>
+    <summary type="text">AI / ML · Germany · Stack: Python, TypeScript, JavaScript, LLM · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="JavaScript" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://helsing.ai/jobs/5082081101?gh_jid=5082081101</id>
+    <title>AI Research Engineer - Space — Helsing (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://helsing.ai/jobs/5082081101?gh_jid=5082081101" />
+    <published>2026-12-22T15:57:53Z</published>
+    <updated>2026-12-22T15:57:53Z</updated>
+    <summary type="text">AI / ML · Spain (+3) · Stack: Python, Rust, C++, Computer Vision · Apply directly via greenhouse</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="Rust" />
+    <category term="C++" />
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000168530880</id>
     <title>Senior Data Engineer for Connected Services — Bosch (Romania)</title>
@@ -76,15 +139,6 @@
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167940974" />
     <published>2026-12-18T17:38:06.541000Z</published>
     <updated>2026-12-18T17:38:06.541000Z</updated>
-    <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168493330</id>
-    <title>Data Analyst Forecasting ITSEE — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168493330" />
-    <published>2026-12-18T12:56:22Z</published>
-    <updated>2026-12-18T12:56:22Z</updated>
     <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
   </entry>
@@ -477,37 +531,5 @@
     <category term="Airflow" />
     <category term="Databricks" />
     <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4</id>
-    <title>Principal AI Engineer (x/f/m) — Doctolib (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4" />
-    <published>2026-12-09T08:45:24.090000Z</published>
-    <updated>2026-12-09T08:45:24.090000Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · France · Hybrid · Stack: Python, TypeScript, Java, Kotlin, Ruby, Swift, LLM, RAG · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Ruby" />
-    <category term="Swift" />
-    <category term="LLM" />
-    <category term="RAG" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064</id>
-    <title>Senior GenAI Engineer - AI Backbone Community — Pigment (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/pigment/32f3d229-d0c8-4387-91b9-2048979ae064" />
-    <published>2026-12-08T17:40:36.179000Z</published>
-    <updated>2026-12-08T17:40:36.179000Z</updated>
-    <summary type="text">AI / ML · Senior · France · Remote · Stack: LLM, NLP, Python, LangChain, Snowflake, Kubernetes · Apply directly via lever</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="NLP" />
-    <category term="Python" />
-    <category term="LangChain" />
-    <category term="Snowflake" />
-    <category term="Kubernetes" />
   </entry>
 </feed>
