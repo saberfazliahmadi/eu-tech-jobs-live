@@ -3,12 +3,13 @@
 
 # 🇸🇪 Sweden Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Sweden. **3 active jobs** · last sync `2026-12-23T13:57:56Z`.
+Fresh, English-friendly tech & AI roles in Sweden. **4 active jobs** · last sync `2026-12-24T14:00:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
-| **Legora** | Solutions Architect - Stockholm | Other Tech · Staff / Principal / Lead · `LLM`, `Security` | 🇸🇪 Sweden · On-site | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/legora/393f0491-8be5-41f9-a3e6-58392457848d) |
-| **Truecaller** | Engineering Manager | Engineering Management · Manager / Director · `AWS`, `GCP`, `Azure` | 🇸🇪 Sweden | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8222926) |
+| **Legora** | Staff Data Engineer - Foundations | Data · Staff / Principal / Lead · `Snowflake`, `dbt`, `Terraform` | 🇸🇪 Sweden · On-site | `Ashby` | 🔥 22h · [Apply ↗](https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9) |
+| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
+| **Legora** | Solutions Architect - Stockholm | Other Tech · Staff / Principal / Lead · `LLM`, `Security` | 🇸🇪 Sweden · On-site | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/legora/393f0491-8be5-41f9-a3e6-58392457848d) |
+| **Truecaller** | Engineering Manager | Engineering Management · Manager / Director · `AWS`, `GCP`, `Azure` | 🇸🇪 Sweden | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/truecaller/jobs/8222926) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Sweden)

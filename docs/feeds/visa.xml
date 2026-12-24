@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-23T13:57:56Z</updated>
+  <updated>2026-12-24T14:00:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -11,6 +11,64 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168863049</id>
+    <title>Principal Data Scientist, Ranking (Vendor) — Delivery Hero (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168863049" />
+    <published>2026-12-24T08:28:09.148000Z</published>
+    <updated>2026-12-24T08:28:09.148000Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · Germany · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e</id>
+    <title>Senior ML Ops Engineer — GetYourGuide (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e" />
+    <published>2026-12-23T17:10:49.726000Z</published>
+    <updated>2026-12-23T17:10:49.726000Z</updated>
+    <summary type="text">AI / ML · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: MLOps, LLM, Python, Spark, CI/CD · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="MLOps" />
+    <category term="LLM" />
+    <category term="Python" />
+    <category term="Spark" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/wayve/729822bd-d787-4010-bd4d-f662fdfed8eb</id>
+    <title>Engineering Manager, Model Development Platform — Wayve (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/729822bd-d787-4010-bd4d-f662fdfed8eb" />
+    <published>2026-12-23T16:49:00.857000Z</published>
+    <updated>2026-12-23T16:49:00.857000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · United Kingdom · Hybrid · Visa offered (stated in posting) · Stack: MLOps, Spark, React, FastAPI, Airflow, Kubernetes · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+    <category term="MLOps" />
+    <category term="Spark" />
+    <category term="React" />
+    <category term="FastAPI" />
+    <category term="Airflow" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000168768299</id>
+    <title>Senior Software Engineer - Machine Learning Platform — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000168768299" />
+    <published>2026-12-23T15:11:16.385000Z</published>
+    <updated>2026-12-23T15:11:16.385000Z</updated>
+    <summary type="text">AI / ML · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151</id>
+    <title>AI Software Engineer — TomTom (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151" />
+    <published>2026-12-23T14:55:51.988000Z</published>
+    <updated>2026-12-23T14:55:51.988000Z</updated>
+    <summary type="text">AI / ML · Spain · Hybrid · Salary: EUR 42,480 - 53,100 per year · Visa likely (employer-level, unverified) · Stack: LLM, Kubernetes · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Kubernetes" />
+  </entry>
   <entry>
     <id>https://jobs.elastic.co/jobs?gh_jid=8509511&amp;gh_jid=8509511</id>
     <title>Senior Solution Architect — Elastic (United Kingdom)</title>
@@ -454,50 +512,5 @@
     <updated>2026-12-10T14:12:56.355000Z</updated>
     <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168695359</id>
-    <title>Software Engineer — Delivery Hero (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168695359" />
-    <published>2026-12-09T21:15:28Z</published>
-    <updated>2026-12-09T21:15:28Z</updated>
-    <summary type="text">Software Engineering · Senior · Greece · Remote · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a</id>
-    <title>Sensor Calibration Engineering Manager — Wayve (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a" />
-    <published>2026-12-09T20:13:12.933000Z</published>
-    <updated>2026-12-09T20:13:12.933000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · United Kingdom · Hybrid · Salary: $295.5K – $375.1K · Visa offered (stated in posting) · Stack: Computer Vision · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341</id>
-    <title>Senior Data Product Engineer — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341" />
-    <published>2026-12-09T15:52:15Z</published>
-    <updated>2026-12-09T15:52:15Z</updated>
-    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Python, SQL, dbt, Airflow, Databricks, AWS · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="dbt" />
-    <category term="Airflow" />
-    <category term="Databricks" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166241574</id>
-    <title>Manager, Software Engineering, Golang and React - (Helpcenter Automation, Logistics Service) — Delivery Hero (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166241574" />
-    <published>2026-12-09T14:38:06.285000Z</published>
-    <updated>2026-12-09T14:38:06.285000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Go, React · Apply directly via smartrecruiters</summary>
-    <category term="Engineering Management" />
-    <category term="Go" />
-    <category term="React" />
   </entry>
 </feed>

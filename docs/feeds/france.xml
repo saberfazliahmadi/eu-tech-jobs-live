@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-23T13:57:56Z</updated>
+  <updated>2026-12-24T14:00:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -11,6 +11,40 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056</id>
+    <title>Principal Machine Learning Engineer - Clinical AI teams (x/f/m) — Doctolib (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056" />
+    <published>2026-12-24T09:02:12.761000Z</published>
+    <updated>2026-12-24T09:02:12.761000Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · France · Hybrid · Stack: Python, TypeScript, Java, Kotlin, Ruby, Swift, PyTorch, LLM · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Ruby" />
+    <category term="Swift" />
+    <category term="PyTorch" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70</id>
+    <title>Staff AI Engineer - Python (x/f/m) — Doctolib (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70" />
+    <published>2026-12-23T15:30:46.177000Z</published>
+    <updated>2026-12-23T15:30:46.177000Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · France · Hybrid · Stack: Python, LLM, TypeScript, Java, Kotlin, Ruby, Swift, LangChain · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Ruby" />
+    <category term="Swift" />
+    <category term="LangChain" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/qonto/e56ed7c9-7536-41d4-b1a4-463c7cd9c81f</id>
     <title>Operations Engineer — Qonto (France)</title>
@@ -33,17 +67,6 @@
     <category term="Rust" />
     <category term="C++" />
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pennylane/2749a26e-b58e-4c0f-9768-64863d7b6ff3</id>
-    <title>Engineering Manager  🇪🇺 — Pennylane (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/2749a26e-b58e-4c0f-9768-64863d7b6ff3" />
-    <published>2026-12-21T18:09:10.820000Z</published>
-    <updated>2026-12-21T18:09:10.820000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · France (+2) · Hybrid · Stack: Ruby, React · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-    <category term="Ruby" />
-    <category term="React" />
   </entry>
   <entry>
     <id>https://jobs.lever.co/scaleway/6f6b72b0-1b4b-479d-8e85-701cf4f983e2</id>

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-23T13:57:56Z</updated>
+  <updated>2026-12-24T14:00:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -189,16 +189,6 @@
     <category term="AWS" />
     <category term="GCP" />
     <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167658664</id>
-    <title>IT Security Engineer (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167658664" />
-    <published>2026-12-17T12:08:54.478000Z</published>
-    <updated>2026-12-17T12:08:54.478000Z</updated>
-    <summary type="text">Security · Senior · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000167658299</id>
@@ -395,33 +385,5 @@
     <category term="Rust" />
     <category term="Ruby" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8979358002</id>
-    <title>Senior Backend Engineer — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8979358002" />
-    <published>2026-12-09T21:15:28Z</published>
-    <updated>2026-12-09T21:15:28Z</updated>
-    <summary type="text">Backend · Senior · Poland (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Ruby, SQL, PostgreSQL, Security · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Ruby" />
-    <category term="SQL" />
-    <category term="PostgreSQL" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341</id>
-    <title>Senior Data Product Engineer — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341" />
-    <published>2026-12-09T15:52:15Z</published>
-    <updated>2026-12-09T15:52:15Z</updated>
-    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Python, SQL, dbt, Airflow, Databricks, AWS · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="dbt" />
-    <category term="Airflow" />
-    <category term="Databricks" />
-    <category term="AWS" />
   </entry>
 </feed>

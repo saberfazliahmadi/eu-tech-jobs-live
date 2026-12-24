@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-23T13:57:56Z</updated>
+  <updated>2026-12-24T14:00:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -11,6 +11,73 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168863049</id>
+    <title>Principal Data Scientist, Ranking (Vendor) — Delivery Hero (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168863049" />
+    <published>2026-12-24T08:28:09.148000Z</published>
+    <updated>2026-12-24T08:28:09.148000Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · Germany · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e</id>
+    <title>Senior ML Ops Engineer — GetYourGuide (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e" />
+    <published>2026-12-23T17:10:49.726000Z</published>
+    <updated>2026-12-23T17:10:49.726000Z</updated>
+    <summary type="text">AI / ML · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: MLOps, LLM, Python, Spark, CI/CD · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="MLOps" />
+    <category term="LLM" />
+    <category term="Python" />
+    <category term="Spark" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088191101</id>
+    <title>Backup &amp; DR Engineer, AI &amp; Data Transformation (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088191101" />
+    <published>2026-12-23T15:47:10Z</published>
+    <updated>2026-12-23T15:47:10Z</updated>
+    <summary type="text">Software Engineering · Germany · Stack: Python, Linux · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="Python" />
+    <category term="Linux" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101</id>
+    <title>Application Software Engineer, Data &amp; Analytics (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101" />
+    <published>2026-12-23T14:42:39Z</published>
+    <updated>2026-12-23T14:42:39Z</updated>
+    <summary type="text">Data · Germany · Stack: TypeScript, Java, C#, React, Spring, Kafka, Snowflake, Databricks · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="C#" />
+    <category term="React" />
+    <category term="Spring" />
+    <category term="Kafka" />
+    <category term="Snowflake" />
+    <category term="Databricks" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087796101</id>
+    <title>Senior Application Software Engineer, Data &amp; Analyitcs (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087796101" />
+    <published>2026-12-23T14:07:40Z</published>
+    <updated>2026-12-23T14:07:40Z</updated>
+    <summary type="text">Software Engineering · Senior · Germany · Stack: TypeScript, React, Kafka, Snowflake, Databricks, Azure, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Software Engineering" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Kafka" />
+    <category term="Snowflake" />
+    <category term="Databricks" />
+    <category term="Azure" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101</id>
     <title>Manager Data &amp; Analytics (f/m/d) — Isar Aerospace (Germany)</title>
@@ -122,17 +189,6 @@
     <summary type="text">AI / ML · Staff / Principal / Lead · Germany · On-site · Stack: PyTorch · Apply directly via ashby</summary>
     <category term="AI / ML" />
     <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pennylane/2749a26e-b58e-4c0f-9768-64863d7b6ff3</id>
-    <title>Engineering Manager  🇪🇺 — Pennylane (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/2749a26e-b58e-4c0f-9768-64863d7b6ff3" />
-    <published>2026-12-21T18:09:10.820000Z</published>
-    <updated>2026-12-21T18:09:10.820000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · France (+2) · Hybrid · Stack: Ruby, React · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-    <category term="Ruby" />
-    <category term="React" />
   </entry>
   <entry>
     <id>https://1komma5grad.jobs.personio.de/job/2946029</id>
@@ -467,25 +523,5 @@
     <category term="Software Engineering" />
     <category term="C++" />
     <category term="Embedded" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166245081</id>
-    <title>Werkstudent im Fertigungsbereich Backend - Management Assistant (w/m/div.) — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166245081" />
-    <published>2026-12-09T14:50:24.517000Z</published>
-    <updated>2026-12-09T14:50:24.517000Z</updated>
-    <summary type="text">Backend · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Backend" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166241574</id>
-    <title>Manager, Software Engineering, Golang and React - (Helpcenter Automation, Logistics Service) — Delivery Hero (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166241574" />
-    <published>2026-12-09T14:38:06.285000Z</published>
-    <updated>2026-12-09T14:38:06.285000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Go, React · Apply directly via smartrecruiters</summary>
-    <category term="Engineering Management" />
-    <category term="Go" />
-    <category term="React" />
   </entry>
 </feed>

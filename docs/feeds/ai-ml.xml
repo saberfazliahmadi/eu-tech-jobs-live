@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-23T13:57:56Z</updated>
+  <updated>2026-12-24T14:00:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -11,6 +11,125 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056</id>
+    <title>Principal Machine Learning Engineer - Clinical AI teams (x/f/m) — Doctolib (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056" />
+    <published>2026-12-24T09:02:12.761000Z</published>
+    <updated>2026-12-24T09:02:12.761000Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · France · Hybrid · Stack: Python, TypeScript, Java, Kotlin, Ruby, Swift, PyTorch, LLM · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Ruby" />
+    <category term="Swift" />
+    <category term="PyTorch" />
+    <category term="LLM" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Ubisoft2/744000168866277</id>
+    <title>Senior Data Scientist — Ubisoft (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Ubisoft2/744000168866277" />
+    <published>2026-12-24T08:59:03.108000Z</published>
+    <updated>2026-12-24T08:59:03.108000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom · On-site · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168863049</id>
+    <title>Principal Data Scientist, Ranking (Vendor) — Delivery Hero (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168863049" />
+    <published>2026-12-24T08:28:09.148000Z</published>
+    <updated>2026-12-24T08:28:09.148000Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · Germany · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e</id>
+    <title>Senior ML Ops Engineer — GetYourGuide (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e" />
+    <published>2026-12-23T17:10:49.726000Z</published>
+    <updated>2026-12-23T17:10:49.726000Z</updated>
+    <summary type="text">AI / ML · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: MLOps, LLM, Python, Spark, CI/CD · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="MLOps" />
+    <category term="LLM" />
+    <category term="Python" />
+    <category term="Spark" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9</id>
+    <title>Staff Data Engineer - Foundations — Legora (Sweden)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9" />
+    <published>2026-12-23T15:47:07.614000Z</published>
+    <updated>2026-12-23T15:47:07.614000Z</updated>
+    <summary type="text">Data · Staff / Principal / Lead · Sweden · On-site · Stack: Snowflake, dbt, Terraform, CI/CD, Python, SQL, Kafka · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="Snowflake" />
+    <category term="dbt" />
+    <category term="Terraform" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="SQL" />
+    <category term="Kafka" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70</id>
+    <title>Staff AI Engineer - Python (x/f/m) — Doctolib (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70" />
+    <published>2026-12-23T15:30:46.177000Z</published>
+    <updated>2026-12-23T15:30:46.177000Z</updated>
+    <summary type="text">AI / ML · Staff / Principal / Lead · France · Hybrid · Stack: Python, LLM, TypeScript, Java, Kotlin, Ruby, Swift, LangChain · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="Kotlin" />
+    <category term="Ruby" />
+    <category term="Swift" />
+    <category term="LangChain" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/Wise/744000168768299</id>
+    <title>Senior Software Engineer - Machine Learning Platform — Wise (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000168768299" />
+    <published>2026-12-23T15:11:16.385000Z</published>
+    <updated>2026-12-23T15:11:16.385000Z</updated>
+    <summary type="text">AI / ML · Senior · United Kingdom · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
+  </entry>
+  <entry>
+    <id>https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151</id>
+    <title>AI Software Engineer — TomTom (Spain)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151" />
+    <published>2026-12-23T14:55:51.988000Z</published>
+    <updated>2026-12-23T14:55:51.988000Z</updated>
+    <summary type="text">AI / ML · Spain · Hybrid · Salary: EUR 42,480 - 53,100 per year · Visa likely (employer-level, unverified) · Stack: LLM, Kubernetes · Apply directly via lever</summary>
+    <category term="AI / ML" />
+    <category term="LLM" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101</id>
+    <title>Application Software Engineer, Data &amp; Analytics (f/m/d) — Isar Aerospace (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101" />
+    <published>2026-12-23T14:42:39Z</published>
+    <updated>2026-12-23T14:42:39Z</updated>
+    <summary type="text">Data · Germany · Stack: TypeScript, Java, C#, React, Spring, Kafka, Snowflake, Databricks · Apply directly via greenhouse</summary>
+    <category term="Data" />
+    <category term="TypeScript" />
+    <category term="Java" />
+    <category term="C#" />
+    <category term="React" />
+    <category term="Spring" />
+    <category term="Kafka" />
+    <category term="Snowflake" />
+    <category term="Databricks" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f</id>
     <title>Research Intern (PhD), Reinforcement Learning Team — H Company (United Kingdom)</title>
@@ -355,19 +474,6 @@
     <category term="CI/CD" />
   </entry>
   <entry>
-    <id>https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58</id>
-    <title>Senior Fullstack Data Analyst (Commercial Analytics) — Pleo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58" />
-    <published>2026-12-15T09:13:15.829000Z</published>
-    <updated>2026-12-15T09:13:15.829000Z</updated>
-    <summary type="text">Data · Senior · United Kingdom (+3) · Hybrid · Salary: £64K – £76K / year · Stack: SQL, dbt, Python, CI/CD · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="dbt" />
-    <category term="Python" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
     <id>https://jobs.lever.co/finn/4331d901-4d33-487c-ac94-53a3b63c21b7</id>
     <title>AI Analytics Engineer (m/f/x) — FINN (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/4331d901-4d33-487c-ac94-53a3b63c21b7" />
@@ -481,55 +587,5 @@
     <updated>2026-12-11T06:24:24.357000Z</updated>
     <summary type="text">AI / ML · Staff / Principal / Lead · Romania · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f</id>
-    <title>Data Analyst - Growth &amp; Marketing — Satispay (Italy)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/satispay/262699ba-617a-4b8e-8370-0b43ac00155f" />
-    <published>2026-12-10T22:58:42Z</published>
-    <updated>2026-12-10T22:58:42Z</updated>
-    <summary type="text">Data · Italy · Hybrid · Salary: €43K – €50K / year · Stack: SQL, dbt, Databricks · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="SQL" />
-    <category term="dbt" />
-    <category term="Databricks" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0</id>
-    <title>Senior Machine Learning Researcher — Malt (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0" />
-    <published>2026-12-10T20:20:02.716000Z</published>
-    <updated>2026-12-10T20:20:02.716000Z</updated>
-    <summary type="text">AI / ML · Senior · France (+1) · Hybrid · Stack: LLM, NLP, Python, SQL, PyTorch · Apply directly via lever</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="NLP" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004</id>
-    <title>Senior Technical Program Manager (AI Research), London — Isomorphic Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004" />
-    <published>2026-12-10T09:43:51Z</published>
-    <updated>2026-12-10T09:43:51Z</updated>
-    <summary type="text">AI / ML · Senior · United Kingdom · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341</id>
-    <title>Senior Data Product Engineer — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8379341?gh_jid=8379341" />
-    <published>2026-12-09T15:52:15Z</published>
-    <updated>2026-12-09T15:52:15Z</updated>
-    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Python, SQL, dbt, Airflow, Databricks, AWS · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="dbt" />
-    <category term="Airflow" />
-    <category term="Databricks" />
-    <category term="AWS" />
   </entry>
 </feed>
