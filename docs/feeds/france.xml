@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-24T14:00:28Z</updated>
+  <updated>2026-12-25T13:58:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -153,19 +153,5 @@
     <category term="Terraform" />
     <category term="AWS" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0</id>
-    <title>Senior Machine Learning Researcher — Malt (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0" />
-    <published>2026-12-10T20:20:02.716000Z</published>
-    <updated>2026-12-10T20:20:02.716000Z</updated>
-    <summary type="text">AI / ML · Senior · France (+1) · Hybrid · Stack: LLM, NLP, Python, SQL, PyTorch · Apply directly via lever</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="NLP" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="PyTorch" />
   </entry>
 </feed>

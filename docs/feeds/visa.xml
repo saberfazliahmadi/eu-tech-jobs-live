@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-24T14:00:28Z</updated>
+  <updated>2026-12-25T13:58:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -480,37 +480,5 @@
     <category term="Software Engineering" />
     <category term="Java" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297</id>
-    <title>Analytics Engineer II — Mollie (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297" />
-    <published>2026-12-11T13:05:53.365000Z</published>
-    <updated>2026-12-11T13:05:53.365000Z</updated>
-    <summary type="text">Data · Mid-Level · Netherlands · Visa likely (employer-level, unverified) · Stack: dbt, SQL, Airflow, GCP · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="dbt" />
-    <category term="SQL" />
-    <category term="Airflow" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166641189</id>
-    <title>Staff Security Engineer, GSOC — Delivery Hero (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166641189" />
-    <published>2026-12-11T12:11:26.928000Z</published>
-    <updated>2026-12-11T12:11:26.928000Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000166456209</id>
-    <title>Senior Software Engineer I -  Finance Data Assurance — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166456209" />
-    <published>2026-12-10T14:12:56.355000Z</published>
-    <updated>2026-12-10T14:12:56.355000Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
   </entry>
 </feed>

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml</id>
   <title>EU Tech &amp; AI Jobs — All fresh EU tech &amp; AI jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-24T14:00:28Z</updated>
+  <updated>2026-12-25T13:58:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/" />
   <author>
@@ -11,6 +11,34 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8512600</id>
+    <title>Senior Security Engineer, Proactive Security — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8512600" />
+    <published>2026-12-24T16:40:11Z</published>
+    <updated>2026-12-24T16:40:11Z</updated>
+    <summary type="text">Security · Senior · United Kingdom · Stack: Security, AWS, GCP, Kubernetes, Terraform, Go, Java, Kotlin · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Go" />
+    <category term="Java" />
+    <category term="Kotlin" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pennylane/b7c3bdef-92c8-44b3-a1f9-1b34698a862d</id>
+    <title>DevOps Engineer W/M (remote) 🇪🇺 — Pennylane (Remote (Europe))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/b7c3bdef-92c8-44b3-a1f9-1b34698a862d" />
+    <published>2026-12-24T14:33:00.572000Z</published>
+    <updated>2026-12-24T14:33:00.572000Z</updated>
+    <summary type="text">DevOps / Cloud · Remote (Europe) · Remote · Stack: AWS, Security · Apply directly via ashby</summary>
+    <category term="DevOps / Cloud" />
+    <category term="AWS" />
+    <category term="Security" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000168892350</id>
     <title>Software Development Engineer - Lab Automation &amp; Test Systems (f/m/div.) — Bosch (Portugal)</title>
@@ -218,7 +246,7 @@
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f</id>
-    <title>Research Intern (PhD), Reinforcement Learning Team — H Company (United Kingdom)</title>
+    <title>Research Intern (PhD), Reinforcement Learning — H Company (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f" />
     <published>2026-12-23T13:32:28.126000Z</published>
     <updated>2026-12-23T13:32:28.126000Z</updated>
@@ -577,26 +605,5 @@
     <category term="Data" />
     <category term="SQL" />
     <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/synthesia/d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17</id>
-    <title>Engineering Director — Synthesia (Remote (Europe))</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/synthesia/d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17" />
-    <published>2026-12-21T16:13:10.637000Z</published>
-    <updated>2026-12-21T16:13:10.637000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Remote (Europe) · Remote · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-  </entry>
-  <entry>
-    <id>https://1komma5grad.jobs.personio.de/job/2946029</id>
-    <title>(Senior) Software Engineer - Device Connectivity (Go) (m/f/d) — 1KOMMA5° (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://1komma5grad.jobs.personio.de/job/2946029" />
-    <published>2026-12-21T15:39:43Z</published>
-    <updated>2026-12-21T15:39:43Z</updated>
-    <summary type="text">Software Engineering · Senior · Germany · Remote · Stack: Go, CI/CD, GCP · Apply directly via personio</summary>
-    <category term="Software Engineering" />
-    <category term="Go" />
-    <category term="CI/CD" />
-    <category term="GCP" />
   </entry>
 </feed>

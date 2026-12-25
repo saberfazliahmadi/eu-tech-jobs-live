@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-24T14:00:28Z</updated>
+  <updated>2026-12-25T13:58:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -11,6 +11,23 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8512600</id>
+    <title>Senior Security Engineer, Proactive Security — Deliveroo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8512600" />
+    <published>2026-12-24T16:40:11Z</published>
+    <updated>2026-12-24T16:40:11Z</updated>
+    <summary type="text">Security · Senior · United Kingdom · Stack: Security, AWS, GCP, Kubernetes, Terraform, Go, Java, Kotlin · Apply directly via greenhouse</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="AWS" />
+    <category term="GCP" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="Go" />
+    <category term="Java" />
+    <category term="Kotlin" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/Ubisoft2/744000168866277</id>
     <title>Senior Data Scientist — Ubisoft (United Kingdom)</title>
@@ -72,7 +89,7 @@
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f</id>
-    <title>Research Intern (PhD), Reinforcement Learning Team — H Company (United Kingdom)</title>
+    <title>Research Intern (PhD), Reinforcement Learning — H Company (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f" />
     <published>2026-12-23T13:32:28.126000Z</published>
     <updated>2026-12-23T13:32:28.126000Z</updated>
@@ -503,70 +520,5 @@
     <category term="Scala" />
     <category term="React" />
     <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/zopa/fa7fb06e-39e3-4327-a4e1-1a3cd537f1aa</id>
-    <title>Senior Platform Engineer - DevX — Zopa (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/zopa/fa7fb06e-39e3-4327-a4e1-1a3cd537f1aa" />
-    <published>2026-12-11T10:47:20.996000Z</published>
-    <updated>2026-12-11T10:47:20.996000Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · United Kingdom · Hybrid · Stack: CI/CD · Apply directly via lever</summary>
-    <category term="DevOps / Cloud" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/isomorphiclabs/jobs/6288982004</id>
-    <title>Principal, Security Engineering Lead, London or Lausanne — Isomorphic Labs (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/isomorphiclabs/jobs/6288982004" />
-    <published>2026-12-11T10:17:30Z</published>
-    <updated>2026-12-11T10:17:30Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Switzerland (+1) · Stack: Security, Python, Go, LLM, Docker, Kubernetes, Terraform, GCP · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Python" />
-    <category term="Go" />
-    <category term="LLM" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8974592002</id>
-    <title>Senior Backend Engineer, GitLab Orbit — GitLab (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8974592002" />
-    <published>2026-12-11T02:07:52Z</published>
-    <updated>2026-12-11T02:07:52Z</updated>
-    <summary type="text">Backend · Senior · United Kingdom · Remote · Stack: Rust, Ruby, Go, ClickHouse, TypeScript, Security · Apply directly via greenhouse</summary>
-    <category term="Backend" />
-    <category term="Rust" />
-    <category term="Ruby" />
-    <category term="Go" />
-    <category term="ClickHouse" />
-    <category term="TypeScript" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0</id>
-    <title>Senior Machine Learning Researcher — Malt (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0" />
-    <published>2026-12-10T20:20:02.716000Z</published>
-    <updated>2026-12-10T20:20:02.716000Z</updated>
-    <summary type="text">AI / ML · Senior · France (+1) · Hybrid · Stack: LLM, NLP, Python, SQL, PyTorch · Apply directly via lever</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="NLP" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000166456209</id>
-    <title>Senior Software Engineer I -  Finance Data Assurance — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000166456209" />
-    <published>2026-12-10T14:12:56.355000Z</published>
-    <updated>2026-12-10T14:12:56.355000Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
   </entry>
 </feed>

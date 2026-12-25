@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-24T14:00:28Z</updated>
+  <updated>2026-12-25T13:58:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -493,35 +493,5 @@
     <category term="Terraform" />
     <category term="AWS" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000166641189</id>
-    <title>Staff Security Engineer, GSOC — Delivery Hero (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000166641189" />
-    <published>2026-12-11T12:11:26.928000Z</published>
-    <updated>2026-12-11T12:11:26.928000Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166609019</id>
-    <title>Internship in Web App Development for Cloud-Based Manufacturing Tools — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166609019" />
-    <published>2026-12-11T09:20:28.624000Z</published>
-    <updated>2026-12-11T09:20:28.624000Z</updated>
-    <summary type="text">DevOps / Cloud · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://helsing.ai/jobs/5057072101?gh_jid=5057072101</id>
-    <title>Flight Control Software Engineer — Helsing (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://helsing.ai/jobs/5057072101?gh_jid=5057072101" />
-    <published>2026-12-10T14:47:42Z</published>
-    <updated>2026-12-10T14:47:42Z</updated>
-    <summary type="text">Software Engineering · Germany · Stack: C++, Embedded · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="C++" />
-    <category term="Embedded" />
   </entry>
 </feed>

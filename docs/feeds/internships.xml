@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml</id>
   <title>EU Tech &amp; AI Jobs — Internships, working student &amp; junior jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-24T14:00:28Z</updated>
+  <updated>2026-12-25T13:58:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student" />
   <author>
@@ -13,7 +13,7 @@
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
   <entry>
     <id>https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f</id>
-    <title>Research Intern (PhD), Reinforcement Learning Team — H Company (United Kingdom)</title>
+    <title>Research Intern (PhD), Reinforcement Learning — H Company (United Kingdom)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f" />
     <published>2026-12-23T13:32:28.126000Z</published>
     <updated>2026-12-23T13:32:28.126000Z</updated>
@@ -102,37 +102,5 @@
     <category term="Python" />
     <category term="Linux" />
     <category term="Embedded" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166609019</id>
-    <title>Internship in Web App Development for Cloud-Based Manufacturing Tools — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166609019" />
-    <published>2026-12-11T09:20:28.624000Z</published>
-    <updated>2026-12-11T09:20:28.624000Z</updated>
-    <summary type="text">DevOps / Cloud · Intern / Working Student · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000166600359</id>
-    <title>Backend development és QA support gyakornok — Bosch (Hungary)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000166600359" />
-    <published>2026-12-11T08:32:03.606000Z</published>
-    <updated>2026-12-11T08:32:03.606000Z</updated>
-    <summary type="text">QA / Test · Intern / Working Student · Hungary · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="QA / Test" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/uipath/9a27e0cc-ad53-4b7d-8bee-9d3ba1e7ce50</id>
-    <title>Software Engineer I-Orchestrator — UiPath (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/9a27e0cc-ad53-4b7d-8bee-9d3ba1e7ce50" />
-    <published>2026-12-11T07:45:21.698000Z</published>
-    <updated>2026-12-11T07:45:21.698000Z</updated>
-    <summary type="text">Software Engineering · Junior / New Grad · Romania · On-site · Stack: C#, Java, AWS, GCP, Azure · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="C#" />
-    <category term="Java" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
   </entry>
 </feed>

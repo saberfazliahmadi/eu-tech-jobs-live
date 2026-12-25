@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-24T14:00:28Z</updated>
+  <updated>2026-12-25T13:58:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
   <author>
@@ -68,29 +68,6 @@
     <category term="Python" />
     <category term="Terraform" />
     <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/KPN/744000166661528</id>
-    <title>Senior platform engineer - Cloud enablement AWS EKS — KPN (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/KPN/744000166661528" />
-    <published>2026-12-11T13:55:48.847000Z</published>
-    <updated>2026-12-11T13:55:48.847000Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Netherlands · Hybrid · Stack: AWS · Apply directly via smartrecruiters</summary>
-    <category term="DevOps / Cloud" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297</id>
-    <title>Analytics Engineer II — Mollie (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/22f159f1-1b2e-4f7c-bec0-d4c7e1d42297" />
-    <published>2026-12-11T13:05:53.365000Z</published>
-    <updated>2026-12-11T13:05:53.365000Z</updated>
-    <summary type="text">Data · Mid-Level · Netherlands · Visa likely (employer-level, unverified) · Stack: dbt, SQL, Airflow, GCP · Apply directly via ashby</summary>
-    <category term="Data" />
-    <category term="dbt" />
-    <category term="SQL" />
-    <category term="Airflow" />
     <category term="GCP" />
   </entry>
 </feed>
