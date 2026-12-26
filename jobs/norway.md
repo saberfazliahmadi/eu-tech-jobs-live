@@ -3,14 +3,12 @@
 
 # 🇳🇴 Norway Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Norway. **5 active jobs** · last sync `2026-12-25T13:58:33Z`.
+Fresh, English-friendly tech & AI roles in Norway. **3 active jobs** · last sync `2026-12-26T13:20:33Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Cognite** | Senior Security Engineer | Security · Senior · `Security`, `Python` | 🇳🇴 Norway | `Greenhouse` | 4d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074078101) |
-| **Cognite** | Software Engineer - Toolkit | Software Engineering · `Python`, `CI/CD`, `Java` | 🇳🇴 Norway | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5083908101) |
-| **Cognite** | Engineering Manager - Knowledge Graph | Engineering Management · Manager / Director | 🇳🇴 Norway | `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074082101) |
-| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
-| **Cognite** | Principal Software Engineer | Software Engineering · Staff / Principal / Lead · `Java`, `Kotlin`, `Docker` | 🇳🇴 Norway | `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074080101) |
+| **Cognite** | Senior Security Engineer | Security · Senior · `Security`, `Python` | 🇳🇴 Norway | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074078101) |
+| **Cognite** | Software Engineer - Toolkit | Software Engineering · `Python`, `CI/CD`, `Java` | 🇳🇴 Norway | `Greenhouse` | 8d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5083908101) |
+| **Cognite** | Engineering Manager - Knowledge Graph | Engineering Management · Manager / Director | 🇳🇴 Norway | `Greenhouse` | 12d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074082101) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Norway)

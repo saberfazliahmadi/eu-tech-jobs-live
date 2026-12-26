@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-25T13:58:33Z</updated>
+  <updated>2026-12-26T13:20:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -527,43 +527,5 @@
     <updated>2026-12-14T08:55:40.939000Z</updated>
     <summary type="text">Data · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593</id>
-    <title>Senior Business Intelligence Manager - Pricing (m/f/x) — FINN (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/06be5bbc-a607-4755-b5ae-aae1b2f77593" />
-    <published>2026-12-11T16:55:04.488000Z</published>
-    <updated>2026-12-11T16:55:04.488000Z</updated>
-    <summary type="text">Data · Manager / Director · Germany · Hybrid · Salary: EUR 73,000 - 85,000 per year · Stack: LLM · Apply directly via lever</summary>
-    <category term="Data" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8468891?gh_jid=8468891</id>
-    <title>Senior Data Scientist, Consumer (all genders) — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8468891?gh_jid=8468891" />
-    <published>2026-12-11T16:09:04Z</published>
-    <updated>2026-12-11T16:09:04Z</updated>
-    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Python, Spark, Databricks, AWS, SQL, Scikit-learn · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Python" />
-    <category term="Spark" />
-    <category term="Databricks" />
-    <category term="AWS" />
-    <category term="SQL" />
-    <category term="Scikit-learn" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c</id>
-    <title>Machine Learning Engineer II — Mollie (Italy)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c" />
-    <published>2026-12-11T15:26:12.164000Z</published>
-    <updated>2026-12-11T15:26:12.164000Z</updated>
-    <summary type="text">AI / ML · Mid-Level · Italy · Visa likely (employer-level, unverified) · Stack: Python, SQL, Scikit-learn, GCP · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="Scikit-learn" />
-    <category term="GCP" />
   </entry>
 </feed>

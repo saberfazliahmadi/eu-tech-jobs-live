@@ -3,12 +3,12 @@
 
 # 🇸🇪 Sweden Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Sweden. **3 active jobs** · last sync `2026-12-25T13:58:33Z`.
+Fresh, English-friendly tech & AI roles in Sweden. **3 active jobs** · last sync `2026-12-26T13:20:33Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Legora** | Staff Data Engineer - Foundations | Data · Staff / Principal / Lead · `Snowflake`, `dbt`, `Terraform` | 🇸🇪 Sweden · On-site | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9) |
-| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
-| **Legora** | Solutions Architect - Stockholm | Other Tech · Staff / Principal / Lead · `LLM`, `Security` | 🇸🇪 Sweden · On-site | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/legora/393f0491-8be5-41f9-a3e6-58392457848d) |
+| **Legora** | Staff Data Engineer - Foundations | Data · Staff / Principal / Lead · `Snowflake`, `dbt`, `Terraform` | 🇸🇪 Sweden · On-site | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9) |
+| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
+| **Legora** | Solutions Architect - Stockholm | Other Tech · Staff / Principal / Lead · `LLM`, `Security` | 🇸🇪 Sweden · On-site | `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/legora/393f0491-8be5-41f9-a3e6-58392457848d) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Sweden)

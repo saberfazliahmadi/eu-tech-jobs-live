@@ -3,14 +3,13 @@
 
 # 🇳🇱 Netherlands Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Netherlands. **5 active jobs** · last sync `2026-12-25T13:58:33Z`.
+Fresh, English-friendly tech & AI roles in Netherlands. **4 active jobs** · last sync `2026-12-26T13:20:33Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Design & Implementation Engineer | Other Tech · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168178445) |
-| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
-| **Grafana Labs** | Senior Observability Architect \| Netherlands \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇳🇱 Netherlands +1 · Remote | 💰 €136K – €162K / year · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004) |
-| **Bitvavo** | Senior Front-End Engineer Web & Mobile | Mobile · Senior · `React`, `TypeScript`, `iOS` | 🇳🇱 Netherlands | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/e812c664-c12f-455e-8f9e-854b7c277907) |
-| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
+| **Bosch** | Design & Implementation Engineer | Other Tech · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168178445) |
+| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
+| **Grafana Labs** | Senior Observability Architect \| Netherlands \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇳🇱 Netherlands +1 · Remote | 💰 €136K – €162K / year · `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004) |
+| **Bitvavo** | Senior Front-End Engineer Web & Mobile | Mobile · Senior · `React`, `TypeScript`, `iOS` | 🇳🇱 Netherlands | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/e812c664-c12f-455e-8f9e-854b7c277907) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands)

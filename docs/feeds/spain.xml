@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-25T13:58:33Z</updated>
+  <updated>2026-12-26T13:20:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -248,43 +248,5 @@
     <category term="Kubernetes" />
     <category term="AWS" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8313426&amp;gh_jid=8313426</id>
-    <title>Customer Architect Observability — Elastic (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8313426&amp;gh_jid=8313426" />
-    <published>2026-12-11T17:46:46Z</published>
-    <updated>2026-12-11T17:46:46Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Spain · Visa likely (employer-level, unverified) · Stack: Kubernetes, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8469190&amp;gh_jid=8469190</id>
-    <title>Principal Infrastructure Architect, Curriculum (Platform Engineering) — Elastic (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8469190&amp;gh_jid=8469190" />
-    <published>2026-12-11T16:12:32Z</published>
-    <updated>2026-12-11T16:12:32Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · France (+5) · Visa likely (employer-level, unverified) · Stack: CI/CD, Python, Terraform, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8476465&amp;gh_jid=8476465</id>
-    <title>Senior Software Engineer - Search Engineering - Elasticsearch — Elastic (Greece)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8476465&amp;gh_jid=8476465" />
-    <published>2026-12-11T14:53:31Z</published>
-    <updated>2026-12-11T14:53:31Z</updated>
-    <summary type="text">Software Engineering · Senior · Greece (+8) · Visa likely (employer-level, unverified) · Stack: Java, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Java" />
-    <category term="CI/CD" />
   </entry>
 </feed>

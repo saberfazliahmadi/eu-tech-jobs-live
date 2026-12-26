@@ -1,25 +1,25 @@
-# LinkedIn Weekly Digest — 25 Dec 2026
+# LinkedIn Weekly Digest — 26 Dec 2026
 
-Auto-drafted from `data/weekly_stats.json` (window 2026-12-18T13:58:33Z → 2026-12-25T13:58:33Z). Review before posting.
+Auto-drafted from `data/weekly_stats.json` (window 2026-12-19T13:20:33Z → 2026-12-26T13:20:33Z). Review before posting.
 
 ## Post 1 — Weekly Market Pulse
 
-🇪🇺 EU Tech & AI job market — week of 25 Dec 2026
+🇪🇺 EU Tech & AI job market — week of 26 Dec 2026
 
-This week we scanned 11,162 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
+This week we scanned 11,150 postings straight from 5 official ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Personio).
 
-10,977 of them (98.3%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
+10,978 of them (98.5%) were stale, evergreen "talent pool" ads, non-English, outside Europe or non-tech.
 
-What's left: 185 fresh, English-friendly tech roles across 55 companies — 74 of them new in the last 7 days.
+What's left: 172 fresh, English-friendly tech roles across 53 companies — 68 of them new in the last 7 days.
 
 Top 5 hiring companies right now:
-1. Bosch — 38 open roles
-2. Isar Aerospace — 11 open roles
+1. Bosch — 36 open roles
+2. Isar Aerospace — 10 open roles
 3. Delivery Hero — 8 open roles
-4. Elastic — 8 open roles
-5. GitLab — 8 open roles
+4. GitLab — 8 open roles
+5. Graphcore — 8 open roles
 
-Posting X-Ray: 13.5% of these roles show pay (18 ranges read straight from the job ad itself), and 169 English-titled ads were filtered out because the description quietly required a local language.
+Posting X-Ray: 14.0% of these roles show pay (18 ranges read straight from the job ad itself), and 160 English-titled ads were filtered out because the description quietly required a local language.
 
 Every role links directly to the employer's own application page, and stale, evergreen or reposted listings are filtered out.
 
@@ -29,13 +29,13 @@ Every role links directly to the employer's own application page, and stale, eve
 
 ## Post 2 — AI/ML & Visa Sponsorship Spotlight
 
-🤖 AI/ML hiring in Europe this week: 27 open AI/ML roles (48 including data roles).
+🤖 AI/ML hiring in Europe this week: 26 open AI/ML roles (45 including data roles).
 
-🛂 3 postings explicitly mention visa sponsorship, and 42 roles in total carry a visa flag (incl. our employer-level "Visa Likely" indicator: Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting).
+🛂 3 postings explicitly mention visa sponsorship, and 36 roles in total carry a visa flag (incl. our employer-level "Visa Likely" indicator: Employer-level indicator (unverified) — relocation/visa support varies by role; confirm on the official posting).
 
-Where the jobs are: United Kingdom (37), Germany (36), Poland (23).
+Where the jobs are: United Kingdom (36), Germany (34), Poland (22).
 
-💰 25 postings disclose salary. A few highlights:
+💰 24 postings disclose salary. A few highlights:
 • AI Software Engineer @ TomTom (Spain): EUR 42,480 - 53,100 per year
 • Senior Decision Scientist - Pricing (m/f/x) @ FINN (Germany): EUR 69,000 - 92,000 per year
 • Associate Engineering Manager - Welfare Team @ Satispay (Italy): €51K – €66.5K / year

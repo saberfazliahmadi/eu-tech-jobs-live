@@ -3,18 +3,18 @@
 
 # 🎓 Internships, Working Student & Junior Tech Jobs in Europe
 
-Fresh intern, working-student and junior / new-grad tech roles. **9 active jobs** · last sync `2026-12-25T13:58:33Z`.
+Fresh intern, working-student and junior / new-grad tech roles. **9 active jobs** · last sync `2026-12-26T13:20:33Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
 | **H Company** | Research Intern (PhD), Reinforcement Learning | AI / ML · Intern / Working Student · `Python`, `PyTorch`, `LLM` | 🇬🇧 United Kingdom · Hybrid | 🚫 No Sponsorship · `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) |
-| **Bosch** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) | Software Engineering · Intern / Working Student | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
-| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
-| **Bosch** | Extracurricular Internship: EMC Test engineer (f/m/div.) | QA / Test · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167698280) |
-| **Bosch** | Internship in GenAI Knowledge Assistant for Engineering | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) |
-| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
+| **Bosch** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) | Software Engineering · Intern / Working Student | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
+| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
+| **Bosch** | Extracurricular Internship: EMC Test engineer (f/m/div.) | QA / Test · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167698280) |
+| **Bosch** | Internship in GenAI Knowledge Assistant for Engineering | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) |
+| **Bosch** | AI-Native Software Engineering Intern | AI / ML · Intern / Working Student | 🇸🇪 Sweden · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
 | **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Software Engineering · Intern / Working Student · `Python`, `Java`, `Kotlin` | 🇫🇮 Finland | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
-| **Bosch** | Internship IoT, Software & GenAI | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
-| **Magazino** | Robot Software QA Engineer (f/m/d) | Embedded / Robotics · Junior / New Grad · `Python`, `Linux`, `Embedded` | 🇩🇪 Germany | `Personio` | 10d · [Apply ↗](https://magazino.jobs.personio.de/job/2936346) |
+| **Bosch** | Internship IoT, Software & GenAI | AI / ML · Intern / Working Student | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
+| **Magazino** | Robot Software QA Engineer (f/m/d) | Embedded / Robotics · Junior / New Grad · `Python`, `Linux`, `Embedded` | 🇩🇪 Germany | `Personio` | 11d · [Apply ↗](https://magazino.jobs.personio.de/job/2936346) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student)

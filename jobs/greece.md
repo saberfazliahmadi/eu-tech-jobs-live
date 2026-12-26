@@ -3,13 +3,12 @@
 
 # 🇬🇷 Greece Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Greece. **4 active jobs** · last sync `2026-12-25T13:58:33Z`.
+Fresh, English-friendly tech & AI roles in Greece. **3 active jobs** · last sync `2026-12-26T13:20:33Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
-| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
-| **Elastic** | Senior Software Engineer - Agent Framework | Software Engineering · Senior · `Go`, `Linux` | 🇬🇧 United Kingdom +3 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047) |
-| **Elastic** | Senior Software Engineer - Search Engineering - Elasticsearch | Software Engineering · Senior · `Java`, `CI/CD` | 🇬🇷 Greece +8 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) |
+| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
+| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
+| **Elastic** | Senior Software Engineer - Agent Framework | Software Engineering · Senior · `Go`, `Linux` | 🇬🇧 United Kingdom +3 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Greece)

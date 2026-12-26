@@ -3,13 +3,11 @@
 
 # 🇮🇹 Italy Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Italy. **4 active jobs** · last sync `2026-12-25T13:58:33Z`.
+Fresh, English-friendly tech & AI roles in Italy. **2 active jobs** · last sync `2026-12-26T13:20:33Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Satispay** | Associate Engineering Manager - Welfare Team | Engineering Management · Manager / Director · `AWS`, `Java`, `Spring` | 🇮🇹 Italy · Hybrid | 💰 €51K – €66.5K / year · `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/satispay/99d5e5aa-ff32-4829-9463-ab3416d9eb48) |
-| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 6d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
-| **Elastic** | Principal Infrastructure Architect, Curriculum (Platform Engineering) | DevOps / Cloud · Staff / Principal / Lead · `CI/CD`, `Python`, `Terraform` | 🇫🇷 France +5 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) |
-| **Mollie** | Machine Learning Engineer II | AI / ML · Mid-Level · `Python`, `SQL`, `Scikit-learn` | 🇮🇹 Italy | 🛂 Visa Likely · `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/mollie/e3263299-cbe5-4eb6-90f8-a62e9897cf0c) |
+| **Satispay** | Associate Engineering Manager - Welfare Team | Engineering Management · Manager / Director · `AWS`, `Java`, `Spring` | 🇮🇹 Italy · Hybrid | 💰 €51K – €66.5K / year · `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/satispay/99d5e5aa-ff32-4829-9463-ab3416d9eb48) |
+| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy)

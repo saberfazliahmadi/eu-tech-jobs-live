@@ -3,19 +3,18 @@
 
 # 🇪🇺 Remote (Europe) Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Remote (Europe). **10 active jobs** · last sync `2026-12-25T13:58:33Z`.
+Fresh, English-friendly tech & AI roles in Remote (Europe). **9 active jobs** · last sync `2026-12-26T13:20:33Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Pennylane** | DevOps Engineer W/M (remote) 🇪🇺 | DevOps / Cloud · `AWS`, `Security` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 🔥 23h · [Apply ↗](https://jobs.ashbyhq.com/pennylane/b7c3bdef-92c8-44b3-a1f9-1b34698a862d) |
-| **PostHog** | Data Scientist (Sales) | Data · `SQL`, `Python` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/PostHog/f154781c-0777-4374-8108-5140de5f3871) |
-| **Synthesia** | Engineering Director | Engineering Management · Manager / Director | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/synthesia/d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17) |
-| **GitLab** | Staff Backend Engineer (Go), Application Lifecycle | Backend · Staff / Principal / Lead · `Go`, `Kubernetes`, `Terraform` | 🇬🇧 United Kingdom +1 · Remote | `Greenhouse` | 4d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8982684002) |
-| **Pennylane** | Staff Engineer | Software Engineering · Staff / Principal / Lead · `CI/CD` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e20a4334-e814-4ebf-9e00-e4238ba7bd20) |
-| **Grafana Labs** | Senior Observability Architect \| UK \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇬🇧 United Kingdom +1 · Remote | 💰 £124K – £148K / year · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004) |
-| **Grafana Labs** | Senior Observability Architect \| Netherlands \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇳🇱 Netherlands +1 · Remote | 💰 €136K – €162K / year · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004) |
-| **Grafana Labs** | Senior Observability Architect \| Germany \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇩🇪 Germany +1 · Remote | 💰 €140K – €160K / year · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004) |
-| **Cognite** | Data Engineer | Data · `Python`, `SQL`, `Java` | 🇩🇪 Germany +1 | `Greenhouse` | 10d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101) |
-| **Canonical** | Senior Site Reliability Engineer - Public Cloud | DevOps / Cloud · Senior · `Python`, `Terraform`, `AWS` | 🇪🇺 Remote (Europe) · Remote | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/canonical/jobs/8476430) |
+| **Pennylane** | DevOps Engineer W/M (remote) 🇪🇺 | DevOps / Cloud · `AWS`, `Security` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/b7c3bdef-92c8-44b3-a1f9-1b34698a862d) |
+| **PostHog** | Data Scientist (Sales) | Data · `SQL`, `Python` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/PostHog/f154781c-0777-4374-8108-5140de5f3871) |
+| **Synthesia** | Engineering Director | Engineering Management · Manager / Director | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/synthesia/d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17) |
+| **GitLab** | Staff Backend Engineer (Go), Application Lifecycle | Backend · Staff / Principal / Lead · `Go`, `Kubernetes`, `Terraform` | 🇬🇧 United Kingdom +1 · Remote | `Greenhouse` | 5d · [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8982684002) |
+| **Pennylane** | Staff Engineer | Software Engineering · Staff / Principal / Lead · `CI/CD` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/e20a4334-e814-4ebf-9e00-e4238ba7bd20) |
+| **Grafana Labs** | Senior Observability Architect \| UK \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇬🇧 United Kingdom +1 · Remote | 💰 £124K – £148K / year · `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004) |
+| **Grafana Labs** | Senior Observability Architect \| Netherlands \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇳🇱 Netherlands +1 · Remote | 💰 €136K – €162K / year · `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004) |
+| **Grafana Labs** | Senior Observability Architect \| Germany \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇩🇪 Germany +1 · Remote | 💰 €140K – €160K / year · `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004) |
+| **Cognite** | Data Engineer | Data · `Python`, `SQL`, `Java` | 🇩🇪 Germany +1 | `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/4986987101) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Remote+%28Europe%29)
