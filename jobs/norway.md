@@ -3,12 +3,12 @@
 
 # 🇳🇴 Norway Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Norway. **3 active jobs** · last sync `2026-12-26T13:20:33Z`.
+Fresh, English-friendly tech & AI roles in Norway. **3 active jobs** · last sync `2026-12-27T13:30:23Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Cognite** | Senior Security Engineer | Security · Senior · `Security`, `Python` | 🇳🇴 Norway | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074078101) |
-| **Cognite** | Software Engineer - Toolkit | Software Engineering · `Python`, `CI/CD`, `Java` | 🇳🇴 Norway | `Greenhouse` | 8d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5083908101) |
-| **Cognite** | Engineering Manager - Knowledge Graph | Engineering Management · Manager / Director | 🇳🇴 Norway | `Greenhouse` | 12d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074082101) |
+| **Cognite** | Senior Security Engineer | Security · Senior · `Security`, `Python` | 🇳🇴 Norway | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074078101) |
+| **Cognite** | Software Engineer - Toolkit | Software Engineering · `Python`, `CI/CD`, `Java` | 🇳🇴 Norway | `Greenhouse` | 9d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5083908101) |
+| **Cognite** | Engineering Manager - Knowledge Graph | Engineering Management · Manager / Director | 🇳🇴 Norway | `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074082101) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Norway)

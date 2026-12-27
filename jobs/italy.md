@@ -3,11 +3,11 @@
 
 # 🇮🇹 Italy Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Italy. **2 active jobs** · last sync `2026-12-26T13:20:33Z`.
+Fresh, English-friendly tech & AI roles in Italy. **2 active jobs** · last sync `2026-12-27T13:30:23Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Satispay** | Associate Engineering Manager - Welfare Team | Engineering Management · Manager / Director · `AWS`, `Java`, `Spring` | 🇮🇹 Italy · Hybrid | 💰 €51K – €66.5K / year · `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/satispay/99d5e5aa-ff32-4829-9463-ab3416d9eb48) |
-| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
+| **Satispay** | Associate Engineering Manager - Welfare Team | Engineering Management · Manager / Director · `AWS`, `Java`, `Spring` | 🇮🇹 Italy · Hybrid | 💰 €51K – €66.5K / year · `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/satispay/99d5e5aa-ff32-4829-9463-ab3416d9eb48) |
+| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy)

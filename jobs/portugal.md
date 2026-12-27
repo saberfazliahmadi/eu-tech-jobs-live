@@ -3,23 +3,23 @@
 
 # 🇵🇹 Portugal Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Portugal. **14 active jobs** · last sync `2026-12-26T13:20:33Z`.
+Fresh, English-friendly tech & AI roles in Portugal. **14 active jobs** · last sync `2026-12-27T13:30:23Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Software Development Engineer - Lab Automation & Test Systems (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168892350) |
-| **Bosch** | Microsoft BT Cockpit Application Developer (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168796569) |
-| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
-| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 7d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
-| **Bosch** | AI Forward Deployed Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167768204) |
-| **Bosch** | AI Engineering Manager (f/m/div.) | AI / ML · Manager / Director | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167767309) |
-| **Bosch** | AI Analytics Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167766819) |
-| **Bosch** | Microsoft Dynamics 365 Developer (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167765999) |
-| **Bosch** | Extracurricular Internship: EMC Test engineer (f/m/div.) | QA / Test · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167698280) |
-| **SIXT** | Cloud, Application & AI Security Analyst (m/f/d) | AI / ML · Senior · Contract | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000167608517) |
-| **Bosch** | Sensor Software Development Team Leader (f/m/div.) | Software Engineering · Manager / Director | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167485408) |
-| **Elastic** | Senior Software Engineer - Agent Framework | Software Engineering · Senior · `Go`, `Linux` | 🇬🇧 United Kingdom +3 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 9d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047) |
-| **Bosch** | Principal R&D Engineer (f/m/div.) | Other Tech · Staff / Principal / Lead | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167373344) |
-| **SIXT** | Software Engineer - Fullstack Go/React (m/f/d) | Full-Stack · Mid-Level · `Go`, `React` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000167726259) |
+| **Bosch** | Software Development Engineer - Lab Automation & Test Systems (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168892350) |
+| **Bosch** | Microsoft BT Cockpit Application Developer (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168796569) |
+| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
+| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 8d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
+| **Bosch** | AI Forward Deployed Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167768204) |
+| **Bosch** | AI Engineering Manager (f/m/div.) | AI / ML · Manager / Director | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167767309) |
+| **Bosch** | AI Analytics Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167766819) |
+| **Bosch** | Microsoft Dynamics 365 Developer (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167765999) |
+| **Bosch** | Extracurricular Internship: EMC Test engineer (f/m/div.) | QA / Test · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167698280) |
+| **SIXT** | Cloud, Application & AI Security Analyst (m/f/d) | AI / ML · Senior · Contract | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000167608517) |
+| **Bosch** | Sensor Software Development Team Leader (f/m/div.) | Software Engineering · Manager / Director | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167485408) |
+| **Elastic** | Senior Software Engineer - Agent Framework | Software Engineering · Senior · `Go`, `Linux` | 🇬🇧 United Kingdom +3 | 🛂 Visa Likely · 💰 €61.1K – €96.6K / year · `Greenhouse` | 10d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047) |
+| **Bosch** | Principal R&D Engineer (f/m/div.) | Other Tech · Staff / Principal / Lead | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167373344) |
+| **SIXT** | Software Engineer - Fullstack Go/React (m/f/d) | Full-Stack · Mid-Level · `Go`, `React` | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000167726259) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Portugal)
