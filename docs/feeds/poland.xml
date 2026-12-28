@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-27T13:30:23Z</updated>
+  <updated>2026-12-28T16:52:30Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -251,28 +251,6 @@
     <category term="Linux" />
   </entry>
   <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b</id>
-    <title>Full-Stack Engineer (Backend Leaning) - Poland — ElevenLabs (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b" />
-    <published>2026-12-15T17:17:39.971000Z</published>
-    <updated>2026-12-15T17:17:39.971000Z</updated>
-    <summary type="text">Full-Stack · Poland · Remote · Stack: Python, Kubernetes · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="Python" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df</id>
-    <title>Full-Stack Engineer (Front-End Leaning) - Poland — ElevenLabs (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df" />
-    <published>2026-12-15T17:17:28.335000Z</published>
-    <updated>2026-12-15T17:17:28.335000Z</updated>
-    <summary type="text">Full-Stack · Poland · Remote · Stack: TypeScript, React · Apply directly via ashby</summary>
-    <category term="Full-Stack" />
-    <category term="TypeScript" />
-    <category term="React" />
-  </entry>
-  <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b</id>
     <title>Full-Stack Engineer - Poland — ElevenLabs (Poland)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b" />
@@ -320,20 +298,5 @@
     <category term="Kubernetes" />
     <category term="AWS" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://flix.careers/job/8985337002?gh_jid=8985337002</id>
-    <title>Senior Cloud Infrastructure Engineer (Identity and Access Management) — Flix (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://flix.careers/job/8985337002?gh_jid=8985337002" />
-    <published>2026-12-14T15:22:34Z</published>
-    <updated>2026-12-14T15:22:34Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Poland (+1) · Salary: PLN 136 – 172 / hour · Stack: Python, React, Docker, Kubernetes, Terraform, AWS · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Python" />
-    <category term="React" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="AWS" />
   </entry>
 </feed>

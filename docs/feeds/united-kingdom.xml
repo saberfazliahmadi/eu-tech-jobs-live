@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-27T13:30:23Z</updated>
+  <updated>2026-12-28T16:52:30Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -11,6 +11,21 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://job-boards.greenhouse.io/wolt/jobs/8511292</id>
+    <title>Senior Software Engineer, Backend Frameworks — Wolt (Germany)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8511292" />
+    <published>2026-12-28T09:57:07Z</published>
+    <updated>2026-12-28T09:57:07Z</updated>
+    <summary type="text">Backend · Senior · Germany (+1) · Visa likely (employer-level, unverified) · Stack: Go, Rust, C++, Docker, Kubernetes, CI/CD · Apply directly via greenhouse</summary>
+    <category term="Backend" />
+    <category term="Go" />
+    <category term="Rust" />
+    <category term="C++" />
+    <category term="Docker" />
+    <category term="Kubernetes" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/deliveroo/jobs/8512600</id>
     <title>Senior Security Engineer, Proactive Security — Deliveroo (United Kingdom)</title>
@@ -119,21 +134,6 @@
     <category term="Python" />
     <category term="JavaScript" />
     <category term="Ruby" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/hcompany/c5152166-fe4a-4b26-876d-c5ba9de4fe81</id>
-    <title>Forward Deployed Engineer - London — H Company (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/hcompany/c5152166-fe4a-4b26-876d-c5ba9de4fe81" />
-    <published>2026-12-23T09:01:15.729000Z</published>
-    <updated>2026-12-23T09:01:15.729000Z</updated>
-    <summary type="text">Other Tech · United Kingdom · Hybrid · Stack: Python, TypeScript, LLM, React, Next.js, FastAPI · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="LLM" />
-    <category term="React" />
-    <category term="Next.js" />
-    <category term="FastAPI" />
   </entry>
   <entry>
     <id>https://helsing.ai/jobs/5082081101?gh_jid=5082081101</id>
@@ -469,14 +469,5 @@
     <updated>2026-12-14T21:05:53.728000Z</updated>
     <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/intercom/jobs/8485156</id>
-    <title>Senior Engineering Manager — Intercom (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8485156" />
-    <published>2026-12-14T15:52:55Z</published>
-    <updated>2026-12-14T15:52:55Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Ireland (+2) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
   </entry>
 </feed>

@@ -3,14 +3,13 @@
 
 # 🇨🇭 Switzerland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Switzerland. **5 active jobs** · last sync `2026-12-27T13:30:23Z`.
+Fresh, English-friendly tech & AI roles in Switzerland. **4 active jobs** · last sync `2026-12-28T16:52:30Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Product Development Engineer - Hand Tools 100% (w/m/div.) REF303971Q | Software Engineering · Mid-Level | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168717305) |
-| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 6d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
-| **Isomorphic Labs** | Senior Software Engineer (Data Governance), London or Lausanne | Software Engineering · Senior · `Security`, `Python`, `LLM` | 🇨🇭 Switzerland +1 | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004) |
-| **ElevenLabs** | Safety Engineer (Backend Leaning) | Backend · `Python`, `React`, `Redis` | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
-| **Kpler** | Commercial Development Manager - Dry - Europe | Engineering Management · Manager / Director | 🇨🇭 Switzerland · Hybrid | `Lever` | 12d · [Apply ↗](https://jobs.lever.co/kpler/2a712efa-d12b-4442-8eba-8d734a164029) |
+| **Bosch** | Product Development Engineer - Hand Tools 100% (w/m/div.) REF303971Q | Software Engineering · Mid-Level | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168717305) |
+| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 7d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
+| **Isomorphic Labs** | Senior Software Engineer (Data Governance), London or Lausanne | Software Engineering · Senior · `Security`, `Python`, `LLM` | 🇨🇭 Switzerland +1 | `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004) |
+| **ElevenLabs** | Safety Engineer (Backend Leaning) | Backend · `Python`, `React`, `Redis` | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland)

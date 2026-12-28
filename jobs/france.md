@@ -3,19 +3,18 @@
 
 # 🇫🇷 France Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in France. **10 active jobs** · last sync `2026-12-27T13:30:23Z`.
+Fresh, English-friendly tech & AI roles in France. **9 active jobs** · last sync `2026-12-28T16:52:30Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Doctolib** | Principal Machine Learning Engineer - Clinical AI teams (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056) |
-| **Doctolib** | Staff AI Engineer - Python (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `LLM`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 3d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70) |
-| **Qonto** | Operations Engineer | Software Engineering · `SQL` | 🇫🇷 France | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/qonto/e56ed7c9-7536-41d4-b1a4-463c7cd9c81f) |
-| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 4d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
-| **Scaleway** | Network Reliability Engineer | Software Engineering · `Python` | 🇫🇷 France · Hybrid | `Lever` | 5d · [Apply ↗](https://jobs.lever.co/scaleway/6f6b72b0-1b4b-479d-8e85-701cf4f983e2) |
-| **Grafana Labs** | Senior Solutions Engineer \| France \| Remote | Other Tech · Senior | 🇫🇷 France · Remote | 💰 €127K – €150K / year · `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) |
-| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 6d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
-| **Malt** | Senior Engineering Manager - Platform | Engineering Management · Manager / Director · `Vue`, `Java`, `Kotlin` | 🇫🇷 France · Hybrid | `Lever` | 11d · [Apply ↗](https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be) |
-| **UiPath** | Principal Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Python`, `TypeScript`, `LLM` | 🇫🇷 France · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/uipath/1da52524-3db1-4e0a-a8f1-7bba5440805f) |
-| **Alice & Bob** | Senior Software Engineer - Applications | Software Engineering · Senior · `CI/CD`, `Python`, `Rust` | 🇫🇷 France · Hybrid | `Lever` | 12d · [Apply ↗](https://jobs.lever.co/alice-bob/4e892e2d-7b39-4d9c-bd1f-c918370c0124) |
+| **Doctolib** | Principal Machine Learning Engineer - Clinical AI teams (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 4d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056) |
+| **Doctolib** | Staff AI Engineer - Python (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `LLM`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70) |
+| **Qonto** | Operations Engineer | Software Engineering · `SQL` | 🇫🇷 France | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/qonto/e56ed7c9-7536-41d4-b1a4-463c7cd9c81f) |
+| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 6d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
+| **Scaleway** | Network Reliability Engineer | Software Engineering · `Python` | 🇫🇷 France · Hybrid | `Lever` | 7d · [Apply ↗](https://jobs.lever.co/scaleway/6f6b72b0-1b4b-479d-8e85-701cf4f983e2) |
+| **Grafana Labs** | Senior Solutions Engineer \| France \| Remote | Other Tech · Senior | 🇫🇷 France · Remote | 💰 €127K – €150K / year · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) |
+| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 7d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
+| **Malt** | Senior Engineering Manager - Platform | Engineering Management · Manager / Director · `Vue`, `Java`, `Kotlin` | 🇫🇷 France · Hybrid | `Lever` | 12d · [Apply ↗](https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be) |
+| **UiPath** | Principal Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Python`, `TypeScript`, `LLM` | 🇫🇷 France · On-site | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/uipath/1da52524-3db1-4e0a-a8f1-7bba5440805f) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France)

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-27T13:30:23Z</updated>
+  <updated>2026-12-28T16:52:30Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -126,18 +126,5 @@
     <category term="Python" />
     <category term="TypeScript" />
     <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/alice-bob/4e892e2d-7b39-4d9c-bd1f-c918370c0124</id>
-    <title>Senior Software Engineer - Applications — Alice &amp; Bob (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/alice-bob/4e892e2d-7b39-4d9c-bd1f-c918370c0124" />
-    <published>2026-12-14T16:07:23.166000Z</published>
-    <updated>2026-12-14T16:07:23.166000Z</updated>
-    <summary type="text">Software Engineering · Senior · France · Hybrid · Stack: CI/CD, Python, Rust, C++ · Apply directly via lever</summary>
-    <category term="Software Engineering" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="Rust" />
-    <category term="C++" />
   </entry>
 </feed>
