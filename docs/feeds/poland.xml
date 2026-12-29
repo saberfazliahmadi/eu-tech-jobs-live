@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-28T16:52:30Z</updated>
+  <updated>2026-12-29T15:10:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -11,6 +11,16 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000169218839</id>
+    <title>Senior Cybersecurity Developer — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000169218839" />
+    <published>2026-12-29T11:26:44.867000Z</published>
+    <updated>2026-12-29T11:26:44.867000Z</updated>
+    <summary type="text">Security · Senior · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/iceye/d47ee5fc-6107-4678-bbd4-c67e77e8b081</id>
     <title>Embedded Linux Engineer — ICEYE (Poland)</title>
@@ -251,6 +261,28 @@
     <category term="Linux" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b</id>
+    <title>Full-Stack Engineer (Backend Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b" />
+    <published>2026-12-16T02:26:42Z</published>
+    <updated>2026-12-16T02:26:42Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: Python, Kubernetes · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df</id>
+    <title>Full-Stack Engineer (Front-End Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df" />
+    <published>2026-12-16T02:26:42Z</published>
+    <updated>2026-12-16T02:26:42Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: TypeScript, React · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="TypeScript" />
+    <category term="React" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b</id>
     <title>Full-Stack Engineer - Poland — ElevenLabs (Poland)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b" />
@@ -261,42 +293,5 @@
     <category term="Python" />
     <category term="TypeScript" />
     <category term="React" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167239746</id>
-    <title>Data Engineer – Cybersecurity &amp; AI (F/M) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167239746" />
-    <published>2026-12-15T15:03:49.846000Z</published>
-    <updated>2026-12-15T15:03:49.846000Z</updated>
-    <summary type="text">Security · Senior · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167104896</id>
-    <title>Server Hardware Security Engineer (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167104896" />
-    <published>2026-12-15T08:45:58.421000Z</published>
-    <updated>2026-12-15T08:45:58.421000Z</updated>
-    <summary type="text">Security · Mid-Level · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
-    <title>Safety Engineer (Backend Leaning) — ElevenLabs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95" />
-    <published>2026-12-14T21:19:39.611000Z</published>
-    <updated>2026-12-14T21:19:39.611000Z</updated>
-    <summary type="text">Backend · United Kingdom (+5) · Remote · Stack: Python, React, Redis, Kafka, Docker, Kubernetes, AWS, GCP · Apply directly via ashby</summary>
-    <category term="Backend" />
-    <category term="Python" />
-    <category term="React" />
-    <category term="Redis" />
-    <category term="Kafka" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
   </entry>
 </feed>

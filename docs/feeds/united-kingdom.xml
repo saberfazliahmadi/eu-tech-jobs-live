@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-28T16:52:30Z</updated>
+  <updated>2026-12-29T15:10:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -423,51 +423,5 @@
     <category term="LLM" />
     <category term="AWS" />
     <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004</id>
-    <title>Senior Solutions Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004" />
-    <published>2026-12-15T10:16:39Z</published>
-    <updated>2026-12-15T10:16:39Z</updated>
-    <summary type="text">Other Tech · Senior · United Kingdom · Remote · Salary: £124K – £145K / year · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/legora/9c1f431c-12ca-46fc-bd48-72bb16b08229</id>
-    <title>Solutions Architect - London — Legora (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/legora/9c1f431c-12ca-46fc-bd48-72bb16b08229" />
-    <published>2026-12-15T09:19:03.838000Z</published>
-    <updated>2026-12-15T09:19:03.838000Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom · On-site · Stack: LLM, Security · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="LLM" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
-    <title>Safety Engineer (Backend Leaning) — ElevenLabs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95" />
-    <published>2026-12-14T21:19:39.611000Z</published>
-    <updated>2026-12-14T21:19:39.611000Z</updated>
-    <summary type="text">Backend · United Kingdom (+5) · Remote · Stack: Python, React, Redis, Kafka, Docker, Kubernetes, AWS, GCP · Apply directly via ashby</summary>
-    <category term="Backend" />
-    <category term="Python" />
-    <category term="React" />
-    <category term="Redis" />
-    <category term="Kafka" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Wise/744000167036220</id>
-    <title>Senior Software Engineer - Wise Platform — Wise (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Wise/744000167036220" />
-    <published>2026-12-14T21:05:53.728000Z</published>
-    <updated>2026-12-14T21:05:53.728000Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
   </entry>
 </feed>

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-28T16:52:30Z</updated>
+  <updated>2026-12-29T15:10:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -11,6 +11,23 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c</id>
+    <title>Senior Security Engineer - Detection &amp; Response (m/f/x) — FINN (Remote (Europe))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c" />
+    <published>2026-12-29T14:51:27.772000Z</published>
+    <updated>2026-12-29T14:51:27.772000Z</updated>
+    <summary type="text">Security · Senior · Remote (Europe) · Remote · Salary: EUR 81,000 - 94,000 per year · Stack: Security, CI/CD, Go, Python, TypeScript, SQL, AWS, GCP · Apply directly via lever</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="SQL" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/gitlab/jobs/8978037002</id>
     <title>Staff Backend Engineer (Go), Async — GitLab (United Kingdom)</title>
@@ -277,6 +294,28 @@
     <category term="Full-Stack" />
   </entry>
   <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b</id>
+    <title>Full-Stack Engineer (Backend Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b" />
+    <published>2026-12-16T02:26:42Z</published>
+    <updated>2026-12-16T02:26:42Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: Python, Kubernetes · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="Python" />
+    <category term="Kubernetes" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df</id>
+    <title>Full-Stack Engineer (Front-End Leaning) - Poland — ElevenLabs (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df" />
+    <published>2026-12-16T02:26:42Z</published>
+    <updated>2026-12-16T02:26:42Z</updated>
+    <summary type="text">Full-Stack · Poland · Remote · Stack: TypeScript, React · Apply directly via ashby</summary>
+    <category term="Full-Stack" />
+    <category term="TypeScript" />
+    <category term="React" />
+  </entry>
+  <entry>
     <id>https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b</id>
     <title>Full-Stack Engineer - Poland — ElevenLabs (Poland)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b" />
@@ -287,31 +326,5 @@
     <category term="Python" />
     <category term="TypeScript" />
     <category term="React" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004</id>
-    <title>Senior Solutions Engineer | UK | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004" />
-    <published>2026-12-15T10:16:39Z</published>
-    <updated>2026-12-15T10:16:39Z</updated>
-    <summary type="text">Other Tech · Senior · United Kingdom · Remote · Salary: £124K – £145K / year · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</id>
-    <title>Safety Engineer (Backend Leaning) — ElevenLabs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95" />
-    <published>2026-12-14T21:19:39.611000Z</published>
-    <updated>2026-12-14T21:19:39.611000Z</updated>
-    <summary type="text">Backend · United Kingdom (+5) · Remote · Stack: Python, React, Redis, Kafka, Docker, Kubernetes, AWS, GCP · Apply directly via ashby</summary>
-    <category term="Backend" />
-    <category term="Python" />
-    <category term="React" />
-    <category term="Redis" />
-    <category term="Kafka" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
   </entry>
 </feed>

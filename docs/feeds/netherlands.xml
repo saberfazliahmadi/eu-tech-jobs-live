@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-28T16:52:30Z</updated>
+  <updated>2026-12-29T15:10:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
   <author>
@@ -11,6 +11,15 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000169232339</id>
+    <title>Customer System Engineer Audio Safety | Schiphol — Bosch (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000169232339" />
+    <published>2026-12-29T13:38:17.639000Z</published>
+    <updated>2026-12-29T13:38:17.639000Z</updated>
+    <summary type="text">DevOps / Cloud · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000168178445</id>
     <title>Design &amp; Implementation Engineer — Bosch (Netherlands)</title>

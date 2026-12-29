@@ -3,14 +3,10 @@
 
 # 🇭🇺 Hungary Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Hungary. **5 active jobs** · last sync `2026-12-28T16:52:30Z`.
+Fresh, English-friendly tech & AI roles in Hungary. **1 active job** · last sync `2026-12-29T15:10:12Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | PLC programozó \| PLC Programmer | Software Engineering · Manager / Director | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167605115) |
-| **Bosch** | Senior / Medior Fullstack (Java) Developer | Full-Stack · Senior · `Java` | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167224949) |
-| **Wise** | Senior Backend Engineer - Case Lifecycle Platform | Backend · Senior | 🇭🇺 Hungary · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000167125259) |
-| **Bosch** | AI Engineer – Agentic AI | AI / ML · Senior | 🇭🇺 Hungary · On-site | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167376654) |
-| **ElevenLabs** | Safety Engineer (Backend Leaning) | Backend · `Python`, `React`, `Redis` | 🇬🇧 United Kingdom +5 · Remote | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
+| **Bosch** | PLC programozó \| PLC Programmer | Software Engineering · Manager / Director | 🇭🇺 Hungary · Hybrid | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167605115) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Hungary)

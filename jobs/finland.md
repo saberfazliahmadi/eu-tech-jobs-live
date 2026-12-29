@@ -3,16 +3,16 @@
 
 # 🇫🇮 Finland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Finland. **7 active jobs** · last sync `2026-12-28T16:52:30Z`.
+Fresh, English-friendly tech & AI roles in Finland. **7 active jobs** · last sync `2026-12-29T15:10:12Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **ICEYE** | Senior Security Engineer | Security · Senior · `Security`, `Linux`, `Embedded` | 🇫🇮 Finland · Hybrid | `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/iceye/b211a282-aff4-4f43-bb86-9c4aa8c454fb) |
+| **ICEYE** | Senior Security Engineer | Security · Senior · `Security`, `Linux`, `Embedded` | 🇫🇮 Finland · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/iceye/b211a282-aff4-4f43-bb86-9c4aa8c454fb) |
 | **Oura** | Senior Director, Software Engineering, Agentic DevX | Engineering Management · Manager / Director · `LLM`, `CI/CD` | 🇫🇮 Finland · Hybrid | `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4563476009) |
-| **Supercell** | Senior Machine Learning Engineer | AI / ML · Senior · `Spark`, `Databricks`, `Python` | 🇫🇮 Finland · On-site | 🛂 Visa Likely · `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f) |
-| **Wolt** | Senior Software Engineer, Support Engineering | Software Engineering · Senior · `Go`, `SQL`, `Node.js` | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8262197) |
-| **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Software Engineering · Intern / Working Student · `Python`, `Java`, `Kotlin` | 🇫🇮 Finland | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
-| **ICEYE** | AI Solutions Engineer | AI / ML · `PostgreSQL`, `Python`, `TypeScript` | 🇫🇮 Finland · Hybrid | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8) |
-| **Bosch** | Wafer Technology Development Engineer – MEMS or Integrated Photonics | Software Engineering · Mid-Level | 🇫🇮 Finland · On-site | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167387099) |
+| **Supercell** | Senior Machine Learning Engineer | AI / ML · Senior · `Spark`, `Databricks`, `Python` | 🇫🇮 Finland · On-site | 🛂 Visa Likely · `Ashby` | 11d · [Apply ↗](https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f) |
+| **Wolt** | Senior Software Engineer, Support Engineering | Software Engineering · Senior · `Go`, `SQL`, `Node.js` | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8262197) |
+| **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Software Engineering · Intern / Working Student · `Python`, `Java`, `Kotlin` | 🇫🇮 Finland | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
+| **ICEYE** | AI Solutions Engineer | AI / ML · `PostgreSQL`, `Python`, `TypeScript` | 🇫🇮 Finland · Hybrid | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8) |
+| **Bosch** | Wafer Technology Development Engineer – MEMS or Integrated Photonics | Software Engineering · Mid-Level | 🇫🇮 Finland · On-site | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167387099) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland)

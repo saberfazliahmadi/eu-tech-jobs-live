@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml</id>
   <title>EU Tech &amp; AI Jobs — All fresh EU tech &amp; AI jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-28T16:52:30Z</updated>
+  <updated>2026-12-29T15:10:12Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/" />
   <author>
@@ -11,6 +11,66 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c</id>
+    <title>Senior Security Engineer - Detection &amp; Response (m/f/x) — FINN (Remote (Europe))</title>
+    <link rel="alternate" type="text/html" href="https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c" />
+    <published>2026-12-29T14:51:27.772000Z</published>
+    <updated>2026-12-29T14:51:27.772000Z</updated>
+    <summary type="text">Security · Senior · Remote (Europe) · Remote · Salary: EUR 81,000 - 94,000 per year · Stack: Security, CI/CD, Go, Python, TypeScript, SQL, AWS, GCP · Apply directly via lever</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="CI/CD" />
+    <category term="Go" />
+    <category term="Python" />
+    <category term="TypeScript" />
+    <category term="SQL" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000169232339</id>
+    <title>Customer System Engineer Audio Safety | Schiphol — Bosch (Netherlands)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000169232339" />
+    <published>2026-12-29T13:38:17.639000Z</published>
+    <updated>2026-12-29T13:38:17.639000Z</updated>
+    <summary type="text">DevOps / Cloud · Netherlands · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="DevOps / Cloud" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000169218839</id>
+    <title>Senior Cybersecurity Developer — Bosch (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000169218839" />
+    <published>2026-12-29T11:26:44.867000Z</published>
+    <updated>2026-12-29T11:26:44.867000Z</updated>
+    <summary type="text">Security · Senior · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
+    <category term="Security" />
+    <category term="Security" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000169212839</id>
+    <title>Hardware Developer (f/m/div.) — Bosch (Portugal)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000169212839" />
+    <published>2026-12-29T10:33:59.059000Z</published>
+    <updated>2026-12-29T10:33:59.059000Z</updated>
+    <summary type="text">Embedded / Robotics · Mid-Level · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="Embedded / Robotics" />
+  </entry>
+  <entry>
+    <id>https://job-boards.eu.greenhouse.io/proton/jobs/5089857101</id>
+    <title>Forward Deployed Engineer, Lumo for Business — Proton (Switzerland)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/proton/jobs/5089857101" />
+    <published>2026-12-29T08:40:43Z</published>
+    <updated>2026-12-29T08:40:43Z</updated>
+    <summary type="text">Other Tech · Switzerland · Stack: TypeScript, Rust, LLM, Linux, iOS, Android · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="TypeScript" />
+    <category term="Rust" />
+    <category term="LLM" />
+    <category term="Linux" />
+    <category term="iOS" />
+    <category term="Android" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000169109629</id>
     <title>Extracurricular Internship: AI &amp; Automation Developer, Procurement  Quality (m/f/div) — Bosch (Portugal)</title>
@@ -539,15 +599,6 @@
     <category term="CI/CD" />
   </entry>
   <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168520395</id>
-    <title>Data Analyst Partner Revenue Global — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168520395" />
-    <published>2026-12-22T13:16:26.959000Z</published>
-    <updated>2026-12-22T13:16:26.959000Z</updated>
-    <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
     <id>https://jobs.smartrecruiters.com/Sixt/744000168504190</id>
     <title>Senior Forward Deployed Engineer (m/f/d) — SIXT (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000168504190" />
@@ -564,42 +615,5 @@
     <updated>2026-12-22T11:05:53.792000Z</updated>
     <summary type="text">Data · Intern / Working Student · Spain · On-site · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168491509</id>
-    <title>Senior Software Engineer – Test &amp; Measurement Systems — Bosch (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168491509" />
-    <published>2026-12-22T10:24:53.951000Z</published>
-    <updated>2026-12-22T10:24:53.951000Z</updated>
-    <summary type="text">Software Engineering · Senior · Romania · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c</id>
-    <title>Member of Technical Staff – Research (Efficiency) — Black Forest Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c" />
-    <published>2026-12-22T00:37:35.564000Z</published>
-    <updated>2026-12-22T00:37:35.564000Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · Germany · On-site · Stack: PyTorch · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="PyTorch" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/6be4bed3-22e6-4b4e-b13c-188563097a12</id>
-    <title>Engineering Director (100% Remote within Poland) — Docplanner (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/6be4bed3-22e6-4b4e-b13c-188563097a12" />
-    <published>2026-12-21T20:46:15.276000Z</published>
-    <updated>2026-12-21T20:46:15.276000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Poland · Remote · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/docplanner/ccf80f05-86aa-4432-9669-a7249e41713e</id>
-    <title>Engineering Director (100% Remote within Spain) — Docplanner (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/docplanner/ccf80f05-86aa-4432-9669-a7249e41713e" />
-    <published>2026-12-21T20:46:10.120000Z</published>
-    <updated>2026-12-21T20:46:10.120000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Spain · Hybrid · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
   </entry>
 </feed>

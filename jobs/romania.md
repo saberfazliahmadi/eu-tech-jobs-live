@@ -3,18 +3,17 @@
 
 # 🇷🇴 Romania Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Romania. **9 active jobs** · last sync `2026-12-28T16:52:30Z`.
+Fresh, English-friendly tech & AI roles in Romania. **8 active jobs** · last sync `2026-12-29T15:10:12Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Senior Data Engineer for Connected Services | Data · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168530880) |
-| **Bosch** | Senior Software Engineer – Test & Measurement Systems | Software Engineering · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168491509) |
-| **Bosch** | Calibration Engineer | Software Engineering · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167872759) |
-| **Bosch** | Software Engineer AI & Full-Stack Senior | Full-Stack · Senior | 🇷🇴 Romania · Remote | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167869290) |
-| **Bosch** | Senior Fullstack (Java) Developer | Full-Stack · Senior · `Java` | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167451479) |
-| **Bosch** | Fullstack (Java) Developer | Full-Stack · Senior · `Java` | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167449729) |
-| **UiPath** | Senior Applied Scientist | AI / ML · Senior · `LLM`, `Python`, `RAG` | 🇷🇴 Romania · On-site | `Ashby` | 12d · [Apply ↗](https://jobs.ashbyhq.com/uipath/a324180c-1256-4dcb-9bc2-8940b10b2019) |
-| **Ubisoft** | Data Analyst \[The Division 2\] | Data · Senior | 🇷🇴 Romania · On-site | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000167370275) |
-| **UiPath** | Senior Principal Software Engineer, Security | Software Engineering · Staff / Principal / Lead · `AWS`, `Python`, `Go` | 🇷🇴 Romania · On-site | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/uipath/42f0f62c-d767-404a-a669-c4dfbf3988b7) |
+| **Bosch** | Senior Data Engineer for Connected Services | Data · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168530880) |
+| **Bosch** | Senior Software Engineer – Test & Measurement Systems | Software Engineering · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168491509) |
+| **Bosch** | Calibration Engineer | Software Engineering · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167872759) |
+| **Bosch** | Software Engineer AI & Full-Stack Senior | Full-Stack · Senior | 🇷🇴 Romania · Remote | `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167869290) |
+| **Bosch** | Senior Fullstack (Java) Developer | Full-Stack · Senior · `Java` | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167451479) |
+| **Bosch** | Fullstack (Java) Developer | Full-Stack · Senior · `Java` | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167449729) |
+| **UiPath** | Senior Applied Scientist | AI / ML · Senior · `LLM`, `Python`, `RAG` | 🇷🇴 Romania · On-site | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/uipath/a324180c-1256-4dcb-9bc2-8940b10b2019) |
+| **Ubisoft** | Data Analyst \[The Division 2\] | Data · Senior | 🇷🇴 Romania · On-site | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000167370275) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Romania)
