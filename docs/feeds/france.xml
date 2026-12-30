@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in France</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-29T15:10:12Z</updated>
+  <updated>2026-12-30T14:29:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/france.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France" />
   <author>
@@ -11,6 +11,29 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e</id>
+    <title>Security Engineer - Purple team — Alan (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e" />
+    <published>2026-12-29T18:45:47.389000Z</published>
+    <updated>2026-12-29T18:45:47.389000Z</updated>
+    <summary type="text">Security · France (+2) · Remote · Stack: Security, LLM, AWS, GCP · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pennylane/cb3355e9-590a-41b7-b989-a764b0727e5c</id>
+    <title>Salesforce Engineering Manager — Pennylane (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/cb3355e9-590a-41b7-b989-a764b0727e5c" />
+    <published>2026-12-29T16:11:04.755000Z</published>
+    <updated>2026-12-29T16:11:04.755000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · France · Hybrid · Stack: CI/CD · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056</id>
     <title>Principal Machine Learning Engineer - Clinical AI teams (x/f/m) — Doctolib (France)</title>
@@ -97,22 +120,5 @@
     <category term="Software Engineering" />
     <category term="CI/CD" />
     <category term="SQL" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be</id>
-    <title>Senior Engineering Manager - Platform — Malt (France)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/malt/f65398d7-be7c-4706-ad49-09a0cb9f77be" />
-    <published>2026-12-16T09:50:14.143000Z</published>
-    <updated>2026-12-16T09:50:14.143000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · France · Hybrid · Stack: Vue, Java, Kotlin, Spring, Python, TypeScript, PostgreSQL, Redis · Apply directly via lever</summary>
-    <category term="Engineering Management" />
-    <category term="Vue" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="Spring" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="PostgreSQL" />
-    <category term="Redis" />
   </entry>
 </feed>

@@ -3,14 +3,14 @@
 
 # 🇮🇪 Ireland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Ireland. **5 active jobs** · last sync `2026-12-29T15:10:12Z`.
+Fresh, English-friendly tech & AI roles in Ireland. **5 active jobs** · last sync `2026-12-30T14:29:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Intercom** | Staff Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Python`, `JavaScript`, `Ruby` | 🇬🇧 United Kingdom +1 | 🛂 Visa Likely · `Greenhouse` | 6d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8511122) |
+| **Intercom** | Principal Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Python`, `JavaScript`, `Ruby` | 🇬🇧 United Kingdom +1 | 🛂 Visa Likely · `Greenhouse` | 🔥 18h · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8518046) |
+| **Intercom** | Staff Forward Deployed Engineer | Other Tech · Staff / Principal / Lead · `Python`, `JavaScript`, `Ruby` | 🇬🇧 United Kingdom +1 | 🛂 Visa Likely · `Greenhouse` | 7d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8511122) |
 | **Stripe** | Backend Engineer, Datalake | Backend · `Spark`, `Airflow` | 🇮🇪 Ireland | 🛂 Visa Likely · `Greenhouse` | 8d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8318745) |
 | **Intercom** | Senior Application Security Engineer | Security · Senior · `Security`, `LLM` | 🇬🇧 United Kingdom +1 | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8500728) |
-| **Intercom** | Senior Principal Engineer | Software Engineering · Staff / Principal / Lead · `Python`, `Ruby` | 🇬🇧 United Kingdom +1 | 🛂 Visa Likely · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8497774) |
-| **Stripe** | Business Systems Engineer | DevOps / Cloud | 🇮🇪 Ireland +1 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8468513) |
+| **Intercom** | Senior Principal Engineer | Software Engineering · Staff / Principal / Lead · `Python`, `Ruby` | 🇬🇧 United Kingdom +1 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8497774) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Ireland)

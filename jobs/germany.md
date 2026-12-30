@@ -3,38 +3,34 @@
 
 # 🇩🇪 Germany Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Germany. **29 active jobs** · last sync `2026-12-29T15:10:12Z`.
+Fresh, English-friendly tech & AI roles in Germany. **25 active jobs** · last sync `2026-12-30T14:29:00Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Wolt** | Senior Software Engineer, Backend Frameworks | Backend · Senior · `Go`, `Rust`, `C++` | 🇩🇪 Germany +1 | 🛂 Visa Likely · `Greenhouse` | 1d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8511292) |
-| **Isar Aerospace** | Production Composite Engineer, Launch Vehicle Structures (f/m/d) | Software Engineering | 🇩🇪 Germany | `Greenhouse` | 1d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088024101) |
-| **Delivery Hero** | Principal Data Scientist, Ranking (Vendor) | Data · Staff / Principal / Lead | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 5d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168863049) |
-| **GetYourGuide** | Senior ML Ops Engineer | AI / ML · Senior · `MLOps`, `LLM`, `Python` | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `Ashby` | 5d · [Apply ↗](https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e) |
-| **Isar Aerospace** | Backup & DR Engineer, AI & Data Transformation (f/m/d) | Software Engineering · `Python`, `Linux` | 🇩🇪 Germany | `Greenhouse` | 5d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088191101) |
+| **Flix** | Data Platform Engineer (Service Agreement) | DevOps / Cloud · `Kafka`, `Snowflake`, `Kubernetes` | 🇵🇱 Poland +1 | `Greenhouse` | 🔥 21h · [Apply ↗](https://flix.careers/job/9001996002?gh_jid=9001996002) |
+| **Wolt** | Senior Software Engineer, Backend Frameworks | Backend · Senior · `Go`, `Rust`, `C++` | 🇩🇪 Germany +1 | 🛂 Visa Likely · `Greenhouse` | 2d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8511292) |
+| **Isar Aerospace** | Production Composite Engineer, Launch Vehicle Structures (f/m/d) | Software Engineering | 🇩🇪 Germany | `Greenhouse` | 2d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088024101) |
+| **Delivery Hero** | Principal Data Scientist, Ranking (Vendor) | Data · Staff / Principal / Lead | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 6d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168863049) |
+| **GetYourGuide** | Senior ML Ops Engineer | AI / ML · Senior · `MLOps`, `LLM`, `Python` | 🇩🇪 Germany · Hybrid | 🛂 Visa Likely · `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e) |
+| **Isar Aerospace** | Backup & DR Engineer, AI & Data Transformation (f/m/d) | Software Engineering · `Python`, `Linux` | 🇩🇪 Germany | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088191101) |
 | **Isar Aerospace** | Application Software Engineer, Data & Analytics (f/m/d) | Data · `TypeScript`, `Java`, `C#` | 🇩🇪 Germany | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101) |
-| **Isar Aerospace** | Senior Application Software Engineer, Data & Analyitcs (f/m/d) | Software Engineering · Senior · `TypeScript`, `React`, `Kafka` | 🇩🇪 Germany | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087796101) |
-| **Isar Aerospace** | Manager Data & Analytics (f/m/d) | Data · Manager / Director · `Python`, `SQL`, `AWS` | 🇩🇪 Germany | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101) |
-| **Isar Aerospace** | Data & Backend Software Engineer (f/m/d) | Backend · `Python`, `Rust`, `Java` | 🇩🇪 Germany | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088044101) |
-| **FINN** | Senior Decision Scientist - Pricing (m/f/x) | Data · Senior · `Python`, `SQL` | 🇩🇪 Germany · Remote | 💰 EUR 69,000 - 92,000 per year · `Lever` | 6d · [Apply ↗](https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178) |
-| **Isar Aerospace** | AI Solutions Engineer, Business Automation (f/m/d) | AI / ML · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany | `Greenhouse` | 6d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101) |
-| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 6d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
-| **Isar Aerospace** | Forward Deployed AI Engineer (f/m/d) | AI / ML · `Python`, `LLM` | 🇩🇪 Germany | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101) |
-| **Isar Aerospace** | Senior Agent Platform Engineer (f/m/d) | DevOps / Cloud · Senior · `LangChain`, `Python`, `Kubernetes` | 🇩🇪 Germany | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087105101) |
-| **SIXT** | Senior Forward Deployed Engineer (m/f/d) | Other Tech · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000168504190) |
-| **Black Forest Labs** | Member of Technical Staff – Research (Efficiency) | AI / ML · Staff / Principal / Lead · `PyTorch` | 🇩🇪 Germany · On-site | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c) |
-| **1KOMMA5°** | (Senior) Software Engineer - Device Connectivity (Go) (m/f/d) | Software Engineering · Senior · `Go`, `CI/CD`, `GCP` | 🇩🇪 Germany · Remote | `Personio` | 7d · [Apply ↗](https://1komma5grad.jobs.personio.de/job/2946029) |
-| **Bosch** | Technology Development Engineer – SiC Power Semiconductors (w/m/div.) | Software Engineering · Mid-Level | 🇩🇪 Germany · On-site | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168200370) |
-| **Westwing** | Principal Engineer ERP (all genders) | Software Engineering · Staff / Principal / Lead · `Azure`, `CI/CD` | 🇩🇪 Germany | `Personio` | 8d · [Apply ↗](https://westwing.jobs.personio.de/job/2945054) |
+| **Isar Aerospace** | Senior Application Software Engineer, Data & Analyitcs (f/m/d) | Software Engineering · Senior · `TypeScript`, `React`, `Kafka` | 🇩🇪 Germany | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087796101) |
+| **Isar Aerospace** | Manager Data & Analytics (f/m/d) | Data · Manager / Director · `Python`, `SQL`, `AWS` | 🇩🇪 Germany | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101) |
+| **Isar Aerospace** | Data & Backend Software Engineer (f/m/d) | Backend · `Python`, `Rust`, `Java` | 🇩🇪 Germany | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088044101) |
+| **FINN** | Senior Decision Scientist - Pricing (m/f/x) | Data · Senior · `Python`, `SQL` | 🇩🇪 Germany · Remote | 💰 EUR 69,000 - 92,000 per year · `Lever` | 7d · [Apply ↗](https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178) |
+| **Isar Aerospace** | AI Solutions Engineer, Business Automation (f/m/d) | AI / ML · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101) |
+| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 7d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
+| **Isar Aerospace** | Forward Deployed AI Engineer (f/m/d) | AI / ML · `Python`, `LLM` | 🇩🇪 Germany | `Greenhouse` | 8d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101) |
+| **Isar Aerospace** | Senior Agent Platform Engineer (f/m/d) | DevOps / Cloud · Senior · `LangChain`, `Python`, `Kubernetes` | 🇩🇪 Germany | `Greenhouse` | 8d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087105101) |
+| **SIXT** | Senior Forward Deployed Engineer (m/f/d) | Other Tech · Senior | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/Sixt/744000168504190) |
+| **Black Forest Labs** | Member of Technical Staff – Research Engineer (Efficiency) | AI / ML · Staff / Principal / Lead · `PyTorch` | 🇩🇪 Germany · On-site | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c) |
+| **1KOMMA5°** | (Senior) Software Engineer - Device Connectivity (Go) (m/f/d) | Software Engineering · Senior · `Go`, `CI/CD`, `GCP` | 🇩🇪 Germany · Remote | `Personio` | 8d · [Apply ↗](https://1komma5grad.jobs.personio.de/job/2946029) |
+| **Bosch** | Technology Development Engineer – SiC Power Semiconductors (w/m/div.) | Software Engineering · Mid-Level | 🇩🇪 Germany · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168200370) |
+| **Westwing** | Principal Engineer ERP (all genders) | Software Engineering · Staff / Principal / Lead · `Azure`, `CI/CD` | 🇩🇪 Germany | `Personio` | 9d · [Apply ↗](https://westwing.jobs.personio.de/job/2945054) |
 | **Delivery Hero** | Engineer II Backend (Quick Commerce - Content) | Backend · Mid-Level | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000167901729) |
-| **Grafana Labs** | Senior Observability Architect \| Germany \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇩🇪 Germany +1 · Remote | 💰 €140K – €160K / year · `Greenhouse` | 11d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004) |
+| **Grafana Labs** | Senior Observability Architect \| Germany \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇩🇪 Germany +1 · Remote | 💰 €140K – €160K / year · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004) |
 | **Bosch** | Internship in GenAI Knowledge Assistant for Engineering | AI / ML · Intern / Working Student | 🇩🇪 Germany · On-site | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) |
-| **Isar Aerospace** | Senior Fluid System Engineer (f/m/d) | DevOps / Cloud · Senior · `Python` | 🇩🇪 Germany | `Greenhouse` | 12d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5082612101) |
+| **Isar Aerospace** | Senior Fluid System Engineer (f/m/d) | DevOps / Cloud · Senior · `Python` | 🇩🇪 Germany | `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5082612101) |
 | **ICEYE** | Senior Production Engineer - Telescope | DevOps / Cloud · Senior | 🇩🇪 Germany · On-site | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/iceye/436ce3d4-64dd-49da-8f7c-594ae1bd292f) |
-| **Wolt** | Senior Software Engineer, Support Engineering | Software Engineering · Senior · `Go`, `SQL`, `Node.js` | 🇫🇮 Finland +1 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/wolt/jobs/8262197) |
-| **Stripe** | Business Systems Engineer | DevOps / Cloud | 🇮🇪 Ireland +1 | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8468513) |
-| **Bosch** | Senior Full-Stack Software Engineer (w/m/div.) | Full-Stack · Senior | 🇩🇪 Germany · Remote | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167380829) |
-| **Flix** | Senior Cloud Infrastructure Engineer (m/f/d) | DevOps / Cloud · Senior · `Terraform`, `AWS`, `Linux` | 🇩🇪 Germany +1 | `Greenhouse` | 13d · [Apply ↗](https://flix.careers/job/8988040002?gh_jid=8988040002) |
-| **Bosch** | Lead Engineer Analog ASIC Design (f/m/div.) | Embedded / Robotics · Staff / Principal / Lead | 🇩🇪 Germany · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167243428) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany)

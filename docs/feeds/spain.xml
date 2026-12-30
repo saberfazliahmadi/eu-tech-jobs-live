@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-29T15:10:12Z</updated>
+  <updated>2026-12-30T14:29:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -11,6 +11,45 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29</id>
+    <title>Senior Data Engineer (Growth Intelligence) — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29" />
+    <published>2026-12-30T12:30:00.820000Z</published>
+    <updated>2026-12-30T12:30:00.820000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom (+3) · Remote · No visa sponsorship (stated in posting) · Stack: Python, dbt, Airflow, CI/CD · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="dbt" />
+    <category term="Airflow" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656</id>
+    <title>Senior Fullstack Data Analyst (Growth Intelligence) — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656" />
+    <published>2026-12-30T09:53:27.759000Z</published>
+    <updated>2026-12-30T09:53:27.759000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom (+3) · Remote · Stack: SQL, dbt, Python, CI/CD · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Python" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e</id>
+    <title>Security Engineer - Purple team — Alan (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e" />
+    <published>2026-12-29T18:45:47.389000Z</published>
+    <updated>2026-12-29T18:45:47.389000Z</updated>
+    <summary type="text">Security · France (+2) · Remote · Stack: Security, LLM, AWS, GCP · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
   <entry>
     <id>https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151</id>
     <title>AI Software Engineer — TomTom (Spain)</title>
@@ -174,35 +213,5 @@
     <category term="LLM" />
     <category term="React" />
     <category term="Node.js" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/Perk/fff4e484-7eb0-4cf6-8a09-526768061e40</id>
-    <title>Site Reliability Engineer — Perk (formerly TravelPerk) (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/Perk/fff4e484-7eb0-4cf6-8a09-526768061e40" />
-    <published>2026-12-15T15:44:55.274000Z</published>
-    <updated>2026-12-15T15:44:55.274000Z</updated>
-    <summary type="text">DevOps / Cloud · Spain · Hybrid · Salary: €56K – €71K • Offers Equity · Stack: AWS, Python, Node.js, Docker, Kubernetes, Terraform · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="AWS" />
-    <category term="Python" />
-    <category term="Node.js" />
-    <category term="Docker" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/Perk/185f1689-24d7-477d-b5bd-6c4c6e3055e0</id>
-    <title>Senior Site Reliability Engineer — Perk (formerly TravelPerk) (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/Perk/185f1689-24d7-477d-b5bd-6c4c6e3055e0" />
-    <published>2026-12-15T15:43:35.433000Z</published>
-    <updated>2026-12-15T15:43:35.433000Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Spain · Hybrid · Salary: €69K – €87K • Offers Equity · Stack: AWS, Python, Node.js, Docker, Terraform, CI/CD · Apply directly via ashby</summary>
-    <category term="DevOps / Cloud" />
-    <category term="AWS" />
-    <category term="Python" />
-    <category term="Node.js" />
-    <category term="Docker" />
-    <category term="Terraform" />
-    <category term="CI/CD" />
   </entry>
 </feed>

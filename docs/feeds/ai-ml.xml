@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-29T15:10:12Z</updated>
+  <updated>2026-12-30T14:29:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -11,6 +11,59 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39</id>
+    <title>Global Experimentation &amp; Data Analytics Manager, CRM — Too Good To Go (Denmark)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39" />
+    <published>2026-12-30T14:19:19.477000Z</published>
+    <updated>2026-12-30T14:19:19.477000Z</updated>
+    <summary type="text">Data · Manager / Director · Denmark (+2) · Remote · Stack: Go · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="Go" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12</id>
+    <title>Senior Machine Learning Engineer — Too Good To Go (Denmark)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12" />
+    <published>2026-12-30T13:00:32.133000Z</published>
+    <updated>2026-12-30T13:00:32.133000Z</updated>
+    <summary type="text">AI / ML · Senior · Denmark · Hybrid · Stack: MLOps, Python, Go, SQL, Airflow, CI/CD, PyTorch, TensorFlow · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="MLOps" />
+    <category term="Python" />
+    <category term="Go" />
+    <category term="SQL" />
+    <category term="Airflow" />
+    <category term="CI/CD" />
+    <category term="PyTorch" />
+    <category term="TensorFlow" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29</id>
+    <title>Senior Data Engineer (Growth Intelligence) — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29" />
+    <published>2026-12-30T12:30:00.820000Z</published>
+    <updated>2026-12-30T12:30:00.820000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom (+3) · Remote · No visa sponsorship (stated in posting) · Stack: Python, dbt, Airflow, CI/CD · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="dbt" />
+    <category term="Airflow" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656</id>
+    <title>Senior Fullstack Data Analyst (Growth Intelligence) — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656" />
+    <published>2026-12-30T09:53:27.759000Z</published>
+    <updated>2026-12-30T09:53:27.759000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom (+3) · Remote · Stack: SQL, dbt, Python, CI/CD · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Python" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056</id>
     <title>Principal Machine Learning Engineer - Clinical AI teams (x/f/m) — Doctolib (France)</title>
@@ -224,7 +277,7 @@
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c</id>
-    <title>Member of Technical Staff – Research (Efficiency) — Black Forest Labs (Germany)</title>
+    <title>Member of Technical Staff – Research Engineer (Efficiency) — Black Forest Labs (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c" />
     <published>2026-12-22T00:37:35.564000Z</published>
     <updated>2026-12-22T00:37:35.564000Z</updated>
@@ -251,6 +304,15 @@
     <updated>2026-12-18T17:38:06.541000Z</updated>
     <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
+  </entry>
+  <entry>
+    <id>https://jobs.smartrecruiters.com/BoschGroup/744000169268319</id>
+    <title>AI Analytics Engineer (f/m/div.) — Bosch (Portugal)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000169268319" />
+    <published>2026-12-18T12:56:22Z</published>
+    <updated>2026-12-18T12:56:22Z</updated>
+    <summary type="text">AI / ML · Mid-Level · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
+    <category term="AI / ML" />
   </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/nexthink/744000167867293</id>
@@ -294,15 +356,6 @@
     <published>2026-12-17T22:47:12.991000Z</published>
     <updated>2026-12-17T22:47:12.991000Z</updated>
     <summary type="text">AI / ML · Manager / Director · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167766819</id>
-    <title>AI Analytics Engineer (f/m/div.) — Bosch (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167766819" />
-    <published>2026-12-17T22:39:20.588000Z</published>
-    <updated>2026-12-17T22:39:20.588000Z</updated>
-    <summary type="text">AI / ML · Mid-Level · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
   </entry>
   <entry>
@@ -357,75 +410,5 @@
     <updated>2026-12-17T08:15:43.626000Z</updated>
     <summary type="text">AI / ML · Senior · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/zopa/795859dc-ecef-4985-9c7c-e5d0993f2ca1</id>
-    <title>Process Automation &amp; AI Lead — Zopa (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/zopa/795859dc-ecef-4985-9c7c-e5d0993f2ca1" />
-    <published>2026-12-16T13:24:56.895000Z</published>
-    <updated>2026-12-16T13:24:56.895000Z</updated>
-    <summary type="text">AI / ML · Staff / Principal / Lead · United Kingdom · Hybrid · Stack: Python · Apply directly via lever</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8</id>
-    <title>AI Solutions Engineer — ICEYE (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8" />
-    <published>2026-12-16T12:50:26.644000Z</published>
-    <updated>2026-12-16T12:50:26.644000Z</updated>
-    <summary type="text">AI / ML · Finland · Hybrid · Stack: PostgreSQL, Python, TypeScript, LLM, React, FastAPI, Terraform, CI/CD · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="PostgreSQL" />
-    <category term="Python" />
-    <category term="TypeScript" />
-    <category term="LLM" />
-    <category term="React" />
-    <category term="FastAPI" />
-    <category term="Terraform" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167412474</id>
-    <title>Public Cloud Data Engineer (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167412474" />
-    <published>2026-12-16T11:36:58.052000Z</published>
-    <updated>2026-12-16T11:36:58.052000Z</updated>
-    <summary type="text">Data · Mid-Level · Poland · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://careers.hellofresh.com/global/en/job/8353083?gh_jid=8353083</id>
-    <title>Senior Data Analyst, People Data Products — HelloFresh (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8353083?gh_jid=8353083" />
-    <published>2026-12-16T10:23:20Z</published>
-    <updated>2026-12-16T10:23:20Z</updated>
-    <summary type="text">Data · Senior · Poland · Visa likely (employer-level, unverified) · Stack: Databricks, SQL, dbt, Snowflake · Apply directly via greenhouse</summary>
-    <category term="Data" />
-    <category term="Databricks" />
-    <category term="SQL" />
-    <category term="dbt" />
-    <category term="Snowflake" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/uipath/a324180c-1256-4dcb-9bc2-8940b10b2019</id>
-    <title>Senior Applied Scientist — UiPath (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/uipath/a324180c-1256-4dcb-9bc2-8940b10b2019" />
-    <published>2026-12-16T10:05:56.820000Z</published>
-    <updated>2026-12-16T10:05:56.820000Z</updated>
-    <summary type="text">AI / ML · Senior · Romania · On-site · Stack: LLM, Python, RAG · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="LLM" />
-    <category term="Python" />
-    <category term="RAG" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Ubisoft2/744000167370275</id>
-    <title>Data Analyst [The Division 2] — Ubisoft (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Ubisoft2/744000167370275" />
-    <published>2026-12-16T07:52:21.583000Z</published>
-    <updated>2026-12-16T07:52:21.583000Z</updated>
-    <summary type="text">Data · Senior · Romania · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
   </entry>
 </feed>

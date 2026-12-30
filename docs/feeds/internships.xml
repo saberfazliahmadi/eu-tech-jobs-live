@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml</id>
   <title>EU Tech &amp; AI Jobs — Internships, working student &amp; junior jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-29T15:10:12Z</updated>
+  <updated>2026-12-30T14:29:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/internships.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student" />
   <author>
@@ -11,6 +11,19 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f</id>
+    <title>Junior Defensive Security Engineer — Satispay (Italy)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f" />
+    <published>2026-12-30T07:30:40.875000Z</published>
+    <updated>2026-12-30T07:30:40.875000Z</updated>
+    <summary type="text">Security · Junior / New Grad · Italy · Hybrid · Salary: €31.5K – €42K / year · Stack: Security, Python, LLM, AWS · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="AWS" />
+  </entry>
   <entry>
     <id>https://jobs.smartrecruiters.com/BoschGroup/744000169109629</id>
     <title>Extracurricular Internship: AI &amp; Automation Developer, Procurement  Quality (m/f/div) — Bosch (Portugal)</title>
@@ -76,19 +89,5 @@
     <updated>2026-12-17T13:20:13Z</updated>
     <summary type="text">AI / ML · Intern / Working Student · Sweden · On-site · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/wolt/jobs/8414461</id>
-    <title>Software Engineering Summer Internship 2027 (Helsinki) — Wolt (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8414461" />
-    <published>2026-12-16T13:56:40Z</published>
-    <updated>2026-12-16T13:56:40Z</updated>
-    <summary type="text">Software Engineering · Intern / Working Student · Finland · Stack: Python, Java, Kotlin, SQL, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-    <category term="Java" />
-    <category term="Kotlin" />
-    <category term="SQL" />
-    <category term="CI/CD" />
   </entry>
 </feed>

@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml</id>
   <title>EU Tech &amp; AI Jobs — All fresh EU tech &amp; AI jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-29T15:10:12Z</updated>
+  <updated>2026-12-30T14:29:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/" />
   <author>
@@ -11,6 +11,124 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39</id>
+    <title>Global Experimentation &amp; Data Analytics Manager, CRM — Too Good To Go (Denmark)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39" />
+    <published>2026-12-30T14:19:19.477000Z</published>
+    <updated>2026-12-30T14:19:19.477000Z</updated>
+    <summary type="text">Data · Manager / Director · Denmark (+2) · Remote · Stack: Go · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="Go" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12</id>
+    <title>Senior Machine Learning Engineer — Too Good To Go (Denmark)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12" />
+    <published>2026-12-30T13:00:32.133000Z</published>
+    <updated>2026-12-30T13:00:32.133000Z</updated>
+    <summary type="text">AI / ML · Senior · Denmark · Hybrid · Stack: MLOps, Python, Go, SQL, Airflow, CI/CD, PyTorch, TensorFlow · Apply directly via ashby</summary>
+    <category term="AI / ML" />
+    <category term="MLOps" />
+    <category term="Python" />
+    <category term="Go" />
+    <category term="SQL" />
+    <category term="Airflow" />
+    <category term="CI/CD" />
+    <category term="PyTorch" />
+    <category term="TensorFlow" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29</id>
+    <title>Senior Data Engineer (Growth Intelligence) — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29" />
+    <published>2026-12-30T12:30:00.820000Z</published>
+    <updated>2026-12-30T12:30:00.820000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom (+3) · Remote · No visa sponsorship (stated in posting) · Stack: Python, dbt, Airflow, CI/CD · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="Python" />
+    <category term="dbt" />
+    <category term="Airflow" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656</id>
+    <title>Senior Fullstack Data Analyst (Growth Intelligence) — Pleo (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656" />
+    <published>2026-12-30T09:53:27.759000Z</published>
+    <updated>2026-12-30T09:53:27.759000Z</updated>
+    <summary type="text">Data · Senior · United Kingdom (+3) · Remote · Stack: SQL, dbt, Python, CI/CD · Apply directly via ashby</summary>
+    <category term="Data" />
+    <category term="SQL" />
+    <category term="dbt" />
+    <category term="Python" />
+    <category term="CI/CD" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f</id>
+    <title>Junior Defensive Security Engineer — Satispay (Italy)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f" />
+    <published>2026-12-30T07:30:40.875000Z</published>
+    <updated>2026-12-30T07:30:40.875000Z</updated>
+    <summary type="text">Security · Junior / New Grad · Italy · Hybrid · Salary: €31.5K – €42K / year · Stack: Security, Python, LLM, AWS · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="Python" />
+    <category term="LLM" />
+    <category term="AWS" />
+  </entry>
+  <entry>
+    <id>https://job-boards.greenhouse.io/intercom/jobs/8518046</id>
+    <title>Principal Forward Deployed Engineer — Intercom (United Kingdom)</title>
+    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8518046" />
+    <published>2026-12-29T19:42:20Z</published>
+    <updated>2026-12-29T19:42:20Z</updated>
+    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: Python, JavaScript, Ruby · Apply directly via greenhouse</summary>
+    <category term="Other Tech" />
+    <category term="Python" />
+    <category term="JavaScript" />
+    <category term="Ruby" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e</id>
+    <title>Security Engineer - Purple team — Alan (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e" />
+    <published>2026-12-29T18:45:47.389000Z</published>
+    <updated>2026-12-29T18:45:47.389000Z</updated>
+    <summary type="text">Security · France (+2) · Remote · Stack: Security, LLM, AWS, GCP · Apply directly via ashby</summary>
+    <category term="Security" />
+    <category term="Security" />
+    <category term="LLM" />
+    <category term="AWS" />
+    <category term="GCP" />
+  </entry>
+  <entry>
+    <id>https://flix.careers/job/9001996002?gh_jid=9001996002</id>
+    <title>Data Platform Engineer (Service Agreement) — Flix (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/9001996002?gh_jid=9001996002" />
+    <published>2026-12-29T16:51:22Z</published>
+    <updated>2026-12-29T16:51:22Z</updated>
+    <summary type="text">DevOps / Cloud · Poland (+1) · Stack: Kafka, Snowflake, Kubernetes, Terraform, AWS, CI/CD, Python, SQL · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kafka" />
+    <category term="Snowflake" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="SQL" />
+  </entry>
+  <entry>
+    <id>https://jobs.ashbyhq.com/pennylane/cb3355e9-590a-41b7-b989-a764b0727e5c</id>
+    <title>Salesforce Engineering Manager — Pennylane (France)</title>
+    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/cb3355e9-590a-41b7-b989-a764b0727e5c" />
+    <published>2026-12-29T16:11:04.755000Z</published>
+    <updated>2026-12-29T16:11:04.755000Z</updated>
+    <summary type="text">Engineering Management · Manager / Director · France · Hybrid · Stack: CI/CD · Apply directly via ashby</summary>
+    <category term="Engineering Management" />
+    <category term="CI/CD" />
+  </entry>
   <entry>
     <id>https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c</id>
     <title>Senior Security Engineer - Detection &amp; Response (m/f/x) — FINN (Remote (Europe))</title>
@@ -520,100 +638,5 @@
     <updated>2026-12-22T15:46:15.462000Z</updated>
     <summary type="text">Engineering Management · Staff / Principal / Lead · Poland · On-site · Apply directly via smartrecruiters</summary>
     <category term="Engineering Management" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/oura/jobs/4563476009</id>
-    <title>Senior Director, Software Engineering, Agentic DevX — Oura (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/oura/jobs/4563476009" />
-    <published>2026-12-22T15:21:20Z</published>
-    <updated>2026-12-22T15:21:20Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Finland · Hybrid · Stack: LLM, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-    <category term="LLM" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168552344</id>
-    <title>Network and Security Architect – SASE (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168552344" />
-    <published>2026-12-22T15:09:03.717000Z</published>
-    <updated>2026-12-22T15:09:03.717000Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · Poland · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168544367</id>
-    <title>Secure Access Services Network Security Engineer (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168544367" />
-    <published>2026-12-22T14:49:40.129000Z</published>
-    <updated>2026-12-22T14:49:40.129000Z</updated>
-    <summary type="text">Security · Senior · Poland · On-site · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="Security" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168530880</id>
-    <title>Senior Data Engineer for Connected Services — Bosch (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168530880" />
-    <published>2026-12-22T14:00:51.491000Z</published>
-    <updated>2026-12-22T14:00:51.491000Z</updated>
-    <summary type="text">Data · Senior · Romania · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/satispay/99d5e5aa-ff32-4829-9463-ab3416d9eb48</id>
-    <title>Associate Engineering Manager - Welfare Team — Satispay (Italy)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/satispay/99d5e5aa-ff32-4829-9463-ab3416d9eb48" />
-    <published>2026-12-22T13:59:06.791000Z</published>
-    <updated>2026-12-22T13:59:06.791000Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · Italy · Hybrid · Salary: €51K – €66.5K / year · Stack: AWS, Java, Spring, PostgreSQL · Apply directly via ashby</summary>
-    <category term="Engineering Management" />
-    <category term="AWS" />
-    <category term="Java" />
-    <category term="Spring" />
-    <category term="PostgreSQL" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101</id>
-    <title>Forward Deployed AI Engineer (f/m/d) — Isar Aerospace (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101" />
-    <published>2026-12-22T13:23:56Z</published>
-    <updated>2026-12-22T13:23:56Z</updated>
-    <summary type="text">AI / ML · Germany · Stack: Python, LLM · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087105101</id>
-    <title>Senior Agent Platform Engineer (f/m/d) — Isar Aerospace (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087105101" />
-    <published>2026-12-22T13:19:52Z</published>
-    <updated>2026-12-22T13:19:52Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Germany · Stack: LangChain, Python, Kubernetes, Linux, CI/CD · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="LangChain" />
-    <category term="Python" />
-    <category term="Kubernetes" />
-    <category term="Linux" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000168504190</id>
-    <title>Senior Forward Deployed Engineer (m/f/d) — SIXT (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000168504190" />
-    <published>2026-12-22T11:42:35.177000Z</published>
-    <updated>2026-12-22T11:42:35.177000Z</updated>
-    <summary type="text">Other Tech · Senior · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000168499159</id>
-    <title>Brand Ads Data Analyst Intern Spain — Delivery Hero (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000168499159" />
-    <published>2026-12-22T11:05:53.792000Z</published>
-    <updated>2026-12-22T11:05:53.792000Z</updated>
-    <summary type="text">Data · Intern / Working Student · Spain · On-site · Apply directly via smartrecruiters</summary>
-    <category term="Data" />
   </entry>
 </feed>

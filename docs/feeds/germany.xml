@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Germany</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-29T15:10:12Z</updated>
+  <updated>2026-12-30T14:29:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/germany.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Germany" />
   <author>
@@ -11,6 +11,23 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://flix.careers/job/9001996002?gh_jid=9001996002</id>
+    <title>Data Platform Engineer (Service Agreement) — Flix (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://flix.careers/job/9001996002?gh_jid=9001996002" />
+    <published>2026-12-29T16:51:22Z</published>
+    <updated>2026-12-29T16:51:22Z</updated>
+    <summary type="text">DevOps / Cloud · Poland (+1) · Stack: Kafka, Snowflake, Kubernetes, Terraform, AWS, CI/CD, Python, SQL · Apply directly via greenhouse</summary>
+    <category term="DevOps / Cloud" />
+    <category term="Kafka" />
+    <category term="Snowflake" />
+    <category term="Kubernetes" />
+    <category term="Terraform" />
+    <category term="AWS" />
+    <category term="CI/CD" />
+    <category term="Python" />
+    <category term="SQL" />
+  </entry>
   <entry>
     <id>https://job-boards.greenhouse.io/wolt/jobs/8511292</id>
     <title>Senior Software Engineer, Backend Frameworks — Wolt (Germany)</title>
@@ -206,7 +223,7 @@
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c</id>
-    <title>Member of Technical Staff – Research (Efficiency) — Black Forest Labs (Germany)</title>
+    <title>Member of Technical Staff – Research Engineer (Efficiency) — Black Forest Labs (Germany)</title>
     <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c" />
     <published>2026-12-22T00:37:35.564000Z</published>
     <updated>2026-12-22T00:37:35.564000Z</updated>
@@ -292,58 +309,5 @@
     <updated>2026-12-16T14:51:39.235000Z</updated>
     <summary type="text">DevOps / Cloud · Senior · Germany · On-site · Apply directly via ashby</summary>
     <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/wolt/jobs/8262197</id>
-    <title>Senior Software Engineer, Support Engineering — Wolt (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/wolt/jobs/8262197" />
-    <published>2026-12-16T14:17:09Z</published>
-    <updated>2026-12-16T14:17:09Z</updated>
-    <summary type="text">Software Engineering · Senior · Finland (+1) · Visa likely (employer-level, unverified) · Stack: Go, SQL, Node.js, AWS, GCP · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Go" />
-    <category term="SQL" />
-    <category term="Node.js" />
-    <category term="AWS" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://stripe.com/jobs/search?gh_jid=8468513</id>
-    <title>Business Systems Engineer — Stripe (Ireland)</title>
-    <link rel="alternate" type="text/html" href="https://stripe.com/jobs/search?gh_jid=8468513" />
-    <published>2026-12-16T11:53:19Z</published>
-    <updated>2026-12-16T11:53:19Z</updated>
-    <summary type="text">DevOps / Cloud · Ireland (+1) · Visa likely (employer-level, unverified) · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167380829</id>
-    <title>Senior Full-Stack Software Engineer (w/m/div.) — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167380829" />
-    <published>2026-12-16T08:58:13.971000Z</published>
-    <updated>2026-12-16T08:58:13.971000Z</updated>
-    <summary type="text">Full-Stack · Senior · Germany · Remote · Apply directly via smartrecruiters</summary>
-    <category term="Full-Stack" />
-  </entry>
-  <entry>
-    <id>https://flix.careers/job/8988040002?gh_jid=8988040002</id>
-    <title>Senior Cloud Infrastructure Engineer (m/f/d) — Flix (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://flix.careers/job/8988040002?gh_jid=8988040002" />
-    <published>2026-12-16T08:10:02Z</published>
-    <updated>2026-12-16T08:10:02Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Germany (+1) · Stack: Terraform, AWS, Linux · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Terraform" />
-    <category term="AWS" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167243428</id>
-    <title>Lead Engineer Analog ASIC Design (f/m/div.) — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167243428" />
-    <published>2026-12-15T15:13:54.796000Z</published>
-    <updated>2026-12-15T15:13:54.796000Z</updated>
-    <summary type="text">Embedded / Robotics · Staff / Principal / Lead · Germany · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="Embedded / Robotics" />
   </entry>
 </feed>
