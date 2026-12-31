@@ -3,18 +3,18 @@
 
 # 🇫🇷 France Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in France. **9 active jobs** · last sync `2026-12-30T14:29:00Z`.
+Fresh, English-friendly tech & AI roles in France. **9 active jobs** · last sync `2026-12-31T14:41:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Alan** | Security Engineer - Purple team | Security · `Security`, `LLM`, `AWS` | 🇫🇷 France +2 · Remote | `Ashby` | 🔥 19h · [Apply ↗](https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e) |
-| **Pennylane** | Salesforce Engineering Manager | Engineering Management · Manager / Director · `CI/CD` | 🇫🇷 France · Hybrid | `Ashby` | 🔥 22h · [Apply ↗](https://jobs.ashbyhq.com/pennylane/cb3355e9-590a-41b7-b989-a764b0727e5c) |
-| **Doctolib** | Principal Machine Learning Engineer - Clinical AI teams (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056) |
-| **Doctolib** | Staff AI Engineer - Python (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `LLM`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 6d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70) |
-| **Qonto** | Operations Engineer | Software Engineering · `SQL` | 🇫🇷 France | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/qonto/e56ed7c9-7536-41d4-b1a4-463c7cd9c81f) |
-| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 7d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
-| **Scaleway** | Network Reliability Engineer | Software Engineering · `Python` | 🇫🇷 France · Hybrid | `Lever` | 8d · [Apply ↗](https://jobs.lever.co/scaleway/6f6b72b0-1b4b-479d-8e85-701cf4f983e2) |
-| **Grafana Labs** | Senior Solutions Engineer \| France \| Remote | Other Tech · Senior | 🇫🇷 France · Remote | 💰 €127K – €150K / year · `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) |
-| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
+| **Alan** | Security Engineer - Purple team | Security · `Security`, `LLM`, `AWS` | 🇫🇷 France +2 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e) |
+| **Pennylane** | Salesforce Engineering Manager | Engineering Management · Manager / Director · `CI/CD` | 🇫🇷 France · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pennylane/cb3355e9-590a-41b7-b989-a764b0727e5c) |
+| **Doctolib** | Principal Machine Learning Engineer - Clinical AI teams (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056) |
+| **Doctolib** | Staff AI Engineer - Python (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `LLM`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70) |
+| **Qonto** | Operations Engineer | Software Engineering · `SQL` | 🇫🇷 France | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/qonto/e56ed7c9-7536-41d4-b1a4-463c7cd9c81f) |
+| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 8d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
+| **Scaleway** | Network Reliability Engineer | Software Engineering · `Python` | 🇫🇷 France · Hybrid | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/scaleway/6f6b72b0-1b4b-479d-8e85-701cf4f983e2) |
+| **Grafana Labs** | Senior Solutions Engineer \| France \| Remote | Other Tech · Senior | 🇫🇷 France · Remote | 💰 €127K – €150K / year · `Greenhouse` | 10d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) |
+| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 10d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=France)

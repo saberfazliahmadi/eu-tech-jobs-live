@@ -3,14 +3,13 @@
 
 # 🇩🇰 Denmark Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Denmark. **5 active jobs** · last sync `2026-12-30T14:29:00Z`.
+Fresh, English-friendly tech & AI roles in Denmark. **4 active jobs** · last sync `2026-12-31T14:41:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Too Good To Go** | Global Experimentation & Data Analytics Manager, CRM | Data · Manager / Director · `Go` | 🇩🇰 Denmark +2 · Remote | `Ashby` | 🔥 <1h · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39) |
-| **Too Good To Go** | Senior Machine Learning Engineer | AI / ML · Senior · `MLOps`, `Python`, `Go` | 🇩🇰 Denmark · Hybrid | `Ashby` | 🔥 1h · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12) |
-| **Pleo** | Senior Data Engineer (Growth Intelligence) | Data · Senior · `Python`, `dbt`, `Airflow` | 🇬🇧 United Kingdom +3 · Remote | 🚫 No Sponsorship · `Ashby` | 🔥 1h · [Apply ↗](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) |
-| **Pleo** | Senior Fullstack Data Analyst (Growth Intelligence) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Remote | `Ashby` | 🔥 4h · [Apply ↗](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) |
-| **Celonis** | Forward Deployed Engineer - CPG & Retail | Other Tech · `Python`, `SQL`, `PyTorch` | 🇩🇰 Denmark | 🛂 Visa Likely · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003) |
+| **Too Good To Go** | Global Experimentation & Data Analytics Manager, CRM | Data · Manager / Director · `Go` | 🇩🇰 Denmark +2 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39) |
+| **Too Good To Go** | Senior Machine Learning Engineer | AI / ML · Senior · `MLOps`, `Python`, `Go` | 🇩🇰 Denmark · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12) |
+| **Pleo** | Senior Data Engineer (Growth Intelligence) | Data · Senior · `Python`, `dbt`, `Airflow` | 🇬🇧 United Kingdom +3 · Remote | 🚫 No Sponsorship · `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) |
+| **Pleo** | Senior Fullstack Data Analyst (Growth Intelligence) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Denmark)

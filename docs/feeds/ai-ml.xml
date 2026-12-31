@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-30T14:29:00Z</updated>
+  <updated>2026-12-31T14:41:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -98,20 +98,6 @@
     <updated>2026-12-24T08:28:09.148000Z</updated>
     <summary type="text">Data · Staff / Principal / Lead · Germany · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e</id>
-    <title>Senior ML Ops Engineer — GetYourGuide (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e" />
-    <published>2026-12-23T17:10:49.726000Z</published>
-    <updated>2026-12-23T17:10:49.726000Z</updated>
-    <summary type="text">AI / ML · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: MLOps, LLM, Python, Spark, CI/CD · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="MLOps" />
-    <category term="LLM" />
-    <category term="Python" />
-    <category term="Spark" />
-    <category term="CI/CD" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9</id>
@@ -356,59 +342,6 @@
     <published>2026-12-17T22:47:12.991000Z</published>
     <updated>2026-12-17T22:47:12.991000Z</updated>
     <summary type="text">AI / ML · Manager / Director · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167685135</id>
-    <title>Internship in GenAI Knowledge Assistant for Engineering — Bosch (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167685135" />
-    <published>2026-12-17T14:36:01.071000Z</published>
-    <updated>2026-12-17T14:36:01.071000Z</updated>
-    <summary type="text">AI / ML · Intern / Working Student · Germany · On-site · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000168250950</id>
-    <title>AI-Native Software Engineering Intern — Bosch (Sweden)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000168250950" />
-    <published>2026-12-17T13:20:13Z</published>
-    <updated>2026-12-17T13:20:13Z</updated>
-    <summary type="text">AI / ML · Intern / Working Student · Sweden · On-site · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167658299</id>
-    <title>AI Security Engineer (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167658299" />
-    <published>2026-12-17T12:07:43.917000Z</published>
-    <updated>2026-12-17T12:07:43.917000Z</updated>
-    <summary type="text">AI / ML · Senior · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8988355002</id>
-    <title>Senior Backend Engineer (Python), AI Platform: AI Model Services — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8988355002" />
-    <published>2026-12-17T11:48:45Z</published>
-    <updated>2026-12-17T11:48:45Z</updated>
-    <summary type="text">AI / ML · Senior · Poland (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Python, Ruby, LLM, Kubernetes, AWS, GCP, Security · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="Ruby" />
-    <category term="LLM" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/Sixt/744000167608517</id>
-    <title>Cloud, Application &amp; AI Security Analyst (m/f/d) — SIXT (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/Sixt/744000167608517" />
-    <published>2026-12-17T08:15:43.626000Z</published>
-    <updated>2026-12-17T08:15:43.626000Z</updated>
-    <summary type="text">AI / ML · Senior · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="AI / ML" />
   </entry>
 </feed>

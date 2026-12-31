@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-30T14:29:00Z</updated>
+  <updated>2026-12-31T14:41:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -315,22 +315,6 @@
     <summary type="text">Engineering Management · Manager / Director · United Kingdom · Remote · Stack: Rust, Security · Apply directly via greenhouse</summary>
     <category term="Engineering Management" />
     <category term="Rust" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8988355002</id>
-    <title>Senior Backend Engineer (Python), AI Platform: AI Model Services — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8988355002" />
-    <published>2026-12-17T11:48:45Z</published>
-    <updated>2026-12-17T11:48:45Z</updated>
-    <summary type="text">AI / ML · Senior · Poland (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Python, Ruby, LLM, Kubernetes, AWS, GCP, Security · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="Ruby" />
-    <category term="LLM" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
     <category term="Security" />
   </entry>
 </feed>

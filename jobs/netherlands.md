@@ -3,15 +3,14 @@
 
 # 🇳🇱 Netherlands Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Netherlands. **6 active jobs** · last sync `2026-12-30T14:29:00Z`.
+Fresh, English-friendly tech & AI roles in Netherlands. **5 active jobs** · last sync `2026-12-31T14:41:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Too Good To Go** | Global Experimentation & Data Analytics Manager, CRM | Data · Manager / Director · `Go` | 🇩🇰 Denmark +2 · Remote | `Ashby` | 🔥 <1h · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39) |
-| **Bosch** | Customer System Engineer Audio Safety \| Schiphol | DevOps / Cloud | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 1d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169232339) |
-| **Bosch** | Design & Implementation Engineer | Other Tech · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168178445) |
-| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 11d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
-| **Grafana Labs** | Senior Observability Architect \| Netherlands \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇳🇱 Netherlands +1 · Remote | 💰 €136K – €162K / year · `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004) |
-| **Bitvavo** | Senior Front-End Engineer Web & Mobile | Mobile · Senior · `React`, `TypeScript`, `iOS` | 🇳🇱 Netherlands | `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/bitvavo/e812c664-c12f-455e-8f9e-854b7c277907) |
+| **Too Good To Go** | Global Experimentation & Data Analytics Manager, CRM | Data · Manager / Director · `Go` | 🇩🇰 Denmark +2 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39) |
+| **Bosch** | Customer System Engineer Audio Safety \| Schiphol | DevOps / Cloud | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169232339) |
+| **Bosch** | Design & Implementation Engineer | Other Tech · Senior | 🇳🇱 Netherlands · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168178445) |
+| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
+| **Grafana Labs** | Senior Observability Architect \| Netherlands \| Remote | DevOps / Cloud · Staff / Principal / Lead · `Kubernetes` | 🇳🇱 Netherlands +1 · Remote | 💰 €136K – €162K / year · `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands)

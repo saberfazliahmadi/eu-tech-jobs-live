@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-30T14:29:00Z</updated>
+  <updated>2026-12-31T14:41:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -321,128 +321,5 @@
     <category term="Engineering Management" />
     <category term="Rust" />
     <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.lever.co/zopa/0c6a0beb-b7c2-4c66-9027-844dbc945594</id>
-    <title>Staff Security Engineer — Zopa (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.lever.co/zopa/0c6a0beb-b7c2-4c66-9027-844dbc945594" />
-    <published>2026-12-17T13:00:59.335000Z</published>
-    <updated>2026-12-17T13:00:59.335000Z</updated>
-    <summary type="text">Security · Staff / Principal / Lead · United Kingdom · Hybrid · Stack: Security, Kotlin, AWS · Apply directly via lever</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="Kotlin" />
-    <category term="AWS" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8988355002</id>
-    <title>Senior Backend Engineer (Python), AI Platform: AI Model Services — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8988355002" />
-    <published>2026-12-17T11:48:45Z</published>
-    <updated>2026-12-17T11:48:45Z</updated>
-    <summary type="text">AI / ML · Senior · Poland (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Python, Ruby, LLM, Kubernetes, AWS, GCP, Security · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="Ruby" />
-    <category term="LLM" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/intercom/jobs/8497774</id>
-    <title>Senior Principal Engineer — Intercom (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8497774" />
-    <published>2026-12-17T11:27:01Z</published>
-    <updated>2026-12-17T11:27:01Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: Python, Ruby · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Python" />
-    <category term="Ruby" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8990223002</id>
-    <title>Principal Silicon Logical Design Engineer — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8990223002" />
-    <published>2026-12-17T09:56:02Z</published>
-    <updated>2026-12-17T09:56:02Z</updated>
-    <summary type="text">Embedded / Robotics · Staff / Principal / Lead · United Kingdom · Stack: Embedded · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
-    <category term="Embedded" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8990221002</id>
-    <title>Staff Silicon Logical Design Engineer — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8990221002" />
-    <published>2026-12-17T09:54:39Z</published>
-    <updated>2026-12-17T09:54:39Z</updated>
-    <summary type="text">Embedded / Robotics · Staff / Principal / Lead · United Kingdom · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8990219002</id>
-    <title>Senior Silicon Logical Design Engineer — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8990219002" />
-    <published>2026-12-17T09:53:05Z</published>
-    <updated>2026-12-17T09:53:05Z</updated>
-    <summary type="text">Embedded / Robotics · Senior · United Kingdom · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8990216002</id>
-    <title>Silicon Logical Design Engineer — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8990216002" />
-    <published>2026-12-17T09:51:37Z</published>
-    <updated>2026-12-17T09:51:37Z</updated>
-    <summary type="text">Embedded / Robotics · United Kingdom · No visa sponsorship (stated in posting) · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8488083</id>
-    <title>Senior Technical Programme Manager, Foundations — Deliveroo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8488083" />
-    <published>2026-12-16T19:36:26Z</published>
-    <updated>2026-12-16T19:36:26Z</updated>
-    <summary type="text">Other Tech · Senior · United Kingdom · Apply directly via greenhouse</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8495047&amp;gh_jid=8495047</id>
-    <title>Senior Software Engineer - Agent Framework — Elastic (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8495047&amp;gh_jid=8495047" />
-    <published>2026-12-16T16:45:11Z</published>
-    <updated>2026-12-16T16:45:11Z</updated>
-    <summary type="text">Software Engineering · Senior · United Kingdom (+3) · Salary: €61.1K – €96.6K / year · Visa likely (employer-level, unverified) · Stack: Go, Linux · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Go" />
-    <category term="Linux" />
-  </entry>
-  <entry>
-    <id>https://jobs.elastic.co/jobs?gh_jid=8494028&amp;gh_jid=8494028</id>
-    <title>Senior Software Engineer, AI Observability — Elastic (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.elastic.co/jobs?gh_jid=8494028&amp;gh_jid=8494028" />
-    <published>2026-12-16T16:44:42Z</published>
-    <updated>2026-12-16T16:44:42Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · United Kingdom (+1) · Salary: €67K – €106K / year · Visa likely (employer-level, unverified) · Stack: TypeScript, LLM, React, Node.js · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="TypeScript" />
-    <category term="LLM" />
-    <category term="React" />
-    <category term="Node.js" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/deliveroo/jobs/8494577</id>
-    <title>Engineering Manager - Catalog Enrichment — Deliveroo (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/deliveroo/jobs/8494577" />
-    <published>2026-12-16T15:16:14Z</published>
-    <updated>2026-12-16T15:16:14Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · United Kingdom · Stack: LLM, MLOps, Kafka, Spark, Databricks · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-    <category term="LLM" />
-    <category term="MLOps" />
-    <category term="Kafka" />
-    <category term="Spark" />
-    <category term="Databricks" />
   </entry>
 </feed>

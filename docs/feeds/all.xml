@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml</id>
   <title>EU Tech &amp; AI Jobs — All fresh EU tech &amp; AI jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-30T14:29:00Z</updated>
+  <updated>2026-12-31T14:41:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/" />
   <author>
@@ -11,6 +11,18 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8493722?gh_jid=8493722</id>
+    <title>Senior Frontend Product Engineer, Consumer (all genders) — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8493722?gh_jid=8493722" />
+    <published>2026-12-30T14:46:40Z</published>
+    <updated>2026-12-30T14:46:40Z</updated>
+    <summary type="text">Frontend · Senior · Poland · Visa likely (employer-level, unverified) · Stack: TypeScript, React, Next.js · Apply directly via greenhouse</summary>
+    <category term="Frontend" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Next.js" />
+  </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39</id>
     <title>Global Experimentation &amp; Data Analytics Manager, CRM — Too Good To Go (Denmark)</title>
@@ -291,20 +303,6 @@
     <updated>2026-12-23T18:06:56.039000Z</updated>
     <summary type="text">Software Engineering · Mid-Level · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
     <category term="Software Engineering" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e</id>
-    <title>Senior ML Ops Engineer — GetYourGuide (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e" />
-    <published>2026-12-23T17:10:49.726000Z</published>
-    <updated>2026-12-23T17:10:49.726000Z</updated>
-    <summary type="text">AI / ML · Senior · Germany · Hybrid · Visa likely (employer-level, unverified) · Stack: MLOps, LLM, Python, Spark, CI/CD · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="MLOps" />
-    <category term="LLM" />
-    <category term="Python" />
-    <category term="Spark" />
-    <category term="CI/CD" />
   </entry>
   <entry>
     <id>https://jobs.ashbyhq.com/wayve/729822bd-d787-4010-bd4d-f662fdfed8eb</id>

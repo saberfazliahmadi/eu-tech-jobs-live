@@ -3,13 +3,13 @@
 
 # 🇨🇭 Switzerland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Switzerland. **4 active jobs** · last sync `2026-12-30T14:29:00Z`.
+Fresh, English-friendly tech & AI roles in Switzerland. **4 active jobs** · last sync `2026-12-31T14:41:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Proton** | Forward Deployed Engineer, Lumo for Business | Other Tech · `TypeScript`, `Rust`, `LLM` | 🇨🇭 Switzerland | `Greenhouse` | 1d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5089857101) |
-| **Bosch** | Product Development Engineer - Hand Tools 100% (w/m/div.) REF303971Q | Software Engineering · Mid-Level | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168717305) |
-| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 9d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
-| **Isomorphic Labs** | Senior Software Engineer (Data Governance), London or Lausanne | Software Engineering · Senior · `Security`, `Python`, `LLM` | 🇨🇭 Switzerland +1 | `Greenhouse` | 12d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004) |
+| **Proton** | Forward Deployed Engineer, Lumo for Business | Other Tech · `TypeScript`, `Rust`, `LLM` | 🇨🇭 Switzerland | `Greenhouse` | 2d · [Apply ↗](https://job-boards.eu.greenhouse.io/proton/jobs/5089857101) |
+| **Bosch** | Product Development Engineer - Hand Tools 100% (w/m/div.) REF303971Q | Software Engineering · Mid-Level | 🇨🇭 Switzerland · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168717305) |
+| **Scaleway** | Software Engineer GO - IAM & API Gateway | Software Engineering · `CI/CD`, `SQL` | 🇫🇷 France +1 · Hybrid | `Lever` | 10d · [Apply ↗](https://jobs.lever.co/scaleway/6a972ba9-f631-430c-8ac7-4a5727f40e0c) |
+| **Isomorphic Labs** | Senior Software Engineer (Data Governance), London or Lausanne | Software Engineering · Senior · `Security`, `Python`, `LLM` | 🇨🇭 Switzerland +1 | `Greenhouse` | 13d · [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Switzerland)

@@ -3,15 +3,13 @@
 
 # 🇷🇴 Romania Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Romania. **6 active jobs** · last sync `2026-12-30T14:29:00Z`.
+Fresh, English-friendly tech & AI roles in Romania. **4 active jobs** · last sync `2026-12-31T14:41:28Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Senior Data Engineer for Connected Services | Data · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168530880) |
-| **Bosch** | Senior Software Engineer – Test & Measurement Systems | Software Engineering · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168491509) |
-| **Bosch** | Calibration Engineer | Software Engineering · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167872759) |
-| **Bosch** | Software Engineer AI & Full-Stack Senior | Full-Stack · Senior | 🇷🇴 Romania · Remote | `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167869290) |
-| **Bosch** | Senior Fullstack (Java) Developer | Full-Stack · Senior · `Java` | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167451479) |
-| **Bosch** | Fullstack (Java) Developer | Full-Stack · Senior · `Java` | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167449729) |
+| **Bosch** | Senior Data Engineer for Connected Services | Data · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168530880) |
+| **Bosch** | Senior Software Engineer – Test & Measurement Systems | Software Engineering · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168491509) |
+| **Bosch** | Calibration Engineer | Software Engineering · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167872759) |
+| **Bosch** | Software Engineer AI & Full-Stack Senior | Full-Stack · Senior | 🇷🇴 Romania · Remote | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167869290) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Romania)

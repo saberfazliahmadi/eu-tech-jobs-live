@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-30T14:29:00Z</updated>
+  <updated>2026-12-31T14:41:28Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -11,6 +11,18 @@
     <uri>https://github.com/saberfazliahmadi/eu-tech-jobs-live</uri>
   </author>
   <rights>Job data © the respective employers. Independent project, not affiliated with any listed employer or ATS provider.</rights>
+  <entry>
+    <id>https://careers.hellofresh.com/global/en/job/8493722?gh_jid=8493722</id>
+    <title>Senior Frontend Product Engineer, Consumer (all genders) — HelloFresh (Poland)</title>
+    <link rel="alternate" type="text/html" href="https://careers.hellofresh.com/global/en/job/8493722?gh_jid=8493722" />
+    <published>2026-12-30T14:46:40Z</published>
+    <updated>2026-12-30T14:46:40Z</updated>
+    <summary type="text">Frontend · Senior · Poland · Visa likely (employer-level, unverified) · Stack: TypeScript, React, Next.js · Apply directly via greenhouse</summary>
+    <category term="Frontend" />
+    <category term="TypeScript" />
+    <category term="React" />
+    <category term="Next.js" />
+  </entry>
   <entry>
     <id>https://flix.careers/job/9001996002?gh_jid=9001996002</id>
     <title>Data Platform Engineer (Service Agreement) — Flix (Poland)</title>
@@ -199,48 +211,5 @@
     <category term="Python" />
     <category term="C++" />
     <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8988104002</id>
-    <title>Senior DevOps Engineer — Graphcore (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8988104002" />
-    <published>2026-12-17T13:13:39Z</published>
-    <updated>2026-12-17T13:13:39Z</updated>
-    <summary type="text">DevOps / Cloud · Senior · Poland · Salary: PLN 260.4K – 352.2K / year · No visa sponsorship (stated in posting) · Stack: Kubernetes, Terraform, CI/CD, Python, Docker, AWS, GCP, Azure · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-    <category term="Terraform" />
-    <category term="CI/CD" />
-    <category term="Python" />
-    <category term="Docker" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Azure" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167658299</id>
-    <title>AI Security Engineer (f/m) — Bosch (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167658299" />
-    <published>2026-12-17T12:07:43.917000Z</published>
-    <updated>2026-12-17T12:07:43.917000Z</updated>
-    <summary type="text">AI / ML · Senior · Poland · Hybrid · Stack: Security · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8988355002</id>
-    <title>Senior Backend Engineer (Python), AI Platform: AI Model Services — GitLab (Poland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8988355002" />
-    <published>2026-12-17T11:48:45Z</published>
-    <updated>2026-12-17T11:48:45Z</updated>
-    <summary type="text">AI / ML · Senior · Poland (+1) · Remote · Salary: PLN 272K – 408K / year · Stack: Python, Ruby, LLM, Kubernetes, AWS, GCP, Security · Apply directly via greenhouse</summary>
-    <category term="AI / ML" />
-    <category term="Python" />
-    <category term="Ruby" />
-    <category term="LLM" />
-    <category term="Kubernetes" />
-    <category term="AWS" />
-    <category term="GCP" />
-    <category term="Security" />
   </entry>
 </feed>
