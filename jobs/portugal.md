@@ -3,22 +3,17 @@
 
 # 🇵🇹 Portugal Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Portugal. **13 active jobs** · last sync `2026-12-31T14:41:28Z`.
+Fresh, English-friendly tech & AI roles in Portugal. **8 active jobs** · last sync `2027-01-01T15:04:48Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Pleo** | Senior Data Engineer (Growth Intelligence) | Data · Senior · `Python`, `dbt`, `Airflow` | 🇬🇧 United Kingdom +3 · Remote | 🚫 No Sponsorship · `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) |
-| **Pleo** | Senior Fullstack Data Analyst (Growth Intelligence) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) |
-| **Bosch** | Hardware Developer (f/m/div.) | Embedded / Robotics · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 2d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169212839) |
-| **Bosch** | Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div) | Software Engineering · Intern / Working Student | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
-| **Bosch** | Software Development Engineer - Lab Automation & Test Systems (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168892350) |
-| **Bosch** | Microsoft BT Cockpit Application Developer (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168796569) |
-| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
-| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
-| **Bosch** | AI Analytics Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169268319) |
-| **Bosch** | AI Forward Deployed Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167768204) |
-| **Bosch** | AI Engineering Manager (f/m/div.) | AI / ML · Manager / Director | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167767309) |
-| **Bosch** | Microsoft Dynamics 365 Developer (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167765999) |
-| **Bosch** | Extracurricular Internship: EMC Test engineer (f/m/div.) | QA / Test · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167698280) |
+| **Pleo** | Senior Data Engineer (Growth Intelligence) | Data · Senior · `Python`, `dbt`, `Airflow` | 🇬🇧 United Kingdom +3 · Remote | 🚫 No Sponsorship · `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) |
+| **Pleo** | Senior Fullstack Data Analyst (Growth Intelligence) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) |
+| **Bosch** | Hardware Developer (f/m/div.) | Embedded / Robotics · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169212839) |
+| **Bosch** | Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div) | Software Engineering · Intern / Working Student | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
+| **Bosch** | Software Development Engineer - Lab Automation & Test Systems (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168892350) |
+| **Bosch** | Microsoft BT Cockpit Application Developer (f/m/div.) | Software Engineering · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168796569) |
+| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
+| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Portugal)

@@ -3,15 +3,14 @@
 
 # 🎓 Internships, Working Student & Junior Tech Jobs in Europe
 
-Fresh intern, working-student and junior / new-grad tech roles. **6 active jobs** · last sync `2026-12-31T14:41:28Z`.
+Fresh intern, working-student and junior / new-grad tech roles. **5 active jobs** · last sync `2027-01-01T15:04:48Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Satispay** | Junior Defensive Security Engineer | Security · Junior / New Grad · `Security`, `Python`, `LLM` | 🇮🇹 Italy · Hybrid | 💰 €31.5K – €42K / year · `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f) |
-| **Bosch** | Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div) | Software Engineering · Intern / Working Student | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 3d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
-| **H Company** | Research Intern (PhD), Reinforcement Learning | AI / ML · Intern / Working Student · `Python`, `PyTorch`, `LLM` | 🇬🇧 United Kingdom · Hybrid | 🚫 No Sponsorship · `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) |
-| **Bosch** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) | Software Engineering · Intern / Working Student | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
-| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
-| **Bosch** | Extracurricular Internship: EMC Test engineer (f/m/div.) | QA / Test · Intern / Working Student | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167698280) |
+| **Satispay** | Junior Defensive Security Engineer | Security · Junior / New Grad · `Security`, `Python`, `LLM` | 🇮🇹 Italy · Hybrid | 💰 €31.5K – €42K / year · `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f) |
+| **Bosch** | Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div) | Software Engineering · Intern / Working Student | 🇵🇹 Portugal · On-site | `SmartRecruiters` | 4d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
+| **H Company** | Research Intern (PhD), Reinforcement Learning | AI / ML · Intern / Working Student · `Python`, `PyTorch`, `LLM` | 🇬🇧 United Kingdom · Hybrid | 🚫 No Sponsorship · `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) |
+| **Bosch** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) | Software Engineering · Intern / Working Student | 🇵🇱 Poland · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
+| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?seniority=Intern+%2F+Working+Student)

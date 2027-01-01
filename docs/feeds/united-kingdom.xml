@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in United Kingdom</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-31T14:41:28Z</updated>
+  <updated>2027-01-01T15:04:48Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/united-kingdom.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=United+Kingdom" />
   <author>
@@ -244,82 +244,5 @@
     <summary type="text">Embedded / Robotics · Manager / Director · United Kingdom · Visa offered (stated in posting) · Stack: Python · Apply directly via greenhouse</summary>
     <category term="Embedded / Robotics" />
     <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/intercom/jobs/8500728</id>
-    <title>Senior Application Security Engineer — Intercom (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8500728" />
-    <published>2026-12-18T14:30:07Z</published>
-    <updated>2026-12-18T14:30:07Z</updated>
-    <summary type="text">Security · Senior · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: Security, LLM · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004</id>
-    <title>Senior Software Engineer (Data Governance), London or Lausanne — Isomorphic Labs (Switzerland)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004" />
-    <published>2026-12-18T11:25:59Z</published>
-    <updated>2026-12-18T11:25:59Z</updated>
-    <summary type="text">Software Engineering · Senior · Switzerland (+1) · Stack: Security, Python, LLM, GCP · Apply directly via greenhouse</summary>
-    <category term="Software Engineering" />
-    <category term="Security" />
-    <category term="Python" />
-    <category term="LLM" />
-    <category term="GCP" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8990177002</id>
-    <title>Senior Software Engineer in Test - Firmware &amp; Systems — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8990177002" />
-    <published>2026-12-18T08:48:46Z</published>
-    <updated>2026-12-18T08:48:46Z</updated>
-    <summary type="text">Embedded / Robotics · Senior · United Kingdom (+1) · Salary: PLN 260.4K – 352.2K / year · No visa sponsorship (stated in posting) · Stack: Embedded, Python, C++, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
-    <category term="Embedded" />
-    <category term="Python" />
-    <category term="C++" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f</id>
-    <title>Senior Technical Program Manager - AV Engineering — Wayve (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f" />
-    <published>2026-12-17T20:39:41.520000Z</published>
-    <updated>2026-12-17T20:39:41.520000Z</updated>
-    <summary type="text">Other Tech · Senior · United Kingdom · Hybrid · Visa offered (stated in posting) · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004</id>
-    <title>Senior Observability Architect | UK | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004" />
-    <published>2026-12-17T17:22:23Z</published>
-    <updated>2026-12-17T17:22:23Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · United Kingdom (+1) · Remote · Salary: £124K – £148K / year · Stack: Kubernetes · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/wayve/b05bb793-6686-4b18-a057-5d91a9fe1fcb</id>
-    <title>Senior / Staff Technical Program Manager — Wayve (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/b05bb793-6686-4b18-a057-5d91a9fe1fcb" />
-    <published>2026-12-17T16:20:23.490000Z</published>
-    <updated>2026-12-17T16:20:23.490000Z</updated>
-    <summary type="text">Other Tech · Staff / Principal / Lead · United Kingdom · Hybrid · Salary: $171.6K – $244K • Offers Equity · Stack: Embedded · Apply directly via ashby</summary>
-    <category term="Other Tech" />
-    <category term="Embedded" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8976624002</id>
-    <title>Engineering Manager, GitLab Ecosystem — GitLab (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8976624002" />
-    <published>2026-12-17T16:15:32Z</published>
-    <updated>2026-12-17T16:15:32Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · United Kingdom · Remote · Stack: Rust, Security · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-    <category term="Rust" />
-    <category term="Security" />
   </entry>
 </feed>

@@ -3,37 +3,32 @@
 
 # 🤖 AI, ML & Data Jobs in Europe
 
-Fresh AI / ML and Data roles across Europe. **28 active jobs** · last sync `2026-12-31T14:41:28Z`.
+Fresh AI / ML and Data roles across Europe. **23 active jobs** · last sync `2027-01-01T15:04:48Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Too Good To Go** | Global Experimentation & Data Analytics Manager, CRM | Data · Manager / Director · `Go` | 🇩🇰 Denmark +2 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39) |
-| **Too Good To Go** | Senior Machine Learning Engineer | AI / ML · Senior · `MLOps`, `Python`, `Go` | 🇩🇰 Denmark · Hybrid | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12) |
-| **Pleo** | Senior Data Engineer (Growth Intelligence) | Data · Senior · `Python`, `dbt`, `Airflow` | 🇬🇧 United Kingdom +3 · Remote | 🚫 No Sponsorship · `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) |
-| **Pleo** | Senior Fullstack Data Analyst (Growth Intelligence) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) |
-| **Doctolib** | Principal Machine Learning Engineer - Clinical AI teams (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056) |
-| **Ubisoft** | Senior Data Scientist | Data · Senior | 🇬🇧 United Kingdom · On-site | `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000168866277) |
-| **Delivery Hero** | Principal Data Scientist, Ranking (Vendor) | Data · Staff / Principal / Lead | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168863049) |
-| **Legora** | Staff Data Engineer - Foundations | Data · Staff / Principal / Lead · `Snowflake`, `dbt`, `Terraform` | 🇸🇪 Sweden · On-site | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9) |
-| **Doctolib** | Staff AI Engineer - Python (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `LLM`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70) |
-| **Wise** | Senior Software Engineer - Machine Learning Platform | AI / ML · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 7d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000168768299) |
-| **TomTom** | AI Software Engineer | AI / ML · `LLM`, `Kubernetes` | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 42,480 - 53,100 per year · `Lever` | 7d · [Apply ↗](https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151) |
-| **Isar Aerospace** | Application Software Engineer, Data & Analytics (f/m/d) | Data · `TypeScript`, `Java`, `C#` | 🇩🇪 Germany | `Greenhouse` | 7d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101) |
-| **H Company** | Research Intern (PhD), Reinforcement Learning | AI / ML · Intern / Working Student · `Python`, `PyTorch`, `LLM` | 🇬🇧 United Kingdom · Hybrid | 🚫 No Sponsorship · `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) |
-| **Isar Aerospace** | Manager Data & Analytics (f/m/d) | Data · Manager / Director · `Python`, `SQL`, `AWS` | 🇩🇪 Germany | `Greenhouse` | 8d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101) |
-| **FINN** | Senior Decision Scientist - Pricing (m/f/x) | Data · Senior · `Python`, `SQL` | 🇩🇪 Germany · Remote | 💰 EUR 69,000 - 92,000 per year · `Lever` | 8d · [Apply ↗](https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178) |
-| **Isar Aerospace** | AI Solutions Engineer, Business Automation (f/m/d) | AI / ML · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany | `Greenhouse` | 8d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101) |
-| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 8d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
-| **Bosch** | Senior Data Engineer for Connected Services | Data · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168530880) |
-| **Isar Aerospace** | Forward Deployed AI Engineer (f/m/d) | AI / ML · `Python`, `LLM` | 🇩🇪 Germany | `Greenhouse` | 9d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101) |
-| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
-| **Black Forest Labs** | Member of Technical Staff – Research Engineer (Efficiency) | AI / ML · Staff / Principal / Lead · `PyTorch` | 🇩🇪 Germany · On-site | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c) |
-| **PostHog** | Data Scientist (Sales) | Data · `SQL`, `Python` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/PostHog/f154781c-0777-4374-8108-5140de5f3871) |
-| **Delivery Hero** | Data Analytics Engineer II | Data · Mid-Level | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000167940974) |
-| **Bosch** | AI Analytics Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169268319) |
-| **Nexthink** | Senior AI Agent Engineer | AI / ML · Senior | 🇪🇸 Spain · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000167867293) |
-| **Supercell** | Senior Machine Learning Engineer | AI / ML · Senior · `Spark`, `Databricks`, `Python` | 🇫🇮 Finland · On-site | 🛂 Visa Likely · `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f) |
-| **Bosch** | AI Forward Deployed Engineer (f/m/div.) | AI / ML · Mid-Level | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167768204) |
-| **Bosch** | AI Engineering Manager (f/m/div.) | AI / ML · Manager / Director | 🇵🇹 Portugal · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000167767309) |
+| **Too Good To Go** | Global Experimentation & Data Analytics Manager, CRM | Data · Manager / Director · `Go` | 🇩🇰 Denmark +2 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/0fb031b4-eef4-4930-bf63-8c93adfb1d39) |
+| **Too Good To Go** | Senior Machine Learning Engineer | AI / ML · Senior · `MLOps`, `Python`, `Go` | 🇩🇰 Denmark · Hybrid | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12) |
+| **Pleo** | Senior Data Engineer (Growth Intelligence) | Data · Senior · `Python`, `dbt`, `Airflow` | 🇬🇧 United Kingdom +3 · Remote | 🚫 No Sponsorship · `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) |
+| **Pleo** | Senior Fullstack Data Analyst (Growth Intelligence) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) |
+| **Doctolib** | Principal Machine Learning Engineer - Clinical AI teams (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `TypeScript`, `Java` | 🇫🇷 France · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056) |
+| **Ubisoft** | Senior Data Scientist | Data · Senior | 🇬🇧 United Kingdom · On-site | `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000168866277) |
+| **Delivery Hero** | Principal Data Scientist, Ranking (Vendor) | Data · Staff / Principal / Lead | 🇩🇪 Germany · On-site | 🛂 Visa Likely · `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168863049) |
+| **Legora** | Staff Data Engineer - Foundations | Data · Staff / Principal / Lead · `Snowflake`, `dbt`, `Terraform` | 🇸🇪 Sweden · On-site | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9) |
+| **Doctolib** | Staff AI Engineer - Python (x/f/m) | AI / ML · Staff / Principal / Lead · `Python`, `LLM`, `TypeScript` | 🇫🇷 France · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70) |
+| **Wise** | Senior Software Engineer - Machine Learning Platform | AI / ML · Senior | 🇬🇧 United Kingdom · On-site | 🛂 Visa Likely · `SmartRecruiters` | 8d · [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000168768299) |
+| **TomTom** | AI Software Engineer | AI / ML · `LLM`, `Kubernetes` | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 42,480 - 53,100 per year · `Lever` | 9d · [Apply ↗](https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151) |
+| **Isar Aerospace** | Application Software Engineer, Data & Analytics (f/m/d) | Data · `TypeScript`, `Java`, `C#` | 🇩🇪 Germany | `Greenhouse` | 9d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101) |
+| **H Company** | Research Intern (PhD), Reinforcement Learning | AI / ML · Intern / Working Student · `Python`, `PyTorch`, `LLM` | 🇬🇧 United Kingdom · Hybrid | 🚫 No Sponsorship · `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) |
+| **Isar Aerospace** | Manager Data & Analytics (f/m/d) | Data · Manager / Director · `Python`, `SQL`, `AWS` | 🇩🇪 Germany | `Greenhouse` | 9d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101) |
+| **FINN** | Senior Decision Scientist - Pricing (m/f/x) | Data · Senior · `Python`, `SQL` | 🇩🇪 Germany · Remote | 💰 EUR 69,000 - 92,000 per year · `Lever` | 9d · [Apply ↗](https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178) |
+| **Isar Aerospace** | AI Solutions Engineer, Business Automation (f/m/d) | AI / ML · `Python`, `TypeScript`, `JavaScript` | 🇩🇪 Germany | `Greenhouse` | 9d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101) |
+| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 9d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
+| **Bosch** | Senior Data Engineer for Connected Services | Data · Senior | 🇷🇴 Romania · Hybrid | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168530880) |
+| **Isar Aerospace** | Forward Deployed AI Engineer (f/m/d) | AI / ML · `Python`, `LLM` | 🇩🇪 Germany | `Greenhouse` | 10d · [Apply ↗](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101) |
+| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
+| **Black Forest Labs** | Member of Technical Staff – Research Engineer (Efficiency) | AI / ML · Staff / Principal / Lead · `PyTorch` | 🇩🇪 Germany · On-site | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/black-forest-labs/cd495b9c-6522-4464-bf25-505b45d71f3c) |
+| **PostHog** | Data Scientist (Sales) | Data · `SQL`, `Python` | 🇪🇺 Remote (Europe) · Remote | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/PostHog/f154781c-0777-4374-8108-5140de5f3871) |
+| **Delivery Hero** | Data Analytics Engineer II | Data · Mid-Level | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000167940974) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML)

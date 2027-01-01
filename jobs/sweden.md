@@ -3,10 +3,10 @@
 
 # 🇸🇪 Sweden Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Sweden. **1 active job** · last sync `2026-12-31T14:41:28Z`.
+Fresh, English-friendly tech & AI roles in Sweden. **1 active job** · last sync `2027-01-01T15:04:48Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Legora** | Staff Data Engineer - Foundations | Data · Staff / Principal / Lead · `Snowflake`, `dbt`, `Terraform` | 🇸🇪 Sweden · On-site | `Ashby` | 7d · [Apply ↗](https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9) |
+| **Legora** | Staff Data Engineer - Foundations | Data · Staff / Principal / Lead · `Snowflake`, `dbt`, `Terraform` | 🇸🇪 Sweden · On-site | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/legora/057f3969-971e-4bae-b207-99d27de931d9) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Sweden)

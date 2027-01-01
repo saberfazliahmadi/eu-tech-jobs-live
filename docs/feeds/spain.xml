@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Spain</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-31T14:41:28Z</updated>
+  <updated>2027-01-01T15:04:48Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/spain.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain" />
   <author>
@@ -180,14 +180,5 @@
     <updated>2026-12-18T17:38:06.541000Z</updated>
     <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/nexthink/744000167867293</id>
-    <title>Senior AI Agent Engineer — Nexthink (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000167867293" />
-    <published>2026-12-18T12:07:07.797000Z</published>
-    <updated>2026-12-18T12:07:07.797000Z</updated>
-    <summary type="text">AI / ML · Senior · Spain · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
   </entry>
 </feed>

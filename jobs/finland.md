@@ -3,12 +3,11 @@
 
 # 🇫🇮 Finland Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Finland. **3 active jobs** · last sync `2026-12-31T14:41:28Z`.
+Fresh, English-friendly tech & AI roles in Finland. **2 active jobs** · last sync `2027-01-01T15:04:48Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **ICEYE** | Senior Security Engineer | Security · Senior · `Security`, `Linux`, `Embedded` | 🇫🇮 Finland · Hybrid | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/iceye/b211a282-aff4-4f43-bb86-9c4aa8c454fb) |
-| **Oura** | Senior Director, Software Engineering, Agentic DevX | Engineering Management · Manager / Director · `LLM`, `CI/CD` | 🇫🇮 Finland · Hybrid | `Greenhouse` | 8d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4563476009) |
-| **Supercell** | Senior Machine Learning Engineer | AI / ML · Senior · `Spark`, `Databricks`, `Python` | 🇫🇮 Finland · On-site | 🛂 Visa Likely · `Ashby` | 13d · [Apply ↗](https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f) |
+| **ICEYE** | Senior Security Engineer | Security · Senior · `Security`, `Linux`, `Embedded` | 🇫🇮 Finland · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/iceye/b211a282-aff4-4f43-bb86-9c4aa8c454fb) |
+| **Oura** | Senior Director, Software Engineering, Agentic DevX | Engineering Management · Manager / Director · `LLM`, `CI/CD` | 🇫🇮 Finland · Hybrid | `Greenhouse` | 9d · [Apply ↗](https://job-boards.greenhouse.io/oura/jobs/4563476009) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Finland)

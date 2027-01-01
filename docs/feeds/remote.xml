@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml</id>
   <title>EU Tech &amp; AI Jobs — Remote jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-31T14:41:28Z</updated>
+  <updated>2027-01-01T15:04:48Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/remote.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?remote=1" />
   <author>
@@ -255,66 +255,6 @@
     <category term="Kubernetes" />
     <category term="Terraform" />
     <category term="Linux" />
-    <category term="Security" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167869290</id>
-    <title>Software Engineer AI &amp; Full-Stack Senior — Bosch (Romania)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167869290" />
-    <published>2026-12-18T12:15:16.045000Z</published>
-    <updated>2026-12-18T12:15:16.045000Z</updated>
-    <summary type="text">Full-Stack · Senior · Romania · Remote · Apply directly via smartrecruiters</summary>
-    <category term="Full-Stack" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/pennylane/e20a4334-e814-4ebf-9e00-e4238ba7bd20</id>
-    <title>Staff Engineer — Pennylane (Remote (Europe))</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/pennylane/e20a4334-e814-4ebf-9e00-e4238ba7bd20" />
-    <published>2026-12-18T09:34:35.802000Z</published>
-    <updated>2026-12-18T09:34:35.802000Z</updated>
-    <summary type="text">Software Engineering · Staff / Principal / Lead · Remote (Europe) · Remote · Stack: CI/CD · Apply directly via ashby</summary>
-    <category term="Software Engineering" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004</id>
-    <title>Senior Observability Architect | UK | Remote — Grafana Labs (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004" />
-    <published>2026-12-17T17:22:23Z</published>
-    <updated>2026-12-17T17:22:23Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · United Kingdom (+1) · Remote · Salary: £124K – £148K / year · Stack: Kubernetes · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004</id>
-    <title>Senior Observability Architect | Netherlands | Remote — Grafana Labs (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004" />
-    <published>2026-12-17T17:22:21Z</published>
-    <updated>2026-12-17T17:22:21Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Netherlands (+1) · Remote · Salary: €136K – €162K / year · Stack: Kubernetes · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004</id>
-    <title>Senior Observability Architect | Germany | Remote — Grafana Labs (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004" />
-    <published>2026-12-17T17:22:19Z</published>
-    <updated>2026-12-17T17:22:19Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Germany (+1) · Remote · Salary: €140K – €160K / year · Stack: Kubernetes · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/gitlab/jobs/8976624002</id>
-    <title>Engineering Manager, GitLab Ecosystem — GitLab (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/gitlab/jobs/8976624002" />
-    <published>2026-12-17T16:15:32Z</published>
-    <updated>2026-12-17T16:15:32Z</updated>
-    <summary type="text">Engineering Management · Manager / Director · United Kingdom · Remote · Stack: Rust, Security · Apply directly via greenhouse</summary>
-    <category term="Engineering Management" />
-    <category term="Rust" />
     <category term="Security" />
   </entry>
 </feed>

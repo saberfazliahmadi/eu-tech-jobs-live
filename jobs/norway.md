@@ -3,11 +3,10 @@
 
 # 🇳🇴 Norway Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Norway. **2 active jobs** · last sync `2026-12-31T14:41:28Z`.
+Fresh, English-friendly tech & AI roles in Norway. **1 active job** · last sync `2027-01-01T15:04:48Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Cognite** | Senior Security Engineer | Security · Senior · `Security`, `Python` | 🇳🇴 Norway | `Greenhouse` | 10d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074078101) |
-| **Cognite** | Software Engineer - Toolkit | Software Engineering · `Python`, `CI/CD`, `Java` | 🇳🇴 Norway | `Greenhouse` | 13d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5083908101) |
+| **Cognite** | Senior Security Engineer | Security · Senior · `Security`, `Python` | 🇳🇴 Norway | `Greenhouse` | 11d · [Apply ↗](https://job-boards.eu.greenhouse.io/cognite/jobs/5074078101) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Norway)

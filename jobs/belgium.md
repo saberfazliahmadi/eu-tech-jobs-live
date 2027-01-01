@@ -3,10 +3,10 @@
 
 # 🇧🇪 Belgium Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Belgium. **1 active job** · last sync `2026-12-31T14:41:28Z`.
+Fresh, English-friendly tech & AI roles in Belgium. **1 active job** · last sync `2027-01-01T15:04:48Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Alan** | Security Engineer - Purple team | Security · `Security`, `LLM`, `AWS` | 🇫🇷 France +2 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e) |
+| **Alan** | Security Engineer - Purple team | Security · `Security`, `LLM`, `AWS` | 🇫🇷 France +2 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Belgium)

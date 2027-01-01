@@ -3,12 +3,12 @@
 
 # 🇮🇹 Italy Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Italy. **3 active jobs** · last sync `2026-12-31T14:41:28Z`.
+Fresh, English-friendly tech & AI roles in Italy. **3 active jobs** · last sync `2027-01-01T15:04:48Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Satispay** | Junior Defensive Security Engineer | Security · Junior / New Grad · `Security`, `Python`, `LLM` | 🇮🇹 Italy · Hybrid | 💰 €31.5K – €42K / year · `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f) |
-| **Satispay** | Associate Engineering Manager - Welfare Team | Engineering Management · Manager / Director · `AWS`, `Java`, `Spring` | 🇮🇹 Italy · Hybrid | 💰 €51K – €66.5K / year · `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/satispay/99d5e5aa-ff32-4829-9463-ab3416d9eb48) |
-| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
+| **Satispay** | Junior Defensive Security Engineer | Security · Junior / New Grad · `Security`, `Python`, `LLM` | 🇮🇹 Italy · Hybrid | 💰 €31.5K – €42K / year · `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/satispay/62ecbdf4-a505-4f61-88a3-e2f1b2d8749f) |
+| **Satispay** | Associate Engineering Manager - Welfare Team | Engineering Management · Manager / Director · `AWS`, `Java`, `Spring` | 🇮🇹 Italy · Hybrid | 💰 €51K – €66.5K / year · `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/satispay/99d5e5aa-ff32-4829-9463-ab3416d9eb48) |
+| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Italy)

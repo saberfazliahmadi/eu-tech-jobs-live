@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml</id>
   <title>EU Tech &amp; AI Jobs — AI, ML &amp; Data jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-31T14:41:28Z</updated>
+  <updated>2027-01-01T15:04:48Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/ai-ml.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?role=AI+%2F+ML" />
   <author>
@@ -290,58 +290,5 @@
     <updated>2026-12-18T17:38:06.541000Z</updated>
     <summary type="text">Data · Mid-Level · Spain · Hybrid · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
     <category term="Data" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000169268319</id>
-    <title>AI Analytics Engineer (f/m/div.) — Bosch (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000169268319" />
-    <published>2026-12-18T12:56:22Z</published>
-    <updated>2026-12-18T12:56:22Z</updated>
-    <summary type="text">AI / ML · Mid-Level · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/nexthink/744000167867293</id>
-    <title>Senior AI Agent Engineer — Nexthink (Spain)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/nexthink/744000167867293" />
-    <published>2026-12-18T12:07:07.797000Z</published>
-    <updated>2026-12-18T12:07:07.797000Z</updated>
-    <summary type="text">AI / ML · Senior · Spain · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f</id>
-    <title>Senior Machine Learning Engineer — Supercell (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f" />
-    <published>2026-12-18T07:44:58.427000Z</published>
-    <updated>2026-12-18T07:44:58.427000Z</updated>
-    <summary type="text">AI / ML · Senior · Finland · On-site · Visa likely (employer-level, unverified) · Stack: Spark, Databricks, Python, SQL, PyTorch, TensorFlow, FastAPI, Redis · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="Spark" />
-    <category term="Databricks" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="PyTorch" />
-    <category term="TensorFlow" />
-    <category term="FastAPI" />
-    <category term="Redis" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167768204</id>
-    <title>AI Forward Deployed Engineer (f/m/div.) — Bosch (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167768204" />
-    <published>2026-12-17T22:57:40.409000Z</published>
-    <updated>2026-12-17T22:57:40.409000Z</updated>
-    <summary type="text">AI / ML · Mid-Level · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/BoschGroup/744000167767309</id>
-    <title>AI Engineering Manager (f/m/div.) — Bosch (Portugal)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/BoschGroup/744000167767309" />
-    <published>2026-12-17T22:47:12.991000Z</published>
-    <updated>2026-12-17T22:47:12.991000Z</updated>
-    <summary type="text">AI / ML · Manager / Director · Portugal · Hybrid · Apply directly via smartrecruiters</summary>
-    <category term="AI / ML" />
   </entry>
 </feed>

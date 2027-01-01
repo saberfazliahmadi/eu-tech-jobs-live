@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Poland</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-31T14:41:28Z</updated>
+  <updated>2027-01-01T15:04:48Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/poland.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Poland" />
   <author>
@@ -193,19 +193,6 @@
     <published>2026-12-21T10:40:49Z</published>
     <updated>2026-12-21T10:40:49Z</updated>
     <summary type="text">Embedded / Robotics · Staff / Principal / Lead · Poland · Salary: PLN 350.7K – 474.4K / year · No visa sponsorship (stated in posting) · Stack: Embedded, Python, C++, CI/CD · Apply directly via greenhouse</summary>
-    <category term="Embedded / Robotics" />
-    <category term="Embedded" />
-    <category term="Python" />
-    <category term="C++" />
-    <category term="CI/CD" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/graphcore/jobs/8990177002</id>
-    <title>Senior Software Engineer in Test - Firmware &amp; Systems — Graphcore (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/graphcore/jobs/8990177002" />
-    <published>2026-12-18T08:48:46Z</published>
-    <updated>2026-12-18T08:48:46Z</updated>
-    <summary type="text">Embedded / Robotics · Senior · United Kingdom (+1) · Salary: PLN 260.4K – 352.2K / year · No visa sponsorship (stated in posting) · Stack: Embedded, Python, C++, CI/CD · Apply directly via greenhouse</summary>
     <category term="Embedded / Robotics" />
     <category term="Embedded" />
     <category term="Python" />

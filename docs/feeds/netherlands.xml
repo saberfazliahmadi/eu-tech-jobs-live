@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml</id>
   <title>EU Tech &amp; AI Jobs — Tech &amp; AI jobs in Netherlands</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-31T14:41:28Z</updated>
+  <updated>2027-01-01T15:04:48Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/netherlands.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Netherlands" />
   <author>
@@ -51,15 +51,5 @@
     <category term="Security" />
     <category term="TypeScript" />
     <category term="Node.js" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004</id>
-    <title>Senior Observability Architect | Netherlands | Remote — Grafana Labs (Netherlands)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004" />
-    <published>2026-12-17T17:22:21Z</published>
-    <updated>2026-12-17T17:22:21Z</updated>
-    <summary type="text">DevOps / Cloud · Staff / Principal / Lead · Netherlands (+1) · Remote · Salary: €136K – €162K / year · Stack: Kubernetes · Apply directly via greenhouse</summary>
-    <category term="DevOps / Cloud" />
-    <category term="Kubernetes" />
   </entry>
 </feed>

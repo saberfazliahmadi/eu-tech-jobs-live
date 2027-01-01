@@ -3,7 +3,7 @@
   <id>https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml</id>
   <title>EU Tech &amp; AI Jobs — Visa offered / likely jobs</title>
   <subtitle>Fresh, English-friendly tech &amp; AI jobs in Europe, direct from ATS boards.</subtitle>
-  <updated>2026-12-31T14:41:28Z</updated>
+  <updated>2027-01-01T15:04:48Z</updated>
   <link rel="self" type="application/atom+xml" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/feeds/visa.xml" />
   <link rel="alternate" type="text/html" href="https://saberfazliahmadi.github.io/eu-tech-jobs-live/?visa=1" />
   <author>
@@ -202,51 +202,5 @@
     <summary type="text">Embedded / Robotics · Manager / Director · United Kingdom · Visa offered (stated in posting) · Stack: Python · Apply directly via greenhouse</summary>
     <category term="Embedded / Robotics" />
     <category term="Python" />
-  </entry>
-  <entry>
-    <id>https://jobs.smartrecruiters.com/deliveryhero/744000167901729</id>
-    <title>Engineer II Backend (Quick Commerce - Content) — Delivery Hero (Germany)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.smartrecruiters.com/deliveryhero/744000167901729" />
-    <published>2026-12-18T14:41:50.404000Z</published>
-    <updated>2026-12-18T14:41:50.404000Z</updated>
-    <summary type="text">Backend · Mid-Level · Germany · On-site · Visa likely (employer-level, unverified) · Apply directly via smartrecruiters</summary>
-    <category term="Backend" />
-  </entry>
-  <entry>
-    <id>https://job-boards.greenhouse.io/intercom/jobs/8500728</id>
-    <title>Senior Application Security Engineer — Intercom (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://job-boards.greenhouse.io/intercom/jobs/8500728" />
-    <published>2026-12-18T14:30:07Z</published>
-    <updated>2026-12-18T14:30:07Z</updated>
-    <summary type="text">Security · Senior · United Kingdom (+1) · Visa likely (employer-level, unverified) · Stack: Security, LLM · Apply directly via greenhouse</summary>
-    <category term="Security" />
-    <category term="Security" />
-    <category term="LLM" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f</id>
-    <title>Senior Machine Learning Engineer — Supercell (Finland)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/supercell/afac0f22-9b86-4c60-8fe7-29f0e024126f" />
-    <published>2026-12-18T07:44:58.427000Z</published>
-    <updated>2026-12-18T07:44:58.427000Z</updated>
-    <summary type="text">AI / ML · Senior · Finland · On-site · Visa likely (employer-level, unverified) · Stack: Spark, Databricks, Python, SQL, PyTorch, TensorFlow, FastAPI, Redis · Apply directly via ashby</summary>
-    <category term="AI / ML" />
-    <category term="Spark" />
-    <category term="Databricks" />
-    <category term="Python" />
-    <category term="SQL" />
-    <category term="PyTorch" />
-    <category term="TensorFlow" />
-    <category term="FastAPI" />
-    <category term="Redis" />
-  </entry>
-  <entry>
-    <id>https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f</id>
-    <title>Senior Technical Program Manager - AV Engineering — Wayve (United Kingdom)</title>
-    <link rel="alternate" type="text/html" href="https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f" />
-    <published>2026-12-17T20:39:41.520000Z</published>
-    <updated>2026-12-17T20:39:41.520000Z</updated>
-    <summary type="text">Other Tech · Senior · United Kingdom · Hybrid · Visa offered (stated in posting) · Apply directly via ashby</summary>
-    <category term="Other Tech" />
   </entry>
 </feed>

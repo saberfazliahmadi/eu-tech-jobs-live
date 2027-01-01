@@ -3,24 +3,23 @@
 
 # 🇪🇸 Spain Tech & AI Jobs
 
-Fresh, English-friendly tech & AI roles in Spain. **15 active jobs** · last sync `2026-12-31T14:41:28Z`.
+Fresh, English-friendly tech & AI roles in Spain. **14 active jobs** · last sync `2027-01-01T15:04:48Z`.
 
 | Company | Role | Track & Level | Location & Mode | Signals | Freshness & Apply |
 |:--|:--|:--|:--|:--|:--|
-| **Pleo** | Senior Data Engineer (Growth Intelligence) | Data · Senior · `Python`, `dbt`, `Airflow` | 🇬🇧 United Kingdom +3 · Remote | 🚫 No Sponsorship · `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) |
-| **Pleo** | Senior Fullstack Data Analyst (Growth Intelligence) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) |
-| **Alan** | Security Engineer - Purple team | Security · `Security`, `LLM`, `AWS` | 🇫🇷 France +2 · Remote | `Ashby` | 1d · [Apply ↗](https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e) |
-| **TomTom** | AI Software Engineer | AI / ML · `LLM`, `Kubernetes` | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 42,480 - 53,100 per year · `Lever` | 7d · [Apply ↗](https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151) |
-| **Docplanner** | Senior Detection & Response Engineer (SecOps) (100% Remote within Poland) | Software Engineering · Senior · `Python`, `Go`, `Kubernetes` | 🇵🇱 Poland +1 · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/6ed854d2-6e44-48c5-b28a-26a15fc72bd0) |
-| **Docplanner** | Senior Detection & Response Engineer (SecOps) (100% Remote within Spain) | Software Engineering · Senior · `Python`, `Go`, `Kubernetes` | 🇪🇸 Spain +1 · Remote | `Ashby` | 8d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/0b9235f4-9786-47a8-9186-1e4f22f147c7) |
-| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 8d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
-| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 9d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
-| **Docplanner** | Engineering Director (100% Remote within Spain) | Engineering Management · Manager / Director | 🇪🇸 Spain · Hybrid | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/ccf80f05-86aa-4432-9669-a7249e41713e) |
-| **Stripe** | Solutions Architect, Platforms (Spanish Fluency) | Other Tech · Staff / Principal / Lead | 🇪🇸 Spain | 🛂 Visa Likely · `Greenhouse` | 10d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8488438) |
-| **Delivery Hero** | Senior Backend Engineer, Golang - Quick Commerce | Backend · Senior · `Go` | 🇪🇸 Spain · On-site | 🛂 Visa Likely · `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168208649) |
-| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
-| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 12d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
-| **Delivery Hero** | Data Analytics Engineer II | Data · Mid-Level | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 12d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000167940974) |
-| **Nexthink** | Senior AI Agent Engineer | AI / ML · Senior | 🇪🇸 Spain · Hybrid | `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/nexthink/744000167867293) |
+| **Pleo** | Senior Data Engineer (Growth Intelligence) | Data · Senior · `Python`, `dbt`, `Airflow` | 🇬🇧 United Kingdom +3 · Remote | 🚫 No Sponsorship · `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) |
+| **Pleo** | Senior Fullstack Data Analyst (Growth Intelligence) | Data · Senior · `SQL`, `dbt`, `Python` | 🇬🇧 United Kingdom +3 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) |
+| **Alan** | Security Engineer - Purple team | Security · `Security`, `LLM`, `AWS` | 🇫🇷 France +2 · Remote | `Ashby` | 2d · [Apply ↗](https://jobs.ashbyhq.com/alan/f226c298-7725-47a1-9596-586542e7f78e) |
+| **TomTom** | AI Software Engineer | AI / ML · `LLM`, `Kubernetes` | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · 💰 EUR 42,480 - 53,100 per year · `Lever` | 9d · [Apply ↗](https://jobs.eu.lever.co/tomtom/2063a25b-51e1-424f-b2fa-455654c28151) |
+| **Docplanner** | Senior Detection & Response Engineer (SecOps) (100% Remote within Poland) | Software Engineering · Senior · `Python`, `Go`, `Kubernetes` | 🇵🇱 Poland +1 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/6ed854d2-6e44-48c5-b28a-26a15fc72bd0) |
+| **Docplanner** | Senior Detection & Response Engineer (SecOps) (100% Remote within Spain) | Software Engineering · Senior · `Python`, `Go`, `Kubernetes` | 🇪🇸 Spain +1 · Remote | `Ashby` | 9d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/0b9235f4-9786-47a8-9186-1e4f22f147c7) |
+| **Helsing** | AI Research Engineer - Space | AI / ML · `Python`, `Rust`, `C++` | 🇪🇸 Spain +3 | `Greenhouse` | 9d · [Apply ↗](https://helsing.ai/jobs/5082081101?gh_jid=5082081101) |
+| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Data · Intern / Working Student | 🇪🇸 Spain · On-site | `SmartRecruiters` | 10d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168499159) |
+| **Docplanner** | Engineering Director (100% Remote within Spain) | Engineering Management · Manager / Director | 🇪🇸 Spain · Hybrid | `Ashby` | 10d · [Apply ↗](https://jobs.ashbyhq.com/docplanner/ccf80f05-86aa-4432-9669-a7249e41713e) |
+| **Stripe** | Solutions Architect, Platforms (Spanish Fluency) | Other Tech · Staff / Principal / Lead | 🇪🇸 Spain | 🛂 Visa Likely · `Greenhouse` | 11d · [Apply ↗](https://stripe.com/jobs/search?gh_jid=8488438) |
+| **Delivery Hero** | Senior Backend Engineer, Golang - Quick Commerce | Backend · Senior · `Go` | 🇪🇸 Spain · On-site | 🛂 Visa Likely · `SmartRecruiters` | 11d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000168208649) |
+| **Elastic** | Software Engineer II - Kibana Platform Security | Security · Mid-Level · `JavaScript`, `Security`, `TypeScript` | 🇬🇧 United Kingdom +4 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) |
+| **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Backend · `Node.js`, `TypeScript`, `JavaScript` | 🇬🇷 Greece +3 | 🛂 Visa Likely · 💰 €50.9K – €80.5K / year · `Greenhouse` | 13d · [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) |
+| **Delivery Hero** | Data Analytics Engineer II | Data · Mid-Level | 🇪🇸 Spain · Hybrid | 🛂 Visa Likely · `SmartRecruiters` | 13d · [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000167940974) |
 
 [⬅️ Back to README](../README.md) · [🚀 Open in Dashboard ↗](https://saberfazliahmadi.github.io/eu-tech-jobs-live/?country=Spain)
